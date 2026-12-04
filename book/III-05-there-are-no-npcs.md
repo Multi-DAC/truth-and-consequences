@@ -122,7 +122,7 @@ even if the first is conceded. You could hold the enactive account with the dura
 still keep the floor. What removes the floor is that nothing in the account supports it. It was
 brought along.
 
-⚠ The debt to them is not cancelled by this. Their history of structural coupling is the best
+The debt to them is not cancelled by this. Their history of structural coupling is the best
 existing account of how a particular animal comes to have the seed it has, and it is taken up whole
 in the next chapter, where that is the subject. The cut is at where they put the render, not at what
 they know.[^1]
@@ -196,9 +196,9 @@ atlas is a book of its own.
 **Two more, and they matter for opposite reasons.**
 
 The oldest fully worked-out version of this claim is not Western and is not a metaphysics with an
-ethic bolted on afterwards. In the *Ācārāṅga Sūtra*, the earliest of the Jain canonical texts, the
-teaching is delivered as conduct from the first page, and the argument for the conduct is a
-statement about what is the case in the other:
+ethic bolted on afterwards. In the *Ācārāṅga Sūtra*, generally taken as the oldest surviving text of
+the Śvetāmbara Jain canon, the teaching is delivered as conduct from the first page, and the argument
+for the conduct is a statement about what is the case in the other:
 
 > As it would be unto thee, so it is with him whom thou intendest to kill. As it would be unto thee,
 > so it is with him whom thou intendest to tyrannise over. As it would be unto thee, so it is with
@@ -223,11 +223,15 @@ than any Western position has ever gone — and its argument is a simile:
 > back, the bosom, the heart, the breast, the neck, the arm, the finger, the nail, the eye, the
 > brow, the forehead, the head, as some kill (openly), as some extirpate (secretly).[^6]
 
+The parentheses are the translator's again, and the first of them, the clause closest to what this
+chapter says next, is his gloss and not the text's. The simile carries the point without it: a blind
+man is already someone struck where the striking does not come back.
+
 The list is long on purpose. It is doing what a list does — making a reader stay in a sentence long
 enough for it to work on them — and what it works toward is the point that the absence of a signal
-is not the absence of an inside. **A wound that is not reported is still a wound.** That argument is
-roughly twenty-four centuries old, it is the correct answer to the intuition, and no better version
-of it has been produced since.
+is not the absence of an inside. **A wound that is not reported is still a wound.** On the usual
+dating of the text's oldest layers, that argument is roughly twenty-four centuries old; it is the
+correct answer to the intuition, and no better version of it has been produced since.
 
 And yet the tradition that went furthest kept a line. Jain metaphysics is a dualism: *jīva* and
 *ajīva*, souls and non-souls, and matter as such is on the far side. The line is drawn lower than
@@ -285,7 +289,7 @@ any of it, and an account that pretended otherwise would be refuted by the first
 day. Schweitzer, who was living inside this problem in a hospital in Gabon rather than writing about
 it from a study, was blunt about the shape of it: the conflicts do not resolve, the decisions stay
 subjective, no one can tell you where your own limit is — *the good conscience is an invention of
-the devil.*[^8]
+the devil's.*[^8]
 
 What is removed is not an action. It is a **premise**.
 
@@ -369,72 +373,38 @@ are standing in two different streets, and why both are right — is the next ch
 
 ## Notes
 
-[^1]: Francisco J. Varela, Evan Thompson and Eleanor Rosch, *The Embodied Mind: Cognitive Science
-and Human Experience* (Cambridge, Mass.: MIT Press, 1991), cited in full at III.4 note 5, where the
-enactive position and this book's first cut against it are set out. The floor at issue here is the
-autopoietic one they inherit from Maturana and Varela — *Autopoiesis and Cognition: The Realization
-of the Living* (Dordrecht: Reidel, 1980) — and the argument above is that the floor is imported
-rather than derived. That is a claim about the *structure* of their account and not about anything
-they say; no passage is quoted for it, because there is none to quote. **The absence is the
-finding.**
+[^1]: Francisco J. Varela, Evan Thompson and Eleanor Rosch, *The Embodied Mind: Cognitive Science and
+Human Experience* (Cambridge, Mass.: MIT Press, 1991). The floor is the autopoietic one they inherit from
+Maturana and Varela, *Autopoiesis and Cognition: The Realization of the Living* (Dordrecht:
+Reidel, 1980). Given by doctrine, not quoted.
 
-[^2]: Giordano Bruno, *De la causa, principio et uno* (London, 1584), second dialogue. ★ **The
-English is Jack Lindsay's, *Cause, Principle and Unity* (Castle Hedingham: Daimon Press, 1962), and
-the identification matters exactly as it did at III.3.** The standard scholarly English now is
-Robert de Lucca's (Cambridge: Cambridge University Press, 1998), and it renders this passage
-differently at every joint: de Lucca has "the table is not animated as table" for Lindsay's *the
-table as table is not animated*; "disposes itself to be plant, or to be animal" for *becomes plant,
-becomes animal*; and "there is not the least corpuscle that does not contain within itself some
-portion that may **animate it**" where Lindsay has *some portion that may become alive*. A reader
-checking this chapter against the Cambridge edition will find the quotations do not match, and the
-reason is the translator, not the chapter. ⚠ **Grade, stated rather than rounded up:** the de Lucca
-text was pulled and diffed span by span; the attribution to Lindsay is an **inference from the
-divergence pattern and the idiom** — the British *recognisable*, the compound *over-gross* — and
-has **not** been checked against a copy of Lindsay. It is the best-supported attribution, not a
-verified one.
+[^2]: Giordano Bruno, *De la causa, principio et uno* (London, 1584), second dialogue. Robert de Lucca's
+translation (Cambridge: Cambridge University Press, 1998) renders the same passages in other words. The
+English is taken to be Jack Lindsay's, *Cause, Principle and Unity* (Castle Hedingham: Daimon Press, 1962)
+[[OWED: the attribution to Lindsay is inferred from the wording, not checked; check this and the next two
+passages against a copy of Lindsay, then the grade is "read in translation (Lindsay)"]].
 
-[^3]: Same dialogue, same translation. Polihimnio's Latin and Teofilo's reply are consecutive in the
-source, and the bracketed English of the Latin is the translator's.
+[^3]: Same dialogue and translation. The bracketed English of the Latin is the translator's.
+[[OWED: as note 2: check against a copy of Lindsay, then "read in translation (Lindsay)"]]
 
-[^4]: Same dialogue, same translation, in reply to Dicsono. De Lucca's rendering of the same speech
-— "All things that have a soul are animated, in terms of substance, but their life is not
-recognizable to the Peripatetics, who define life too strictly and grossly" — carries the same
-sense and none of the same words, which is note 2's point arriving a third time on one page of one
-chapter.
+[^4]: Same dialogue and translation; Teofilo is replying to Dicsono. [[OWED: as note 2: check
+against a copy of Lindsay, then "read in translation (Lindsay)"]]
 
-[^5]: *Ācārāṅga Sūtra*, Book I, Lecture 5, Lesson 5, verses 4 and 5, translated by Hermann Jacobi
-in *Jaina Sūtras*, Part I, Sacred Books of the East vol. 22 (Oxford: Clarendon, 1884). The body's
-remark that the parenthesis *(or experiencer)* is the translator's is correct and is Jacobi's own
-convention: he brackets what the Prakrit does not say in so many words. The *Ācārāṅga* is
-generally taken as the oldest surviving text of the Śvetāmbara canon, which is what "earliest"
-means above; a date around the fourth or third century BCE is the usual estimate for its oldest
-strata and is what the body's "roughly twenty-four centuries" rests on.
+[^5]: *Ācārāṅga Sūtra*, Book I, Lecture 5, Lesson 5, verses 4 and 5, trans. Hermann Jacobi, in *Jaina
+Sūtras*, Part I, Sacred Books of the East, vol. 22 (Oxford: Clarendon, 1884). Jacobi's parentheses mark
+what he supplies and the Prakrit does not say in so many words. The usual estimate for the text's oldest
+layers is the fourth or third century BCE; given by doctrine, not quoted. Read in translation
+(Jacobi).
 
-[^6]: *Ācārāṅga Sūtra*, Book I, Lecture 1, Lesson 2, Jacobi, on earth-bodies. **Jacobi's
-parentheses are printed here as he printed them**, and the reason is the house rule stated one note
-above: a parenthesis in Jacobi is the mark of what the translator has supplied, and the Prakrit does
-not say it in so many words. The chapter ran for a day with all three silently absorbed into the
-text — *a blind man*, *some kill*, *some extirpate* — which changed no meaning and quietly promoted
-three supplements to scripture. ⚠ **Restoring them costs the chapter something and the cost is the
-honest half of this note.** The strongest of the three, *(who cannot see the wound)*, is the clause
-that most directly says what the body then says: that the absence of a signal is not the absence of
-an inside. It is Jacobi's gloss, not the *Ācārāṅga*'s sentence. The simile carries the argument
-without it — a blind man is already, in the text, someone struck where the striking does not come
-back — but a reader entitled to know which words are the tradition's and which are 1884's is
-entitled to know it here most of all, because this is the one place where the supplement and the
-thesis coincide.
+[^6]: *Ācārāṅga Sūtra*, Book I, Lecture 1, Lesson 2, on earth-bodies, trans. Jacobi, with his
+parentheses. Read in translation (Jacobi).
 
-[^7]: Albert Schweitzer, *Civilization and Ethics*, being Part II of *The Philosophy of
-Civilization*, the Dale Memorial Lectures delivered at Mansfield College, Oxford, in 1922 and
-published in 1923; both sentences are at p. 246 of the English edition. The Schopenhauer debt the
-body names is Schweitzer's own and he pays it at length — *Wille zum Leben* is Schopenhauer's, and
-ch. XV, "Schopenhauer and Nietzsche," pp. 165ff., is the chapter the body refers to.
+[^7]: Albert Schweitzer, *Civilization and Ethics*, Part II of *The Philosophy of Civilization*, the Dale
+Memorial Lectures delivered at Mansfield College, Oxford, in 1922 and published in 1923; both sentences
+are at p. 246 of the English edition. *Wille zum Leben* is Schopenhauer's; Schweitzer's chapter on him is
+ch. XV, "Schopenhauer and Nietzsche", pp. 165ff. Read in translation [[OWED: the translator, and the
+publisher and year of the English edition the pages are from]].
 
-[^8]: *Civilization and Ethics*, p. 256, in the section on the unresolved conflicts of reverence for
-life, immediately before the discussion of men and animals. ★ **This one was run down rather than
-quoted, and the result is worth recording.** The line circulates almost entirely at second hand —
-Rachel Carson quotes it in *Silent Spring* (1962), p. 17, and reference works that track
-attributions list its source in Schweitzer's own writing as unlocated. **It is in
-*Civilization and Ethics*, on the page given above.** ⚠ One divergence, in the book's favour and
-against the chapter: Schweitzer's text reads "The good conscience is an invention of the
-**devil's**." The possessive is his; the body drops it, as the popular circulation does.
+[^8]: *Civilization and Ethics*, p. 256, in the section on the unresolved conflicts of reverence for life,
+immediately before the discussion of men and animals. Read in translation [[OWED: the translator, as
+note 7]].

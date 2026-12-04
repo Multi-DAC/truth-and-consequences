@@ -70,7 +70,8 @@ something you could have said plainly. His counter-view is that the metaphor's o
 whole system of implications with it, and that the system does work on the thing being described.
 One link upstream and he says so himself: the interaction he is describing he takes from **I. A.
 Richards**, *The Philosophy of Rhetoric*, 1936 — Richards' two ideas *active together* — and Black's
-contribution is to say what they are active *with*.[^1]
+contribution is to say what they are active *with* (this chapter's summary of his argument, not a
+phrase of his).[^1]
 
 His example is not a poem. It is this chapter's problem, arriving seventy years early:
 
@@ -107,10 +108,10 @@ written down. Taste will not do it.
 
 The word carries a boundary. Every game anyone has played is bounded — it starts, it ends, it takes
 place somewhere, and there is a life it is not. That is not an accident of the games that happen to
-exist. It is close to being the definition, and the man who made it one was **Johan Huizinga**, in
-*Homo Ludens* in 1938:
+exist. It is close to being the definition, and the man who made it one was **Johan Huizinga** — a claim
+about the book's influence, not about a sentence in it — in *Homo Ludens* in 1938:
 
-> Play is not "ordinary" or "real" life. It is rather a stepping out of "real" life into a temporary
+> …play is not "ordinary" or "real" life. It is rather a stepping out of "real" life into a temporary
 > sphere of activity with a disposition all of its own.
 
 > All play moves and has its being within a play-ground marked off beforehand either materially or
@@ -147,7 +148,7 @@ Black saw it, one page after the passage everyone quotes, and put it in a subord
 > …the vocabulary of chess has its primary uses in a highly artificial setting, where all expression
 > of feeling is formally excluded: to describe a battle as if it were a game of chess is accordingly
 > to exclude, by the choice of language, all the more emotionally disturbing aspects of warfare.
-> (Similar by-products are not rare in philosophical uses of metaphor.)[^4]
+> (Similar bye-products are not rare in philosophical uses of metaphor.)[^4]
 
 Read the mechanism in that: *by the choice of language*. Not by anything asserted. The game register
 excludes feeling the way a room excludes weather — not by ruling on it, by being indoors. Nobody
@@ -250,35 +251,17 @@ What comes next takes the census: everything that has an inside, counted, one gr
 
 ## Notes
 
-[^1]: Max Black, "Metaphor," *Proceedings of the Aristotelian Society* 55 (1954–55), 273–294;
-reprinted in Black, *Models and Metaphors: Studies in Language and Philosophy* (Ithaca: Cornell
-University Press, 1962), ch. 3. Page references below are to the 1954–55 journal printing, which is
-what was checked. The upstream debt is Black's own and he states it: I. A. Richards, *The Philosophy
-of Rhetoric* (London: Oxford University Press, 1936), for the interaction view and for two ideas
-*active together*. The body's characterisation of Black's contribution — saying what they are
-active *with* — is this chapter's summary of his argument, not a phrase of his.
+[^1]: Max Black, "Metaphor," *Proceedings of the Aristotelian Society* 55 (1954–55), 273–294; reprinted
+in Black, *Models and Metaphors: Studies in Language and Philosophy* (Ithaca: Cornell University Press,
+1962), ch. 3. Pages are to the 1954–55 printing. Read in the original. I. A. Richards, *The Philosophy of
+Rhetoric* (London: Oxford University Press, 1936), for the interaction view and *active together*: quoted
+at one remove (through Black).
 
-[^2]: Black, "Metaphor," pp. 288–289; the quoted passage runs across the page break. It continues
-past where the body cuts it — "The chess vocabulary filters and transforms: it not only selects, it
-brings forward aspects of the battle that might not be seen at all through another medium" — and
-the continuation strengthens the body's point rather than qualifying it, which is stated here
-because a reader is entitled to know which direction a cut runs.
+[^2]: Black, "Metaphor," pp. 288–289. Read in the original.
 
-[^3]: Johan Huizinga, *Homo Ludens*, first published in Dutch (Haarlem: Tjeenk Willink, 1938); both
-passages are from ch. 1, "Nature and Significance of Play as a Cultural Phenomenon," in the standard
-English translation. Verified word for word against that text. ⚠ In the original, the first
-quotation is a subordinate clause — *"…that play is not 'ordinary' or 'real' life"* — and is
-capitalised above as a freestanding sentence; nothing turns on it, and it is noted because the
-chapter's whole subject is what a quotation carries that its author did not put there. The body's
-claim that Huizinga *made* boundedness definitional is a claim about the book's influence, not
-about a sentence in it.
+[^3]: Johan Huizinga, *Homo Ludens* (Haarlem: Tjeenk Willink, 1938), first published in Dutch; both
+passages are from ch. 1, "Nature and Significance of Play as a Cultural Phenomenon". Read in translation
+([[OWED: the translator and edition of the English text the passages were checked against]]).
 
 [^4]: Black, "Metaphor," pp. 289–290, in the discussion of the shifts in attitude that follow from
-metaphorical language. ⚠ **The body used to say this passage stood *one page before* the chess
-passage; it is one page after, and the correction was made by looking.** The order matters to the
-body's argument — Black states the hazard and then, a page on, notices the harder half in a
-subordinate clause, which is the shape the chapter is pointing at. ⚠ A smaller variant, recorded
-rather than resolved: the 1954–55 printing consulted here reads *bye-products*, and the body
-prints the modern *by-products*, which is the form the 1962 reprint is generally quoted with. The
-reprint has not been opened for this note, so which spelling belongs to which printing is stated as
-an open question and not as a fact.
+metaphorical language. Read in the original.

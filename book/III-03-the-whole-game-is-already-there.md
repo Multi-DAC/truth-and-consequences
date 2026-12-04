@@ -85,7 +85,7 @@ a collection somebody assembled well. It is the absence of any principle of admi
 let in, so nothing was kept out.
 
 And the principle itself, the one this chapter has been circling, Borges puts in a footnote — the
-smallest print in the story, appended to an aside about ladders:
+smallest print in the story:
 
 > I repeat: it suffices that a book be possible for it to exist. Only the impossible is excluded.[^2]
 
@@ -132,7 +132,7 @@ one. The second half is the part we cannot keep. A circumference that cannot be 
 circumference, and to have one at all is to be the sort of thing that is on the inside of an edge.
 
 Then Borges gives the furniture away himself, in the last footnote of the story, in somebody else's
-voice. Letizia Alvarez de Toledo observes that the vast Library is useless: strictly speaking a
+voice. Letizia Álvarez de Toledo observes that the vast Library is useless: strictly speaking a
 single volume would suffice, of ordinary format, containing an infinite number of infinitely thin
 leaves.[^4] **The shelves were never load-bearing.** They were a way of seeing it, and taking them out
 costs you the room and nothing else.
@@ -211,11 +211,12 @@ What it *is* to walk a path that is already there — what choosing amounts to w
 exists — is the hardest question in this book, and it is not answered here. It gets its own chapter,
 four along. Settling it in a paragraph is how a book earns a reputation for having settled it badly.
 
-There is also a cost, and Borges states it better than any opponent of ours has managed: the
-certitude that everything has been written *negates us or turns us into phantoms*.[^8] He is not wrong
-about how it feels from inside, and nothing here disarms it. That reply is Book VII's and it takes
-the whole of Book VII. He is the strongest thing anyone has said against us, and he is filed with
-the ancestors rather than the opponents.
+There is also a cost, and Borges's narrator states it better than any opponent of ours has managed:
+the certitude that everything has been written *negates us or turns us into phantoms*.[^8] It is
+spoken in character, by the devout librarian whose first axiom was refused above, and its force does
+not depend on who says it. It is not wrong about how it feels from inside, and nothing here disarms
+it. That reply is Book VII's and it takes the whole of Book VII. It is the strongest thing anyone has
+said against us, and Borges is filed with the ancestors rather than the opponents.
 
 ---
 
@@ -235,53 +236,33 @@ It is what the whole game is like where something has met it, and that meeting i
 
 ## Notes
 
-[^1]: Jorge Luis Borges, "The Library of Babel" (*La biblioteca de Babel*), first collected in *El
-jardín de senderos que se bifurcan* (Buenos Aires: Sur, 1941). ★ **The English throughout this
-chapter is *Labyrinths*, ed. Donald A. Yates and James E. Irby (New York: New Directions, 1962) —
-"The Library of Babel" in Irby's translation, "The Garden of Forking Paths" in Yates's. The
-identification is not decorative and was checked rather than assumed**, because Andrew Hurley's
-later version (*Collected Fictions*, New York: Viking, 1998) renders every load-bearing phrase this
-chapter leans on differently: Hurley has *ab æternitate* for Irby's *ab aeterno*, *demiurges* for
-*demiurgi*, *unattainable* for *inaccessible*, *pointless* for *useless*, *pages* for *leaves*, and
-"In order for a book to exist, it is sufficient that it be possible" for the eighteen words the
-chapter calls the principle. Both texts were pulled and diffed against the quoted spans; the
-chapter is on Irby throughout, and a reader checking it in Hurley will conclude, wrongly, that the
-quotations are loose. ⚠ One apparent discrepancy in the body is the story's own and not an error:
-the block quote says *twenty-odd orthographical symbols* while the sentence introducing it says
-twenty-five. Borges's narrator says both — the librarian of genius enumerates "the space, the
-period, the comma, the twenty-two letters of the alphabet," which is twenty-five, and the narrator
-states the figure as twenty-five elsewhere.
+[^1]: Jorge Luis Borges, "The Library of Babel" (*La biblioteca de Babel*), first collected in *El jardín
+de senderos que se bifurcan* (Buenos Aires: Sur, 1941). The English throughout this chapter is
+*Labyrinths*, ed. Donald A. Yates and James E. Irby (New York: New Directions, 1962): "The Library of
+Babel" in Irby's translation, "The Garden of Forking Paths" in Yates's. Andrew Hurley's later translation
+(*Collected Fictions*, New York: Viking, 1998) words these passages differently. The librarian of genius enumerates
+"the space, the period, the comma, the twenty-two letters of the alphabet", which is twenty-five; the
+narrator states the figure as twenty-five elsewhere and, in the passage quoted, as twenty-odd. Read in translation (Irby; Yates).
 
-[^2]: "The Library of Babel," footnote 3, Irby. Quoted whole; the footnote continues past the quoted
-span with an example about ladders, which changes nothing and is omitted for length.
+[^2]: "The Library of Babel", footnote 3, Irby. The footnote goes on to an example about ladders.
+Read in translation (Irby).
 
-[^3]: "The Library of Babel," the first of the librarian's axioms, Irby. Quoted whole and in
-sequence — the two sentences the body sets against each other are consecutive in the source, not
-assembled from separate places, which matters because the charge is that Borges holds both at once.
+[^3]: "The Library of Babel", the first of the librarian's axioms, Irby. Read in translation (Irby).
 
-[^4]: "The Library of Babel," footnote 4, Irby — reported above rather than quoted, and accurately:
-Irby's Letizia Álvarez de Toledo says the vast Library is *useless*, that a single volume of
-ordinary format "printed in nine or ten point type" would be sufficient, "containing an infinite
-number of infinitely thin leaves." The clause about type size is dropped in the body because it is
-doing no work there. The footnote's own parenthesis credits the geometry to Cavalieri.
+[^4]: "The Library of Babel", footnote 4, Irby: a single volume of ordinary format "printed in nine or ten
+point type" would be sufficient, "containing an infinite number of infinitely thin leaves". The
+footnote's parenthesis credits the geometry to Cavalieri. Read in translation (Irby).
 
-[^5]: Borges, "The Garden of Forking Paths" (*El jardín de senderos que se bifurcan*), 1941,
-translated by Donald A. Yates; first in English in the *Michigan Alumnus Quarterly Review*, spring
-1958, then in *Labyrinths*. Stephen Albert's exposition. Quoted verbatim, including the dashes
-around *simultaneously*, which carry the sentence.
+[^5]: Borges, "The Garden of Forking Paths" (*El jardín de senderos que se bifurcan*), 1941, trans. Donald
+A. Yates; first in English in the *Michigan Alumnus Quarterly Review*, spring 1958, then in *Labyrinths*.
+Stephen Albert's exposition. Read in translation (Yates).
 
-[^6]: Same story: the *We do not exist in the majority of these times* passage and Albert's last
-line, *"Time forks perpetually toward innumerable futures. In one of them I am your enemy."* ⚠ The
-body's *shot in the back* is exact rather than atmospheric — the text is "for the moment his back
-was to me. I had readied the revolver. I fired with extreme caution." ⚠ **The two spans are not
-adjacent**: the first is from Albert's account of Ts'ui Pên's cosmology, the last line comes at the
-close of the scene, and Yu Tsun's sight of Madden approaching falls between them. The body's
-"minutes before" is a claim about that gap and is the right size for it.
+[^6]: "The Garden of Forking Paths", Yates: the *We do not exist in the majority of these times* passage
+and Albert's last line. The two are not adjacent; Yu Tsun's sight of Madden approaching falls between
+them. The shot: "for the moment his back was to me. I had readied the revolver. I fired with extreme
+caution." Read in translation (Yates).
 
-[^7]: Same story: the chess riddle, Albert's, in the exchange about Ts'ui Pên's refusal to use the
-word *time*. The body's application of it to *already* is this chapter's own and is marked as such.
+[^7]: "The Garden of Forking Paths", Yates: the chess riddle, Albert's, in the exchange about Ts'ui Pên's
+refusal to use the word *time*. Read in translation (Yates).
 
-[^8]: "The Library of Babel," Irby. The sentence is the narrator's, not Borges's in his own voice —
-it belongs to the same devout librarian whose first axiom is refused above, which is worth saying
-because the body calls it "the strongest thing anyone has said against us" and a reader is entitled
-to know it is spoken in character. Its force does not depend on who says it, which is the point.
+[^8]: "The Library of Babel", Irby; the narrator's sentence. Read in translation (Irby).

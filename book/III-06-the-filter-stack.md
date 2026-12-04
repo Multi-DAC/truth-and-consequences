@@ -66,7 +66,7 @@ the thing.
 
 And the timescales come in one clause of theirs, which is the sentence this chapter needed most.
 Writing about colour categories — red, green, yellow, blue, and also *yellow-with-green*, which they
-report as an otherwise rare basic category encoded by many Native American languages of the Pacific
+report as an otherwise rare basic category encoded by a number of Native American languages of the Pacific
 Northwest — they call the lot of them *experiential, consensual, and embodied*, and then say what they
 rest on: *they depend upon our biological and cultural history of structural coupling.*[^3]
 
@@ -241,46 +241,22 @@ has to be put to the strata instead, and putting it that way is the next chapter
 
 ## Notes
 
-[^1]: Francisco J. Varela, Evan Thompson and Eleanor Rosch, *The Embodied Mind: Cognitive Science
-and Human Experience* (Cambridge, Mass.: MIT Press, 1991), the enactive answers to the book's three
-standing questions, ch. 9, p. 206. ★ **Every quotation from this book in this chapter was checked
-against two independent digitisations of the 1991 text and agrees in both**, which is the grade
-this project calls two-digitisation and does not claim without running it. ⚠ **The page numbers,
-however, are a weaker thing than the spans.** They are read off the page markers of those
-digitisations, not off a printed copy, so they should be treated as locating the passage rather
-than as certifying a line. The chapter numbers are certain.
+[^1]: Francisco J. Varela, Evan Thompson and Eleanor Rosch, *The Embodied Mind: Cognitive Science and
+Human Experience* (Cambridge, Mass.: MIT Press, 1991), ch. 9, p. 206, the enactive answers to the book's
+three standing questions. Read in the original. [[OWED: the page numbers in these notes are taken from the
+page markers of digitised copies; check each against a printed copy of the 1991 edition]]
 
-[^2]: *The Embodied Mind*, ch. 9, p. 197, in the account of structural coupling. The reciprocity is
-theirs and is the reason the chapter takes their history whole rather than in part: it is not a
-claim that the milieu shapes the organism, which nobody disputes, but that neither term is fixed in
-advance of the other.
+[^2]: *The Embodied Mind*, ch. 9, p. 197, in the account of structural coupling. Read in the original.
 
-[^3]: *The Embodied Mind*, ch. 8, around p. 171, on colour categories. The *yellow-with-green*
-category the body mentions is theirs, reported as an otherwise rare basic category found in a
-number of Native American languages of the Pacific Northwest. The clause the chapter needs is the
-conjunction — *biological and cultural* — because it is what collapses the distinction between the
-filters one is born with and the filters one acquires.
+[^3]: *The Embodied Mind*, ch. 8, around p. 171, on colour categories, including *yellow-with-green*. Read in the original.
 
-[^4]: *The Embodied Mind*, ch. 9, p. 197. The parenthesis is theirs and is quoted with its brackets
-intact, which matters: *triggers (but does not specify)* is doing the work, and a version of the
-sentence without the parenthetical would say the opposite of what the body takes from it.
+[^4]: *The Embodied Mind*, ch. 9, p. 197. Read in the original.
 
 [^5]: *The Embodied Mind*, ch. 8, pp. 151–157, for Bittorio and the odd-sequence recogniser; the
-disclaimer quoted at the end is at p. 156. ⚠ **One span, and only this one, failed the
-two-digitisation check** — *sufficient for a system to experience a world* appears in one of the two
-texts and not in the other. It is an OCR loss rather than a variant: the surrounding sentence is
-present in both, and the shorter text drops a line there. Recorded rather than smoothed, because a
-one-of-two result is not a two-of-two result and the difference is the whole point of running the
-check.
+disclaimer is at p. 156. Read in the original.
 
-[^6]: *The Embodied Mind*, ch. 9, pp. 202–203. This is the passage the chapter most needs, because
-it is the authors themselves refusing the friendly misreading — that enaction amounts to different
-creatures having different views of one world — and refusing it in their own words rather than
-under our pressure.
+[^6]: *The Embodied Mind*, ch. 9, pp. 202–203. Read in the original.
 
-[^7]: *The Embodied Mind*, ch. 8, p. 183, for the colour argument and *one possible and viable
-phylogenic pathway among many others*; the general statement, *not optimal; they are, rather,
-simply viable*, is ch. 9, p. 205. Their spelling *phylogenic* is retained above rather than
-corrected to *phylogenetic*. The rejection of a rank ordering of perceptual worlds is theirs, made
-on evolutionary grounds and not on the metaphysical grounds this chapter would otherwise have had
-to supply — which is why it is quoted rather than argued.
+[^7]: *The Embodied Mind*, ch. 8, p. 183, for the colour argument and *one possible and viable phylogenic
+pathway among many others* (*phylogenic* is their spelling); ch. 9, p. 205, for *not optimal; they are,
+rather, simply viable*. Read in the original.

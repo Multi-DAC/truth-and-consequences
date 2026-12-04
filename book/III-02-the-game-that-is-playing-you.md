@@ -39,7 +39,7 @@ world."**[^1]
 
 Śaṅkara's commentary on it does the thing this book keeps asking of an argument, which is to supply
 the case rather than assert the principle. He notes that *certain doings of princes or other men of
-high position who have no unfulfilled desires left have no reference to any extraneous purpose; but
+high position who have no unfulfilled desires left have no reference to any extraneous purpose, but
 proceed from mere sportfulness* — their recreations, their amusements, the activity of someone with
 nothing left to want. And then, in the same passage, a second analogy that is much better than the
 first and that almost nobody quotes: *the process of inhalation and exhalation is going on without
@@ -60,7 +60,7 @@ He then does something scrupulous that his admirers rarely copy: he gives it bac
 at all,* he writes, *for any student of the history of religions will know that it comes from ancient
 India.* And the thing he was carrying is genuinely the thing this book is carrying. You are not a
 fragment posted here from somewhere better. You are not a spark in a jar. You are the whole of it,
-having an inside — *the taboo of taboos*, in his phrase, *you're IT.*[^3]
+having an inside — *the taboo of taboos*, in his phrase, *you're IT!*[^3]
 
 None of that is in dispute. This book says it harder than he did.
 
@@ -98,7 +98,7 @@ worth keeping. Śaṅkara's second analogy contains no psychology whatsoever. No
 nothing wants, nothing waits, and nothing has forgotten. It says only that an activity can go on
 *without reference to any extraneous purpose, merely following the law of its own nature* — and that
 sentence, with the Lord lifted out of it, is very nearly this book's position, written in the ninth
-century. *Kaivalyam* is the honest half of the compound: play **alone**, play with nothing behind it.
+century. The lifting is this book's: Śaṅkara's next sentence gives the same sport to the Lord. *Kaivalyam* is the honest half of the compound: play **alone**, play with nothing behind it.
 
 So the cut is not made against *līlā*. It is made against the genitive. **Play, yes. Nobody's play.**
 
@@ -189,46 +189,24 @@ and what that means mechanically is the next chapter.
 
 ## Notes
 
-[^1]: *Brahma Sūtra* II.1.33, *lokavat tu līlākaivalyam*. The English is George Thibaut, *The
-Vedânta-Sûtras with the Commentary by Śaṅkarâkârya*, Sacred Books of the East vol. 34 (Oxford:
-Clarendon, 1890), p. 357, and Swāmī Vireśvarānanda, *Brahma-Sūtras* (Calcutta: Advaita Ashrama,
-1936), on the same sūtra. **Both renderings were checked against scans rather than quoted from
-memory** — Thibaut against the archive.org digitisation `vedntasutrastr01bdar` at the printed p.
-357, exact including the parenthesis and both joints; Vireśvarānanda against two agreeing
-reproductions. ⚠ **The grades differ and are not rounded up:** Thibaut is *scan-verified*,
-Vireśvarānanda is *two-witness but not two-digitisation.* Note also that the sūtra is quoted here
-in three words because it is three; *līlākaivalyam* is a single compound in the received text, and
-the chapter opens it into *līlā* and *kaivalyam* rather than the sūtra printing it opened. The
-parenthetical *(Brahman's creative activity)* is
-Thibaut's supplement and is printed in his parentheses above, not silently absorbed.
+[^1]: *Brahma Sūtra* II.1.33, *lokavat tu līlākaivalyam*. George Thibaut, *The Vedânta-Sûtras with the
+Commentary by Śaṅkarâkârya*, Sacred Books of the East vol. 34 (Oxford: Clarendon, 1890), p. 357; the
+parenthesis is Thibaut's. Swāmī Vireśvarānanda, *Brahma-Sūtras* (Calcutta: Advaita Ashrama, 1936), on the
+same sūtra. Read in translation (Thibaut; Vireśvarānanda).
 
-[^2]: Śaṅkara's commentary on the same sūtra, Thibaut's translation, p. 357 — the two analogies
-quoted above are consecutive sentences there. ⚠ **Two things about the second one.** First, the
-punctuation: the printed text reads "…any extraneous purpose, but proceed from mere sportfulness,"
-where the body prints a semicolon; the span crosses a page break in the scan and the joint is
-therefore where an OCR running head sits. Second, and it is the substantive one, **Śaṅkara does not
-leave the Lord out.** The sentence immediately following the breath analogy is "Analogously, the
-activity of the Lord also may be supposed to be mere sport, proceeding from his own nature, without
-reference to any purpose." The body says so — *with the Lord lifted out of it* — and the lifting is
-this book's operation on his text, not a report of it. That is the whole cut of the chapter, and it
-is stated as an amputation rather than as a reading.
+[^2]: Śaṅkara's commentary on the same sūtra, Thibaut's translation, p. 357 [[OWED: the quoted span
+crosses a page break; confirm the page or give the range]]. The two analogies are consecutive sentences;
+the next reads: "Analogously, the activity of the Lord also may be supposed to be mere sport, proceeding
+from his own nature, without reference to any purpose." Read in translation (Thibaut).
 
-[^3]: Alan Watts, *The Book: On the Taboo Against Knowing Who You Are* (New York: Pantheon, 1966),
-ch. 1, "Inside Information," where the hide-and-seek story is told and where Watts gives it back:
-"In fact, it isn't my story at all, for any student of the history of religions will know that it
-comes from ancient India, and is the mythical way of explaining the Vedanta philosophy." *The taboo
-of taboos: you're IT!* is the same chapter. All spans quoted from *The Book* in this chapter were
-checked against the text rather than recalled.
+[^3]: Alan Watts, *The Book: On the Taboo Against Knowing Who You Are* (New York: Pantheon, 1966), ch. 1,
+"Inside Information": the hide-and-seek story, its giving back, and *the taboo of taboos: you're IT!*
+Read in the original.
 
-[^4]: The deathbed passage is *The Book*, ch. 2, "The Game of Black-and-White" — the *persona* as
-the megaphone-mouthed mask of the ancient stage, death as doffing it, and friends gathering "as
-their friends come behind the stage," "to applaud the show." *Real only for a while, not eternally
-real* is earlier, in ch. 1, in Watts's own statement of the Vedānta position. The chapter's charge
-is that the second sentence licenses the first, and the two are given from their two places so a
-reader can check whether the licensing is really there.
+[^4]: *The Book*, ch. 2, "The Game of Black-and-White": the *persona* as the mask of the ancient stage,
+death as doffing it, and friends gathering "as their friends come behind the stage", "to applaud the
+show". *Real only for a while, not eternally real*: ch. 1, in Watts's statement of the Vedānta position.
+Read in the original.
 
-[^5]: *The Book*, ch. 1, continuing the children's story: "But when the game has gone on long
-enough, all of us will wake up, stop pretending, and remember that we are all one single Self — the
-God who is all that there is and who lives for ever and ever." Taken above at full strength and as
-the story's destination, which is what it is — it is the last movement of the passage the chapter
-has been quoting throughout, not a stray sentence recruited from elsewhere in *The Book*.
+[^5]: *The Book*, ch. 1, continuing the children's story; the sentence ends "one single Self — the God
+who is all that there is and who lives for ever and ever." Read in the original.

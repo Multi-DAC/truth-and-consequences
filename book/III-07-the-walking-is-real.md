@@ -178,7 +178,7 @@ can be the condition of an activity rather than a deduction from it, the reflex 
 limit as a theft is broken, and it does not get to reassemble itself just because our limit came
 without a signature.
 
-**James Carse**, twenty years later, states the other half — and if Suits shows a constraint can
+**James Carse**, nineteen years later, states the other half — and if Suits shows a constraint can
 constitute, Carse shows what freedom is doing inside a game in the first place:
 
 > It is an invariable principle of all play, finite and infinite, that whoever plays, plays freely.
@@ -260,51 +260,21 @@ the whole, and none of it is happening anywhere but under your feet.
 
 ## Notes
 
-[^1]: Antonio Machado, *Proverbios y cantares* XXIX. ⚠ **The citation almost always given for this
-is wrong and the body's is the corrected one.** The poem is routinely cited to *Campos de Castilla*
-(Madrid: Renacimiento, 1912); the *Proverbios y cantares* series is in that first edition, but it
-**ends at XXVII**, and XXIX enters with *Poesías completas* in 1917. Checked against the
-archive.org scan of the 1912 printing: the series is there, XXVII is there, XXIX is not, and *no
-hay camino* returns nothing. ⚠ **A first pass at that scan reported the series itself absent, and
-that zero was an artifact of the search rather than a fact about the book** — the scan sets the
-title in unaccented capitals, so a lowercase query missed a heading that is plainly on the page.
-The null was corrected by looking; it is recorded here because a null nobody re-runs is
-indistinguishable from a finding. ⚠ **The two lines quoted are the only two the available witnesses
-agree on word for word.** Two digitisations of the poem differ in punctuation throughout (*el
-camino, y nada más* / *el camino y nada más*; *no hay camino:* / *no hay camino,*) and in line 5
-(*Al andar se hace camino* / *se hace el camino*). Neither is a scholarly edition. Line 5 is the
-tempting one and is left out on purpose. The English under the Spanish is this book's plain
-rendering, not a published translation.
+[^1]: Antonio Machado, *Proverbios y cantares* XXIX, in *Poesías completas* (1917). The series is in the
+first edition of *Campos de Castilla* (Madrid: Renacimiento, 1912), where it ends at XXVII. The English is
+this book's rendering, not a published translation. Read in the original [[OWED: the two lines,
+punctuation included, against a scholarly edition of the 1917 *Poesías completas*]].
 
-[^2]: Varela, Thompson and Rosch, *The Embodied Mind* (Cambridge, Mass.: MIT Press, 1991), closing
-the argument of ch. 9; the title of ch. 11 is "Laying Down a Path in Walking." Both verified in two
-independent digitisations. ★ **This note exists because of what the sentence loses when it is cut,
-and the cut version is the one in general circulation.** *Paths that exist only as they are laid
-down in walking* is a real substring, verbatim, in that order — and it is a **simile** whose
-subject is *histories that are lived*. Excising it removes *much like* and the subject, and the
-fragment then reads as a thesis about paths, which is nearly the opposite of what the sentence
-says. ⚠ **The ordinary check — is every word theirs, in this order — passes, and the quotation is
-still wrong.** ⚠ **And the attribution to Machado is not in the book.** Measured across both
-digitisations: *Machado* 0, *caminante* 0, *camino* 0, *huellas* 0, *estelas* 0, *Wanderer* 0. They
-name no source for the image. A widely repeated claim that Varela credits Machado for it in this
-book is false; whether he does so elsewhere is a separate question and is not asserted here.
+[^2]: Varela, Thompson and Rosch, *The Embodied Mind* (Cambridge, Mass.: MIT Press, 1991), at the close
+of the argument of ch. 9; ch. 11 is titled "Laying Down a Path in Walking". Read in the original. [[OWED: the absence of Machado
+rests on a word search of two digitisations (*Machado*, *caminante*, *camino*: none); check against a
+printed copy]]
 
-[^3]: Bernard Suits, "What Is a Game?", *Philosophy of Science* 34, no. 2 (1967), 148–156; the
-definition quoted is from §7, "The Definition," p. 156, and is also the paper's abstract. Verified
-word for word in three places: the abstract, the section, and the publisher's own text layer.
-★ **The famous six-word version — *the voluntary attempt to overcome unnecessary obstacles* — is
-from *The Grasshopper: Games, Life and Utopia* (Toronto: University of Toronto Press, 1978), and
-this chapter deliberately does not quote it.** The one digitisation of that book reachable here is
-lending-restricted and its text layer could not be opened; the slogan is available only from
-tertiary sources, which **disagree with each other on the bracketing of the fuller definition**. So
-the earlier paper is quoted instead — the same doctrine before Suits coined *lusory*, and better
-suited to the argument, because *the sole reason for accepting such limitation is to make possible
-such activity* states constraint-as-constitutive without a term needing to be defined first.
+[^3]: Bernard Suits, "What Is a Game?", *Philosophy of Science* 34, no. 2 (1967), 148–156; the definition
+is in §7, "The Definition", p. 156, and is also the paper's abstract. Read in the original.
 
-[^4]: James P. Carse, *Finite and Infinite Games: A Vision of Life as Play and Possibility* (New
-York: Free Press, 1986), §3. Verified in two digitisations; the second carries OCR damage in the
-surrounding lines (*infnite*, *held* for *field*) and the quoted sentences are identical in both.
+[^4]: James P. Carse, *Finite and Infinite Games: A Vision of Life as Play and Possibility* (New York:
+Free Press, 1986), §3. Read in the original.
 
-[^5]: *Finite and Infinite Games*, §1 — the book's opening distinction, quoted here and deliberately
-left unspent. ⚠ The body's "twenty years later" is round: Suits's paper is 1967 and Carse's book is
-1986, which is nineteen.
+[^5]: *Finite and Infinite Games*, §1. [[OWED: grade: check the §1 quotation as §3 was checked; then
+"read in the original"]]

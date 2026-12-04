@@ -149,10 +149,10 @@ position to receive — and there is none. Not deaf, not silent, not declining. 
 face and kept the direction of prayer. The face and the direction go together.
 
 He did not invent the phrase either. It reaches him through Schelling,[^5] and behind Schelling stands
-Jakob Böhme, a shoemaker in Görlitz who from 1612 wrote about the *Ungrund* — the unground, the
-groundless, prior to all distinction and prior to God-as-a-person.[^6] The town council forbade him to
-write again. He stopped for seven years, and then wrote it again. His word is the precise one, it has
-been missing from this vocabulary, and it is here now.
+Jakob Böhme, a shoemaker in Görlitz who began writing in 1612. The town council forbade him to write
+again. He stopped for about seven years, and then wrote again, and in the late works the word is the
+*Ungrund* — the unground, the groundless, prior to all distinction and prior to God-as-a-person.[^6]
+His word is the precise one, it has been missing from this vocabulary, and it is here now.
 
 And the plain name for the whole of it is **God**.
 
@@ -200,7 +200,7 @@ experience as it is *before* the split between the one experiencing and the thin
 subject with an object in front of it. Not a mind meeting a world. The split is real, and it comes
 later, and both of its sides are abstractions from something that was there before either of them —
 which is to say that *mind* and *matter* are not two ingredients but two ways of cutting one thing,
-named after the cut.
+named after the cut. That much is Nishida's. The use made of it here is this book's.
 
 That is what the fourth clause means. Awareness, in the constitution sense, is **pre-split**: prior to
 there being anyone to be aware, and anything to be aware of. That is how the Ground is neither mind
@@ -260,58 +260,33 @@ It is the whole game. The playing happens inside.
 
 ## Notes
 
-[^1]: David Lewis, *On the Plurality of Worlds* (Oxford: Blackwell, 1986). Modal realism — that the
-other ways things could have gone are concrete and no less real than this one — is stated first in
-*Counterfactuals* (Oxford: Blackwell, 1973), §4.1, and defended at length in the 1986 book, where
-Lewis answers what he himself calls the "incredulous stare" and declines to trade the thesis for
-respectability (§2.8). What this chapter takes from him is the concreteness and the refusal to soften
-it. What it cuts is the *plurality*, which is his own word and the title of that book. The
-disagreement is over whether the arrangements are separate places, not over whether they are real.
+[^1]: David Lewis, *On the Plurality of Worlds* (Oxford: Blackwell, 1986). Modal realism is stated first
+in *Counterfactuals* (Oxford: Blackwell, 1973), §4.1, and defended at length in the 1986 book, where Lewis
+answers the incredulous stare (§2.8). Given by doctrine, not quoted.
 
-[^2]: D. M. Armstrong, *A Combinatorial Theory of Possibility* (Cambridge: Cambridge University
-    Press, 1989). Actualist and anti-Lewisian by design: possible worlds are recombinations of
-    actually existing elements rather than concrete places, and the book carries an extended
-    criticism of Lewis's plurality. The cost stated above is the standing objection to it — *alien*
-    properties and individuals, unlike anything actually instantiated, are unreachable by
-    recombination and so come out impossible rather than merely absent — and Armstrong's own way of
-    taking that cost is to treat the impression that there might have been such properties as
-    ignorance mistaken for contingency. Lewis replied in kind: Critical Notice of *A Combinatorial
-    Theory of Possibility*, *Australasian Journal of Philosophy* 70, no. 2 (1992), 211–224,
-    reprinted as "Armstrong on combinatorial possibility" in *Papers in Metaphysics and
-    Epistemology* (Cambridge: Cambridge University Press, 1999), 196–214. This chapter stands
-    between them and takes neither: Lewis's concreteness without his elsewhere, Armstrong's refusal
-    of the warehouse without his cap.
+[^2]: D. M. Armstrong, *A Combinatorial Theory of Possibility* (Cambridge: Cambridge University Press,
+1989). Lewis's reply: Critical Notice of *A Combinatorial Theory of Possibility*, *Australasian Journal of
+Philosophy* 70, no. 2 (1992), 211–224, reprinted as "Armstrong on combinatorial possibility" in *Papers in
+Metaphysics and Epistemology* (Cambridge: Cambridge University Press, 1999), 196–214. Given by doctrine,
+not quoted.
 
 [^3]: Nick Bostrom, "Are You Living in a Computer Simulation?", *Philosophical Quarterly* 53, no. 211
-(2003), 243–255. The argument is a trilemma — that almost no civilisation reaches technological
-maturity, or that almost none that does runs ancestor-simulations, or that we are almost certainly in
-one — and it is reported here by its structure rather than quoted. *Base reality* is not Bostrom's
-phrase; it belongs to the popular reception, and it is refused above on its own account rather than
-attributed to him.
+(2003), 243–255. Given by doctrine, not quoted.
 
 [^4]: Paul Tillich, *Systematic Theology*, vol. 1 (Chicago: University of Chicago Press, 1951), where
-God is "the ground of being" and explicitly not a being among beings. *Ultimate concern* is his term
-for the correlate of faith and receives its shortest full statement in *Dynamics of Faith* (New York:
-Harper, 1957). The step this chapter declines to take with him is **address** — Tillich's ground
-stands in a relation a person can turn toward, and that is a structural commitment rather than a
-devotional one, which is why refusing it costs something.
+God is "the ground of being" and explicitly not a being among beings. *Ultimate concern*: *Dynamics of
+Faith* (New York: Harper, 1957). [[OWED: grade: "the ground of being" and *ultimate concern*, read in
+the original or at one remove?]]
 
-[^5]: The phrase reaches Tillich through F. W. J. Schelling, *Philosophical Investigations into the
-Essence of Human Freedom* (1809), which takes Böhme's *Ungrund* into German idealism. Tillich's route
-to it is direct and documented rather than inferred: both of his doctoral dissertations were on
-Schelling — *The Construction of the History of Religions in Schelling's Positive Philosophy*
-(Breslau, 1910, in philosophy) and *Mysticism and Guilt-Consciousness in Schelling's Philosophical
-Development* (Halle, 1912, in theology).
+[^5]: F. W. J. Schelling, *Philosophical Investigations into the Essence of Human Freedom* (1809), which
+takes Böhme's *Ungrund* into German idealism. Tillich's two doctoral dissertations were on Schelling: *The
+Construction of the History of Religions in Schelling's Positive Philosophy* (Breslau, 1910, in philosophy)
+and *Mysticism and Guilt-Consciousness in Schelling's Philosophical Development* (Halle, 1912, in theology).
+Given by doctrine, not quoted.
 
-[^6]: Jakob Böhme. Two facts are compressed into one clause above and are separated here, because the
-compression would otherwise read as a claim about the word. *Aurora* (*Morgen Röte im Auffgang*) was
-written in 1612 and brought the Görlitz council's prohibition and the roughly seven-year silence that
-followed. *Ungrund* as a technical term belongs to the late works — *De Signatura Rerum* (1622),
-*Mysterium Magnum* and *Von der Gnadenwahl* (1623) — and not to *Aurora*. "From 1612" therefore dates
-the writing life and the ban, not the appearance of the word this chapter is borrowing.
+[^6]: Jakob Böhme, *Aurora* (*Morgen Röte im Auffgang*), written in 1612. The *Ungrund*: *De Signatura
+Rerum* (1622), *Mysterium Magnum* and *Von der Gnadenwahl* (1623). Given by doctrine, not quoted.
 
-[^7]: Nishida Kitarō, *Zen no kenkyū* (1911), translated by Masao Abe and Christopher Ives as *An
-Inquiry into the Good* (New Haven: Yale University Press, 1990). *Pure experience* (*junsui keiken*)
-opens Part I, defined as experience prior to the distinction between the one experiencing and the
-thing experienced. The claim that mind and matter are both abstractions from it is Nishida's; the use
-of it to hold the fourth clause clear of idealism is this book's, and he is not responsible for it.
+[^7]: Nishida Kitarō, *Zen no kenkyū* (1911), trans. Masao Abe and Christopher Ives as *An Inquiry into
+the Good* (New Haven: Yale University Press, 1990). *Pure experience* (*junsui keiken*) opens Part I.
+Given by doctrine, not quoted.

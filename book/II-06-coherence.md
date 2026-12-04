@@ -184,9 +184,11 @@ more each thing strives, and is able, to seek its own advantage — that is, to 
 the more it is endowed with virtue.[^3] Persistence is the criterion. And persistence is exactly the
 quantity that comes apart across levels, because by that measure the tumour is the most virtuous
 cell in the body. It strives harder, preserves its being more successfully, and seeks its own
-advantage with fewer inhibitions than anything around it. So perseverance cannot be what coherence
-is. What is wanted is not the strength of the striving but the agreement of the strivings, and those
-are different quantities that happen to coincide in the healthy case.
+advantage with fewer inhibitions than anything around it. Spinoza has an answer to something near
+this, in his account of things that agree in nature, but the answer runs through the guarantee
+described below, and an account that refuses the guarantee cannot use it. So perseverance cannot be
+what coherence is. What is wanted is not the strength of the striving but the agreement of the
+strivings, and those are different quantities that happen to coincide in the healthy case.
 
 And underneath that, the deeper divergence, which is not a failure of his care. **In Spinoza's
 nature, the whole always wins.** The worm's ignorance is an inadequacy of the worm's position and is
@@ -208,9 +210,9 @@ advance, and what you buy in advance you cannot lose, and what cannot be lost wa
 One link upstream, because the striving is not Spinoza's either. It is Descartes', from the second
 part of the *Principles of Philosophy* — that each thing, so far as it is in its power, remains
 always in the same state. Spinoza had worked through the *Principles* closely enough to write his
-own exposition of them, and when the phrase reappears in the *Ethics* it is carried over word for
-word, moved out of motion and into essence.[^5] **The persistence sense of going-well arrives from
-physics.** It is the law of inertia in ethical clothing, which is why it feels self-evident that a
+own exposition of them, and when the phrase *quantum in se est*, so far as it is in its power,
+reappears in the *Ethics* it is carried over word for word, moved out of motion and into
+essence.[^5] **The persistence sense of going-well arrives from physics.** It is the law of inertia in ethical clothing, which is why it feels self-evident that a
 thing's good is to keep on being what it is, and why the intuition is so difficult to put down. It
 is also why it is the wrong shape for this. Inertia has no levels in it. A law about one body
 continuing cannot tell you anything about whether a body's parts are continuing in the same
@@ -233,53 +235,35 @@ own it.
 
 ## Notes
 
-[^1]: Benedict de Spinoza, *Ethics* (1677), cited throughout by the standard part/proposition
-numbering. The striving is E3p6 — each thing, *quantum in se est*, strives to persevere in its being
-— and the identification of that striving with the thing's essence is the proposition immediately
-following, E3p7: the striving is "nothing but the actual essence of the thing itself." The two are
-separated here because the chapter's use depends on the second and not the first; a thing that
-merely *has* a striving is not what is being borrowed. The one-substance-two-attributes move is
-E2p7s — thinking substance and extended substance are one and the same substance, comprehended now
-under this attribute and now under that. Translations quoted in paraphrase; the standard English is
-Edwin Curley, *The Collected Works of Spinoza*, vol. 1 (Princeton: Princeton University Press,
-1985).
+[^1]: Benedict de Spinoza, *Ethics* (1677), cited by part and proposition. The striving: E3p6, each
+thing, *quantum in se est*, strives to persevere in its being. The striving as the thing's essence: E3p7,
+"nothing but the actual essence of the thing itself." One substance under two attributes: E2p7s. The
+body gives the *Ethics* in paraphrase; the standard English is Edwin Curley, *The Collected Works of
+Spinoza*, vol. 1 (Princeton: Princeton University Press, 1985). [[OWED: grade — whose English is quoted
+here, and read or at one remove?]]
 
-[^2]: Spinoza to Henry Oldenburg, Letter 32, 20 November 1665. The worm is *vermiculus in sanguine*
-— able to distinguish by sight the particles of blood, lymph and chyle, and to observe how each,
-on meeting another, is repelled or communicates a part of its motion. Spinoza's own conclusion is
-the one used above: such a worm "would live in this blood as we live in this part of the universe,
-and would consider each particle of the blood as a whole, not as a part." What the letter is
-*doing*, in its own context, is answering Oldenburg on the coherence of the parts of Nature, and it
-concludes toward the harmony the chapter goes on to refuse — which is why it is taken here for its
-image and not for its moral.
+[^2]: Spinoza to Henry Oldenburg, Letter 32, 20 November 1665. The worm is *vermiculus in sanguine*, able
+to distinguish by sight the particles of blood, lymph and chyle, and to observe how each, on meeting
+another, is repelled or communicates a part of its motion; such a worm "would live in this blood as we
+live in this part of the universe, and would consider each particle of the blood as a whole, not as a
+part." [[OWED: grade — whose English, and read or at one remove?]]
 
 [^3]: *Ethics* E4p20: "The more each one strives, and is able, to seek his own advantage, i.e., to
-preserve his being, the more he is endowed with virtue." Read with E4d8, where a thing's virtue
-simply *is* its power, the criterion is unambiguous and is the one the chapter cannot use. The
-tumour objection is not raised against Spinoza here as though he had missed it — E4p18s and the
-whole apparatus of agreement-in-nature are his answer to something adjacent — but the answer runs
-through the guarantee named in the next paragraph, and a criterion that needs the guarantee is not
-available to an account that has refused it.
+preserve his being, the more he is endowed with virtue." Virtue as power: E4d8. Agreement in nature:
+E4p18s. [[OWED: grade — whose English, and read or at one remove?]]
 
-[^4]: *As above, so below.* The formula is the second sentence of the *Tabula Smaragdina*, the
-Emerald Tablet, and its dating needs stating rather than gesturing at, because the loose version of
-this sentence is wrong. The Tablet's earliest known attestation is Arabic: an appendix to the
-*Kitāb sirr al-khalīqa* (*Book of the Secret of Creation*) attributed to Balīnās, pseudo-Apollonius
-of Tyana, compiled in the late eighth or early ninth century and certainly complete by the
-caliphate of al-Maʾmūn (813–833). It reaches Latin in the twelfth century. There is no surviving
-Greek witness earlier than the Arabic. ⚠ **An earlier draft of this sentence said "fifteen
-centuries older than Spinoza," which would date the formula to the second century — that is the
-date of the *Corpus Hermeticum*, a different body of texts that does not contain this line.** The
-correction is recorded rather than quietly made, because the error is the ordinary one: a formula
-inherits the age of the tradition it is filed under. Julius Ruska, *Tabula Smaragdina* (Heidelberg,
-1926), is the study that established the Arabic transmission; Kevin van Bladel, *The Arabic Hermes*
-(Oxford: Oxford University Press, 2009), is the current account of how Hermes reached Arabic at
-all.
+[^4]: *As above, so below*: the second sentence of the *Tabula Smaragdina*, the Emerald Tablet. Its
+earliest known attestation is Arabic, an appendix to the *Kitāb sirr al-khalīqa* (*Book of the Secret of
+Creation*) attributed to Balīnās, pseudo-Apollonius of Tyana, compiled in the late eighth or early ninth
+century and complete by the caliphate of al-Maʾmūn (813–833). It reaches Latin in the twelfth century.
+No surviving Greek witness is earlier than the Arabic, and the line is not in the *Corpus Hermeticum*.
+Julius Ruska, *Tabula Smaragdina* (Heidelberg, 1926), established the Arabic transmission; Kevin van
+Bladel, *The Arabic Hermes* (Oxford: Oxford University Press, 2009), is the current account of how Hermes
+reached Arabic. Given by doctrine, not quoted.
 
-[^5]: René Descartes, *Principia philosophiae* (Amsterdam, 1644), Part II, art. 37 — the first law
-of nature, that each thing, *quantum in se est*, always remains in the same state. The claim above
-that the phrase is carried over word for word is literal and not a figure of speech: *quantum in se
-est* is Descartes' Latin at II.37 and Spinoza's Latin at E3p6, unchanged, moved from a law about
-bodies in motion to a proposition about essence. Spinoza's own close working-through of the text is
-*Renati des Cartes Principiorum philosophiae pars I et II, more geometrico demonstratae*
-(Amsterdam, 1663), the only book he published under his own name.
+[^5]: René Descartes, *Principia philosophiae* (Amsterdam, 1644), Part II, art. 37: the first law of
+nature, that each thing, *quantum in se est*, always remains in the same state. The same Latin is at
+*Ethics* E3p6. Spinoza's exposition: *Renati des Cartes Principiorum philosophiae pars I et II, more
+geometrico demonstratae* (Amsterdam, 1663), the only book he published under his own name. [[OWED: grade:
+the Latin *quantum in se est* at *Principia* II.37 and *Ethics* E3p6, read in the original or at one
+remove?]]
