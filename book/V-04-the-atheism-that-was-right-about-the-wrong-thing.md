@@ -42,7 +42,8 @@ of the thing the world was puzzling about, so the explanation arrives owing more
 textual claims fail on inspection, and they fail hardest where they are most insisted upon.[^2]
 
 And then the move that makes the whole structure work, and the one the demolition was actually
-aimed at — Dawkins's again, in a lecture of 1992, twelve years before the first of the four books:
+aimed at — Dawkins's again, at the Edinburgh International Science Festival in 1992, twelve years
+before the first of the four books:
 **when the evidence is asked for, the tradition answers that asking is the flaw.** Faith is named a
 virtue. Doubt is named a failing. Believing on insufficient grounds is not merely permitted, it is
 scored, and scored highest exactly where the grounds are thinnest. That is not a different
@@ -275,10 +276,10 @@ The question this book is answering is the one he retired without settling.
 2006); Richard Dawkins, *The God Delusion* (October 2006); Christopher Hitchens, *god is not Great* (May
 2007). Given by doctrine, not quoted.
 
-[^2]: Dawkins, *The God Delusion*, ch. 4, the "Ultimate Boeing 747" argument, an inversion of Fred
+[^2]: Dawkins, *The God Delusion*, ch. 4, the Ultimate Boeing 747 gambit, an inversion of Fred
 Hoyle's junkyard 747. Given by doctrine, not quoted.
 
-[^3]: Dawkins, lecture at the Edinburgh International Science Festival, 15 April 1992, printed in *The
+[^3]: Dawkins, Edinburgh International Science Festival, 15 April 1992, printed in *The
 Independent* (London), 20 April 1992, p. 17. Harris on religious moderation: *The End of Faith*. Given by
 doctrine, not quoted.
 

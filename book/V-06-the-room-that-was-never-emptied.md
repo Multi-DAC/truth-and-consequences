@@ -44,10 +44,10 @@ opening of V.1 put six statements of the Ground side by side and *Ein Sof* was o
 then spent the chapter taking five of them away, because Plotinus goes into Proclus goes into
 Dionysius goes into Latin in the ninth century, the Baghdad translators sent the same material east
 under Aristotle's name, and Kabbalah develops in Provence and Girona around 1200 in a world in
-contact with both. Five of the six, in V.1's verdict, are *"one witness quoted back five times."*
-Kabbalah is inside that family by contact rather than by descent, which makes it the loosest of the
-five links. It is still counted once, with the rest of the Mediterranean, and not as a separate
-arrival.
+contact with both. Five of the six, in V.1's verdict, are *"one witness quoted back"*: three or four
+times on the links that carry, five on the whole chain. Kabbalah is inside that family by contact
+rather than by descent, which makes it one of the two weakest of the five links. It is still counted
+once, with the rest of the Mediterranean, and not as a separate arrival.
 
 So nothing in what follows is *and they got there on their own, centuries before us*. They did not
 get there on their own; they were reading, as everyone in that world was reading, and the thing they
@@ -79,7 +79,7 @@ The dispute became one of the fault lines between the Hasidic movement and its o
 Zalman of Liadi, at length in *Shaar HaYichud VehaEmunah*, the second part of the *Tanya*, takes the
 concealment reading and takes it hard.[^3] The *tzimtzum* affects the light, not the Source of the
 light. From the divine side there is no concealment at all, because there is nobody for it to be
-concealed from. Put in this chapter's images rather than his words: the power to conceal and the
+concealed from. In this chapter's compression of his argument into imagery: the power to conceal and the
 power to reveal are the same power, and a hand over your own head does not count as a covering.
 
 The usual telling puts the Vilna Gaon on the other side, holding the withdrawal literally, and this
@@ -228,7 +228,7 @@ like from inside a position: scattered, partial, with almost everything out of r
 that is reachable arriving in fragments.
 
 Which is true. That *is* what it looks like from here. I.3 says so in its own vocabulary — the width
-of one vantage, and *"the whole undiminished rest of it pressed flat against the edge of what you can
+of one vantage, and *"the whole undiminished rest of it is pressed flat against the edge of what you can
 see."* The Kabbalists were not wrong about the phenomenon. They were reporting the inside of a
 position accurately and giving it a history it does not have, because a history is what a mind
 reaches for when a state feels like it must have been caused.
@@ -282,10 +282,10 @@ The summit statements of a tradition are the part that travels without its road,
 arrive stripped of everything that made them safe. Here is a man in Lithuania in the eighteen-twenties
 who had already worked that out, from inside, about his own tradition, and who decided that the
 failure of transmission was now the larger danger of the two. He was right on both counts, and the
-fact that he was right is why this chapter can quote him at all: he wrote it down instead of leaving
-it in the hands of people who would know when the student was ready. Even so it reached print
-narrowly. He gave the manuscript to his son on his deathbed with an instruction to publish quickly,
-and the son published it three years later, with an apology for the delay at the front.
+fact that he was right is why this chapter can quote him at all. The transmission did not bypass
+the custodians; it survived them, narrowly: he handed a manuscript to his son on his deathbed with an
+instruction to publish quickly, and the son published it three years later, with an apology in the
+front matter.
 
 That is what the Kabbalists were handling. Not a cosmology. A live problem in the transmission of a
 claim that is true and is catastrophic when it arrives without its road — and, underneath it, the
@@ -305,9 +305,9 @@ depending on where in 1534 his birth is placed. His own writings are a few Sabba
 on the *Sifra di-Tzeni'uta*. Given by doctrine, not quoted.
 
 [^2]: The *Shemonah She'arim* was arranged by Vital's son Shmuel; the *Etz Chaim* recension is largely
-Meir Poppers'. The rival transmissions are Israel Sarug's and Joseph ibn Tabul's; Ibn Tabul's differs
-from Vital's on what remains in the vacated space and on whether judgement is already present in the
-*Ein Sof*. Given by doctrine, not quoted.
+Meir Poppers'. The rival transmissions are Israel Sarug's and Joseph ibn Tabul's, which differ from
+Vital's on the *tzimtzum*: on what remains in the vacated space and whether judgement is already
+present in the *Ein Sof*. Given by doctrine, not quoted.
 
 [^3]: Shneur Zalman of Liadi, *Tanya*, Part Two, *Shaar HaYichud VehaEmunah*, ch. 7. Given by doctrine,
 not quoted.

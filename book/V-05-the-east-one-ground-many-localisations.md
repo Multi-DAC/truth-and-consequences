@@ -12,7 +12,9 @@ the merchandise.
 
 That reader is making a mistake, and it is a specific one worth naming before we start. The
 merchandise is not a simplification of these traditions. It is a *synthesis* of two of them that
-spent centuries arguing with each other, welded at the join where they disagree most violently,
+spent centuries arguing with each other [[OWED: whether the arguing ran both ways, here and in "held
+by people who read each other" below; the first edition's note called the reciprocity the
+load-bearing error and gave no direction]], welded at the join where they disagree most violently,
 with the disagreement filed off. What is on the poster is not Advaita and it is not
 Buddhism. It is the thing you get when you stop reading both.
 
@@ -133,7 +135,9 @@ his own doctrine, which is why he is the most rigorous philosopher this material
 *Śūnyatā*, emptiness, is not emptiness *of existence*. It is emptiness of *svabhāva* — own-being,
 intrinsic nature, the property of being what you are all by yourself. Nothing has it. What a thing
 is, it is in virtue of what it stands in relation to, and this is *pratītyasamutpāda*, dependent
-origination.
+origination, and it is the closest thing in the pre-modern record to two of this book's load-bearing
+claims arriving together in one clause [[OWED: which two of the book's claims; the first edition
+never names them; name them or cut, step 4]].
 
 And then, at the point where a lesser thinker would have banked it:
 
@@ -309,11 +313,12 @@ Olivelle's translation [[OWED: which Olivelle volume, and the page]], which foll
 Radhakrishnan. Read in translation (Olivelle; Müller and Radhakrishnan for the refrain).
 
 [^2]: *Anirvacanīya* and *sadasadvilakṣaṇa* as the school's terms, after Śaṅkara: Padmapāda and
-Prakāśātman. Śaṅkara's own usage, in the *Brahmasūtrabhāṣya*: Hacker (1950) [[OWED: Hacker's title and
-place]]. The pair *vyāvahārika* and *pāramārthika* is Śaṅkara's. Given by doctrine, not quoted.
+Prakāśātman. Śaṅkara's own use of *mithyā*, in *mithyājñāna*, "false cognition", through the
+*Brahmasūtrabhāṣya*: Hacker (1950) [[OWED: Hacker's title and place]]. The pair *vyāvahārika* and *pāramārthika* is Śaṅkara's. Given by doctrine, not quoted.
 
 [^3]: *Saṃyutta Nikāya* 22.59, titled in the Canon *Pañca Sutta*, "The Five"; *Anattalakkhaṇa Sutta* is
-its traditional name, and its place as the second discourse is from *Mahāvagga* I. Vacchagotta, and the
+its traditional name; in *Mahāvagga* I it is the discourse at which the five became arahants, which is
+why the tradition counts it second. Vacchagotta, and the
 explanation given afterwards to Ānanda: *Saṃyutta Nikāya* 44.10. Read in translation [[OWED: whose
 translation of SN 22.59 and SN 44.10]].
 
@@ -322,7 +327,7 @@ author]]. The Buddha's discourse, c. 430 BCE on the modern chronology, c. 445 BC
 [[OWED: check both datings; "six or seven centuries" and "twenty-four and a half centuries" rest on
 them]]. Given by doctrine, not quoted.
 
-[^5]: Nāgārjuna, *Mūlamadhyamakakārikā* 13.8, in Jay Garfield's translation, *The Fundamental Wisdom of
+[^5]: Nāgārjuna, *MMK* 13.8, in Jay Garfield's translation, *The Fundamental Wisdom of
 the Middle Way* (Oxford, 1995), with the verse lines run together. The two truths: *MMK* 24.8–10. Read
 in translation (Garfield).
 
@@ -337,4 +342,4 @@ Hui's, spoken to Confucius. Read in translation (Watson).
 Press, 1977). Fazang, 643–712, teacher to Wu Zetian (reigned 690–705). The mirror hall comes through the
 biographical tradition, chiefly Ch'oe Ch'iwŏn's *Life* of Fazang (904), whose wonder-working material
 modern study treats as hagiography: Chen 2007 [[OWED: Chen's full name, title and place]]. Given by
-doctrine, through Cook.
+doctrine, not quoted.
