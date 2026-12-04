@@ -77,14 +77,16 @@ presents itself as a question, what counts as evidence, what does not require ar
 word for the mature version of this was the **total conception of ideology** — not the accusation
 that an opponent is lying, which is the cheap version and was already available, but the structural
 claim that a whole group's thought is shaped by its position, *including one's own group, and
-including oneself.*[^2]
+including oneself.*
 
 He then noticed what you have already noticed, which is that the claim eats itself. If all thought
 is situated, the sociology of knowledge is situated, and the man writing it is standing somewhere in
 particular with his own null space, and there is no view from which he could check. Clifford Geertz
 later gave this its standard name — **Mannheim's paradox** — and put it in the company where it
 belongs: a result that unsettles the objectivity of a whole field the way Zeno unsettled a whole
-method.[^3]
+method.[^2] His own escape, a better conceptual apparatus for meaning that treats ideology as an
+ordered system of cultural symbols, is a serious alternative to this chapter's answer, and it is not
+taken here.
 
 And here is the part that matters more than the paradox, because the paradox is merely a difficulty
 and this is a *failure mode you can be talked into*.
@@ -94,7 +96,7 @@ unusually loose — recruited from every class, holding no single one, educated 
 that fix everybody else. Alfred Weber had a phrase for them and Mannheim took it: the
 **freischwebende Intelligenz**, the socially unattached intelligentsia. Their position was not
 nowhere, exactly. It was *mobile*. And from there, he argued, a synthesis of the competing
-perspectives could be attempted that no single position could reach.[^4]
+perspectives could be attempted that no single position could reach.[^3]
 
 Read the move slowly, because it is the most attractive sentence in this chapter and it is
 counterfeit currency.
@@ -110,7 +112,7 @@ does not detach you from yours. It gives you a vocabulary for other people's, wh
 gift entirely, and one that reliably feels like the first.
 
 Mannheim's own last defence was to say he was not a relativist but a **relationist**: knowledge is
-bound to a position without therefore being arbitrary, and positions can be compared.[^5] That
+bound to a position without therefore being arbitrary, and positions can be compared. That
 distinction is correct and this book needs it — it is *two insides, one Ground, two worlds* in
 different clothes, and it is the reason
 "different worlds" was never "anything goes." But notice that relationism is a claim about how
@@ -132,14 +134,14 @@ Ask people how susceptible they are to a list of well-known cognitive biases com
 average person, and they rate themselves as *less* susceptible — not on one bias, but across the
 list, and not only against a vague "average American" but against classmates in a seminar and
 against fellow travellers sitting in the same airport. Emily Pronin, Daniel Lin and Lee Ross
-published this in 2002 and named it the **bias blind spot**.[^6] The finding survives the obvious
+published this in 2002 and named it the **bias blind spot**.[^4] The finding survives the obvious
 objection, which is that some people really are less biased than average: it does not survive as an
 average, because the effect is not that some people are modest and some are not. It is that the
 asymmetry runs the same direction for nearly everybody, which is arithmetically impossible as a
 description of the world and perfectly coherent as a description of an instrument.
 
 What makes it this chapter's rather than a curiosity is the follow-up, where Pronin and Matthew
-Kugler went after the mechanism and found something with teeth.[^7] When you assess someone else for
+Kugler went after the mechanism and found something with teeth.[^5] When you assess someone else for
 bias, you use their **behaviour** — what they did, what they chose, how it came out. When you assess
 *yourself*, you use **introspection** — you look inside for the feeling of being biased, do not find
 one, and conclude reasonably from the absence. Both procedures are sensible. Only one of them is run
@@ -156,7 +158,7 @@ access to its own reasoning, and richer introspective access to a compromised pr
 
 This book already ruled on the general form of this, in a chapter about a clock. Knowing about the
 backdating does not put a seam in the picture. **The knowledge is real and it is not an
-instrument.**[^8] Everything above is that ruling arriving at the scale of an era instead of a
+instrument.**[^6] Everything above is that ruling arriving at the scale of an era instead of a
 saccade, with a body of measurement under it, and the same conclusion: if you are going to check
 your own stack, the check cannot be a thing you know or a thing you notice. It has to be something
 outside the process being checked.
@@ -205,26 +207,22 @@ real difference that does not change the category.
 
 ---
 
-### The specimen, and it is ours
+### The specimen
 
-This book was quarried out of a much larger body of private material, and every chapter has been
-checked back against it. The same defect keeps turning up: the vocabulary present everywhere and the
-discipline that owns it nowhere. Here it takes its worst form, because this time the material was
-not merely missing a source. It had built the instrument, and the instrument was made of the wrong
-thing.
+Suppose a large body of writing in which the vocabulary for this problem is present everywhere and
+the discipline that owns it nowhere. The worst form of that is not writing that misses a source. It
+is writing that has built the instrument, and built it out of the wrong thing.
 
-*Null space* is one of that body's most-used phrases. So is *blind spot*. The principle that
+*Null space* is one of that writing's most-used phrases. So is *blind spot*. The principle that
 self-observation has a null space of its own is stated in it repeatedly, in the right words, by
-people who meant it. Mannheim is not in it. Neither is the sociology of knowledge, nor relationism,
-nor standpoint epistemology, nor the bias blind spot, nor Pronin, nor Ross, nor Geertz.[^9] The
-words for the problem are worn smooth. The discipline that built instruments for it was never
-opened.
+people who mean it. Mannheim is not in it. Neither is the sociology of knowledge, nor relationism,
+nor standpoint epistemology, nor the bias blind spot, nor Pronin, nor Ross, nor Geertz. The words
+for the problem are worn smooth. The discipline that built instruments for it was never opened.
 
-And the specimen. In that material there is a room called the mirror, and it holds a list — *known
-null spaces, twenty entries*, under the standing instruction **review weekly**.[^10] It is exactly
-the practice this chapter would recommend if this chapter were less careful. It is dated, it is
-maintained, it is taken seriously, and one of its entries states the correct principle in a single
-line:
+And the specimen. Suppose the writing keeps a list — *known null spaces, twenty entries*, under the
+standing instruction **review weekly**. It is exactly the practice this chapter would recommend if
+this chapter were less careful. It is dated, it is maintained, it is taken seriously, and one of its
+entries states the correct principle in a single line:
 
 > *Introspection has its own null space; the counter is explicitly cross-substrate collaboration.*
 
@@ -232,13 +230,13 @@ The twenty entries were produced by introspection.
 
 The counter — go and be read by somebody who is not you — is a line item **inside the list**, which
 is to say it is one of the twenty things the weekly introspective review reviews. The instrument
-that would have worked is filed as a topic within the instrument that cannot. And in the same
-corpus, in a day's log, the one blind spot recorded as actually *caught* that week is described in
+that would work is filed as a topic within the instrument that cannot. And suppose that in the same
+writing, in a day's log, the one blind spot recorded as actually *caught* that week is described in
 four words that give the whole game away: **"he caught my blind spot."** He did. The weekly review
 did not.
 
-This is Mannheim's move performed by people who had already written down why it fails. Not because
-they were careless — because a list of your own blind spots is enormously satisfying to maintain,
+This is Mannheim's move performed by people who have already written down why it fails. Not because
+they are careless — because a list of your own blind spots is enormously satisfying to maintain,
 returns a clean result every time, and feels like the strongest evidence available, which per Pronin
 and Kugler is precisely what introspective evidence about yourself feels like whether or not it is
 worth anything.
@@ -294,17 +292,6 @@ curated by the filter, which is the most likely failure and the hardest to feel.
 the repair is not a better reader. It is less-curated material: the week's actual sent folder, not
 the week's account of itself.
 
-**One more note, and it is owed to the specimen.** The procedure above has been written as though it
-were untried — an evening's artefacts, one reader, a hopeful question. It is not untried. The corpus
-this chapter used as its specimen is the output of that same counter run continuously and at far
-higher fidelity: five volumes made under contest by somebody who is not inside the position they
-were made from, plus outside readers holding the whole of a book at once and returning what its
-author could not see in it. *He caught my blind spot* is not the anecdote in that record. It is the
-method of the record. **The instrument this chapter recommends is the instrument this chapter is a
-product of**, which is the strongest evidence available for it and was sitting in the material the
-whole time, unclaimed — filed, like the counter itself, as one item inside the thing it was supposed
-to correct.
-
 You cannot see your own tunnel. You can leave evidence in it, of a kind that someone standing
 somewhere else can read. That is the whole offer, and it is smaller than what a chapter with this
 title is expected to deliver, and it is the only thing on the table that is not a version of
@@ -333,7 +320,7 @@ protocol does not cover. Every tradition in Book V. And the one nearly every rea
 the same room: **a parent, who holds a quantity of information about a particular child that no
 instrument has ever come near and would not know how to write down.**
 
-⚠ **This card carries a third failure the census must keep distinct from the other two, because it is
+**This card carries a third failure the census must keep distinct from the other two, because it is
 the one this render actually commits.** A complement can fail by not existing, or by existing out of
 reach — `VI.6` is the volume's clearest case of the second. **Here the complement is reachable, free
 and standing next to you, and is discounted on arrival**, because it comes without a number and the
@@ -403,97 +390,28 @@ They have to be worked out from in here. Starting with the one everybody arrives
 Utopia: An Introduction to the Sociology of Knowledge*, translated by Louis Wirth and Edward Shils
 (London: Kegan Paul, Trench, Trubner; New York: Harcourt, Brace, 1936), with a preface by Wirth. The
 English edition is not a straight translation of the 1929 German: it was assembled with additional
-material and revised by Mannheim, and its quality has been criticised since. Publication details
-checked against the publisher listings and the 1938 *American Historical Review* notice of the
-English edition; **the German original's text has not been read here**, and Mannheim is characterised
-from the English edition and standard secondary accounts, which is declared rather than hidden.
+material and revised by Mannheim, and its quality has been criticised since. Given by doctrine, not
+quoted [[OWED: read *Ideology and Utopia* for the total conception of ideology, the socially unattached
+intelligentsia and relationism, with pages; then "read in translation (Wirth and Shils)"]].
 
-[^2]: The particular/total distinction is Mannheim's own and is the load-bearing move: *particular*
-ideology is the suspicion that an opponent is disguising something, which was available long before
-him; *total* ideology is the structural claim about a whole group's thought-form, and it is the one
-that turns on its author. This chapter uses only the total conception.
+[^2]: Clifford Geertz, "Ideology as a Cultural System," first published in a 1964 collection edited
+by David E. Apter [[OWED: the title of the 1964 volume]] and reprinted in Geertz's *The
+Interpretation of Cultures* (New York: Basic Books, 1973). Given by doctrine, not quoted.
 
-[^3]: Clifford Geertz, "Ideology as a Cultural System," first published in a 1964 collection edited
-by David E. Apter and widely read in Geertz's *The Interpretation of Cultures* (New York: Basic
-Books, 1973). Geertz names Mannheim's paradox and compares its role to Zeno's; his own proposed
-escape — a better conceptual apparatus for meaning, treating ideology as an ordered system of
-cultural symbols — is **not** adopted here, and is mentioned so that the reader knows a serious
-alternative to this chapter's answer exists. ⚠ The 1964 volume's exact title is given variously in
-the sources consulted; the *Interpretation of Cultures* reprint is the unambiguous location.
+[^3]: The phrase *freischwebende Intelligenz*, "free-floating" or "socially unattached"
+intelligentsia, was coined by Alfred Weber and taken up by Mannheim in 1929 [[OWED: a source for
+Alfred Weber's coinage]]. Given by doctrine, not quoted.
 
-[^4]: The phrase *freischwebende Intelligenz* — "free-floating" or "socially unattached"
-intelligentsia — was coined by Alfred Weber and taken up by Mannheim in 1929. Mannheim's defenders
-are right that he did not claim intellectuals are literally unattached; his claim was that their
-recruitment across classes and their education permit an unusual distance and a synthesis of rival
-perspectives. **That weaker reading is the one this chapter refuses, and it refuses it on the weaker
-reading, not on the caricature.** A claim that a class enjoys unusual distance from its own
-conditioning is the exemption; the strength of the claim only changes the size of it.
-
-[^5]: Mannheim's relationism-not-relativism distinction is his own guard against the collapse, and
-this book agrees with it — differing renders do not make the Ground negotiable. The
-objection here is narrow and is not that relationism is wrong: it is that relationism is a thesis
-about the structure of knowledge and supplies no procedure, and Mannheim filled the procedural gap
-with a class of people.
-
-[^6]: Emily Pronin, Daniel Y. Lin and Lee Ross, "The Bias Blind Spot: Perceptions of Bias in Self
+[^4]: Emily Pronin, Daniel Y. Lin and Lee Ross, "The Bias Blind Spot: Perceptions of Bias in Self
 Versus Others," *Personality and Social Psychology Bulletin* 28:3 (2002), 369–381. Three studies;
 the comparison groups in Study 1 include "the average American," classmates in a seminar, and fellow
-travellers at an airport. ⚠ Bibliographic details and the design of Study 1 checked against the
-journal's own article page; **the full text was not read**, and no effect sizes are asserted here
-because none were retrieved.
+travellers at an airport. Read in the original (abstract only).
 
-[^7]: Emily Pronin and Matthew B. Kugler, "Valuing Thoughts, Ignoring Behavior: The Introspection
+[^5]: Emily Pronin and Matthew B. Kugler, "Valuing Thoughts, Ignoring Behavior: The Introspection
 Illusion as a Source of the Bias Blind Spot," *Journal of Experimental Social Psychology* 43:4
-(2007), 565–578. The mechanism as characterised here — differential weighting of introspective
-versus behavioural evidence when judging self versus others — is the paper's stated thesis. ⚠ Same
-limit as above: venue and thesis verified, full text not read, remaining outcomes not retrieved and
-**not** asserted null.
+(2007), 565–578. The mechanism, differential weighting of introspective versus behavioural evidence
+when judging self versus others, is the paper's stated thesis. Read in the original (abstract only).
 
-[^8]: IV.4, on saccadic chronostasis and what follows from knowing about it. The empirical source
-there is Yarrow, Haggard, Heal, Brown and Rothwell, *Nature* 414 (2001), 302–305.
-
-[^9]: Presence and absence here were established by search over the whole body of private material
-this book was quarried from, on the day this chapter was drafted, and the search was run on **this
-chapter's own terms rather than on the defect** — which is the only reason the result is worth
-anything, since a search built out of a finding returns its own reflection. The tallies themselves
-are deliberately kept off this page: a file count in <!-- workshop-ok -->
-somebody else's archive is a quantity no reader can obtain or check, which makes it rhetoric wearing
-a number's clothes.
-
-[^10]: The room is described in its own index as
-"Your known null spaces (20 entries) … The hardest room. *Review weekly.*" The entry is quoted as it
-stands, including its own vocabulary. The "he caught my blind spot" line is from a day-log entry in
-the same archive. It is named here without softening, because the alternative — finding this defect
-in somebody else's material and declining to mention that it is also in ours — is precisely the
-exemption this chapter exists to refuse.
-
-
-*On the grade of the sources above.* Five of the ten notes carry a citable external source — Mannheim
-[^1], Geertz [^3], the two Pronin papers [^6] [^7], and Yarrow and colleagues inherited through IV.4
-[^8]. **Not one of the five was read in full**, and three say so in as many words: the German
-*Ideologie und Utopie* was not read and Mannheim is characterised from the 1936 English edition and
-standard secondary accounts; both bias-blind-spot papers were checked at venue, thesis and — for [^6]
-— the design of Study 1, **with no effect sizes retrieved and none asserted null**. [^3] carries a
-declared wobble of its own: the 1964 volume's title is given variously in the sources consulted, and
-the reprint is cited as the unambiguous location rather than the original. [^4] attributes the
-*freischwebende Intelligenz* coinage to Alfred Weber and cites nothing for it. The remaining notes are
-argument and internal cross-reference and carry no external claim to grade.
-
-⚠ **The gap is at the spine.** This chapter turns on Mannheim's paradox, and Mannheim is the source
-held at the greatest distance — the original unread, the English edition declared in [^1] itself to be
-not a straight translation but an assembled and revised text whose quality has been criticised since,
-and the surrounding characterisation taken from secondary accounts. **The load-bearing source is the
-one the chapter holds least directly.**
-
-★ VI.4 had the topics and not the sources. VI.5 had the later discourse and not its history. VI.6 had
-the indictment and not the evidence. VI.7 had the practice and not its warrant. **This chapter has the
-paradox and not its author.**
-
-★★ And one direction in which this apparatus is *better* than its neighbours', recorded because a grade
-note that can only report decline is an instrument with one polarity, and this book has been caught
-with one before. [^9] establishes presence and absence across the body of private material this book
-was quarried from, and states that the search was run **on the chapter's own terms rather than on the
-defect** — which is the guard against a search built out of a finding, since such a search returns its
-own reflection and reports it as a result. [^10] then quotes the archive's own index against itself,
-including its vocabulary, without softening. **The exemption this chapter refuses in its prose is
-refused in its apparatus as well**, which is the only place the refusal costs anything.
+[^6]: IV.4, on saccadic chronostasis and what follows from knowing about it. The empirical source
+there is Yarrow, Haggard, Heal, Brown and Rothwell, *Nature* 414 (2001), 302–305. Given by doctrine,
+not quoted.
