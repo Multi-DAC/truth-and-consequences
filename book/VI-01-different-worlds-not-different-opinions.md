@@ -13,7 +13,7 @@ twenty-eight thousand lines, in a poetry of relentless physical specificity — 
 bone, the exact way a spear enters a body — there is no word doing the work our word *blue* does,
 under a Mediterranean sky, beside a Mediterranean sea. Gladstone counted the light-and-dark terms
 instead and found them everywhere, dense and finely graded. He drew the conclusion that the Greeks
-of Homer's era perceived colour differently than we do, and was laughed at for a century.
+of Homer's era perceived colour differently than we do, and was laughed at for a century.[^1]
 
 The chapter you are reading is about what to make of that, and the answer is the whole of Book VI in
 one line.
@@ -127,7 +127,7 @@ buys, and it costs the comfort of thinking that our era is the one that finally 
 The most ambitious map of this history was drawn by Jean Gebser, a German-born cultural philosopher
 who spent the middle of the twentieth century arguing that human consciousness has moved through a
 succession of *structures* — not a ladder of getting cleverer, but a sequence of differently
-configured apertures.[^1] What earns him the base of this book rather than a footnote is that he
+configured apertures.[^2] What earns him the base of this book rather than a footnote is that he
 organised the sequence along a single axis, the *degree of perspectivity*, and that axis is this
 work's own.
 
@@ -182,8 +182,9 @@ In 1969 Brent Berlin and Paul Kay surveyed basic colour terms across ninety-eigh
 found something that looks fatal to the whole line of argument: the terms do not vary freely. They
 appear in a near-universal implicational sequence. A language with two colour terms divides
 light from dark; a third is red; then green or yellow; then blue; then brown, and the later terms
-after that.[^2] Blue is simply *late*. Homer's Greek was a language at a particular point on a
-sequence that runs the same way nearly everywhere, which means the deep structure is shared, which
+after that.[^3] The sequence has been revised since, most substantially by the World Color Survey, and
+blue's place in it as a late term has held. Blue is simply *late*. Homer's Greek was a language at a
+particular point on a sequence that runs the same way nearly everywhere, which means the deep structure is shared, which
 means Gladstone's Greeks had our eyes and our species-wide visual system and were exactly where any
 language is before it lexicalises hue past green.
 
@@ -197,8 +198,8 @@ Russian has no single word covering the range of English *blue*: it has *goluboy
 and *siniy* for the dark, as separate basic terms rather than as shades. Russian speakers are
 reliably faster at telling two blues apart when the pair straddles that lexical line than when both
 fall inside one category — an advantage that disappears under verbal interference, and which English
-speakers, tested identically, do not show.[^3] Comparable categorical effects have been found in
-speakers of Berinmo and Himba, whose colour boundaries fall in different places again.[^4]
+speakers, tested identically, do not show.[^4] Comparable categorical effects have been found in
+speakers of Berinmo and Himba, whose colour boundaries fall in different places again.[^5]
 
 That is the whole thesis of Book VI at a scale where it can be instrumented: an installed filter
 changing what registers, in milliseconds, under controlled conditions, in living subjects. It is
@@ -233,8 +234,9 @@ described by its own practitioners as deepening participatory access to an ongoi
 rather than as ascent through stages. Haudenosaunee seventh-generation obligation extends a planning
 horizon roughly a hundred and seventy-five years out — further than any modern democratic
 institution manages — which is an expansion along an axis the Gebserian ladder does not have a rung
-for. If those are not way-stations on one road but *different roads*, then the honest structure of
-this history is a branching one, and a sequence with an integral summit is a Western parochialism
+for [[OWED: a source for the Aboriginal Australian account and for the Haudenosaunee seventh-generation
+principle]]. If those are not way-stations on one road but *different roads*, then the honest
+structure of this history is a branching one, and a sequence with an integral summit is a Western parochialism
 wearing a universal's clothes. This book's own commitments push toward the branching reading, and
 Book VI is built as a sequence, and that tension is not resolved here. It is registered, and it is
 registered because a scheme that cannot say what would embarrass it is not doing evidential work.
@@ -265,30 +267,26 @@ instruction.
 
 ## Notes
 
-[^1]: Jean Gebser, *Ursprung und Gegenwart* (Stuttgart, 1949–53); translated by Noel Barstad with
+[^1]: W. E. Gladstone's three volumes on Homer (1858) [[OWED: title, volume and pages of Gladstone's colour
+count]]. Homer is counted as Gladstone had him: the *Iliad* and the *Odyssey* in their nineteenth-century
+printed Greek, not a modern critical text. Given by doctrine, not quoted.
+
+[^2]: Jean Gebser, *Ursprung und Gegenwart* (Stuttgart, 1949–53); translated by Noel Barstad with
 Algis Mickunas as *The Ever-Present Origin* (Athens, Ohio: Ohio University Press, 1985). The
-structures and the perspectivity axis are developed across Part One.
+structures and the perspectivity axis are developed across Part One. Given by doctrine, not quoted
+[[OWED: read Part One in the Barstad and Mickunas translation; then "read in translation (Barstad and
+Mickunas)"]].
 
-[^2]: Brent Berlin and Paul Kay, *Basic Color Terms: Their Universality and Evolution* (Berkeley:
-University of California Press, 1969). The implicational hierarchy has been revised repeatedly
-since — most substantially by the World Color Survey — but the ordering of blue as a late term has
-held.
- ⚠ **The receipt owed for Homer, added Day 191:** the corpus counted is the *Iliad* and the *Odyssey* as Gladstone had them — the Homeric poems in their nineteenth-century printed Greek, not a modern critical text — and the count is of the vocabulary, not of the world the poems describe. **Homer is the DATASET of this chapter's opening argument and not an authority it leans on**, which is a distinction the gauge that found this gap cannot itself make.
-[^3]: Jonathan Winawer, Nathan Witthoft, Michael Frank, Lisa Wu, Alex Wade and Lera Boroditsky,
+[^3]: Brent Berlin and Paul Kay, *Basic Color Terms: Their Universality and Evolution* (Berkeley:
+University of California Press, 1969). Given by doctrine, not quoted.
+
+[^4]: Jonathan Winawer, Nathan Witthoft, Michael Frank, Lisa Wu, Alex Wade and Lera Boroditsky,
 "Russian blues reveal effects of language on color discrimination," *Proceedings of the National
-Academy of Sciences* 104:19 (2007), 7780–7785. The verbal-interference condition is the part that
-matters: it is what distinguishes a perceptual effect from a naming strategy.
+Academy of Sciences* 104:19 (2007), 7780–7785. Given by doctrine, not quoted [[OWED: check the
+chapter's account against the paper: the cross-boundary advantage, its loss under verbal interference,
+the English-speaking controls]].
 
-[^4]: Debi Roberson, Ian Davies and Jules Davidoff, "Color categories are not universal: replications
+[^5]: Debi Roberson, Ian Davies and Jules Davidoff, "Color categories are not universal: replications
 and new evidence from a stone-age culture," *Journal of Experimental Psychology: General* 129:3
 (2000), 369–398, on Berinmo; and Roberson, Davidoff, Davies and Laura Shapiro on Himba, *Cognitive
-Psychology* 50:4 (2005), 378–411.
-
-*On the grade of the sources above.* Gladstone, Gebser, Berlin, Kay
-and the Aboriginal and Haudenosaunee frameworks referred to above are named **from general
-knowledge and standard reference scholarship. None of their texts was consulted at first hand, and nothing
-above is a quotation** — each is given by doctrine, with a date, and no words are put in anyone's
-mouth. Two are load-bearing enough to be flagged for reading rather than left at this grade:
-**Gebser**, because the whole book rests on his axis, and **the Winawer 2007 result**, because it is
-the only place in Book VI where the mechanism is claimed at patent grade and the claim should be
-checked against the paper rather than against my report of it.
+Psychology* 50:4 (2005), 378–411. Given by doctrine, not quoted.
