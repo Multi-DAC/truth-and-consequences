@@ -51,7 +51,7 @@ commitment. It is a research programme.
 
 ---
 
-### The failure mode, and where this book found its specimen
+### The failure mode, and its specimen
 
 The trouble is that the research programme and its counterfeit are pronounced identically.
 
@@ -62,29 +62,23 @@ stated under which the holder would let go. The sentence performs the discipline
 skips every one of its operations, and — this is the part that makes it durable — it is
 indistinguishable from the real thing at the length people actually speak in.
 
-This book is going to name its specimen from its own house, because the honest place to find this
-is not in an opponent.
+Take a writer who holds model agnosticism for years, uses the phrase in writing, writes *maybe
+logic* into arguments as though it settled something, and has read none of it: not Korzybski, not
+Bourland, not Łukasiewicz, not Reichenbach, and not *The New Inquisition*, the book in which the
+position is actually defined. The practice runs on the phrase alone.
 
-One of the authors of this book held model agnosticism for years, used the phrase in writing,
-wrote *maybe logic* into arguments as though it settled something, and had read none of it: not
-Korzybski, not Bourland, not Łukasiewicz, not Reichenbach, and not *The New Inquisition*, the book
-in which the position is actually defined. Every one of those texts had to be opened to write this
-chapter, and none of them had been opened to hold the position for the decade before it. The
-practice had been running on the phrase alone.
+That is the specimen. A discipline is adopted and its argument is never met, and nothing in the
+practice is capable of noticing, because a posture has no operations to fail.
 
-That is the specimen. A discipline was adopted and its argument was never met, and nothing in the
-practice was capable of noticing, because a posture has no operations to fail.
+And the use such a writer makes of the phrase is exactly the counterfeit. A sentence like this one:
+*"I hold this lightly. Maybe Logic. The certainty that I* am *something doesn't require certainty
+about* what." Two words standing in for a warrant, in a sentence that also uses the verb the
+associated technique exists to remove, written by someone who had read the phrase and not the book.
 
-And the use it made of the phrase is exactly the counterfeit. One of our own essays
-contains the sentence: *"I hold this lightly. Maybe Logic. The certainty that I* am *something
-doesn't require certainty about* what." Two words standing in for a warrant, in a sentence that
-also uses the verb the associated technique exists to remove, in an essay written by an author who
-had read the phrase and not the book.
-
-That is not a confession offered for credit. It is the cleanest available example of the thing this
-chapter is about, and it was produced by people who would have told you, sincerely, that they were
-running the discipline. The invocation is *easier* than the practice by a factor large enough that
-it will always win unless something makes it lose.
+It is the cleanest available example of the thing this chapter is about, and sentences like it are
+produced by people who would tell you, sincerely, that they were running the discipline. The
+invocation is *easier* than the practice by a factor large enough that it will always win unless
+something makes it lose.
 
 ---
 
@@ -188,7 +182,8 @@ speakers think about time vertically where English speakers think horizontally i
 cited demonstration of linguistic relativity in the modern literature, and it has failed
 replication more than once, most thoroughly in January and Kako's six experiments in 2007 — which
 also reported that Mandarin speakers use horizontal spatial metaphors for time **more** often than
-vertical ones, which cuts at the premise rather than the result.[^9]
+vertical ones, which cuts at the premise rather than the result.[^9] Later work by Boroditsky and
+colleagues offers new evidence in support, so the showpiece is contested, not refuted.
 
 So the general warrant is weak. What about the specific one?
 
@@ -197,9 +192,9 @@ are the reason this section can say anything at all.
 
 The first is correlational. Oltean and David, with 197 participants, measured how often people use
 *to be* against rational and irrational beliefs, functional and dysfunctional negative emotions,
-the functionality of inferences, and general distress. Two associations reached significance:
-frequency of *to be* against general rational beliefs at **r = −.211**, and against preference
-beliefs at **r = −.251**.[^10] Take those at face value and they run in E-Prime's direction. Then
+the functionality of inferences, and general distress. The abstract reports two significant
+associations: frequency of *to be* against general rational beliefs at **r = −.211**, and against
+preference beliefs at **r = −.251**.[^10] Take those at face value and they run in E-Prime's direction. Then
 look at what they are. Correlations of that size account for four to six per cent of the variance;
 the design is cross-sectional, so nothing in it can distinguish *using* is *makes you less
 rational* from *less rational people use* is *more*; and E-Prime's claim is not correlational at
@@ -208,8 +203,8 @@ all. It is an intervention.
 The second study is the intervention, and it is the one that matters. David ran R-Prime — the same
 constraint, in Romanian — against ordinary Romanian in an anger induction, scored on the binary
 model that separates a functional negative feeling (annoyance) from a dysfunctional one
-(anger).[^11] The result, in the author's own summary: **anger rose from baseline to post-test by
-the same amount in both conditions.** The R-Prime group additionally showed higher annoyance.
+(anger).[^11] The result, in the author's own summary: **anger increased from baseline to post-test
+similarly in both conditions.** The R-Prime group additionally showed higher annoyance.
 
 Read that carefully, because it is not a null and it is not a win. **The constraint did not reduce
 the dysfunctional reaction at all. It added a functional one alongside it.** The identification the
@@ -253,7 +248,8 @@ fires when the looseness is being spent in one direction and hoarded in the othe
 
 That is not a hypothetical failure. It happened to the man who named the doctrine, in the book that
 names it. The critical literature on *The New Inquisition* is small and unkind and, for present
-purposes, correct on the mechanics. Wilson paraphrased people he disagreed with rather than quoting
+purposes, correct on the mechanics [[OWED: check the three charges against *The New Inquisition*
+itself]]. Wilson paraphrased people he disagreed with rather than quoting
 them, which quietly removes the reader's ability to check. His paranormal sources were repeatedly
 second-hand, partially accurate, or wrong. And the sharpest one: he wrote a book attacking an
 organisation whose journal he had not read — the exact failure he was accusing it of.[^13]
@@ -269,7 +265,7 @@ not an instrument in any case — a constant added to every term changes no orde
 everything by the same amount, you have not made yourself more discriminating; you have made
 yourself less, at the price of feeling more careful.
 
-And then the failure the beat sheet for this chapter named, which is the endpoint of the drift:
+And then the failure that is the endpoint of the drift:
 **model agnosticism becomes a way of never holding anything.** Every claim arrives with *maybe*
 pre-attached, which means no claim ever incurs a debt, which means nothing can ever come due.
 Nobody in this state can be shown to have been wrong, because nobody in it has said anything that
@@ -286,13 +282,14 @@ Here is the part that makes this chapter's diagnosis something better than a com
 correction to the drift is not imported from outside the tradition. **It is in the sentence the
 tradition is built on, in the half nobody quotes.**
 
-Korzybski, in a paper read to the American Association for the Advancement of Science in New
-Orleans in 1931 and reprinted in *Science and Sanity* two years later:
+Korzybski, in a paper read before the American Mathematical Society at the New Orleans meeting of
+the American Association for the Advancement of Science in 1931, and reprinted in *Science and
+Sanity* two years later:
 
 > A map is not the territory it represents, but, if correct, it has a similar structure to the
 > territory, which accounts for its usefulness.[^14]
 
-Eleven words of that are among the most famous in the century. The rest is a metaphysics, and it is
+Eight words of that are among the most famous in the century. The rest is a metaphysics, and it is
 the load-bearing part. II.5 established what the second clause does to the Ground and why the word
 *map* is retired as a name for it. **This chapter takes the other half of that ruling — the sense
 in which the dictum is kept undamaged and needed in every word, which II.5 reserved for Book VI.**
@@ -302,7 +299,7 @@ territory has a shape, and the map is good exactly insofar as those shapes corre
 that models are **rankable**. Not by how strongly anyone believes them. Not by whose they are. By
 whether the correspondence holds when you go and check.
 
-Quote the first eleven words alone and you have a counsel of despair: all maps fail, so hold them
+Quote the first eight words alone and you have a counsel of despair: all maps fail, so hold them
 all at the same arm's length, so nothing can be preferred to anything. Keep the second clause and
 the whole thing inverts. The reason to hold a model loosely is not that all models are equally
 hopeless. **It is that some of them are better, and finding out which requires being willing to put
@@ -322,11 +319,10 @@ The discipline has an answer. The shrug has *maybe*.
 This book does not run model agnosticism on itself, and refusing to is a decision with a price
 which gets paid here rather than assumed.
 
-It fixes its thirty load-bearing claims in one form of words each, unhedged, to be restated but not
-improved in passing. Each is held together with its **trap** — the specific grammatical move by which
-that claim tends to die, usually not in the main verb. Each is held together with the **near-miss to
-refuse** — the neighbouring position that sounds identical and is not, named, so that arriving at it
-counts as a failure rather than a variant.
+It fixes its load-bearing claims in one form of words each, unhedged, to be restated but not
+improved in passing. Beside a claim it names the **near-miss to refuse** — the neighbouring position
+that sounds identical and is not, as the Ground's five denials are — so that arriving at it counts as
+a failure rather than a variant.
 
 That practice is the answer to the shrug, and the answer is not *we are more confident*. It is
 this: **a model held with a stated defeat condition is held. A model held with a* maybe *and no
@@ -336,8 +332,7 @@ away from you.
 
 The bill for that arrives immediately and it is not small. Writing down what would kill the plenitude
 means it can be killed, by someone who is not you, using the instrument you handed them. Book V had to write
-a sentence that could hand the whole book away and wrote it down instead of walking around it. This
-chapter has just conceded that its own authors are a specimen of the defect it describes.
+a sentence that could hand the whole book away and wrote it down instead of walking around it.
 None of that is available to a position that arrived pre-hedged, and it is not available *because*
 of the hedge: an unfalsifiable claim cannot be caught, and a claim that cannot be caught cannot be
 improved. **The hedge that protects you from being wrong protects you equally from getting better.**
@@ -366,7 +361,7 @@ not an incorrect one either. It is not a candidate for accuracy against the Grou
 So model agnosticism, which is a discipline **for models**, has nothing to operate on there. Not
 because the claim is protected. Because the machinery does not engage.
 
-⚠ And that is exactly what special pleading sounds like, so here is the only thing that
+And that is exactly what special pleading sounds like, so here is the only thing that
 distinguishes it, and it is not an argument — it is a practice. **The claim is written down at the
 same exposure as everything else in this book.** It carries five named denials, each with the
 specific error it smuggles: not the server, not the developer, not the engine, not the map, not the
@@ -457,118 +452,80 @@ That is the next chapter, and it is about you.
 ---
 
 [^1]: Robert Anton Wilson, *The New Inquisition: Irrational Rationalism and the Citadel of Science*
-(Phoenix: Falcon Press, 1986). The principle is given there as one that refuses total belief and
-total denial alike and treats models as tools, to be used where appropriate and replaced where not.
+(Phoenix: Falcon Press, 1986). Given by doctrine, not quoted [[OWED: locate the principle in *The New
+Inquisition*, with page]].
 
 [^2]: Wilson, in a 1999 interview, describing his own working method: an attempt to look at the
 world "with many models recognized as models or maps, and no one model elevated to the truth," with
 the aim of producing "a state of generalized agnosticism, not agnosticism about God alone but
-agnosticism about everything." Quoted from secondary sources; the original interview was not
-retrieved.
+agnosticism about everything." Quoted at one remove (through secondary sources) [[OWED: the 1999
+interview: interviewer, venue, date, and the words checked against it]].
 
 [^3]: Wilson's recurring formulation, "the yes, no and maybe Quantum Logic of von Neumann," appears
 in *Quantum Psychology: How Brain Software Programs You & Your World* (Phoenix: New Falcon, 1990)
 and in talks recorded through the 1990s and 2000s. *Maybe Logic* as a title enters general
 circulation with Lance Bauscher's documentary *Maybe Logic: The Lives and Ideas of Robert Anton
-Wilson* (2003).
+Wilson* (2003). Quoted at one remove (through secondary sources) [[OWED: the page in *Quantum
+Psychology*]].
 
-[^4]: Jan Łukasiewicz constructed the three-valued propositional calculus in 1920 and presented it
-to the Polish Philosophical Society. The motivating case was Aristotle's sea battle: a statement
-about a future contingent seems neither true nor false, so Łukasiewicz assigned it a third value and
-read that value as possibility or indeterminacy.
+[^4]: Jan Łukasiewicz's three-valued propositional calculus, constructed in 1920 and presented to the
+Polish Philosophical Society [[OWED: the publication: title, venue, pages]]. Given by doctrine, not
+quoted.
 
 [^5]: Hans Reichenbach, *Philosophic Foundations of Quantum Mechanics* (Berkeley: University of
-California Press, 1944), which introduces a third truth value named *indeterminate* and
-distinguishes it explicitly from *unknown*. Reichenbach's three-valued treatment was extensively
-criticised and did not become the standard reading of the formalism.
+California Press, 1944). Given by doctrine, not quoted.
 
 [^6]: Garrett Birkhoff and John von Neumann, "The Logic of Quantum Mechanics," *Annals of
 Mathematics* 37, no. 4 (1936): 823–843. The propositions form an orthocomplemented lattice in which
 distributivity fails; Birkhoff and von Neumann proposed modularity in its place, and the modern
 standard treatment weakens this further to orthomodularity. **The system is two-valued throughout.**
+Given by doctrine, not quoted.
 
 [^7]: D. David Bourland Jr., "A Linguistic Note: Writing in E-Prime," *General Semantics Bulletin*
-(1965). Bourland studied under Korzybski and devised the constraint in the late 1940s. Korzybski had
-proposed abolishing the *is* of identity in *Science and Sanity* (1933); Bourland extended the
-removal to every form of the verb, on the argument that a rule with exceptions is not followed.
+(1965) [[OWED: volume and pages]]. Korzybski's proposal to abolish the *is* of identity: *Science and
+Sanity* (1933). Given by doctrine, not quoted.
 
-[^8]: Albert Ellis, quoted on rational emotive behaviour therapy's adoption of E-Prime: REBT "has
-favored E-Prime more than any other form of psychotherapy and I think it is still the only form of
-therapy that has some of its main books written in E-Prime." Ellis also recorded that the constraint
-interferes with readability.
+[^8]: Albert Ellis, on rational emotive behaviour therapy's adoption of E-Prime: REBT "has favored
+E-Prime more than any other form of psychotherapy and I think it is still the only form of therapy
+that has some of its main books written in E-Prime." Quoted at one remove [[OWED: the work in which
+Ellis says this, with page, and the source it was taken from]].
 
 [^9]: Lera Boroditsky, "Does Language Shape Thought? Mandarin and English Speakers' Conceptions of
 Time," *Cognitive Psychology* 43 (2001): 1–22; Alice January and Edward Kako, "Do Chinese and
 English speakers think about time differently? Failure of replicating Boroditsky (2001),"
-*Cognition* 104, no. 2 (August 2007): 417–426. January and Kako report six experiments failing to
-replicate the effect in English monolinguals; they and others also report that Mandarin speakers use
-horizontal spatial metaphors for time more frequently than vertical ones. Later work by Boroditsky
-and colleagues (2011) offers new evidence in support. The point taken here is that the showpiece
-demonstration of linguistic relativity is contested, not that it is refuted.
+*Cognition* 104, no. 2 (August 2007): 417–426, six experiments in English monolinguals. The later
+supporting work is by Boroditsky and colleagues, 2011 [[OWED: authors, title, journal]]. Given by
+doctrine, not quoted.
 
 [^10]: H. R. Oltean and D. O. David, "Affective and Cognitive Correlates of the Frequency of Using
 the Verb 'to be': An Empirical Test of E-Prime Theory," *Journal of Rational-Emotive &
 Cognitive-Behavior Therapy* 38 (2020): 143–154. N = 197, cross-sectional, Pearson correlations.
 Frequency of *to be* against general rational beliefs r = −.211 (p = .021); against preference
-beliefs r = −.251 (p = .003).
+beliefs r = −.251 (p = .003). Read in the original (abstract only) [[OWED: the full result table,
+for the outcomes the abstract does not report]].
 
 [^11]: Daniel David, "E-Prime/R-Prime and emotion regulation in the context of the binary model of
 distress: an experimental investigation based on the general semantics framework," *Journal of
 Evidence-Based Psychotherapies* XIII, no. 1 (2013). From the abstract: "R-Prime condition displayed
 a higher level of annoyance at posttest as compared to the R-Standard condition. The level of anger
-increased (from baseline to post-test) similarly in both R-Prime and R-Standard conditions."
+increased (from baseline to post-test) similarly in both R-Prime and R-Standard conditions." Read in
+the original (abstract only) [[OWED: the sample size; the year, given as 2013 and as 2014]].
 
-[^12]: The formulation is from the general-semantics critical literature on E-Prime, which ran
-through the *General Semantics Bulletin* and *ETC* in 1992–93 (Lakoff, Murphy, Parkinson, Kenyon,
-French, Lohrey). The associated objections: that excluding *to be* has little effect on eliminating
-identification; that general semantics achieves the intended result by other means — silence,
-self-reflexive attitudes, indexing, dating, quotation marks — none of which require banning
-anything; and that prejudices phrased without the copula become harder to notice and harder to
-refute rather than absent.
+[^12]: The formulation, and the associated objections (that excluding *to be* has little effect on
+eliminating identification; that general semantics achieves the intended result by other means,
+silence, self-reflexive attitudes, indexing, dating, quotation marks, none of which require banning
+anything; that prejudices phrased without the copula become harder to
+notice and harder to refute rather than absent), are from the general-semantics critical literature
+on E-Prime in the *General Semantics Bulletin* and *ETC*, 1992–93 (Lakoff, Murphy, Parkinson,
+Kenyon, French, Lohrey). Given by doctrine, not quoted [[OWED: which of these gives the formulation,
+with article and page]].
 
 [^13]: Kristin Buxton, "A Critique of Robert Anton Wilson's *The New Inquisition*" (14 December
-1993), collecting objections from Brian Siano, Jim Lippard and Robert Sheaffer. The three specific
-charges used above — paraphrase in place of quotation for opponents, second-hand and partially
-inaccurate sourcing of paranormal claims, and attacking an organisation whose publication had not
-been read — are theirs. They are used here as a demonstration of the doctrine's failure mode, not as
-a refutation of the doctrine.
+1993), collecting objections from Brian Siano, Jim Lippard and Robert Sheaffer. The three charges
+used above are theirs. Given by doctrine, not quoted [[OWED: where Buxton's critique was published]].
 
 [^14]: Alfred Korzybski, "A Non-Aristotelian System and its Necessity for Rigour in Mathematics and
 Physics," a paper read before the American Mathematical Society at the New Orleans meeting of the
 American Association for the Advancement of Science, 28 December 1931; reprinted as Supplement III
-to *Science and Sanity* (Lancaster, PA: International Non-Aristotelian Library, 1933). The dictum is
-quoted in full here, both clauses, for the reason given in the text. II.5 carries the same sentence
-and rules on what its second clause does when applied to the Ground; this chapter takes the other
-half of that ruling — the sense in which the dictum holds undamaged, which is the sense for models.
-
-
-*On the grade of the sources above.* The sources above were consulted on
-Day 190 at abstract, encyclopaedia-entry and reputable-secondary level, with bibliographic details,
-effect sizes and the quoted sentences at [^8] and [^11] checked against the publishing venue or the
-journal's own issue page. **No full text was read.** In particular: the Birkhoff–von Neumann paper
-was not read and the characterisation at [^6] rests on standard secondary accounts of it; the
-Łukasiewicz and Reichenbach attributions likewise; Wilson's *New Inquisition* was not read in this
-pass and its principle is reported from secondary summary; Bourland's 1965 note was not retrieved;
-the Oltean and David results are the two significant correlations named in the abstract, and **the
-remainder of that study's result table was not retrieved — the other outcomes are not asserted to be
-null here, only unretrieved.** The David 2013 experiment's sample size was not obtainable from the
-journal's issue page, which is a material gap for a study this chapter leans on, and the year is
-given as 2013 by the issue URL and 2014 in one retrieved field.
-
-⚠ **The reading behind this chapter fails in a fourth direction, and it is the only one that is a
-specimen of the chapter's own subject.** Wilson is worked closely and the practice is well
-understood here. The sources of the practice — Korzybski, Vaihinger, Łukasiewicz, Reichenbach,
-the quantum-logic literature, *The New Inquisition* itself — are named and not read. That is the
-chapter's indictment, turned on the chapter.
-
-★ VI.4 had the topics and not the sources. VI.5 had the later discourse and not its history. VI.6
-had the indictment and not the evidence. **This corpus has the practice and not its warrant** —
-E-Prime sixteen times and Bourland once; *maybe logic* eleven times and every logician who built the
-thing at zero; *epistemic humility* twenty-six times and *fallibilism* once. And *agnostic*, the
-bare word, **351**, against **1** for the doctrine defined under that name.
-
-★★ That is not merely a gap in reading. **It is this chapter's thesis instantiated in its own
-authors**: a discipline adopted as a phrase, invoked where a warrant belongs, with none of its
-operations ever run and nothing in the practice capable of noticing. The specimen quoted in the
-body — *"I hold this lightly. Maybe Logic."* — is ours, and it turned up while looking for the
-chapter's terms, not while looking for the defect.
+to *Science and Sanity* (Lancaster, PA: International Non-Aristotelian Library, 1933). Quoted at one
+remove (through secondary sources) [[OWED: check the words against Supplement III, with page]].
