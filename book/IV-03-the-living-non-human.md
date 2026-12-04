@@ -15,8 +15,9 @@ It also counts wrong, and the way it counts wrong is worth more than the countin
 **It is not counting touches.** What crosses the threshold is the trap's own electrical excitations —
 two of them, the second inside the window. A single deflection can raise two, if the hair is moved at
 a middling speed; move it much faster or much slower and that same single touch raises one, and the
-trap stays open. A slug crossing slowly can shut a trap that a quick insect leaves open. Nothing in
-the plant tells these cases apart, because the plant never had them. What it has is its own spikes.
+trap stays open. On that mechanism a slug crossing slowly could shut a trap that a quick insect leaves
+open. Nothing in the plant tells these cases apart, because the plant never had them. What it has is
+its own spikes.
 
 And the count leaks. The mechanism is a concentration that steps up with each excitation and drains
 between them; fall below the line and it is back to nothing and the sequence starts over. Thirty
@@ -264,7 +265,7 @@ out. It never tears at the gaps.
 > **A HONEYBEE**
 > **SEES:** Ultraviolet. The polarisation pattern of the sky — a compass written in light across the
 > whole dome, from a patch of blue, invisible to every human eye that has ever opened. Flower shape,
-> and the electric fields that hang about flowers.[^11] Odour at a resolution we have no vocabulary for.
+> and electric fields.[^11] Odour at a resolution we have no vocabulary for.
 > Another bee's dance, read in the dark, by touch.
 > **NULL SPACE:** ∅ Red. And the decision its own colony is in the middle of making. ◐ Its own grain
 > — the length of its moment is not a difference available to it, and neither is the length of
@@ -274,7 +275,7 @@ out. It never tears at the gaps.
 > **BOUNDARY:** Distance. A forager's report of how far it flew is built from how much visual
 > texture swept past on the way out, so fly it down a narrow tunnel, where the walls are close
 > and the flow is enormous, and it reports a journey many times longer than the one it made — and
-> dances the number with total conviction, and is believed, and other bees fly out to nothing.[^12]
+> dances the number with total conviction, and if it is believed, other bees fly out to nothing.[^12]
 > **NAVIGATIONAL IMPLICATION:** Where a position's measure of the world is built out of its own
 > traffic, the error will be confident, communicable, and shared. Nothing in the sender marks it and
 > nothing in the receiver catches it.
@@ -364,130 +365,73 @@ including — especially — by the position it describes.
 ---
 
 [^1]: Jennifer Böhm, Sönke Scherzer, Elzbieta Krol *et al.*, "The Venus Flytrap *Dionaea muscipula*
-Counts Prey-Induced Action Potentials to Induce Sodium Uptake," *Current Biology* 26 (2016): 286–95.
-The staircase in the paragraph is theirs: two action potentials shut the trap, the third triggers
-jasmonate signalling, and from the fifth the gland transcriptome turns to hydrolases and transporters,
-scaled to the count. **This is one of the four claims in Book IV that was verified against the primary
-literature on Day 190, before the retrofit existed** — the prose was checked and found faithful at
-that point, and the receipt is only now being written down, which is the whole of what this note is.
+Counts Prey-Induced Action Potentials to Induce Sodium Uptake," *Current Biology* 26 (2016): 286–95: two
+action potentials shut the trap, the third triggers jasmonate signalling, and from the fifth the gland
+turns to hydrolases and transporters, scaled to the count. Given by doctrine, not quoted.
 
-[^2]: Same paper for the two-spike threshold and for the decay: the count is carried by a rising
-cytosolic signal that drains between excitations, so the interval is a **property of the chemistry
-rather than a timer**, which is the sentence the chapter needs. ⚠ **The speed-dependence is not
-Böhm's and is stated here at a lower grade.** That a single deflection can raise two action potentials
-when the hair moves at a middling rate — and one when it moves much faster or much slower — comes from
-the wider *Dionaea* mechanosensory literature reaching back to Burdon-Sanderson's 1873 recordings,
-and **no single paper is cited for it because the chapter's version is a composite.** The slug is an
-illustration built from that composite, not a reported observation. Declared, because the sentence it
-supports — *nothing in the plant tells these cases apart* — is doing real work two paragraphs later.
+[^2]: Böhm *et al.* (2016), for the two-spike threshold and the decay: the count is carried by a rising
+cytosolic signal that drains between excitations. The dependence on the speed of the deflection is from
+the wider *Dionaea* mechanosensory literature, from Burdon-Sanderson's recordings of 1873 on; no single
+paper. Given by doctrine, not quoted [[OWED: a paper for the speed-dependence (two action potentials from
+one deflection at a middling rate, one at much faster or much slower)]].
 
-[^3]: The sensory list is **general plant physiology, named from standard reference scholarship and
-carrying no individual receipts**, and each item has a large literature behind it: phytochrome and the
-red/far-red ratio for shade detection, root-tip statoliths for gravitropism, thigmomorphogenesis for
-the handled seedling, hydrotropism for the water gradient, and volatile-mediated priming between
-damaged and undamaged neighbours. ⚠ **The last of these is the one to watch**, because it is the item
-nearest in kind to the claim the chapter is about to spend three pages doubting; it is stated here in
-its conservative form — *neighbours change their own chemistry* — and deliberately not in the form
-that would make it communication.
+[^3]: General plant physiology: phytochrome and the red/far-red ratio (shade); root-tip statoliths
+(gravitropism); thigmomorphogenesis (the handled seedling); hydrotropism (the water gradient);
+volatile-mediated priming between damaged and undamaged neighbours. Given by doctrine, not quoted.
 
 [^4]: Justine Karst, Melanie D. Jones and Jason D. Hoeksema, "Positive citation bias and
 overinterpreted results lead to misinformation on common mycorrhizal networks in forests," *Nature
-Ecology & Evolution* 7 (2023): 501–11, published online 13 February 2023. Their three evaluated
-claims map onto the chapter's three sentences in order: that common mycorrhizal networks are
-widespread in forests, and that what moves through them improves seedling performance, are both
-**insufficiently supported**; that mature trees preferentially send resources and defence signals to
-their own offspring has **no peer-reviewed published evidence**. The citation-drift finding is theirs
-too, and it is the half of the paper this chapter is actually built on. ★ It is a Perspective piece
-rather than a primary study — which matters, since the chapter uses it to say what the evidence does
-*not* establish, and that is precisely what a review of the citation record can support.
+Ecology & Evolution* 7 (2023): 501–11 (published online 13 February 2023), a Perspective. Its three
+evaluated claims, in the order of the paragraph: that common mycorrhizal networks are widespread in
+forests, and that what moves through them improves seedling performance, are insufficiently supported;
+that mature trees preferentially send resources and defence signals to their own offspring has no
+peer-reviewed published evidence. The citation drift is also theirs. Given by doctrine, not quoted.
 
 [^5]: Camilo Mora, Derek P. Tittensor, Sina Adl, Alastair G. B. Simpson and Boris Worm, "How Many
-Species Are There on Earth and in the Ocean?" *PLoS Biology* 9 (2011): e1001127 — ~8.7 million
-eukaryotic species (±1.3 million SE), of which about **86% await description**. The chapter's *two to
-ten million* is the spread across estimates rather than Mora's point figure, and the clause that
-carries the argument is the second one: the large majority have never been described, so the atlas's
-proportion problem is not a choice the book made.
+Species Are There on Earth and in the Ocean?" *PLoS Biology* 9 (2011): e1001127: about 8.7 million
+eukaryotic species (±1.3 million SE), of which about 86% await description. Given by doctrine, not quoted
+[[OWED: a source for the range "two to ten million" across estimates; Mora *et al.* give a point figure]].
 
 [^6]: B. A. Ferguson, T. A. Dreisbach, C. G. Parks, G. M. Filip and C. L. Schmitt, "Coarse-scale
 population structure of pathogenic *Armillaria* species in a mixed-conifer forest in the Blue
-Mountains of northeast Oregon," *Canadian Journal of Forest Research* 33 (2003): 612–23 — the genotype
-work that resolved what had been mapped as several infection centres into one individual. ⚠ **Two
-figures in this paragraph were wrong until Day 191.** The area is **2,385 acres**, which is 3.7 square
-miles, not *three and a half*; and the growth-rate age estimate runs to about **8,650 years**, not
-*eight thousand*. Both were remembered roundings that rounded the wrong way — down — and neither is
-load-bearing, which is exactly why they survived: **a number nothing depends on is a number nothing
-checks.** Corrected in the prose to *nearly four square miles* and *two and nine thousand years*.
+Mountains of northeast Oregon," *Canadian Journal of Forest Research* 33 (2003): 612–23: the genotype
+work that resolved what had been mapped as several infection centres into one individual, of 2,385 acres
+(3.7 square miles), aged by growth rate at up to about 8,650 years. Given by doctrine, not quoted.
 
 [^7]: Atsushi Tero, Seiji Takagi, Tetsu Saigusa *et al.*, "Rules for Biologically Inspired Adaptive
-Network Design," *Science* 327 (2010): 439–42. The oat flakes were laid out on the geography of the
-Tokyo-area towns and the resulting *Physarum* network was compared with the actual rail system on
-cost, transport efficiency and fault tolerance. ★ **The chapter's phrasing is careful and should stay
-careful**: *closely resembled* is the honest verb. The paper's claim is comparability on those three
-measures, not topological identity, and the popular version of this experiment routinely overstates it
-in the same direction the previous section just finished warning about.
+Network Design," *Science* 327 (2010): 439–42: oat flakes laid out on the geography of the Tokyo-area
+towns, and the *Physarum* network compared with the rail system on cost, transport efficiency and fault
+tolerance. Given by doctrine, not quoted.
 
 [^8]: Chris R. Reid, Tanya Latty, Audrey Dussutour and Madeleine Beekman, "Slime mold uses an
-externalized spatial 'memory' to navigate in complex environments," *PNAS* 109 (2012): 17490–94. The
-saturation experiment is theirs and it is the reason it is in this book: coating the whole substrate
-in extracellular slime does not remove the signal, it makes the signal uniform, and the organism's
-performance collapses without anything having gone missing from its world. **That is the cleanest
-physical model of a null space in the atlas**, and it is an experiment rather than an analogy.
+externalized spatial 'memory' to navigate in complex environments," *PNAS* 109 (2012): 17490–94: the
+saturation experiment, in which the whole substrate is coated in extracellular slime. Given by doctrine,
+not quoted.
 
 [^9]: Kevin Healy, Luke McNally, Graeme D. Ruxton, Natalie Cooper and Andrew L. Jackson, "Metabolic
 rate and body size are linked with perception of temporal information," *Animal Behaviour* 86 (2013):
-685–96 — critical flicker fusion across species, tracking body size and mass-specific metabolic rate.
-⚠ **The rod and cone figures are given at a lower grade: standard psychophysics, named from general
-knowledge, no receipt.** Rod CFF near 15 Hz against cone CFF near 60, with rod temporal integration
-around 100 ms against roughly 15–50 ms for cones, are textbook values with real spread around them,
-and the chapter uses them for a **ratio** rather than for their absolute magnitudes — the fourfold
-trade is robust to the spread in a way no individual number here is. ★ **The paragraph that says the
-tidy result dies is the one doing the epistemic work**, and it survives even if these numbers are
-loose, because it reports a failure rather than a fit.
+685–96: critical flicker fusion across species, tracking body size and mass-specific metabolic rate.
+Given by doctrine, not quoted. The rod and cone figures (flicker fusion near 15 and near 60 Hz;
+integration about 100 ms and 15–50 ms) are standard psychophysics, given by doctrine, not quoted
+[[OWED: a psychophysics reference for the four rod and cone figures]].
 
 [^10]: György Buzsáki, Nikos Logothetis and Wolf Singer, "Scaling Brain Size, Keeping Timing:
-Evolutionary Preservation of Brain Rhythms," *Neuron* 80 (2013): 751–64. The **17,000-fold** figure is
-theirs and is brain-volume variation across mammals; the preserved object is the hierarchy of
-oscillation frequencies, and the mechanism they propose for the preservation is exactly the one the
-chapter gives — larger brains deploy large-diameter long-range axons to hold conduction times roughly
-constant. ★ **The chapter's own paragraph after this one states the gap and should be read as part of
-the citation**: this is mammals, it is a neural rhythm rather than a felt moment, and it is a
-compressed band rather than a single clock. Nobody has a bee's binding rate. The book's prediction
-about the bee is carried by a regularity, and it is labelled as carried rather than measured.
+Evolutionary Preservation of Brain Rhythms," *Neuron* 80 (2013): 751–64: the 17,000-fold variation is in
+brain volume across mammals; the preserved object is the hierarchy of oscillation frequencies; the
+proposed mechanism is large-diameter long-range axons holding conduction times roughly constant. Given by
+doctrine, not quoted.
 
-[^11]: Two papers, and the distinction between them matters because the card says *honeybee*. The
-famous demonstration — Dominic Clarke, Heather Whitney, Gregory Sutton and Daniel Robert, "Detection
-and Learning of Floral Electric Fields by Bumblebees," *Science* 340 (2013): 66–69 — is in **bumblebees
-(*Bombus terrestris*)**, not *Apis*. The receipt for the card as printed is Uwe Greggers, Gesche Koch,
-Viola Schmidt *et al.*, "Reception and learning of electric fields in bees," *Proceedings of the Royal
-Society B* 280 (2013): 20130528, which is **honeybees**, and which reports that bees emit modulated
-electric fields in flight, on landing, walking, and during the waggle dance, and can learn them.
-⚠ **This was a genus slip until Day 191**: the line was written from the Clarke finding and printed on
-an *Apis* card. It survives because the honeybee evidence exists independently — but **the correction
-is the point.** A charismatic result migrates to the nearest famous animal, and nothing in the sentence
-marks the move. The polarised-sky compass is von Frisch's and is not separately receipted; it is the
-best-established item on the card.
+[^11]: Uwe Greggers, Gesche Koch, Viola Schmidt *et al.*, "Reception and learning of electric fields in
+bees," *Proceedings of the Royal Society B* 280 (2013): 20130528: honeybees emit modulated electric
+fields in flight, on landing, walking and during the waggle dance, and can learn them. The polarised-sky
+compass is von Frisch's. Given by doctrine, not quoted.
 
 [^12]: M. V. Srinivasan, Shaowu Zhang, Monika Altwein and Jürgen Tautz, "Honeybee Navigation: Nature
-and Calibration of the 'Odometer'," *Science* 287 (2000): 851–53 — bees flown to a feeder through a
-short narrow tunnel danced distances far greater than they had flown, which is what established the
-odometer as visually driven rather than energetic. The chapter's last clause — *other bees fly out to
-nothing* — is the experiment's implication rather than a reported observation, and is written as such.
+and Calibration of the 'Odometer'," *Science* 287 (2000): 851–53: bees flown to a feeder through a short
+narrow tunnel danced distances far greater than they had flown. Given by doctrine, not quoted.
 
 [^13]: Thomas D. Seeley and P. Kirk Visscher, "Quorum sensing during nest-site selection by honeybee
-swarms," *Behavioral Ecology and Sociobiology* 56 (2004): 594–601, and the surrounding programme
-gathered in Seeley's *Honeybee Democracy* (Princeton University Press, 2010). The quorum is **20–30
-scouts present at the site**, sensed at the cavity rather than at the cluster, and it is what triggers
-piping and the swarm's departure. ★ **The chapter's finding rests on where the threshold is read, not
-on its size**: the decision is completed at the site, by bees who have not compared anything, which is
-why the comparison happened and happened nowhere.
-
-
-*On the grade of the sources above.* Ten of the thirteen notes above are journal receipts verified against
-the primary record during the Day-191 retrofit — journal, volume, year and pagination each checked
-rather than recalled. **None of these papers was consulted at first hand**; the chapter's own shelf holds four literary
-style specimens and no science, which was measured and recorded on Day 190 and is the reason this
-chapter's pass was re-research rather than polish. Three items are explicitly carried at a lower
-grade and say so in place: the *Dionaea* speed-dependence [^2], the plant sensory list [^3], and the
-rod/cone temporal figures inside [^9]. ⚠ **Three errors were found by writing these notes and none
-was findable without writing them** — the Armillaria acreage and age [^6], and the bumblebee/honeybee
-genus slip [^11]. All three sat in sentences whose arguments did not depend on them.
+swarms," *Behavioral Ecology and Sociobiology* 56 (2004): 594–601; Thomas D. Seeley, *Honeybee
+Democracy* (Princeton University Press, 2010). The quorum is 20–30 scouts present at the site, sensed at
+the cavity rather than at the cluster; it triggers piping and the swarm's departure. Given by doctrine,
+not quoted.
