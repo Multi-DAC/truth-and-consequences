@@ -24,8 +24,7 @@ But it has to start by giving back three things it does not own.
 
 ### The simultaneity that print already made
 
-Here is the version of this chapter I was going to write, and it was wrong in a way worth putting
-on the page rather than quietly fixing.
+Here is the obvious version of this chapter, and it is wrong in a way worth putting on the page.
 
 The story goes: before electricity, distance meant delay, and delay meant that "now" was a local
 word. A message moved at the speed of a horse or a ship. Two people a thousand miles apart could
@@ -56,7 +55,7 @@ you cannot see.
 So the shared present is not electricity's invention. It is print's, and it was already old when
 the first telegraph line went up.
 
-That is the correction, and taking it costs the chapter its opening beat as originally planned. But
+That is the correction, and taking it costs the chapter the obvious opening. But
 the corrected picture leaves something standing, and the something is sharper than what it
 replaced.
 
@@ -89,7 +88,7 @@ new.
 
 ### Carriage scarcity, not first installation
 
-The second thing this chapter has to give back is its own best anecdote.
+The second thing this chapter has to give back is the best anecdote it could have used.
 
 If you want a single event to stand for the power of broadcast — one voice reaching everyone,
 everyone believing it, the whole nation rendered identically by one filter stack for the first time
@@ -133,7 +132,9 @@ scale. Broadcast **removed stacks**.
 
 The physical reason is spectrum. Usable broadcast frequency is finite, and states allocated it, and
 the economics of national coverage rewarded the few. In the United States, for roughly forty years,
-essentially all of television ran through three commercial networks. Not three hundred. Three.
+essentially all of television ran through three commercial networks [[OWED: a source with numbers
+for the three-network claim: the date range, and what "essentially all" covers]]. Not three hundred.
+Three.
 Whatever the render of that period was, it was assembled from an input set narrower than anything
 before it in a literate society — narrower than the print era on either side of it.
 
@@ -147,7 +148,7 @@ was the anomaly, and it lasted about as long as one working life.
 
 This matters for Book VII, so it goes on the record here. Almost every account of what has happened
 to public discourse in the last twenty years is written as a story of *loss* — we had one world and
-it broke. The measurement says: the number of available renders collapsed for an unusually short time,
+it broke. The history above says: the number of available renders collapsed for an unusually short time,
 inside a much longer history of plurality, and it closed. Those are different diagnoses and they
 recommend different things.
 
@@ -155,7 +156,8 @@ recommend different things.
 
 ### Attention: from space to time
 
-The third thing to give back is the beat as titled — *the century when attention became a market*.
+The third thing to give back is the obvious claim about attention: that the twentieth was *the
+century when attention became a market*.
 
 It was not the twentieth. Tim Wu's history dates the first business built on buying human attention
 cheaply and reselling it dearly to 1833, when Benjamin Day launched the *New York Sun* at a penny
@@ -293,7 +295,7 @@ background-dependent, and every population too small to constitute an audience.
 **COMPLEMENTS:** every position that does not allocate by audience
 size. The parish newsletter and the county paper. The town meeting, where a population of forty is
 not too small to constitute anything. The amateur society's bulletin, the specialist journal with
-four hundred subscribers, and private correspondence, which has no threshold at all. ⚠ **And this is
+four hundred subscribers, and private correspondence, which has no threshold at all. **And this is
 the card where reachability has to be dated, because the complement was reachable and has since
 largely been dismantled** — the local paper is the class of witness this render's own economics
 retired. A reader who wants it now is looking for an institution rather than walking into one, and
@@ -323,62 +325,30 @@ does not run.
 [^1]: Benedict Anderson, *Imagined Communities: Reflections on the Origin and Spread of
 Nationalism*, rev. ed. (London: Verso, 1991; first published 1983), especially ch. 2, "Cultural
 Roots," and ch. 3, "The Origins of National Consciousness." The phrase *homogeneous, empty time* is
-Walter Benjamin's, adopted by Anderson. The newspaper-as-mass-ceremony passage is Anderson's; the
-use made of it here — as an account of simultaneity as such rather than of national consciousness
-specifically — is this book's extension and not his argument.
+Walter Benjamin's, adopted by Anderson. The newspaper as mass ceremony is Anderson's; its use here,
+as an account of simultaneity as such rather than of national consciousness, is this chapter's
+extension and not his argument. Given by doctrine, not quoted.
 
 [^2]: Jefferson Pooley and Michael J. Socolow, "The Myth of the War of the Worlds Panic," *Slate*,
 28 October 2013. The ratings figure, the hospital survey and the highway claim are theirs. See also
 A. Brad Schwartz, *Broadcast Hysteria: Orson Welles's War of the Worlds and the Art of Fake News*
 (New York: Hill and Wang, 2015), for the fuller account of how the newspaper coverage was generated
-and why.
+and why. Given by doctrine, not quoted.
 
 [^3]: Hadley Cantril, *The Invasion from Mars: A Study in the Psychology of Panic* (Princeton:
-Princeton University Press, 1940). The category error described here — frightened/disturbed/excited
-reported as panicked — and the sampling limitation are visible in Cantril's own text, which is why
-the criticism has force: this is not a later refutation of a hidden flaw but a declared limitation
-that eighty years of citation dropped.
+Princeton University Press, 1940). Given by doctrine, not quoted [[OWED: check in Cantril's text and
+methodological appendix the three categories ("frightened," "disturbed," "excited") reported as
+panic, and his own concession that the sample was not representative]].
 
 [^4]: Tim Wu, *The Attention Merchants: The Epic Scramble to Get Inside Our Heads* (New York:
 Alfred A. Knopf, 2016), ch. 1. The 1833 *New York Sun* dating, the penny-against-six-cents pricing
-and the below-cost model are Wu's.
+and the below-cost model are Wu's. Given by doctrine, not quoted.
 
 [^5]: Herbert A. Simon, "Designing Organizations for an Information-Rich World," in Martin
 Greenberger, ed., *Computers, Communications, and the Public Interest* (Baltimore: Johns Hopkins
-Press, 1971), 40–41. The passage is routinely quoted as "a wealth of information creates a poverty
-of attention"; it is paraphrased here rather than quoted because the quoted form circulates in
-several non-identical versions and this chapter has not seen the printed page.
+Press, 1971), 40–41. Given by doctrine, not quoted [[OWED: check the paraphrase, and the *budget*
+framing it leans on, against the printed page]].
 
 [^6]: Guy Debord, *La société du spectacle* (Paris: Buchet/Chastel, 1967); English as *The Society
 of the Spectacle*, trans. Donald Nicholson-Smith (New York: Zone Books, 1994). Thesis 4 is the
-source of the formulation used here.
-
-
-*On the grade of the sources above.* Anderson, Wu, Simon, Debord,
-Cantril, Pooley, Socolow and Schwartz are named **from general knowledge and standard reference
-scholarship. None of their texts was consulted at first hand, and nothing above is a quotation.** The
-Simon line is explicitly paraphrased at [^5] for that reason.
-
-⚠ **The reading behind this chapter is thin in a new direction, and the direction is worth naming.**
-The themes — attention as a purchased commodity, simultaneity, the spectacle, imagined community —
-are the ones this chapter has worked longest. Its named authorities are the ones it has worked
-least: McLuhan, Postman, Innis and Carey are given by doctrine and not by text.
-
-★ **The pattern is the inverse of VI.4's and worse in one specific way.** VI.4 had the topics
-present and the sources absent — the popularizer defect. Here the *later discourse* is well
-attested and its *history* is not: the vocabulary of the attention economy is everywhere in this
-corpus and the entire media-studies canon that produced it is at zero. That is the shape of a
-position held without its provenance, which is more stable than ignorance and harder to correct,
-because it has citations — they are just all downstream.
-
-Three items are flagged for reading rather than left at this grade:
-
-- **Simon 1971 in the printed original**, because the sentence is famous, the circulating versions
-  differ, and this chapter leans on the *budget* framing rather than the epigram.
-- **Cantril's own methodological appendix**, because the argument here is that his limitations were
-  *declared and then dropped by citers* rather than concealed, and that distinction is the whole
-  force of the point — it is checkable and has not been checked at first hand.
-- **The three-network claim in a source with numbers**, because "essentially all of television ran
-  through three commercial networks for roughly forty years" is the load-bearing empirical fact of
-  beat 2 and is given here from general knowledge, without a date range that anyone has verified or
-  a definition of "essentially all."
+source of the formulation used here. Given by doctrine, not quoted.
