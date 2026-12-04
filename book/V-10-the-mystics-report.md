@@ -70,10 +70,10 @@ declines to weigh it. Then he counts Sufism in the unanimity as though the sugge
 made — and if it is right, his third witness collapses into his first, as his fourth has already
 collapsed into his second.
 
-And the fifth item is the nearest. *Whitmanism.* Walt Whitman, born 1819, Long Island, who by one
+And the fifth item is the most recent. *Whitmanism.* Walt Whitman, born 1819, Long Island, who by one
 account came to what he came to by way of Emerson — and Emerson had the Vedic material in
 translation, and wrote of the *Gita* in his journal in 1845, ten years before *Leaves of Grass*, that
-*it was the first of books*.[^7] The account is thin: it is another man's recollection, printed in
+*it was the first of books* [[OWED: the year and the words, against the journal itself (note 7)]].[^7] The account is thin: it is another man's recollection, printed in
 1902, of a remark Whitman made in 1860, and Whitman denied having read Emerson before *Leaves of
 Grass*. Contested and secondhand, it is still the most datable transmission on James's list. **His
 most recent independent witness may be his oldest witness, arriving in Brooklyn by boat, in
@@ -99,8 +99,9 @@ Upanishads and Suso and a Persian couplet in one hand. Building that category wa
 by identifiable people, in a language, for reasons of their own; and the four passages at the head of
 this chapter are on one page because one of those people put them there. His own notes name the
 hands they passed through before they reached him: Max Müller for the Upanishads, A. Schmölders's
-French for the Persian, M.-N. Bouillet's French for Plotinus, T. F. Knox for Suso — four languages
-arriving in one voice because they came through one generation's translators.
+French for the Persian, Bouillet's French for Plotinus (James prints the name wrong), Knox for Suso —
+so that the unanimity is partly a unanimity of nineteenth-century European translation practice, four
+voices in four languages arriving in one register because they came through one generation's hands.
 
 **Which means the convergence you felt at the top of this chapter was handed to you.** Anyone who has felt
 the force of the convergence — the shiver of *they all say the same thing* — has in most cases felt
@@ -238,11 +239,12 @@ and it is the branch that builds the second storey least. Least subtraction, lea
 that looks like the other end of the axis does not stand there. James took the crudest subtractive
 instrument to hand, nitrous oxide, and reported a monistic insight; but he had read
 Benjamin Paul Blood's pamphlet on what the gas reveals before he took it, he published his
-observations in an essay about Hegel and said the insight meant something like what the Hegelian
+observations in an essay about Hegel and said the insight must mean something like what the Hegelian
 philosophy means, and the sentence about the *other* absorbed into the One is his account of his
 friends, not of himself. That is not subtraction without doctrine. It is a convergence handed to a
 man by a text, which is what the anthologies do, done in a laboratory. One point is not a law. It is
-enough to know which axis to measure.[^12]
+enough to know which axis to measure [[OWED: a second point on the axis, or the conclusion
+kept on one (step 4); two observations were already a thin basis (first edition n.22)]].[^12]
 
 So the sort has three outcomes, and only the first is evidence about the ground. **Structure**
 survives variation in the direction of the method as well as in its technique. **Artefact** tracks

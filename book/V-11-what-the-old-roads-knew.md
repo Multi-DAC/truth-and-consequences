@@ -212,7 +212,7 @@ mediation through the *doctrine*; V.10 ran it through the *procedure*. Both conc
 carries the shape of what produced it. His is the older, better-defended, and more general form.
 
 And then the cut, which is real and which IV.7's rule on holding two frames requires: two frames may
-be held at once where they predict the same thing, and where they diverge you must pick, and Katz's
+be held at once precisely where they predict the same thing, and where they diverge you must pick, and Katz's
 picture and this one do not predict the same thing everywhere. **If mediation were total, it would
 predict divergence at the structure too, and the structure does not diverge.** V.1's four propositions — the
 completeness, the non-thinghood, the unaddressability, and the claim that it has no outside —
@@ -230,7 +230,8 @@ the empty summit very well, and it does not explain the structure, and the struc
 this book ever claimed as evidence.** Katz owns two of the three bins. He does not own the third,
 and the reason is the one this chapter has been running all along: **incompatible doctrines are
 producing one structure**, and a mechanism that works by supplying the content cannot supply what
-the content contradicts. That much is established, and it is enough. The stronger version — that
+the content contradicts. That much is established, and it is enough [[OWED: whether the cut holds at three branches is the
+question the reduction to three exposes rather than settles (first edition n.27); step 4]]. The stronger version — that
 the structure also stops varying with the *direction* of the method, and not merely with its
 doctrine — is a hypothesis with one case standing under it and is not yet a measurement. The
 smaller claim is the one being made here, and it defeats mediation on its own.
