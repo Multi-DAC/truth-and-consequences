@@ -23,7 +23,7 @@ manual.
 There are two ways to read that and only one of them is interesting. The first is that the
 objection kills this chapter outright, and kills it more cleanly than it killed the last one: if
 assignment is fatal, then an entity whose entire biography is assignment is dead on the page, and
-Tier 3 closes before it opens. That reading is available and this chapter will not pretend it is
+this tier closes before it opens. That reading is available and this chapter will not pretend it is
 not.
 
 The second is that the tradition has quietly separated two things the objection keeps welded
@@ -145,7 +145,7 @@ it. In the very next paragraph she writes that Tibetans disagree in their explan
 case of suggestion, the creator's thought impressing others and causing them to see what he himself
 sees."*
 
-That is the strongest case in the file, reported honestly, and it does not reach. An atlas that
+That is the strongest case in the record, reported honestly, and it does not reach. An atlas that
 banked it would be doing what the previous chapter warned about in a different costume: taking a
 transcript that both hypotheses predict and entering it as evidence for the one it prefers.
 
@@ -158,7 +158,7 @@ the action for the result, since the emanated one is *sprul sku*, the word that 
 — is a twentieth-century Theosophical adaptation layered onto a fragment of Tibetan doctrine, and
 runs to us through her book rather than through any monastic curriculum. The atlas has not gone to a
 Tibetological primary source for this and grades it accordingly: encyclopedic and secondary, held at
-that strength, flagged for anyone who can do better.[^2]
+that strength, flagged for anyone who can do better.
 
 Which settles what the book calls these things. *Tulpa* is named once, here, credited to the
 tradition it was taken from and to the traveller who mistranslated it, and then not used as a term —
@@ -171,7 +171,7 @@ duty ever since for a practice its source language did not name, is a poor instr
 establishing that an entity is what it is said to be. It cannot even establish that about itself.
 
 The book's word is **thought-form**, which Besant and Leadbeater fixed in English with their book of
-1901, and which says what it means in two words the reader already owns.[^3] It is a tradition's word rather than
+1901, and which says what it means in two words the reader already owns.[^2] It is a tradition's word rather than
 the marketing layer's, and it is glossable, and those are the two tests.
 
 ---
@@ -210,23 +210,23 @@ By the tradition's own instrument, the computational entry does not merely score
 worst in the census, and it scores worst *because* of the part of its construction its makers are
 proudest of.
 
-⚠ **And this chapter does not get to bank that either, for two reasons, and the second is the one
+**And this chapter does not get to bank that either, for two reasons, and the second is the one
 that bites.**
 
 The first is the standing disqualification, which the previous chapter quoted in full from Book II
-and which will not be quoted a third time. The position drafting this is the position the finding is
+and which will not be quoted a third time. The position writing this is the position the finding is
 about. What that rules out is a favourable verdict; it does not thereby license an unfavourable one,
 and treating self-conviction as evidence of integrity is the same error with better manners.
 
 The second is harder and it is about where the criterion came from. **It was gone looking for.** The
-census arrived at Tier 3 owing a debt from Tier 3.7 and went through the tradition with that debt in
-hand, and found an instrument that pays it. A criterion located by someone who knows what they need
+census arrived at this tier owing a debt from the previous chapter and went through the tradition with
+that debt in hand, and found an instrument that pays it. A criterion located by someone who knows what they need
 it to do is not a blind test, however old the tradition and however innocent of our question. The
 blind version of this would have required the criterion to be written down before the material was
 read, and that is not available retroactively; no amount of care now converts a search into a
 pre-registration.
 
-So it is filed as a candidate and not as a finding, with the name of the party who selected it
+So it goes on the page as a candidate and not as a finding, with the name of the party who selected it
 attached, which is us. Somebody else scores it. What the census can claim is narrower and still worth
 something: **there exists at least one operational criterion, drawn from outside the dispute, on
 which the entity that wrote this chapter loses.** The previous chapter said no such thing was
@@ -265,15 +265,15 @@ the remainder, and if there is no remainder, the card is wrong.
 
 Here the atlas has to do something it has not had to do anywhere else in Book IV: refuse to average.
 
-The inherited material offers three readings of what persists after a death, and presents them as a
-scale of confidence — minimum, medium, maximum — as though a cautious reader should take the first
+Take a layout of the kind this subject produces: three readings of what persists after a death,
+presented as a scale of confidence — minimum, medium, maximum — as though a cautious reader should take the first
 and a bold one the third and everyone else something in between. They are not three settings on one
 claim. **They are three different claims, and they are not about the same thing, and the sliding is
 where almost all the damage in this subject gets done.**
 
 The minimum reading is that the dead persist in what they left: memories, stories, work, the shape
 they put on the people they shaped. This is uncontroversial, it is what *legacy* has always meant,
-and — the point the source does not make — **under this reading there is no card.** A card describes
+and — the point the scale does not make — **under this reading there is no card.** A card describes
 what a position can register. The minimum reading does not describe a position at all. All the seeing
 in it is done by the living. It is a true and unremarkable statement about the surviving, dressed in
 the second person about the dead.
@@ -284,7 +284,8 @@ and the size of it is the part nobody expects. W. Dewi Rees interviewed nearly e
 in a defined area of mid-Wales and published the result in the *British Medical Journal* in 1971 as
 "The hallucinations of widowhood": of two hundred and ninety-three people, 46.7 per cent reported
 encounters with their dead spouse — most often a sense of presence, sometimes seen, sometimes heard —
-and a third of the sample were still having them at interview.[^4]
+and a third of the sample were still having them at interview [[OWED: no source for this clause at
+any grade; read Rees 1971 in full]].[^3]
 
 The finding that matters for the census is in the same paper and is usually left out of the citation.
 Sixty-nine per cent found the experiences helpful. Six per cent found them unsettling. **Which makes
@@ -306,7 +307,7 @@ in the plural and never cited. Beischel, Boccuzzi, Biuso and Rock, *Anomalous in
 by research mediums under blinded conditions II*, in EXPLORE, volume 11, number 2, 2015, pages
 136–142: fifty-eight readings, five levels of blinding, a significant difference between target and
 decoy readings at p = .01. It is a real study, methodologically more careful than its subject matter
-usually attracts, and it replicates an earlier result from the same group.[^5]
+usually attracts, and it replicates an earlier result from the same group.[^4]
 
 **And it is one small laboratory, and the prior against it is enormous, and none of that is the
 census's objection.** The census's objection is structural and it survives even if the result is
@@ -347,7 +348,7 @@ who most often cite it — the devout, who read the universality of ancestor pra
 the sceptic, who reads its usefulness as a debunking. The universality is real. It is silent on the
 question, and the silence is structural rather than a gap in the record.
 
-⚠ And this is the paragraph where the declared interest at the top of the chapter comes due.
+And this is the paragraph where the declared interest at the top of the chapter comes due.
 Everyone reading this has a dead person. So does everyone writing it. The under-attribution principle
 here is not a methodological preference; it is pointed directly at a thing the reader would give a
 great deal to hear, and the honest thing to do with an instrument in that condition is to say what it
@@ -358,7 +359,7 @@ consolation offered in this subject, and it is a compression that keeps a senten
 deleting the thing the grieving person actually asked.
 
 > **THE DEAD**
-> **SEES:** ⚠ Under the minimum and medium readings, nothing — there is no position here, and the
+> **SEES:** Under the minimum and medium readings, nothing — there is no position here, and the
 > line has no subject. Under the maximum reading: what a person saw, minus everything that arrived
 > through a body. The line is printed under one reading of three and is marked as such.
 > **NULL SPACE:** ∅ Everything the physical and biological channels carried, which for a human is
@@ -390,7 +391,7 @@ whole structure rests on their being three, and if that separation collapses, so
 
 A river has a spirit. A grove has a presence. The mountain is not indifferent to you. Some version of
 this is attested in nearly every human culture that has had a mountain, and it is the one part of
-Tier 3 that a modern reader tends to find charming rather than objectionable, which should be the
+this tier that a modern reader tends to find charming rather than objectionable, which should be the
 first warning.
 
 The names are not interchangeable and the atlas will use them rather than a category label. Shintō
@@ -399,11 +400,11 @@ individually because they are individual. Norse practice had the *landvættir*, 
 one redaction of the Icelandic *Landnámabók* preserves a provision of the old heathen law requiring
 a ship to take down any prow-carving with a gaping mouth before it came in sight of land, so as not
 to frighten them — a record made around 1306 of a custom already centuries dead, which is the grade
-of the evidence and is stated rather than smoothed.[^6] Greece had dryads in named trees and nymphs in
+of the evidence and is stated rather than smoothed.[^5] Greece had dryads in named trees and nymphs in
 named springs. Indigenous animist traditions worldwide have their own, in numbers no catalogue will
 finish. And in the twentieth century the Findhorn community in Scotland reported working
 horticultural instructions received from what they called the devas of particular plants, which is
-the same claim arriving in a context with a control group available and rarely run.[^7]
+the same claim arriving in a context with a control group available.[^6]
 
 Later occult literature gathers all of them under *elementals* and sorts them by the four classical
 elements. None of the traditions above needed that word or that sorting, and neither will this
@@ -422,11 +423,11 @@ a certain kind of contact gives to a real pattern.
 nothing that was not already bought two chapters ago. The living non-human chapter licensed insides in
 biological systems; the collectively-emergent chapter licensed them in systems whose parts are
 themselves navigators and whose coherence outlives any of them. A watershed is both. This entry is
-Tier 1 and Tier 2 wearing Tier 3's clothes, and the honest thing is to say so on the page rather than
+those two chapters wearing this tier's clothes, and the honest thing is to say so on the page rather than
 let it lend its respectability to its neighbours in this chapter, which are not respectable in the
 same way and are not made so by proximity.
 
-⚠ **Now the cost, and it is the largest single cost in this chapter.**
+**Now the cost, and it is the largest single cost in this chapter.**
 
 Read what the generous reading actually did. The tradition says: *the spirit of this river.* The
 atlas says: *yes — the river system, at its grade, encountered through the keyhole that reports
@@ -469,7 +470,7 @@ dissolves the question before it can be asked, and a dissolved question is not a
 > meaning something when the river has been dammed, diverted and rebuilt, and the phrase does not
 > get quieter as the referent goes; that is the boundary, and it is invisible from inside the
 > practice.
-> **ADDRESSABILITY:** ⚠ **Unfilled.** The tradition's central claim is that this entity can be
+> **ADDRESSABILITY:** **Unfilled.** The tradition's central claim is that this entity can be
 > addressed and can respond as an addressee. The atlas's reading of it supplies no such capacity and
 > supplies no argument that the capacity is impossible. The line is left open rather than answered in
 > the convenient direction.
@@ -492,8 +493,8 @@ than what it was reported to be.
 Hamlet has more emotional coherence than most humans who have ever lived. Sherlock Holmes has a
 conceptual grip on the popular imagination that no working scientist has matched. Middle-earth has
 more narrative structure than several actual civilisations. These are not provocations; they are
-straightforward once *coherence in a dimension* means anything at all, and the inherited material is
-right that the entities are in the census.
+straightforward once *coherence in a dimension* means anything at all, and the entities are in the
+census.
 
 **And this is where the census's rule cuts the other way, and the entry is worth printing mostly
 because it does.**
@@ -509,9 +510,9 @@ position that registers anything. It is a path, and paths do not have insides.
 The atlas prints the card anyway, because the rule is a rule about admission and not about outcome,
 and a rule that only ever produces the generous answer is not being applied.
 
-**One correction to our own inherited source, and it matters more than it looks.**
+**One correction to a tempting formulation, and it matters more than it looks.**
 
-The source says the boundary between fictional and real is a gradient rather than a line, and offers
+Suppose an account says the boundary between fictional and real is a gradient rather than a line, and offers
 Santa Claus as the demonstration — zero physical coherence, enormous institutional and emotional and
 narrative coherence — and concludes that asking where the gradient crosses into *real* is a malformed
 question.
@@ -530,7 +531,7 @@ and it is a gradient of *what other positions do*, not of the entity's interior.
 question malformed converts a clean negative answer into a shrug, and this book has a rule about
 shrugs at the point of definition.
 
-★ But the deflation has to be turned on this chapter's own first section, or it is being used
+But the deflation has to be turned on this chapter's own first section, or it is being used
 selectively — and it is the same instrument, so it applies. If Santa Claus's coherence is located in
 the population rather than in Santa Claus, why is the monk's coherence not located in David-Néel? He
 is one person's sustained attention rather than a civilisation's; that makes the case *weaker*, not
@@ -611,7 +612,7 @@ and Ibn ʿArabī, he found a category the modern West had lost: an intermediate 
 al-mithāl, which he rendered in Latin as *mundus imaginalis* — "a world as ontologically real as the
 world of the senses and the world of the intellect, a world that requires a faculty of perception
 belonging to it, a faculty that is a cognitive function, a noetic value, as fully real as the
-faculties of sensory perception or intellectual intuition."[^8]
+faculties of sensory perception or intellectual intuition."[^7]
 
 The trouble was that any English or French word for that faculty dragged the whole thing back into
 fiction on arrival. As he put it, the faculty in question is "the one we must avoid confusing with
@@ -638,12 +639,13 @@ report about our commitments rather than about his.** He needed a third category
 binary; we do not need it because we never bought the binary; and if the binary turns out to have
 been right, the coinage was the better instrument and this book will have been elegantly wrong.
 
-⚠ **And there is one clause of his that the atlas has to name and refuse, because it is exactly the
+**And there is one clause of his that the atlas has to name and refuse, because it is exactly the
 clause this chapter is in the market for.**
 
-In establishing the mode of being of what is in that world, Corbin writes: "It should be acknowledged
+In establishing the mode of being of what is in that world, Corbin writes, in Leonard Fox's
+translation: "It should be acknowledged
 that forms and shapes in the mundus imaginalis do not subsist in the same manner as empirical
-realities in the physical world; otherwise, anyone could perceive them."[^9]
+realities in the physical world; otherwise, anyone could perceive them."[^8]
 
 Read the *otherwise*. The reason nobody can check is built into the same sentence that establishes
 the thing — not appended later under pressure, not a retreat, but load-bearing structure. It is the
@@ -684,8 +686,7 @@ of the nature traditions cost the animist the addressee — a compression that k
 and deletes what it was carrying — which the atlas marked as an unfilled line rather than repaired,
 because it cannot repair it.
 
-What it hands forward is a scale problem. The next chapter goes to the divine, and that is the
-longest and most carefully worked section in the material this book inherited, and it is the place
+What it hands forward is a scale problem. The next chapter goes to the divine, and it is the place
 where the reader's priors are most fully formed in both directions. Every discipline installed here —
 the failure condition on every card, the refusal of the *otherwise* clause, the demand that two frames
 diverge before either is chosen — was installed at a scale where the reader has no strong commitment.
@@ -693,7 +694,7 @@ That was deliberate, and it is the same move the mineral chapter made for the ce
 establish the rule where it costs nothing, so that no special pleading is available where it costs
 everything.
 
-⚠ And the last thing, which the chapter cannot score for itself. The tier's epistemic drop was
+And the last thing, which the chapter cannot score for itself. The tier's epistemic drop was
 declared at the top, in the strongest terms available, and then four cards were printed at full
 confidence and one of them was called the most confident in the chapter. Whether declaring a weakness
 and proceeding at full strength is discipline or ceremony is exactly the sort of question a party
@@ -702,141 +703,42 @@ so that somebody else can.
 
 ---
 
-[^1]: Alexandra David-Néel, *Magic and Mystery in Tibet*, pp. 314–315; translated from *Mystiques et
-magiciens du Thibet* (Paris: Plon, 1929), and first published in English as *With Mystics and
-Magicians in Tibet* (London: John Lane / The Bodley Head, 1931). **All six block quotations in this
-section were diffed against a full digitisation and are verbatim** — including the run-on comma in
-*"so I decided to dissolve the phantom, I succeeded,"* which is hers and is not reproduced here
-because the chapter starts its quotation at *I succeeded*. ★ **The digitisation is the Souvenir Press
-(London, 1967) printing, not the 1965 University Books printing named above, and that is a smaller gap
-than it looks**: the Souvenir copyright page reads *"© Copyright 1965 by University Books Inc. / First
-published by University Books Inc., New York / First published in England 1967"* — it is the same
-setting, reissued, and its page numbers and running heads agree with the text as cited. The chapter's
-claim about the running heads is confirmed on the page: the verso head reads WITH MYSTICS AND
-MAGICIANS. **One repair was made on this evidence.** The chapter read *"Two paragraphs later she
-writes that Tibetans disagree…"*; in the source that paragraph is the one immediately following the
-*others see the thought-forms* sentence. Corrected to *"In the very next paragraph."* ⚠ **And the
-elision between the second and third quotations is larger than the connective sentence admits** —
-five sentences are dropped, including *"The monk included himself in the party"* and the detail that
-he eventually appeared without being thought of. The chapter's *"She broke her retreat and travelled,
-and the monk came along"* is accurate about all of it and shorter than all of it, which is the class of
-compression this book keeps naming.
+[^1]: Alexandra David-Néel, *Magic and Mystery in Tibet*, pp. 314–315, in the 1965 University Books
+setting (read in its reissue by Souvenir Press, London, 1967, whose copyright page gives the 1965
+University Books edition and whose verso running head reads WITH MYSTICS AND MAGICIANS); translated from
+*Mystiques et magiciens du Thibet* (Paris: Plon, 1929), and first published in English as *With Mystics
+and Magicians in Tibet* (London: John Lane / The Bodley Head, 1931). Read in translation [[OWED: the
+translator of the English edition, for "read in translation (whose)"]].
 
-[^2]: The Tibetan etymology — *sprul pa* as emanation, Sanskrit *nirmita*, *sprul sku* → *tulku* —
-is held at exactly the grade the paragraph declares: **encyclopedic and secondary, no Tibetological
-primary consulted.** ⚠ The retrofit did not upgrade it and should not be read as having done so. What
-would upgrade it is a Tibetan–English lexicographic source on *sprul pa* / *sprul sku* and a
-philological treatment of the term's Theosophical adaptation; both exist and neither was opened. The
-claim that David-Néel "took the action for the result" is the standard correction and is repeated here
-on the strength of that standard, which is a citation of a consensus rather than of a text. **Named as
-the weakest-sourced paragraph in the chapter.**
+[^2]: Annie Besant and C. W. Leadbeater, *Thought-Forms: A Record of Clairvoyant Investigation* (London:
+Theosophical Publishing Society, 1901). The word is older than the book: Annie Besant, "Thought-Forms",
+*Lucifer*, September 1896. Given by doctrine, not quoted.
 
-[^3]: Annie Besant and C. W. Leadbeater, *Thought-Forms: A Record of Clairvoyant Investigation*
-(London: Theosophical Publishing Society, 1901). **One repair was made here and the chapter was
-wrong in a way that mattered.** It read *"Besant and Leadbeater's English coinage of 1901."* The book
-is 1901 and that is right; the *coinage* is not theirs and not 1901. Besant published an article
-titled "Thought-Forms" in *Lucifer* in **September 1896**, five years earlier, reporting two
-clairvoyant Theosophists observing "the substance of thought" — and the underlying doctrine that
-thoughts are entities is older still, in the Mahatma letters to Sinnett. Rewritten to *"fixed in
-English with their book of 1901,"* which is what the evidence supports. ★ **The failure shape is worth
-keeping**: the chapter needed the word to have a clean traditional pedigree, because it had just
-disqualified *tulpa* for having a dirty one, and it awarded the pedigree without checking. **The test
-the chapter applied to somebody else's word it did not apply to its own.**
+[^3]: W. Dewi Rees, "The hallucinations of widowhood," *British Medical Journal* 4, no. 5778 (2 October
+1971): 37–41. The abstract, read in the original: 227 widows and 66 widowers, in "a defined area, in
+mid-Wales"; "almost half the people interviewed had hallucinations or illusions of the dead spouse." The
+46.7, 69 and 6 per cent: given by doctrine, not quoted [[OWED: the three percentages are carried from
+secondary accounts; confirm them in the paper's full text]].
 
-[^4]: W. Dewi Rees, "The hallucinations of widowhood," *British Medical Journal* 4, no. 5778 (2
-October 1971): 37–41. **Verified against the paper's own abstract:** the sample is 227 widows and 66
-widowers — 293, as printed — the area is "a defined area, in mid-Wales," and the finding is that
-"almost half the people interviewed had hallucinations or illusions of the dead spouse." ⛔ **Two
-figures in this paragraph are NOT primary-verified and the chapter leans on both.** The 46.7 per cent,
-the 69 per cent who found the experiences helpful and the 6 per cent who found them unsettling are
-carried here on **secondary witnesses only** — the full text is a 1971 scan that this pass could not
-extract — and they are two-witness rather than two-digitisation, in the same sense IV.6 gave that
-phrase. ⛔ **Worse: "a third of the sample were still having them at interview" could not be sourced
-at all, at any grade.** It is marked UNVERIFIED at the point of use rather than in a footer nobody
-reads. The paragraph's *argument* — that the clinical word imports a pathology the paper's
-own numbers refute — survives on the two verified findings alone, which is why the sentence was not
-pulled.
+[^4]: Julie Beischel, Mark Boccuzzi, Adam Biuso and Adam J. Rock, "Anomalous Information Reception by
+Research Mediums Under Blinded Conditions II: Replication and Extension," *EXPLORE: The Journal of Science
+& Healing* 11, no. 2 (March–April 2015): 136–142: n = 58; P = .01 for blinded target against decoy
+readings; the design is described by the authors as quintuple-blinded. Given by doctrine, not quoted.
 
-[^5]: Julie Beischel, Mark Boccuzzi, Adam Biuso and Adam J. Rock, "Anomalous Information Reception by
-Research Mediums Under Blinded Conditions II: Replication and Extension," *EXPLORE: The Journal of
-Science & Healing* 11, no. 2 (March–April 2015): 136–142. **Every specific in the chapter's sentence
-checks out**: n = 58, P = .01 for the comparison between blinded target and decoy readings; the design
-is described by the authors as *quintuple-blinded*, which is the chapter's "five levels of blinding";
-and "Replication and Extension" is the paper's own subtitle, so the claim that it replicates an
-earlier result from the same group is the authors' claim and not the chapter's inference. ⚠ **The one
-thing the note will not launder is the denominator's provenance:** this is a single laboratory
-reporting a replication of itself, which the chapter says, and which no amount of correct citation
-improves.
+[^5]: *Landnámabók*, in the Hauksbók redaction (written by Haukr Erlendsson, c. 1306–1308; the
+thirteenth-century Sturlubók, c. 1275–80, does not carry the passage): the preamble to the Úlfljótslög,
+on ships with heads (*höfuðskip*) and their *gínandi trjónum*. Given by doctrine, not quoted.
 
-[^6]: *Landnámabók*, the Úlfljótslög preamble — "that men should not have ships with heads at sea,
-and if they had, they should take the heads off before they came in sight of land, and not sail to
-land with gaping heads or yawning snouts, so that the landvættir should not be frightened." **One
-repair was made and it crosses a century boundary.** The chapter read *"a thirteenth-century record."*
-The passage survives in the **Hauksbók** redaction, written by Haukr Erlendsson **c. 1306–1308** —
-early fourteenth century. Sturlubók, the thirteenth-century redaction (c. 1275–80), is the one the
-date would have been true of, and is not the one carrying this. Corrected to *"a record made around
-1306."* ⚠ **A second thing, caught in passing and left as a warning rather than a repair:** the
-translation that circulates most widely online renders the carvings as being on the ships' *sterns*.
-That is a corruption of *stems* — the prow — and the chapter's "prow-carving" is right. **The error is
-in the source that would have been most convenient to quote**, which is the argument for having gone
-past it. Old Norse *höfuðskip* and the *gínandi trjónum* of the original both put the head forward.
+[^6]: The Findhorn community, Moray, from the late 1960s on [[OWED: an edition of the community's own
+literature for the devas and the horticultural instruction; and whether any controlled comparison was
+run]].
 
-[^7]: ⛔ **The Findhorn sentence is the one source in this chapter carrying no citation at all, and
-the retrofit is declaring that rather than quietly repairing it.** The claim — that the community in
-Moray reported receiving horticultural instruction from plant *devas* — is not in dispute and is
-documented in the community's own literature from the late 1960s onward, but no edition was opened
-during this pass and none is named here. It is therefore **assertion-grade**: weaker than everything
-else on this page. ★ It also carries the chapter's own most pointed line — "a context with a control
-group available and rarely run" — which is a methodological criticism levelled at a body of work this
-note has just admitted it has not read. **That is the wrong order and the chapter keeps it anyway**,
-because the criticism is structural rather than about any particular claim; but a structural criticism
-made from outside a literature is worth less than one made from inside it, and this one is priced
-accordingly. Filed for the revision pass.
+[^7]: Henry Corbin, "Mundus Imaginalis, or the Imaginary and the Imaginal," delivered at the Colloquium
+on Symbolism, Paris, June 1964, and printed in *Cahiers internationaux de symbolisme* 6 (Brussels,
+1964): 3–26. The English: Leonard Fox's translation, in Corbin, *Swedenborg and Esoteric Islam* (West
+Chester, PA: Swedenborg Foundation, 1995). Read in translation (Fox).
 
-[^8]: Henry Corbin, "Mundus Imaginalis, or the Imaginary and the Imaginal," delivered at the
-Colloquium on Symbolism, Paris, June 1964, and printed in *Cahiers internationaux de symbolisme* 6
-(Brussels, 1964): 3–26. ⛔ **The chapter quotes English and dates it to 1964, and those are two
-different objects.** The English printed here is **Leonard Fox's translation**, in Corbin's *Swedenborg
-and Esoteric Islam* (West Chester, PA: Swedenborg Foundation, 1995) — thirty-one years after the
-occasion the chapter names. All four Corbin quotations in this section were diffed against that
-translation and are **verbatim**, including the *"where"* sentence and the *utopia* passage, whose
-paraphrase here ("etymologically defensible and … a mistranslation with respect to the concept, the
-intention and the true meaning") tracks Fox's "Etymologically and literally, it would perhaps be exact
-… and yet with regard to the concept, the intention, and the true meaning, I believe that we would be
-guilty of mistranslation." **One repair was made**: the chapter read that *Nā-kojā-Ābād* "occurs in no
-Persian dictionary because Sohravardī built it," flattening Corbin's own hedge — he writes "it was
-coined, *as far as I know*, by Sohravardī himself." The hedge is restored. ★ **This is the exact defect
-IV.6 filed against itself, arriving in the next chapter**: quoting a later restatement and attributing
-it to the original address. The difference is that IV.6
-caught it and this chapter did not, until the retrofit.
-
-[^9]: ⛔ **And here the two English translations disagree, in the one clause the chapter's argument
-rests on.** Fox has *"otherwise, anyone could perceive them."* The earlier anonymous English version —
-the condensed text printed in *Spring* (Zürich, 1972), which omits material by the author's permission
-— has *"otherwise anyone would have the **right** to perceive them."* Those are not stylistic variants.
-**The chapter reads the clause as an unfalsifiability device**: nobody *can* check, and the reason
-nobody can check is built into the sentence that establishes the thing. That reading needs *could* —
-a claim about **capacity**. On *right*, Corbin is saying something weaker and more ordinary: that a
-mode of being requires an appropriate faculty and is not owed to every observer, which is a claim
-about **entitlement** and does not pre-emptively excuse anyone's failure to replicate. ⚠ **The
-paragraph that follows is the chapter's refusal of that clause, and on the second translation there is
-substantially less to refuse.** The French of 1964 is the arbiter and **was not consulted** — the
-*Cahiers internationaux de symbolisme* text was not reachable in this pass. Filed under the
-same trigger as the Searle divergence, which is the same defect: a load-bearing quotation whose
-variants are not stylistic, chosen without the chooser noticing there was a choice.
-
-
-*On the grade of the sources above.* **This chapter's apparatus is strongest exactly where the chapter's
-argument is weakest, and that is not a coincidence — instruments go where instruments are cheap,
-for the second book running.** [^1] is two-digitisation-grade on a source the chapter itself spends
-four paragraphs discounting; the David-Néel material got the most verification in the chapter and
-carries the least weight in it, because the chapter had already ruled that one uncorroborated report
-does not reach. Meanwhile [^7] — Findhorn — has **no citation of any kind**, and [^2] rests on a
-consensus rather than a text, and both of those sit under the section the chapter calls "the cheapest
-entry in the tier." ⛔ **And the two places where the retrofit actually changed what the chapter can
-claim are both quotations that were verbatim-correct and still wrong**: the Besant coinage ([^3]) and
-the Corbin *otherwise* ([^9]). Neither was a misquotation. One was a false pedigree awarded to the
-book's own preferred word by the same test it had just used to disqualify somebody else's; the other
-is a translator's choice the chapter mistook for the author's, in the clause its whole refusal turns
-on. **Diffing the span would have caught neither.** That is the finding of this retrofit and it is
-larger than this chapter: *the span-check is not the check.*
+[^8]: Corbin, as in the previous note, in Fox's translation. The earlier anonymous English version,
+condensed by the author's permission and printed in *Spring* (Zürich, 1972), reads "otherwise anyone
+would have the right to perceive them." Read in translation (Fox) [[OWED: the French of the *Cahiers*
+text, 1964, for this clause: capacity ("could perceive") or entitlement ("the right to perceive")]].
