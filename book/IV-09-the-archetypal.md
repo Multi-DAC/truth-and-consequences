@@ -14,10 +14,10 @@ shape rather than as a text, so there is no text to name.
 Second half of the procedure, and it is the half that matters. Write down three things that would
 make that story *wrong*. Not badly told — wrong.
 
-Most readers produce the same three inside ten seconds.[^1] The old one lives. The return costs nothing.
-They come back and explain it and everybody understands. You knew all three were wrong before you
-had a reason for any of them, and if you now try to state the rule you were applying you will find
-you do not have one. You have a constraint you were never taught as a constraint, precise enough to
+The prediction is that you wrote these three, and quickly. The old one lives. The return costs nothing.
+They come back and explain it and everybody understands. If those were yours, you knew all three were
+wrong before you had a reason for any of them, and if you now try to state the rule you were applying
+you will find you do not have one. You have a constraint you were never taught as a constraint, precise enough to
 reject candidates in under a second and unavailable to introspection.
 
 That is worth something. It is worth much less than it feels like, and the reason has to come before
@@ -76,8 +76,10 @@ navigators, and that anything navigating that region encounters it. Shared, then
 available to terrain: not held in common the way a language is held in common, but *met* in common,
 by everyone who goes there, the way a river is shared by everybody downstream of it.
 
-The word for the strong version of this is an attractor: a place the paths run toward, so that
-trajectories starting far apart end up close. A valley is one. A whirlpool is one.[^2] Nothing in a
+Dynamical systems has a word for the strong version of this, an attractor: a place the paths run
+toward, so that trajectories starting far apart end up close. The chapter borrows the picture and not
+the formalism, which would need a state space, a metric and a dynamics that nobody can yet write down
+for this space. What it has are the analogies. A valley is one. A whirlpool is one. Nothing in a
 valley wants you at the bottom.
 
 Two things follow immediately, and they are the whole difference between this claim and the
@@ -102,7 +104,7 @@ ancestry, regardless of contact, regardless of whether it has ancestry at all. I
 carried in a population, they should track lineage: diverge as populations diverge, correlate with
 descent, and be absent where the descent is absent.
 
-Those are different predictions and one of them is on the out-list.
+Those are different predictions, and this chapter refuses one of them.
 
 ---
 
@@ -129,7 +131,7 @@ and, a few lines on:
 things can come out — a shape in a space, described by a man reaching for the nearest physical
 analogy for a structure that is real and is not a substance. Elsewhere in the same volume he puts it
 in one line: *it is not, therefore, a question of inherited ideas but of inherited possibilities of
-ideas.*[^3]
+ideas.*[^1]
 
 Three paragraphs before the crystal, about the primordial images, he writes the other thing:
 
@@ -138,31 +140,34 @@ Three paragraphs before the crystal, about the primordial images, he writes the 
 The germ-plasm is Weismann's, and it is a claim of a completely different kind. It says the shape is
 carried in the reproductive line and gets into you by descent. It makes the prediction the crystal
 does not: that the shapes are a property of a population, that they travel with the population, and
-that they are absent from anything outside it.[^4]
+that they are absent from anything outside it.[^2]
 
-**Two accounts, one volume, within twenty paragraphs, and no adjudication between them.**[^5] The
+**Two accounts, three paragraphs apart in one section of one essay, and no adjudication between
+them.** The
 bifurcation is real, it is his, and it is not a stray sentence: each half has its own analogy, its
 own vocabulary and its own defenders in the century of commentary since. Jung is
 not confused here so much as unforced — nothing in his practice required him to choose, because both
 readings predicted the same clinical material, and a distinction that costs nothing to leave open
 usually stays open. It costs something now.
 
-The census takes the crystal and refuses the germ-plasm, and refuses it on the out-list's original
-grounds rather than on grounds invented for the occasion. *Archetypes as genetically inherited
-images* is a claim about genetic transmission; it is a bad one; and nothing in this framework has
+The census takes the crystal and refuses the germ-plasm. *Archetypes as genetically inherited
+images* is a claim about genetic transmission; nothing supports it; and nothing in this framework has
 ever needed it. The
 inheritance story also does a thing the landscape story does not, which is to make the shapes
 *ours* — a human endowment, a species inheritance, the deep structure of specifically human
 mythmaking. That is the flattering version, and this atlas has spent eight chapters on the position
 that the interesting structures are not ours.
 
-Say the cost of the choice out loud. **The crystal reading is the one with no evidence behind it,
-and the germ-plasm reading is the one that could in principle be checked.** Heredity is measurable.
-Terrain, on this account, is not — not by any instrument named in this chapter. The census is
-declining the falsifiable half of a fork and keeping the other half, which is the move it has
-complained about in others, and the only thing that makes it legitimate is that the falsifiable half
-has been checked and has come out negative.[^6] It is on the out-list because it failed, not because it
-was inconvenient.
+Say the cost of the choice out loud. **The crystal reading is the one that cannot be checked, and
+the germ-plasm reading is the one that could.** Heredity is measurable. Terrain, on this account, is
+not — not by any instrument named in this chapter. The census is declining the falsifiable half of a
+fork and keeping the other half, which is the move it has complained about in others, and what makes
+that defensible is thinner than a failed test. The census can name no study that put the germ-plasm
+reading to a test and found it wanting. What that reading lacks is evidence of any kind: nothing
+supports the inheritance of specific images, and nothing in genetics as it stands offers a mechanism
+for one. It is refused for having nothing behind it, which is the ordinary ground for refusing a
+claim, and not because it was inconvenient. A study that found such an inheritance would reverse the
+refusal.
 
 ---
 
@@ -191,7 +196,7 @@ And the rival account remains nearly sufficient. Transmission explains the conve
 documented case where transmission is possible, and transmission is possible almost everywhere,
 because human populations have been in contact for as long as there have been human populations. The
 cases usually offered as independent — the ones separated by an ocean and ten thousand years — are
-the cases where the record is thinnest and the reconstruction is doing the most work.[^7]
+the cases where the record is thinnest and the reconstruction is doing the most work.[^3]
 
 > **THE DESCENT AND THE RETURN** *(contour)*
 > **SHAPE:** A path that goes down, acquires something not available above, and comes back changed
@@ -230,7 +235,7 @@ that has been reproduced for ninety years without anyone going to look:
 
 His footnote gives the reference and the Latin: *Adversus haereses* II, 7, 5 — Massuet's numbering,
 the scheme the Ante-Nicene Fathers follow — *"Mundi fabricator non a semetipso fecit haec, sed de
-alienis archetypis transtulit."*[^8]
+alienis archetypis transtulit."*[^4]
 
 Go and read II, 7, 5.
 
@@ -249,12 +254,13 @@ And in the standard English, the whole sentence, with the one before it:
 > receiving his first lesson, copied them from archetypes furnished by others, then whence did their
 > Bythus obtain the forms of that creation which He at first produced?
 
-**The quotation begins one word too late.** The word is *si* — *if*. What Jung prints as a
+**The quotation begins two words too late.** They are *si enim*, *for if*, and the one that matters
+is *si*. What Jung prints as a
 declarative is the protasis of a conditional, and the conditional is a *reductio*: Irenaeus is
 supposing the Valentinian position in order to break it, and the chapter this sits in is titled, in
 the standard edition, to say that created things are *not* images of the Æons in the Pleroma. Two
 sentences later he draws the conclusion the supposition was set up for — that the talk of images
-will extend to infinity unless we fix on one Artificer who of Himself formed what was created.[^9]
+will extend to infinity unless we fix on one Artificer who of Himself formed what was created.[^5]
 
 And the excision in the middle is the tell. *Like an architect of no ability, or a boy receiving his
 first lesson* — that is not exposition, it is a sneer, and it is the marker that tells a reader which
@@ -277,7 +283,7 @@ the Areopagite whole rather than trusting the compliment it had inherited, and w
 read Irenaeus. Both times the finding was in the *span*, not the phrase. A quotation is corrupted at
 its edges, where the connective tissue is, and never in the middle, where anyone would notice.
 
-★ **And the last turn, which is the one the chapter actually needed.** Irenaeus's argument is not a
+**And the last turn, which is the one the chapter actually needed.** Irenaeus's argument is not a
 piece of period polemic that happens to contain a word. **It is the strongest objection to this
 chapter, made eighteen centuries early against a different target.**
 
@@ -305,8 +311,8 @@ could say about the objection at the end of the chapter before last.
 
 **The Promethean shape, and the reason to distrust it.**
 
-The inherited material this atlas draws on gives one archetype a section of its own, and calls it a
-special case: the pattern of the entity that carries illumination from a place of broader access into
+Take a list of the kind this territory produces. It gives one archetype a section of its own, and
+calls it a special case: the pattern of the entity that carries illumination from a place of broader access into
 a narrower one. It names five — Prometheus stealing fire, Lucifer the light-bearer falling from
 heaven, Hermes mediating between Olympus and earth, Azazel teaching forbidden knowledge, Loki
 disrupting the stasis of Asgard — and reads them as one shape: the transfer of access across a
@@ -343,7 +349,7 @@ light-bearing is real *in the Latin* — *lux ferre* — and it is there because
 the word *lucifer* for the day-star of a Hebrew taunt-song addressed to the king of Babylon. The
 identification of that day-star with the adversary of later tradition is a downstream reading of a
 translation. What the list treats as a fifth independent witness to the pattern is, in the part that
-makes it a witness, an artefact of a rendering.[^10]
+makes it a witness, an artefact of a rendering.[^6]
 
 **Two clean cases out of five, and the three failures fail in three different ways** — sanctioned
 rather than punished, punished for something else, and a translation. This is a two-case pattern
@@ -359,7 +365,7 @@ widening easily; it is one of the better-attested shapes in the record.
 **The punishment does not survive it.** Raven is not punished; he is celebrated, and the tellings end
 in gratitude. Māui is burned and harried and is not sentenced by anyone above him. Outside a
 particular band of traditions the fire-bringer is a benefactor with a hard afternoon rather than a
-convict.[^11]
+convict.
 
 So the one component that seemed to score *against* the framework — the cost, the punishment, the
 liver and the chain, the part nobody designing this picture would have put in — turns out to be
@@ -367,10 +373,11 @@ concentrated in the cosmologies that have a **sovereign** in them. It is not a f
 access across a boundary. It is a fact about whether the cosmology has a throne for the transfer to
 be unauthorised by, and the two clean cases are both from traditions that have one.
 
-⚠ **Grade, stated because the finding rests on it:** the five are checked against their primary
-traditions; the widening cases are held at the strength of standard tellings and no further, and the
-atlas has not gone to the ethnographic record for Raven or Māui. If that record shows a sovereign and
-a sentence, the last two paragraphs fall.
+**The grade, stated because the finding rests on it:** the five are held at the strength of the
+standard accounts of their traditions [[OWED: first-hand check of the five, IV.9 note 6; then "checked
+against their primary texts"]]; the widening cases are held at the strength of standard tellings and no
+further, and the atlas has not gone to the ethnographic record for Raven or Māui. If that record shows a
+sovereign and a sentence, the last two paragraphs fall.
 
 > **THE BEARER** *(contour)*
 > **SHAPE:** A transfer of access across a boundary that the receiving side could not have crossed.
@@ -397,32 +404,26 @@ a sentence, the last two paragraphs fall.
 
 ---
 
-**Where the inherited apparatus cannot decide, and it is legible in its own numbers.**
+**Where a notation cannot decide, and fills in anyway.**
 
-One more finding, and it is the sort that is only available to somebody using the material rather than
-admiring it.
+One more finding, and it is the sort that is only available to somebody using an apparatus rather
+than admiring it.
 
-The material this census inherits scores every entity across a set of dimensions on a five-point
-scale, and it scores the archetypes. Two of those scores are impossible to reconcile with the entry
-they sit inside.
+Suppose a table that scores every entity in an atlas like this one across a set of dimensions on a
+five-point scale, the archetypes included. Its entry for them can say, correctly, that archetypes are
+topological features of the space — the landscape, not the navigators — and give their ecological role
+as geology: the mountains and valleys that shape flow without being flows. That is the reading this
+chapter has taken and built on.
 
-The entry's own orientation line says archetypes are topological features of the space — the
-landscape, not the navigators. Its ecological role is given as geology: the mountains and valleys
-that shape flow without being flows. That is the reading this chapter has taken and built on.
+Then the scores. The same entry can rate the archetypes **moderate** on a dimension whose definition
+is *coherence with subjective experience, awareness, phenomenal consciousness*. Terrain has been given
+an inside, in a table, three lines under a sentence saying it is not a navigator.
 
-Then the scores. The archetypes are rated **moderate** on the dimension whose definition is
-*coherence with subjective experience, awareness, phenomenal consciousness*. Terrain has been given
-an inside, in a table, three lines under a sentence saying it is not a navigator. Worse, and
-sharper: the Promethean entry is scored **maximal** on the dimension the same document defines as
-*the dimension that distinguishes entities that navigate from entities that are navigated through* —
-scored at the ceiling, on the axis whose entire job is to separate the two categories, in an entry
-whose prose says in as many words that it is not a specific entity but a pattern.
-
-And the orientation letter itself. Archetypes are marked **S**, and so are minerals. Minerals get a
-card in this atlas, and should: a mineral is a position, an extremely narrow one, with a real inside
-and a hundred-thousand-year present. One letter is doing two incompatible jobs — *a navigator so
-narrow it is nearly terrain*, and *terrain*, which is not a navigator at all — and the collision is
-sitting in the one entry where the difference is the whole question.[^12]
+The notation's key can fail the same way. One letter can be defined once as *orientation toward the
+architecture of the space itself: analysis, contemplation, mathematical reasoning*, a stance a navigator
+takes, and once, in a table, as what *forms the landscape itself*. One letter is then doing two
+incompatible jobs, a navigator's stance and the terrain, which is not a navigator at all, and the
+collision sits in the one entry where the difference is the whole question.
 
 **This is not sloppiness, and diagnosing it as sloppiness would waste it.** It is what happens when a
 notation built to describe travellers is turned on the ground they are walking on: the fields fill
@@ -469,188 +470,36 @@ landscape was not copied. That is not evidence that the landscape is there. It i
 of the reason it could not be.
 
 The last chapter of this atlas goes to what the census cannot see. It arrives having just watched the
-instrument return four ungrammatical lines and a table return two confident numbers for the same
+instrument return four ungrammatical lines and a table return a confident score for the same
 entity, which is as good a demonstration as it will get that the failures worth cataloguing are not
 the entries that came out blank.
 
 ---
 
-[^1]: **No one has run this on readers.** *Most readers produce the same three inside ten seconds* is
-a claim about an experiment the chapter is describing rather than reporting: there is no sample, no
-count, and no ten seconds anybody timed. The paragraph after it deflates the *interpretation* of the
-datum — you were raised on these stories — and that deflation is the chapter's best move, but it
-concedes the wrong thing. It grants that the constraint might be cultural rather than terrain; it
-does not grant that the reader might not produce the three at all. **The rhetorical form here is a
-demonstration, and a demonstration that cannot fail is the same instrument the chapter spends its
-last section complaining about.** Recorded rather than repaired: the procedure is genuinely the
-chapter's honest opening, and the fix is a study nobody is going to run.
+[^1]: C. G. Jung, *The Archetypes and the Collective Unconscious*, *Collected Works* 9i, trans. R. F. C.
+Hull, 2nd edn (Princeton: Bollingen). The crystal and the *facultas praeformandi*: ¶155, in
+"Psychological Aspects of the Mother Archetype", §1, "On the Concept of the Archetype" (the 1938 Eranos
+lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich, 1954). "Inherited possibilities of
+ideas": ¶136, in "Concerning the Archetypes, with Special Reference to the Anima Concept" (1936). Read in
+translation (Hull).
 
-[^2]: **`Attractor` is borrowed from a formalism this chapter does not have.** In dynamical systems
-an attractor is a precise object — a set toward which trajectories converge, defined relative to a
-state space, a metric, and a specified dynamics. The chapter supplies none of the three. What it
-supplies is the valley and the whirlpool, which are the honest content and are analogies. ⚠ The text
-half-knows this — *"the word for the strong version of this is an attractor"* — but naming a
-borrowing is not the same as paying for it, and the sentence that follows (*"Nothing in a valley
-wants you at the bottom"*) is doing real work that the technical term is not. This is the same defect
-class the chapter catches in the inherited material at the end: **a notation imported for its precision, applied
-where its preconditions are absent, returning a confident word instead of an error.**
+[^2]: Jung, *CW* 9i ¶152, in the same essay and section as ¶155. The germ-plasm is August Weismann's
+(*Das Keimplasma: eine Theorie der Vererbung*, 1892); given by doctrine, not quoted.
 
-[^3]: **Verified against the primary text, and the chapter's locational hedges are all exact.**
-Bollingen/Princeton, *CW* 9i, *The Archetypes and the Collective Unconscious*, trans. R. F. C. Hull,
-2nd edn. The crystal — *"might perhaps be compared to the axial system of a crystal…"* — is **¶155**,
-in *Psychological Aspects of the Mother Archetype*, §1 "On the Concept of the Archetype" (1938 Eranos
-lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich 1954). The *facultas praeformandi*
-sentence is **the same paragraph**, two sentences later, separated only by *"This first appears
-according to the specific way in which the ions and molecules aggregate."* — so the chapter's *"a few
-lines on"* is literally right. *"Not… a question of inherited ideas but of inherited possibilities of
-ideas"* is **¶136**, in a **different essay in the same volume** — *Concerning the Archetypes, with
-Special Reference to the Anima Concept* (1936) — so *"elsewhere in the same volume"* is also exactly
-right. Three hedges, three hits.
+[^3]: On the objection to the monomyth: Alan Dundes, on the hero pattern and on Campbell's comparative
+method; Robert Ellwood, *The Politics of Myth* (1999); Robert Segal. Given by doctrine, not quoted.
 
-[^4]: *"This specific form is hereditary and is already present in the germ-plasm"* is ***CW* 9i
-¶152** — **the same essay and the same section as the crystal**, not merely the same volume. Its
-immediate context is the argument that the primordial images are *"the 'human quality' of the human
-being"*, followed by the claim that supposing otherwise would be *"as preposterous as the primitive
-belief that the sun which rises in the morning is a different sun from that which set the evening
-before."* The germ-plasm is August Weismann's (*Das Keimplasma: eine Theorie der Vererbung*, 1892),
-correctly attributed and **compendium-grade — Weismann was not opened in this pass**; the chapter
-needs only that the term is a hereditary-transmission term, which is not in dispute.
+[^4]: Jung, *CW* 9i ¶5 [[OWED: the paragraph number is carried, not checked; verify against a copy of CW
+9i]]. Philo's use of the term is given by doctrine, through Jung; the chapter's argument concerns the
+Irenaeus half of the paragraph.
 
-[^5]: ★ **The chapter understates its own finding, and the understatement runs against its own
-argument.** *"Two accounts, one volume, within twenty paragraphs"* — measured: **¶152 and ¶155.
-Three paragraphs. Same essay. Same section. Same lecture.** The bifurcation is far worse than the
-chapter reports, because *one volume* permits the excuse the chapter then generously extends (two
-occasions, two purposes, no need to reconcile) and *three paragraphs of one continuous argument*
-removes it. Jung sets out the hereditary claim, and within the same short section reaches for the
-crystal precisely because the hereditary claim will not carry the weight — the two are not distant
-neighbours, they are consecutive moves. **The stronger version was available and the weaker one got
-printed.** Third instance across three chapters of an error in the argument's *own disfavour*
-(IV.8's undercounted attributions, IV.8's composite Kabbalah, this), and the cause is identical every
-time: — the asymmetry is not flattery, it is **absence of
-looking**, and nothing files a bug against a claim that costs you something.
+[^5]: Irenaeus, *Adversus haereses*. The Latin: W. W. Harvey's edition (*Sancti Irenaei … libros quinque
+adversus haereses*, Cambridge, 1857), which prints the passage at II.vi.3; Jung's address, II, 7, 5, is
+Massuet's numbering. The English: *Against Heresies* II.7.5, in the Ante-Nicene Fathers, ed. Roberts and
+Donaldson, in the chapter titled "Created things are not the images of those Æons who are within the
+Pleroma". Read in the original (Harvey) and in translation (Roberts and Donaldson).
 
-[^6]: ⛔ **THE SENTENCE THAT LICENSES THE CHAPTER'S CENTRAL MOVE IS THE ONE NOBODY CHECKED.** The
-chapter concedes, in terms, that it is *"declining the falsifiable half of a fork and keeping the
-other half, which is the move it has complained about in others"* — and then licenses that with
-exactly one clause: *"the only thing that makes it legitimate is that the falsifiable half has been
-checked and has come out negative. It is on the out-list because it failed, not because it was
-inconvenient."* **Go to the out-list.** It carries the entry with
-**no annotation of any kind**, under the stated reason *"Out because we don't hold them."*
-★ **And the positive control is sitting one line away in the same list.** `Terror Management Theory
-(dropped on Many-Labs-4)` — the entry that genuinely failed a test **carries the test's name**. The
-register can express "this failed"; it does not say it here. No study is named for
-archetypes-as-genetic in this chapter, in the out-list, or anywhere in the book.
-The claim may well survive — Weismannian inheritance of *specific representational forms* has no
-positive evidence and nothing in modern genetics supplies a mechanism — but ***"has no evidence for
-it"* and *"has been checked and came out negative"* are different claims**, and only the second does
-the job this paragraph needs.: the chapter built its own guard,
-stated precisely the condition under which walking through it would be illegitimate, and then walked
-through it on an assertion.
-
-[^7]: **Compendium-grade, declared: no critic was read in this pass.** The card's *"widely and
-correctly criticised"* is reporting a consensus about the shape of a literature rather than a claim
-from inside it. The standard objection — that the monomyth fits every narrative and therefore forbids
-none — is associated with Alan Dundes (on the hero pattern and on Campbell's comparative method) and
-Robert Ellwood, *The Politics of Myth* (1999); Robert Segal is the standard sympathetic-but-critical
-expositor. **None of the three was opened.** ⚠ What the card does with the objection is the chapter's
-own and is not borrowed: it prints the contour **only** at the strength of the three constraints,
-which can be and are violated by real stories, and explicitly declines the larger claim. That hedge
-is load-bearing, and it is the reason the thinness of this note costs the argument little.
-
-[^8]: **Jung's genealogy paragraph — the Philo and Irenaeus placements — was carried from the
-drafting note, and its paragraph locus (*CW* 9i ¶5) was NOT re-verified in this pass**, unlike ¶136,
-¶152 and ¶155 above, which were. Recorded as an unequal grade inside one chapter rather than smoothed
-over: three loci here rest on a scan somebody read tonight, and one rests on a note somebody wrote on
-Day 188. Jung's Philo attribution — the term *archetype* used of the *Imago Dei* — is
-**assertion-grade here**; Philo was not opened, and the chapter does not lean on it, since its
-argument concerns the Irenaeus half of the same paragraph.
-
-[^9]: **Both ends verified verbatim, and the defect is in the address, not the words.** The Latin is
-exact against W. W. Harvey's edition (*Sancti Irenaei… libros quinque adversus haereses*, Cambridge
-1857). The English is exact against the
-Ante-Nicene Fathers (Roberts–Donaldson) — including the preceding sentence, and including the chapter
-title, *"Created things are not the images of those Æons who are within the Pleroma,"* which the
-chapter characterises correctly. *"Two sentences later"* is also correct: the regress conclusion is
-the second sentence after the excerpted one. ⚠ **The citation names one scheme and quotes another,
-and the body now says so.** Jung's *"II, 7, 5"* is **Massuet's** numbering, which the ANF follows;
-**Harvey prints this passage at II.vi.3**, and Harvey's own II.vii is three sections long and is
-about *umbra*. Until Day 198 the chapter gave the Massuet address, then said *"the Latin as Harvey
-prints it"*, and left the reader to discover in a note that the scheme had changed underneath them —
-in the one chapter of this volume whose entire argument is that a citation nobody follows up is a
-citation nobody has checked. **Filed twice before it was fixed — once upstream in a sweep, and again
-here** — because a defect filed in a sweep file is invisible at the site where a reader meets it,
-which is how it gets rebuilt. Both schemes are now
-labelled at the point of use; this note records the divergence and no longer carries the repair.
-⚠ **A correction to this pass's own working, kept because the method is the transferable part.** I
-first placed the passage in Harvey's CAP. V and said so. That was wrong. The scan's OCR **drops the
-`CAP. VI.` heading line entirely**, so an anchored `^CAP\.` search returns V and VII and all but
-invites the inference. What settles it is a *marginal* — `LIB. II. vi.1.` — sitting above the
-passage, invisible to a heading grep., twice in one
-session, in a pass whose whole subject is reading the primary text properly.
-⚠ Minor, and in the chapter's favour, so worth stating: *"the quotation begins one word too late"* —
-the excised material is **two** words, *Si enim*. The one that carries the conditional is *si*, so
-the sentence is right about the mechanism and loose about the count.
-
-[^10]: **The five names, counted rather than recognised — and the count IS the section's claim, so
-the grade matters more here than anywhere else in the chapter.** ⚠ **Declared: the primary texts for
-the five were not opened in this endnote pass.** The verdicts are carried from the drafting audit
-, and a standing primary-source check on Loki, Azazel and the Isaiah 14 material **is out
-and unreturned at the time of writing.** What the chapter asserts, set down so a reader can score it:
-Prometheus clean (Hesiod, *Theogony* / *Works and Days*; Aeschylus, *Prometheus Bound*) · Azazel
-clean (*1 Enoch*, the Watchers cycle — taught, then bound and cast into darkness) · **Hermes not
-punished**, the crossing being his office · **Loki punished for a killing and for a flyting, not for
-carrying** (*Gylfaginning*; the prose epilogue to *Lokasenna*) · **Lucifer an artefact of a
-rendering** — Isaiah 14:12 sits inside a taunt-song against the king of Babylon (14:4), the Latin
-*lucifer* renders the Hebrew day-star, and the identification with the adversary is a downstream
-patristic reading. ★ **A note that says "not opened in this pass" does not secure a count**, and this
-section's entire finding is a count. Flagged as owed rather than dressed up.
-
-[^11]: **Raven and Māui are held at standard-telling strength, and the chapter says so on the page.**
-The ⚠ grade paragraph above the card is correct and is the right instrument; this note only records
-that the endnote pass did not improve on it. **The ethnographic record was not consulted here
-either** — not Boas or Swanton for the Tlingit and Haida Raven cycles, not the Māui corpus. ★ The
-chapter states its own falsifier: *if that record shows a sovereign and a sentence, the last two
-paragraphs fall.* **That falsifier has not been run, and it is cheap** — the same shape as IV.8's,
-where a stated falsifier sat unexecuted three sections from the claim it would have killed. Named
-here so the next pass inherits a target rather than a caveat.
-
-[^12]: ⛔ **THE CHAPTER'S SHARPEST SECTION QUOTED NUMBERS WITH NOTHING BEHIND THEM.** Checked line by line
-against the tier material the chapter was built from: the **moderate Cognitive-Experiential**
-rating is **exact**, definition included ✅. But **§4.2, the Promethean entry, carries no
-`Dimensional profile:` line at all** — it is formatted *"A special case:"* and has no scores, so
-*"scored maximal"* has no cell behind it. And **three `Orientation:` lines exist in the entire 884 KB
-file**, all three in the Decomposers section; **neither archetypes nor minerals carries one**, so
-*"Archetypes are marked S, and so are minerals"* has no assignment behind it either. The positive
-control holds: bar-profiles and orientation lines **do** survive extraction — three of each, glyphs
-intact — so the absence is in the entries, not in the pipeline.
-⚠ **Limit, and it is load-bearing:** a fuller rendering of that table may exist somewhere the
-drafting could not reach, in which case these numbers may be right and merely uncheckable. **That
-cannot be distinguished from a filled-in table — not by the author and still less by a reader**, and
-no citation would have distinguished it either. That is the defect either way, and the figures are
-withdrawn rather than defended.
-★ **And the material the chapter drew on holds better evidence for its thesis than the chapter
-used.** `S` is defined **twice, incompatibly** — once as *orientation toward the architecture of the
-space itself: analysis, contemplation, mathematical reasoning*, **a stance a navigator takes, which a
-human can occupy** — and once, in a table, as ***forms the landscape itself***. One letter, two
-incompatible jobs. Sharper still, that same apparatus cross-refers to a table of orientation
-assignments across all entity types — **and no such table was ever built.** A pointer to something
-that does not exist is mechanism-without-a-trigger inside the inheritance, and it is a **sharper
-instance of this chapter's own argument** than the figures the chapter reported: the apparatus could
-not report that the assignment was missing, so it cited it instead.
-
-
-*On the grade of the sources above.* **This chapter's retrofit found the same defect at both ends of the
-reliability scale, and the second one is the one worth keeping.** [^9] is a provenance error under a
-verbatim quotation — the fourth in three chapters, now a settled class, and this time an
-*edition-scheme* collision that was already filed in a sweep and still invisible at the site where a
-reader meets it. [^12] is new and worse: **the section where the chapter audits somebody else's
-numbers is the section whose own numbers do not resolve.** ⛔ **The direction of the errors is again
-the thing to keep, and it is now unmistakable.** [^5] understates the chapter's own best finding;
-[^6] and [^12] both sit in passages whose posture is *"I am being rigorous, including about myself."*
-None of the three flatters anything. The discipline this book has built catches errors that serve the
-argument, because that discipline is looking for **motive** — and there is no motive in any of these.
-What catches them is the same thing every time and only that thing: **opening the material and
-counting.** [^6] is the sharpest single line in the pass: the chapter wrote down the exact condition
-under which its central move would be illegitimate, then asserted the condition was met without
-checking a register that sits two files away and says otherwise by omission — with the one entry that
-*did* fail a test, annotated with the test's name, printed one line above it as the control.
+[^6]: Prometheus: Hesiod, *Theogony* and *Works and Days*; Aeschylus, *Prometheus Bound*. Azazel: *1
+Enoch*, the Watchers cycle. Loki: *Gylfaginning*; the prose epilogue to *Lokasenna*. Lucifer: Isaiah
+14:4 and 14:12, and the Latin *lucifer* that renders the Hebrew day-star. Given by doctrine, not quoted
+[[OWED: first-hand check of all five; then the grade becomes "read in translation (whose)"]].
