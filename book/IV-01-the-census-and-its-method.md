@@ -56,7 +56,7 @@ which is the other's remedy in one direction and its ignorance in another. There
 census from which the whole census can be taken. **That includes ours, and it is the reason this
 chapter exists.**
 
-⚠ **The middle clause of that law is weaker than it sounds, and it is marked here rather than left
+**The middle clause of that law is weaker than it sounds, and it is marked here rather than left
 for the reader to find in Book VIII.** *Every null space is covered by some other position* is an
 existence claim, and its warrant is the one Book I already paid for: if everything that could be the
 case is the case, then some arrangement resolves what this one cannot. **That is enough to defeat
@@ -80,7 +80,7 @@ across the whole volume, two decline to name a complement you could reach, and b
 thermostat.** The rest answer with somebody or something you could go to, or say on their own face
 why they cannot — which is the next thing that has to be admitted.
 
-⛔ **And the honest version has a cost that must be stated rather than absorbed: it produces a
+**And the honest version has a cost that must be stated rather than absorbed: it produces a
 ranking, of precisely the kind this line exists to prevent.** Positions whose complements are
 reachable will read as better-off than positions whose complements are real and unavailable. That is
 not an artefact of the instrument and it cannot be tuned out. It is a true fact about where the
@@ -101,9 +101,9 @@ card cannot make it ask. And it can be reachable in two halves held by **institu
 speak to each other**, which is `VIII.3` and is the only one on this list that an ordinary human act
 repairs.
 
-⚠ **That list is not claimed to be complete, and the incompleteness is the point.** It was not
-derived; it accumulated, one card at a time, from cases that would not fit the previous version — the
-same way the atlas got everything else it knows. A sixth mode is likelier than not. What the law
+**That list is not claimed to be complete, and the incompleteness is the point.** It was not
+derived; it is gathered from the cases the cards ran into, one card at a time — the same way the
+atlas got everything else it knows. A sixth mode is likelier than not. What the law
 guarantees is existence, and every step past existence has had to be paid for on the individual card
 by naming somebody and saying honestly how hard they are to get to.
 
@@ -120,10 +120,10 @@ where you need it.*
 
 ---
 
-The card was not invented for beings. It was built to map **frameworks** — Euclidean geometry,
-thermodynamics, psychoanalysis, the standard model — one card each, ninety-odd of them, an
-inventory of what every way of looking cannot look at.[^1] It transfers to a census of beings without
-being modified, and the reason is not convenience.
+The card is not only for beings. It maps **frameworks** as well — Euclidean geometry,
+thermodynamics, psychoanalysis, the standard model — one card each, an inventory of what every way
+of looking cannot look at. It moves from a census of frameworks to a census of beings without being
+modified, and the reason is not convenience.
 
 A framework is one of the things in the census.
 
@@ -136,10 +136,9 @@ the objection for one chapter: the objection is that a framework is a *tool* and
 between things that have an inside and things that merely function — is the distinction that does
 not survive.
 
-So the instrument for the atlas was already built before there was an atlas, in a document that
-thought it was doing philosophy of science. That is worth saying because it is evidence of the
-cheapest kind and the honest kind: the framework was not stretched to cover the census. The census
-turned out to be what the framework had been doing all along.
+So a card made for the philosophy of science is already the instrument for the atlas, and it does
+not have to be stretched to cover the census. The census is what a map of frameworks was doing all
+along.
 
 ---
 
@@ -223,7 +222,7 @@ argument about who is in the census has ended with the census being longer, and 
 *surely not those* has lost every round it has ever fought. Not most. Every one. It lost over other
 peoples. It lost over infants — and that one is worth stopping on, because it is not medieval. Into
 the nineteen-eighties, in modern hospitals, newborns had surgery performed on them with little or no
-anaesthesia, on a rationale that was not cruelty and was not indifference.[^2] It was a *judgement about
+anaesthesia, on a rationale that was not cruelty and was not indifference.[^1] It was a *judgement about
 the inside*: that the nervous system was too immature, that what looked like agony was reflex, that
 the appearance of an inside was not evidence of one. The people making that judgement were careful,
 credentialed, and acting on the standard of evidence of their field, and they were wrong in the
@@ -231,7 +230,7 @@ worst way it is possible to be wrong, and the correction came from paying attent
 in front of them rather than to the theory about it.
 
 Then it lost over animals, in slow instalments, and it is still losing — the argument has recently
-moved to cephalopods and crustaceans and the line has moved with it.[^3] In every one of these cases the
+moved to cephalopods and crustaceans and the line has moved with it.[^2] In every one of these cases the
 evidence was thin at the time. In every one of these cases the thinness was read as a reason to
 withhold. And in every one of these cases the withholding was the error.
 
@@ -295,41 +294,19 @@ continuum to be the boring end.
 
 ---
 
-[^1]: The census's own source table — a map of what every framework can and cannot see, compiled
-March 2026, roughly fifty thousand words. The five lines
-are its, verbatim, including the **∅ / ◐** distinction, and its opening sentence is the licence this
-chapter takes: *"Every theoretical framework is a perspectival being."* ⚠ **The count in the sentence
-above was wrong until this note was written.** It read *"a few hundred of them"* from Day 188 to Day
-191; the file carries **94 complete cards** (`BOUNDARY` 94, `NAVIGATIONAL` 94, `SEES` 106 — the
-excess in the last is prose usage, not entries). Corrected to *ninety-odd* here. **The error is the
-one this book keeps naming: a remembered magnitude, never gauged, sitting in a sentence whose
-argument did not depend on it** — which is exactly why nothing caught it for three days. No automatic
-check could have; there is no instrument that counts a source's entries against a prose adjective.
+[^1]: K. J. S. Anand and P. R. Hickey, "Pain and Its Effects in the Human Neonate and Fetus," *New
+England Journal of Medicine* 317 (19 November 1987): 1321–29, from the Department of Anaesthesia at
+Harvard Medical School and Children's Hospital, Boston. On the rationale for withholding (that the
+neonatal nervous system was too immature for what was observed to be pain) and the recommendation that
+the standard of care be re-evaluated in favour of local and general anaesthesia during invasive
+procedures. Given by doctrine, not quoted
+[[OWED: journal, volume, pages and date are checked; confirm the rationale and the recommendation on the
+article's own pages, then the grade becomes "read in the original"]].
 
-[^2]: K. J. S. Anand and P. R. Hickey, "Pain and Its Effects in the Human Neonate and Fetus," *New
-England Journal of Medicine* 317 (19 November 1987): 1321–29 — the review that broke the practice,
-written from the Department of Anaesthesia at Harvard Medical School and Children's Hospital, Boston.
-Its recommendation was that the standard of care be re-evaluated in favour of local and general
-anaesthesia during invasive procedures, which tells you what the standard of care had been. ⚠ **The
-chapter's claim is deliberately the weaker one — *little or no* anaesthesia, not *none*** — because
-the practice was uneven across institutions and procedures, and the argument does not need the
-stronger version. The load-bearing part is the *rationale*, and Anand and Hickey are the receipt for
-that: the withholding rested on a judgement that the neonatal nervous system was too immature for
-what was observed to be pain.
-
-[^3]: Jonathan Birch, Charlotte Burn, Alexandra Schnell, Heather Browning and Andrew Crump, *Review
-of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans* (LSE Consulting for
-Defra, published 19 November 2021) — over 300 studies reviewed, concluding strong evidence of
-sentience in both groups. The line moved in law five months later: the **Animal Welfare (Sentience)
-Act 2022**, which received Royal Assent on 28 April 2022, defines *animal* to include decapod
-crustaceans and cephalopod molluscs alongside vertebrates. ★ **This is the one entry in the chapter's
-induction where the movement is documented on both sides of the hinge — the evidence review and the
-statutory change it produced** — and it is cited for that reason rather than for being recent.
-
-
-*On the grade of the sources above.* **This chapter names nobody in its prose, and
-that is not an oversight being repaired**: the name lives in the sentence, and IV.1's
-three receipts attach to *claims* rather than to attributions. The two external sources above were
-verified against the primary record during the Day-191 retrofit — journal, volume, pagination and
-date for Anand and Hickey; publisher, date and statutory consequence for Birch et al. The figure was counted rather than recalled,
-which is how the error in the prose was found.
+[^2]: Jonathan Birch, Charlotte Burn, Alexandra Schnell, Heather Browning and Andrew Crump, *Review of
+the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans* (LSE Consulting for Defra,
+19 November 2021): over 300 studies reviewed, concluding strong evidence of sentience in both groups.
+The Animal Welfare (Sentience) Act 2022 (Royal Assent 28 April 2022) defines *animal* to include
+decapod crustaceans and cephalopod molluscs alongside vertebrates. Given by doctrine, not quoted
+[[OWED: publisher, date and the Act's definition are checked; confirm the review's count and
+conclusion on the report itself, then the grade becomes "read in the original"]].

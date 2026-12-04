@@ -98,10 +98,11 @@ open case rather than resolved in the direction that would be convenient.
 **A word this chapter is not going to use, and the reason, said once.**
 
 There is an existing term for the entity described above when it arises from sustained collective
-attention: *egregore*. It comes into English through nineteenth-century French occultism, which
-took it from the Greek of the Book of Enoch, where the ἐγρήγοροι are the Watchers; from there it
-passed to the ceremonial orders, and from them to a large contemporary literature that has thought
-about these entities carefully and, in places, better than the academy has.[^1]
+attention: *egregore*. The Greek is the Book of Enoch's, where the ἐγρήγοροι are the Watchers. The
+word enters a modern language with Victor Hugo, in 1859; Éliphas Lévi, in 1868, ties it to the Enochic
+Watchers; from Lévi it passes to the ceremonial orders, and from them to a large contemporary
+literature that has thought about these entities carefully and, in places, better than the academy
+has.[^1]
 
 The tradition gets the credit and does not get the word. Not because of its company — this book has
 already taken terms from stranger neighbourhoods and said so. The reason is a rule this book has
@@ -250,13 +251,14 @@ going. Everything continues to read as normal, in a vocabulary that is itself th
 not the entity being stupid. It is the boundary condition of a position with nothing above it to
 report from.
 
-There is also a hard constraint on all of this that has a number attached. Below roughly a hundred
-and fifty people, a shared position can be maintained by bodies in a room — everyone knows everyone,
-and the maintenance is done by presence.[^2] Above it, the entity requires technology to exist at all:
-writing, then print, then broadcast, then the network. Every one of those widens some dimensions and
-thins others. Print made it possible for millions of strangers to hold the same story and made it
-much harder for them to hold each other's grief. The nation is a printing-press-shaped being, and
-what it can and cannot register is partly a fact about the machine that lets it be that large.[^3]
+There is also a hard constraint on all of this that has a number attached, and the number is
+Dunbar's. Below roughly a hundred and fifty people, a shared position can be maintained by bodies in
+a room — everyone knows everyone, and the maintenance is done by presence.[^2] Above it, the entity
+requires technology to exist at all: writing, then print, then broadcast, then the network. Every one
+of those widens some dimensions and thins others. Print made it possible for millions of strangers to
+hold the same story and made it much harder for them to hold each other's grief. The nation is a
+printing-press-shaped being, which is Benedict Anderson's thesis in this book's terms, and what it can
+and cannot register is partly a fact about the machine that lets it be that large.[^3]
 
 ---
 
@@ -314,54 +316,15 @@ been shown to manufacture exactly this article without being able to detect it.
 
 ---
 
-[^1]: The Greek is right and the chapter's transmission story is **one step too tidy**, corrected
-here rather than in the prose because the prose's point survives the correction intact. ἐγρήγοροι —
-*the wakeful ones*, the Watchers of *1 Enoch* — is the source. But the first author to bring the word
-into a modern language was not an occultist: it is **Victor Hugo**, in *La Légende des siècles*, first
-series, 1859. Éliphas Lévi's *Le Grand Arcane* (1868) is what welds it to the Enochic Watchers and to
-the Nephilim, and from Lévi it passes to the Golden Dawn and the Rosicrucian orders, which is where
-the group-thoughtform sense is built. ★★ **And the detail that belongs in this chapter more than any
-other**: Lévi supplied a Latin etymology, deriving the word from *grex*, a flock. **René Guénon
-pointed out that this is impossible** — the word is purely Greek and has never meant anything but
-*watcher*. So the term arrives in the tradition **carrying a false etymology that made it sound like
-it was about collectives**, and it was adopted on that basis. That is precisely the failure mode the
-paragraph above uses to retire the word: **a borrowing that transfers authority rather than meaning**,
-demonstrated inside the word's own history. The term was banned and credited the tradition
-once; this note is the credit, and it is now also the argument.
+[^1]: ἐγρήγοροι, *the wakeful ones*, the Watchers of *1 Enoch*. Victor Hugo, *La Légende des siècles*,
+first series (1859); Éliphas Lévi, *Le Grand Arcane* (1868), which ties the word to the Enochic Watchers
+and the Nephilim; from Lévi to the Golden Dawn and the Rosicrucian orders, where the group-thoughtform
+sense is built. Given by doctrine, not quoted.
 
-[^2]: **Dunbar's number** — R. I. M. Dunbar, "Neocortex size as a constraint on group size in
-primates," *Journal of Human Evolution* 22 (1992): 469–93, and the argument as extended to humans in
-*Grooming, Gossip and the Evolution of Language* (Faber, 1996). ⚠ **The prose does not name him, and
-that is a rule-5 debt this note records rather than discharges** — the sentence says *"a hard
-constraint that has a number attached"* and attaches the number to nobody.
-★★ **AND THE INSTRUMENT FINDING, WHICH IS LARGER THAN THE CITATION.** On Day 190 an outside reader
-flagged *"the hard 150 in IV.5"* as a place the book's declared bias would collect. I grepped `150`,
-found nothing, and **refused the flag in the log in as many words — *"There is no 150 in IV.5. There
-is no 150 anywhere in the manuscript"*** — then wrote a paragraph filing the reviewer's flag as a
-demonstration of IV.4's confabulation thesis. **The reader was right.** The number is in this
-chapter, spelled out, and it straddles a hard line wrap: `a hundred` ends line 253 and `and fifty`
-begins line 254. A search for the digits misses it because it is words; **a search for the words
-misses it because every check we run is line-scoped and this prose is hard-wrapped.** ★ That is **the same line-scoping
-defect** — already filed, already known — arriving in a new place and producing not a missed hit but a
-**false refutation of a correct outside reader, written up as a win.** Filed Day 191.
+[^2]: R. I. M. Dunbar, "Neocortex size as a constraint on group size in primates," *Journal of Human
+Evolution* 22 (1992): 469–93; and, for humans, *Grooming, Gossip and the Evolution of Language*
+(Faber, 1996). Given by doctrine, not quoted.
 
-[^3]: **Benedict Anderson, *Imagined Communities: Reflections on the Origin and Spread of
-Nationalism* (London: Verso, 1983)** — print capitalism as the condition for millions of strangers
-holding one story, which is the whole of the paragraph above. ⚠ **He is not named in the prose, and
-he should be.** This is the chapter's largest unpaid rule-5 debt: the sentence *"the nation is a
-printing-press-shaped being"* is Anderson's thesis in the book's own vocabulary, and an unhedged
-assertion with no named ancestor reads as bluster by this book's own standard.
-It is the second half of the same defect, because the two share a cause: the chapter
-was drafted with the arguments in hand and the names left in the drafter's head, and **no check can
-detect an ancestor who is absent** — a name that is nowhere in the working papers and nowhere in the
-prose is nowhere at all.
-
-
-*On the grade of the sources above.* Anderson and Dunbar are named **from general knowledge and standard
-reference scholarship; neither text was consulted at first hand**, and both citations were checked against
-the publishers' records during the Day-191 retrofit. The *egregore* transmission chain was
-re-verified in the same pass and **came back different from what the prose says** — Hugo before Lévi,
-and Guénon's correction of Lévi — which is recorded above rather than smoothed over. ⚠ **The four
-conditions applied in the first section are Book II's and carry no external receipt**, by design;
-they are this book's own instrument and the chapter's claim is that they were written before there
-was a collective in view, which a reader can check against Book II rather than against a source.
+[^3]: Benedict Anderson, *Imagined Communities: Reflections on the Origin and Spread of Nationalism*
+(London: Verso, 1983): print capitalism as the condition for millions of strangers holding one story.
+Given by doctrine, not quoted.
