@@ -116,7 +116,7 @@ position, from a date the render cannot revise, and that is enough to make it an
 the only sense the law requires. **And another person**, who has the ordinary and undramatic property
 of seeing the parts of you that never arrived in your own survey — including the ones you would
 notice instantly in them. Both are reachable: one costs a notebook and a year, the other costs a
-conversation most people are willing to have if asked seriously. ⚠ **Neither can be replaced by more
+conversation most people are willing to have if asked seriously. **Neither can be replaced by more
 introspection, and the failure of the substitution is silent** — the render will happily produce a
 confident account of what it missed, in the same voice it uses for what it has, which is the
 mechanism below and the reason this line is not optional.
@@ -125,7 +125,9 @@ mechanism below and the reason this line is not optional.
 It surveys what is present to consciousness — that is not a limitation of technique, it is what the
 operation *is* — and a thing absent from consciousness is therefore absent from the survey. It also
 cannot render the *cause* of what it renders: it delivers the state and, on request, delivers a
-reason, and the reason is generated rather than read.[^2]
+reason, and the reason is generated rather than read.[^2] The claim is structural: it is about what
+the operation can sample, not about how often it errs, and it would hold if every subject in every
+study of such reports had been accurate.
 
 **Boundary:** where it goes from reliable to unreliable. Reliable for **the present tense of the
 first person**: what is here, what it is like, what I would say I want. Unreliable, and unreliable in
@@ -137,7 +139,7 @@ exactly as given as the first.
 **Mechanism of the exclusion:** what the render identifies with what. **It takes the render as the
 sample frame.** Introspection samples the contents of consciousness and reports on the sample, so an
 item's absence from consciousness and its absence from the world produce an identical reading:
-*nothing there.* ★ **This is the fifth distinct failure mode in five consecutive chapters, and the
+*nothing there.* **This is the fifth distinct failure mode in five consecutive chapters, and the
 five are kept apart because collapsing them would lose what makes each one findable.** VII.7's node
 instrument **saturates**. VII.8's mandate instrument is **binary in a three-valued domain**. VII.9's
 carrier instrument **presupposes a mechanism and reads its absence as the phenomenon's absence**.
@@ -170,11 +172,11 @@ a darkness. **It does not arrive.** The picture is complete-looking from inside 
 the picture is a picture.[^3]
 
 And now the practical consequence, which the theorem states and almost nobody draws: **your null
-space is patterned.** This book is emphatic about it, because it is the sentence that turns a
-metaphysical result into a method: *your blind spots are patterned. They are predictable. They can
-be mapped, even though they cannot be directly observed.* The restriction has a shape, the shape is
-stable, and a stable shape has consequences that recur. **Recurrence is detectable from inside.** That
-is the opening, and it is the only one.
+space is patterned.** It is the sentence that turns a metaphysical result into a method: your blind
+spots are patterned, they are predictable, and they can be mapped, even though they cannot be directly
+observed. The restriction has a shape, the shape is stable, and a stable shape has consequences that
+recur; a null space that was random would leave errors that cancel, and there would be nothing to
+practise. **Recurrence is detectable from inside.** That is the opening, and it is the only one.
 
 Four symptoms of null-space influence, then, and they are worth having in front of you because the
 rest of this chapter turns out to be about them:
@@ -200,7 +202,7 @@ they are called symptoms, and it is also why they are easy to file and hard to u
 ### IV. What you can do instead — and where the standard method breaks
 
 There are three methods for illuminating the null space. Two of them have already been spent
-in this book and the third does not work as written.
+in this book and the third does not work as stated.
 
 **Method 1 — complementary perspectives.** Get a being whose restriction differs from yours to tell
 you what it sees. This is correct, it is the strongest of the three, and **Book VI already delivered
@@ -213,9 +215,9 @@ it is not repeated here.[^1]
 **Method 2 — tradition-switching.** Adopt, deeply enough to inhabit, a practice whose restriction
 differs from yours. That is the next chapter's entire subject and taking it here would strand it.
 
-**Method 3 — null-space mapping.** *"Even though you can't see the contents of your null space, you
-can often infer its shape from the edges. Where do your perceptions end? What questions can you not
-even formulate? … The boundary of your perception is the silhouette of your null space."*[^4]
+**Method 3 — null-space mapping.** Even though you cannot see the contents of your null space, infer
+its shape from the edges. Where do your perceptions end? What questions can you not even formulate?
+On this method, the boundary of your perception is the silhouette of your null space.
 
 That is the only one left, it is the only one you can perform alone, and it does not work.
 
@@ -228,7 +230,7 @@ incorrectly. And the failure is not benign, because the method returns output re
 your perceptions end, you will produce a boundary, it will be the edge of the well-lit region, and it
 will feel like a finding.
 
-So here is the repair, and it is this chapter's contribution rather than an inheritance.
+So here is the repair.
 
 > **What is visible from inside is not the boundary. It is the residual.**
 >
@@ -326,7 +328,7 @@ survived every check of the arithmetic. In 1859 the same man ran the same proced
 he could not see, computed where it would have to be, and named it Vulcan. Observatories looked for
 half a century. Vulcan does not exist. The residual was entirely real — forty-three arcseconds per
 century, and it is still there — and its cause was **a defect in the theory doing the predicting**,
-which is what Einstein supplied in 1915.[^5]
+which is what Einstein supplied in 1915.[^4]
 
 Same method. Same rigour. Same man. One planet, one non-planet, and no procedural difference between
 the two cases that anybody has ever been able to point to *before* the resolution.
@@ -343,7 +345,7 @@ the instrument does not distinguish them.** A reader who takes a robust residual
 object will spend fifty years looking for a planet, and the looking will be rigorous, and it will be
 the wrong operation from the first day.
 
-★ **And the bound governs a device in this book, which is the honest place to say so.** The census
+**And the bound governs a device in this book.** The census
 card — the instrument you have been reading since Book IV — reports a null space and then names what
 fills it, card after card, on the strength of a residual. That is the Vulcan step performed as a
 matter of format. The answer is older than this chapter and sits in the line most readers skim.
@@ -352,58 +354,16 @@ position covers its own."* **That is the Neptune test written as a law**, and it
 where the licence comes from: not from the hole, which cannot certify anything about itself, but from
 a **named outside position that can see into it.** Which is the job COMPLEMENTS was built for. A card
 that names one has earned the step from residual to object. A card that names none is looking for
-Vulcan — and the honest form of that card is `IV.8`'s, *"⚠ The census declines this line,"* which
+Vulcan — and the honest form of that card is `IV.8`'s, *"The census declines this line,"* which
 occurs exactly once in the atlas.
 
-⛔ **This chapter's own card failed that test, in the draft, in the chapter that proves the bound.**
-Its `Complement:` line named what introspection renders superbly — true, useful, and *not a
-complement*, because it described this instrument's strengths rather than another position that sees
-what this one misses. The outside witness that covers introspection's null space is the entire
-subject of the chapter — the dated record, and another person — and it sat in the prose, three pages
-from a field built to hold it and holding something else. Nor was it one card slipping: the field
-kept its name and swapped its referent partway through Book VI, and **18 of the volume's 43 carded
-slots ran under the wrong meaning from there to the end of the draft**, in the device the argument
-leans on hardest. **All eighteen are repaired in the edition you are reading**, the self-praise
-content kept under the name it always deserved — `Renders` — and a complement named on each; `IV.1`
-carries the argument that had to be settled before any of them could be rewritten, since a card
-repaired under an unargued law repeats the error in a better hand.
+**And *named* is not the whole of what the law asks.** `IV.1` demands a complement that can be *gone
+to*, and naming one is not reaching it. The census holds the weak form at two cards only, both of
+them the thermostat, and argues for it on the page. *Nobody has looked* and *the card declines, and
+says why* are opposite states, and a page that printed them as one would be committing the error this
+chapter is named for.
 
-⛔ **And *named* is the whole of what that claim says, which this chapter of all chapters is not
-entitled to leave standing.** `IV.1` demands a complement that can be *gone to*, and naming one is
-not reaching it — that distinction is the price the fix installed and it is stated three paragraphs
-above. Of the eighteen, sixteen carry a witness that has since been read for reachability and two
-are marked partial on the page where they occur. Of the twenty-five earlier cards, twenty-two now
-name a witness that has been read one card at a time; one refuses the line outright at `IV.8`, which
-`IV.1` licenses in so many words; and two answer with a class.
-**Those last two are both the thermostat** — the exhibit on the first page of the atlas and its
-designer-subtracted return at `IV.6` — and they are the weak form deliberately, argued for on the
-page rather than in a changelog. *Nobody has looked* and *the card declines, and says why* are
-opposite states, and a page that printed them as one number would be committing the error this
-chapter is named for. So the number is not printed as one.
-
-⚠ **The reaching is finished everywhere it was owed, and finishing it cost five sentences of the
-atlas.** Of the twenty-two, seventeen already named somebody; five did not, and those five were
-rewritten — the universal kept verbatim and an exemplar appended after it, so that *Everything*
-still says everything and now also points at a river you could go and stand in. Nothing was narrowed
-to make a grade come out; that repair is available to check in the diff and not on the page, which
-is the same debt this passage has already confessed to twice. **The two you can check without
-trusting anybody are the two left weak, and they were left weak in public.**
-
-⚠ **Three things about that repair belong here rather than in a changelog, because the chapter's
-subject is what a self-examination cannot reach.** First, **the defect was not found by
-introspection.** It was found by an outside reader, working from the printed cards, who could compare
-the field's stated job against its delivered content without having been present when the drift
-happened — which is this chapter's own thesis arriving as an event rather than an example, and there
-is no version of the story in which the author noticed it by looking harder. Second, **the book had
-already stated the law that forbids it**, at `IV.1`, in the sentence most readers skim, and went on
-printing the violation for eighteen cards; **a rule you hold and do not check is not a guard, it is a
-sentence.** Third, and least comfortable: the repair means this passage can no longer be verified by
-a reader against the cards in front of them the way the unrepaired version could. **You are now
-taking the failure on the author's word and the fix on the evidence** — the reverse of the position
-you were in, and worth naming, since the whole chapter argues that the direction of that asymmetry is
-exactly what nobody checks.
-
-This is also the chapter's defeat condition, which is owed since the book has been demanding them of
+Then the chapter's defeat condition, which is owed since the book has been demanding them of
 everyone else. **If your register of predictions runs for a year and shows no stable bias in any
 direction — errors scattered, no consistent sign, no domain where you are reliably off — then either
 the practice found nothing or you are calibrated, and this chapter has no way to tell you which.** It
@@ -417,7 +377,7 @@ must be allowed to report.
 
 Four layers, installed by four different parties, invisible in four different ways. One instrument
 disqualified for the job it is most often used for, and kept for the job it is unmatched at. One
-inherited method repaired: not the silhouette, which cannot be seen, but the residual, which
+method repaired: not the silhouette, which cannot be seen, but the residual, which
 can be computed. One practice, cheap and slow and solitary, whose entire content is *write down what
 you expect, with the date, before.* And one hard bound on all of it, held by a man who found Neptune
 and then found nothing at all, twice as carefully.
@@ -435,53 +395,22 @@ better than their cosmologies deserve, is editing.
 
 ---
 
-[^1]: VI.8 — THE TUNNEL YOU ARE IN, whose procedure — *"convert one week of yourself into behaviour,
-and let somebody else read it"* — is Method 1 delivered in operational form, with its
-defeat condition and its ceiling both stated there. It is referenced rather than reproduced here
-because a practice volume that re-issues a procedure already given in the metaphysics volume has
-taught the reader that its cross-references are decorative. ⚠ `blind spot` occurs eleven times in
-VI.8. The retinal analogy behind the phrase is that chapter's, and it is not taken up here, because
-this chapter is about a structure the analogy actively misdescribes — the visual blind spot is
-*filled in*, which is the one property a null space does not have, since filling-in presupposes a
-surrounding picture to interpolate from.
+[^1]: VI.8, THE TUNNEL YOU ARE IN, whose procedure, *"convert one week of yourself into behaviour,
+and let somebody else read it"*, is Method 1 in operational form, with its defeat condition and its
+ceiling both stated there.
 
 [^2]: Richard Nisbett and Timothy D. Wilson, *Telling More Than We Can Know: Verbal Reports on Mental
-Processes* (1977), the experimental result that people asked why they chose as they did produce
-confident causal accounts uncorrelated with the manipulations that actually drove the choice — and,
-the load-bearing detail, produce them **in the same voice** as accurate reports about the contents of
-experience. ★ `Nisbett` = **0** across the sixty-one chapters preceding this one: the manuscript has
-argued the render's opacity to itself since Book II and never named the people who measured it. ⚠ Not
-**Robert Anton** Wilson, who is a different man with a different claim, and whose full name — the
-rule this count uses, because the bare surname would pool the two men and is the reason full names
-are used here at all — appears eight times elsewhere in the volume: II.5, V.7, VI.7 and Z.1. The empirical dispute about the
-scope of the 1977 result is real and this chapter does not need its strong reading — the card's
-claim is **structural**, and would hold if every subject in every such study had been accurate, since
-it is about what an operation can sample rather than about how often it errs.
+Processes* (1977) [[OWED: the publication: journal, volume and pages, and whether the title is a
+book's or an article's]], the experimental result that people asked why they chose as they did
+produce confident causal accounts uncorrelated with the manipulations that actually drove the
+choice, in the same voice as accurate reports about the contents of experience. Given by doctrine,
+not quoted.
 
-[^3]: The Observational Null Space Theorem, established in Book II and applied throughout Book IV,
-together with the patterning claim it licenses: **your null space is not
-random. Your blind spots are patterned, they are predictable, and they can be mapped, even though they
-cannot be directly observed.** The whole method in this chapter is downstream of that sentence and of
-nothing else; a null space that was *random* would leave residuals that cancel, and there would be no
-practice to write.
+[^3]: The Observational Null Space Theorem, established in Book II and applied throughout Book IV.
 
-[^4]: **Method 3, taken as stated and refused.** ⛔ The refusal is narrow and
-should not be read wider than it is: Methods 1 and 2 stand entirely, the four symptoms are
-correct and are in fact this chapter's instrument, and the four responses — acknowledge, develop
-sensitivity to indirect signals, build alliances, accept irreducible mystery — are all sound. What
-fails is one image and the operation it licenses. ★ And the finding runs in the inherited account's favour twice:
-the residual instrument this chapter substitutes was **already among the symptoms**, one step earlier,
-described as symptoms rather than as a method, so the correction is a promotion rather than an import.
-**Fifth instance of a pattern this manuscript has now recorded five times: the thing the book worked
-out from first principles was already in the material this book was quarried from, filed under a heading that gave
-nobody a reason to open it.**
-
-[^5]: Le Verrier's Neptune prediction was published in August 1846 and Galle's confirmation from
+[^4]: Le Verrier's Neptune prediction was published in August 1846 and Galle's confirmation from
 Berlin came on 23 September, within a degree of the computed position. The Mercury perihelion paper
 followed in 1859, with Vulcan proposed as the same kind of solution to the same kind of anomaly; the
-residual of roughly 43″/century was accounted for by general relativity in 1915. ⚠ The pair is used
-here for its structure, not for a claim about Le Verrier's competence, which was not in question in
-either case and is the entire point — **the strongest practitioner the method has ever had ran it
-correctly twice and got a planet and a theory-defect, with no available way to tell which he had
-until the answer arrived from outside.** Neither `Neptune` nor `Vulcan` nor `perihelion` occurs
-anywhere else in this manuscript.
+residual of roughly 43″/century was accounted for by general relativity in 1915. Given by doctrine,
+not quoted [[OWED: a source for the dates and the figures: Le Verrier's 1846 and 1859 papers, Galle's
+observation, the 43″ residual]].
