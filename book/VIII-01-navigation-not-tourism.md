@@ -4,8 +4,7 @@ Seven books of map. This one is the Tuesday.
 
 The standing test on it was set at the beginning and has not been softened: **if Books I through VII
 are right and this one is empty, the whole work is decorative.** That is not modesty. It is the
-strongest available objection to everything above, it was written into the architecture before a word
-of Book I existed so that it could not be quietly dropped later, and it is now due.
+strongest available objection to everything above, and it is now due.
 
 So this volume has to do something the previous seven did not, and the difference is not that it
 gets easier. Seven books argued. This one has to be *usable on a Tuesday by someone who is tired*,
@@ -24,9 +23,10 @@ are the terms first.
 this volume, followed correctly, delivers a specified experience. Every tradition that has promised
 this has either quietly redefined success or has a very high attrition rate that it does not publish.
 
-**It will not give you a timeline.** Nothing here says *in eight weeks*. The developmental arc our own
-source describes is measured in years, is non-monotonic, and includes a phase in which competence
-temporarily gets worse — which is a real finding and is also exactly what a bad practice would say
+**It will not give you a timeline.** Nothing here says *in eight weeks*. The developmental arc an account
+like this one describes is measured in years, is non-monotonic, and includes a phase in which competence
+temporarily gets worse — which is a real finding [[OWED: a source for the developmental arc: measured
+in years, non-monotonic, a phase in which competence temporarily gets worse]] and is also exactly what a bad practice would say
 about its own failures. We cannot separate those two from here, and we say so rather than choosing
 the flattering reading.
 
@@ -91,32 +91,29 @@ Here is what it is.
 > Both halves or neither. Exploration alone is tourism. Recognition alone is a static communion,
 > which is this book's own refused summit wearing a plural.
 
-And one clause of that needs care, because it was stated wrongly in this book's own register until
-very recently and the wrong version is the intuitive one.
+And one clause of that needs care, because the wrong version is the intuitive one.
 
 **The recognition is mutual across the field, not required within the pair.** What the telos asks is
 that the regard be *correct about its object* — that when you attend to something you are attending
-to a perspective and treating it as one — not that the object return the regard in kind. The earlier
-formulation said *perspectives recognising each other as perspectives*, and *each other* is a
-reciprocal construction that the paradigm case destroys: a parent recognises an infant as a
+to a perspective and treating it as one — not that the object return the regard in kind. The
+intuitive formulation says *perspectives recognising each other as perspectives*, and *each other* is
+a reciprocal construction that the paradigm case destroys: a parent recognises an infant as a
 perspective and the infant, for a long while, recognises nobody as anything. On the reciprocal
-reading that relation does not instance the telos, which is absurd. And the damage was wider than one
+reading that relation does not instance the telos, which is absurd. And the damage is wider than one
 hard case, because the no-NPC rule guarantees it: grade-differences are everywhere, so a telos
 demanding recognition-in-kind would exclude the human and the dog, the human and the forest, a reader
-and a dead author, and every attention paid across a gap.[^1]
+and a dead author, and every attention paid across a gap.
 
 Mutuality survives as a property of the **field** rather than of the pair. Every party recognised is
-itself recognising something. The network is mutual where no two of its members are.
+itself recognising something. The network is mutual where no two of its members are. What the plural
+*each other* also guarded against, solipsism with good manners, is carried here by the no-NPC rule,
+and if that rule ever narrows, this clause loses its floor.
 
-⚠ And one thing this book owes on the record, because it has been implying otherwise by omission.
-**The refusal of the summit is not unaccompanied.** The material this book was quarried from reaches it too —
-*"the culmination is not a terminal state of static reintegration"* — four subsections after stating
-the opposite as its ultimate telos, and it leaves the earlier statement standing.[^2] Its route is
-different and weaker than ours: it argues that the impulse toward differentiation is as eternal as
-the impulse toward unity, so the oscillation never terminates. That is an argument from the
-perpetuity of a drive. Ours is an argument from what being-the-case requires. **Ours is stronger, and
-the honest claim is *stronger*, not *only*** — a book that presents an accompanied position as a
-lonely one has misrepresented the evidence in its own favour.
+**The refusal of the summit has more than one route.** An account can reach it from the perpetuity
+of a drive: the impulse toward differentiation is as eternal as the impulse toward unity, so the
+oscillation never terminates and *the culmination is not a terminal state of static reintegration*.
+That route is different from ours and weaker. Ours is an argument from what being-the-case requires.
+**Ours is stronger, and the claim is *stronger*, not *only*.**
 
 ---
 
@@ -229,7 +226,7 @@ invisible from inside, because a person in that condition presents as improved.
 **Mechanism of the exclusion:** what the render identifies with what. It identifies the good with
 **the client's own functioning**. Given that objective function, a goal external to the client cannot
 be represented at all — not rejected, *not representable* — so a well-functioning person oriented at
-nothing returns the same reading as a well-functioning person oriented at something. ★ **Fourth
+nothing returns the same reading as a well-functioning person oriented at something. **Fourth
 distinct failure mode in four consecutive chapters, and it is worth keeping the four apart:** VII.7's
 node instrument **saturates**; VII.8's mandate instrument is **binary in a three-valued domain**;
 VII.9's carrier instrument **presupposes a mechanism and reads its absence as the phenomenon's
@@ -250,7 +247,7 @@ confident wrong answer.
 ### VI. Watts, and what survives of him
 
 Alan Watts was named in Book III as the reason a book like this one can be written in this language
-at all, and the bill for his version was written out there.[^3] He returns here because the practice
+at all, and the bill for his version was written out there.[^1] He returns here because the practice
 half needs him and needs him corrected, and it is the same correction in a new register.
 
 *You are IT.* That is kept, entire, and is not softened. The reader is not a visitor to the
@@ -278,14 +275,14 @@ of. It is the Promethean structure operating exactly as specified, at a position
 
 ---
 
-### VII. One correction this book owes itself, and it is the reason this chapter opens the volume
+### VII. One correction, and it is the reason this chapter opens the volume
 
-The inherited statement of what a being is has a sentence in it that the previous chapter refuted,
-and it is not a peripheral sentence — it is the thesis of the section this chapter is built from.
+Here is the natural way for an account like this one to state what a being is, and it has a
+sentence in it that the previous chapter refuted. It is not a peripheral sentence; it is the thesis.
 
 > You do not have a fixed self that then navigates. Your navigation IS your self. The trajectory you
 > trace through configuration space — the pattern of attention, intention, and movement over time —
-> constitutes your identity. **You are not a point in the space. You are a path.**[^4]
+> constitutes your identity. **You are not a point in the space. You are a path.**
 
 The first three sentences are right and this book has been arguing them for eight chapters. The last
 one is wrong, and VII.9 showed why: **an attractor is not a path.** It is the shape that paths in a
@@ -322,33 +319,5 @@ the theorem guaranteeing you cannot see them also tells you exactly what to do a
 
 ---
 
-[^1]: The telos was **amended late**, and this chapter is one of the places it is established — the
-only place Part Two states one — which is why the amended form appears here in full rather than by
-reference. The amendment arrived from VII.6, where the symmetric definition of love was found to fail
-on the parent and the infant and was repaired with *sign, not symmetry*; the telos carried the same
-reciprocal construction and was killed by the same case. Every other claim in the book was checked
-for the construction and none of them had inherited it. ⚠ What the plural *each other* was also
-guarding — solipsism with good manners — is now carried by the no-NPC rule explicitly rather than by
-the word, and if that rule ever narrows this clause loses its floor.
-
-[^2]: **The telos in its two incompatible statements:** *the ultimate goal is to overcome the very
-limitations that define individuality and return to a state of integrated unity with the
-ground*, against *the culmination is not a terminal state of static reintegration*.
-The second is knowingly amending — it *refines the traditional teleological account* —
-and the first has been left standing beside it, thesis sentence and heading both. Found at VII.8's pre-draft
-screen and discharged here, which is where it was filed to be discharged.
-
-[^3]: III.2 — THE GAME THAT IS PLAYING YOU, where Watts is treated at length and where the cost of
-his reading is set out. ⚠ **The plan for this chapter said he was returning from I.6.** He is not in
-I.6; `Watts` occurs zero times there. Corrected before drafting, and recorded because the error was
-of a class that produces a **false internal cross-reference in shipped prose** — the chapter would
-have claimed a callback to a passage that does not exist — and because it is the second such pointer
-error found in two consecutive briefs, both by re-reading rather than by any gauge. Nothing checks a chapter pointer against the title it names.
-
-[^4]: **Navigation as identity**, in the form this book inherited it. The refutation is VII.9's
-and is not rebuilt here; what is new in this section is the **practical** consequence, which VII.9
-did not draw because it was a chapter about identity rather than about practice. ★ The pathology
-named — the practitioner who cannot rest without feeling he is disappearing — is generated by the
-path account rather than merely unaddressed by it, and that is the argument for correcting a
-metaphysical sentence at the front of a practice manual instead of leaving it to the metaphysics
-volume where it was already handled.
+[^1]: III.2, THE GAME THAT IS PLAYING YOU, where Watts is treated at length and the cost of his
+reading is set out.

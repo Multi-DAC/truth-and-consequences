@@ -47,12 +47,12 @@ definition; Korzybski one link upstream. **Forbids:** that anyone is outside one
 **Coherence** — *defined II.6.* The structural agreement of a thing's levels with one another, and
 the felt rightness of going the way one goes — **the claim being that these are one thing met from
 its two sides.** **Forbids:** the demoted sense in which *coherent* is a property of accounts. Here
-it is a property of things. ⚠ This is the book's largest unargued claim and its own apparatus says
-so. ★ **What the two sides are, more exactly, since they are not the same kind of object:** the
+it is a property of things. This is the book's largest unargued claim and its own apparatus says
+so. **What the two sides are, more exactly, since they are not the same kind of object:** the
 structural side is a quantity — how closely a thing holds to the way it is going, measured along
 whichever of its dimensions you measure it along — and the felt side is not a second measurement of
 that quantity but the identity claim itself, which is why no amount of measuring will settle it.
-⛔ **And a third quantity gets no word in this book at all:** how spread or how concentrated a
+**And a third quantity gets no word in this book at all:** how spread or how concentrated a
 thing's going is, which varies independently of whether its levels agree. It is real and it is
 measurable. **This book does not name it** — said rather than fixed, because the vocabulary is
 closed and a term first admitted in back matter is a term admitted without a chapter.
@@ -106,13 +106,13 @@ representation-*of* and collides with Korzybski where Book VI needs him.
 **card** — the atlas's primary notation: an entry with a stated evidence grade and a falsifier.
 
 **contour** — the atlas's second notation, for a shape in the space that positions move through.
-**Printed for terrain and never for a traveller.** ⚠ The declared hazard is that a second card-type
+**Printed for terrain and never for a traveller.** The declared hazard is that a second card-type
 can absorb whatever the first rejects, which is how an apparatus stops being falsifiable while
 looking more rigorous; the protection is that a contour is *narrower* than a card and keeps the
 falsifier.
 
-**thought-form** — Besant and Leadbeater's 1901 coinage, used in place of *tulpa*. **Refused as
-terms, each credited once:** *tulpa* (no civilian life, and it entered English through a
+**thought-form** — fixed in English by Besant and Leadbeater with their book of 1901, used in place
+of *tulpa*. **Refused as terms, each credited once:** *tulpa* (no civilian life, and it entered English through a
 mistranslation of *sprul pa*) · *egregore* (no civilian life; the lineage through *1 Enoch*'s
 ἐγρήγοροι and the French orders is credited) · *elemental* as a noun. The book's words are the plain
 ones — *a movement, a company, a country, nature spirits* — and **the plainness is the argument.**
@@ -122,7 +122,7 @@ ones — *a movement, a company, a country, nature spirits* — and **the plainn
 
 ### THE ETHICS REGISTER — Book VII
 
-**navigate / navigator** — *ruled at VII.4.* **The cut is GROUNDING, not ENTRY:** it says where
+**navigate / navigator** — *ruled at VII.3.* **The cut is GROUNDING, not ENTRY:** it says where
 bindingness comes from, not who is admitted to a moral circle. **Forbids** reading it as a test that
 sorts beings into the circle and the furniture.
 
@@ -135,7 +135,7 @@ is measured by how little the other can do about it. **This is the cut the whole
 it is structural — not about outcomes, intentions, or which crimes deserve what.**
 
 **the floor** — *defined VII.2, repaired VII.3.* What is owed to any occupied position. **Forbids**
-being read as an entry predicate. ⚠ Its content has a stated minimum — the obligations whose grounds
+being read as an entry predicate. Its content has a stated minimum — the obligations whose grounds
 do not admit of degree — and **the minimum is empty where those grounds have no purchase**, which
 VII.3 concedes on the page.
 
@@ -167,7 +167,7 @@ full**, and it carries its own weight on the page where it appears.
 
 ---
 
-⚠ **What this glossary is not.** It is not an argument, and no entry here is evidence for anything.
+**What this glossary is not.** It is not an argument, and no entry here is evidence for anything.
 Every definition is made and defended in the chapter named beside it; this page is a place to check
 what was decided, not a shortcut past the deciding. **Where this page and a chapter disagree, the
 chapter is right and this page is the thing that rotted.**

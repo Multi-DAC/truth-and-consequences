@@ -61,7 +61,7 @@ part of the apparatus a given operation actually touches.
 
 ### II. The eight classes
 
-There are eight, ordered by how far through configuration space the movement goes.[^1] They are not a
+There are eight, ordered by how far through configuration space the movement goes. They are not a
 menu. The ordering is not a ranking. Read them as a parts list for the machine you already are.
 
 **Class I — Attentional.** The most fundamental and the most continuous. You are doing it now. Every
@@ -115,7 +115,7 @@ panic are the same machine running the other way.
 
 **Class VII — Macroscopic quantum.** Theoretical. Movement that would exploit quantum coherence at the
 scale of a living system. **Evidence: the framework predicts it; nothing here confirms it.**
-**Practice: none prescribable.**[^2]
+**Practice: none prescribable.**
 
 That last line is why Class VII is in this chapter rather than quietly dropped from it. A practice
 chapter that silently omits the one class with no practice is doing the tidy thing this book spent
@@ -142,7 +142,7 @@ Of those eight, one runs through all the others, and it is worth isolating befor
 powerful and Class VI is more powerful. The most *available*. It is the one you can operate right now,
 without equipment, without a group, without a substance, without a decade.
 
-Four things govern what it does.[^3]
+Four things govern what it does.
 
 **It is constitutive, not passive.** Attending to something does not merely register it; it
 crystallises it — the thing attended to becomes more defined, more present, more *there* in your
@@ -200,7 +200,7 @@ Three consequences, all of them practical.
 
 **The first: the manifestation reading fails on its own terms, before it fails on ours.** Contracted
 attention — wanting hard, gripping, checking whether it has arrived yet — is the operation that cuts a
-narrow channel. That is Principle 3, and it is the mechanism of expertise; applied to an outcome it is
+narrow channel. That is the third of the four, and it is the mechanism of expertise; applied to an outcome it is
 the mechanism by which the outcome recedes, because what you have built is a deep canyon oriented
 toward a thing you do not have. The traditions that noticed this called it non-attachment, and every
 one of them was careful to say that non-attachment is not indifference. It is engagement without the
@@ -244,15 +244,15 @@ What changes a parameter is **repetition at the level of the parameter.** The sa
 enough times, at the same place in the day, until the position it produces is the default rather than
 the achievement. That is not an inspiring answer and its unglamorousness is diagnostic: notice that
 **every tradition's real instruction is a schedule, not a realisation.** Ignatius wrote a thirty-day
-sequence with times of day in it. [^4] The monastic hours are a timetable. The Buddhist instruction is a
+sequence with times of day in it.[^1] The monastic hours are a timetable. The Buddhist instruction is a
 posture and a duration. *Zazen* is, in its entirety, an arrangement of a body for a period. None of
 these hands you a truth. Each of them hands you a time and a repetition, because the founders were
 running the operation that works on the parameter, and the truths were what turned up in the region
 the operation opened.
 
-Beat three gets its mechanism in one line, and the line is about the difference between
+The mechanism fits in one line, and the line is about the difference between
 two of the classes: **psychedelics are a single lever pulling on the entire restriction simultaneously;
-instrument-assisted navigation is a set of precision dials, each adjusting a specific parameter.**[^5]
+instrument-assisted navigation is a set of precision dials, each adjusting a specific parameter.**
 Generalise it and you have the actual taxonomy of edits.
 
 **Whole-restriction operations** — Class IV, and the deep end of Class VI — move everything at once. They
@@ -288,13 +288,18 @@ mechanism of the restriction relaxes — neural entropy up, self-referential pro
 accessible. Enhance it and the restriction tightens: more focus, firmer sense of self, less
 accessible. Theta reaches memory and spaciousness; gamma reaches binding. **No other class can move
 one of those and hold the rest still.** Class IV opens everything; Class I changes only the aim. This
-one is the first dial in a room that previously contained a single switch.
+one is the first dial in a room that previously contained a single switch. Three grades sit in this
+field and do not average: the physics of the interference envelope is established, the alpha/DMN
+association is well attested [[OWED: a source for the alpha/DMN association, VIII.3 card]], and the
+step from a stimulation parameter to a navigational state is a prediction. The posterior-cingulate
+alpha mechanism stands or falls with the caution that the state protocols are theoretical starting
+points, not validated destinations.
 
 **Complement — who has been where the parameter opens:** the traditions holding maps of the region,
 which is the entire content of Book V and is why Book V is in this book. A teacher inside one of
 them, who has been to the place the setting opens onto, can tell you what is ordinary there and what
 is a wrong turn, and has watched several hundred other people arrive. The clinical literature on
-what happens after an induced state, which reports outcomes the device does not measure. ⚠ **The
+what happens after an induced state, which reports outcomes the device does not measure. **The
 reachability here is real and unevenly distributed, and pretending otherwise would be the comfortable
 version: the traditions with the best-developed maps are largely not the ones with access to the
 instrumentation, and the laboratories with the instrumentation mostly do not employ anybody trained
@@ -311,9 +316,9 @@ restriction does not contain the significance of what comes through it.
 **Boundary:** reliable for **the input**. A given difference frequency, at a given site, at a given
 current, does a measurable thing to a measurable band, and the measurement is external and repeatable.
 Unreliable for **the output**. The mapping from band to navigational region is a cartography of
-predictions — the thirty-three state protocols are *theoretical starting
-points, not validated destinations*, every brain responds differently, and the calibration is the
-work rather than the preamble.[^6] The transition from the reliable half to the unreliable half is
+predictions — a chart of state protocols is a set of theoretical starting points, not validated
+destinations, every brain responds differently, and the calibration is the work rather than the
+preamble.[^2] The transition from the reliable half to the unreliable half is
 invisible in use, because both halves are delivered by the same session and the second one arrives
 wearing the first one's credibility.
 
@@ -323,10 +328,10 @@ of it external and checkable. The arrival is not. The only report of where you g
 one, and the previous chapter carded that instrument's boundary at precisely the question this class
 needs answered: it is reliable for *what is present* and loses its warrant at *why*, while keeping its
 confidence. So Class VIII's precision is real and its verification runs through the one instrument
-structurally unable to perform it. ★ **This is the sixth distinct failure mode in six
-consecutive chapters, and it is the first one that is not a defect of perception at all.** ⚠ It is
+structurally unable to perform it. **This is the sixth distinct failure mode in six
+consecutive chapters, and it is the first one that is not a defect of perception at all.** It is
 not a sixth way a *complement* can fail; that is `IV.1`'s separate register, the one whose fifth
-entry this chapter supplied twenty lines above and whose sixth is still open. Two registers share the
+entry this card supplied above and whose sixth is still open. Two registers share the
 phrase and count different things: that one counts what a card cannot reach, this one counts what an
 instrument cannot see. The five before it — VII.7's **saturation**, VII.8's **wrong number of
 values**, VII.9's **presupposed mechanism**, VIII.1's **wrong objective function**, and VIII.2's
@@ -341,11 +346,14 @@ one parameter deliberately. Do not use it for what the chart promises, because t
 hypothesis with electrode positions. Phantom validation and the safety test come before any
 exploratory work, and the safety infrastructure — battery isolation, hardware current limits,
 emergency cutoff — is not bureaucracy attached to the practice; **it is the only part of the practice
-that is currently validated**. And the ethical diagnostic is the same one every other class runs
+that is currently validated**. Nothing in this chapter should be read as a recommendation to run a
+protocol; what is recommended is the safety sequence, which is the part with the strongest warrant and
+the least appeal. And the
+ethical diagnostic is the same one every other class runs
 under, with no special exemption for the fact that this one has hardware: the question is whether the
 practice expands or contracts navigational agency. Self-directed use, with informed consent and the
 safety protocols, is generative. **Non-consensual neural modulation is coercive capture below the
-level at which consent is formed**[^7] — which is the one sentence in this chapter not addressed to
+level at which consent is formed** — which is the one sentence in this chapter not addressed to
 the reader's practice, because this is the only class in the taxonomy a third party can perform on
 someone without their participation, and the century that built it has not yet decided anything
 about that.
@@ -354,7 +362,7 @@ about that.
 
 ### VI. Switching, which is the thing you can actually start this week
 
-The previous chapter owed this one a method and deferred it here on purpose.[^8] It is the second of
+The previous chapter owed this one a method and deferred it here on purpose. It is the second of
 the three ways of illuminating what you cannot see, and it is the only one in this chapter
 that requires no equipment, no group and no substance.
 
@@ -375,7 +383,8 @@ one closes, and moving between them with the standing awareness that each is a p
 the terrain. And the reason this functions as a diagnostic rather than as tourism is the sharpest
 structural line in the account: **different classes access different dimensions, and the region each one
 cannot reach is a different region — which is why complementary practices illuminate each other's
-excluded ground.**[^9] Meditation does not reach what conversation reaches. Reasoning does not reach
+excluded ground.** If the classes all reached the same dimensions by different routes, choosing among
+them would be a matter of taste. Meditation does not reach what conversation reaches. Reasoning does not reach
 what the body knows. A substance does not reach what fifteen years of a schedule builds. Run only one
 and you will conclude that what it reaches is what there is, and you will be sincere.
 
@@ -463,96 +472,20 @@ which. **The edit is to the filter. The filter is yours. What comes through it n
 
 ---
 
-[^1]: **The eight navigation classes are taken whole** — including the class with
-no prescribable practice and the class that requires an electrode. ⚠ **The count in this manuscript's
-own planning table read *seven* until the day this chapter was drafted**, and the omitted one was
-Class VIII — the only class our century built and the only one a reader in this decade arrives holding
-a prior about. The table had been filled in a single pass, expressly to unblock this
-book, and it still dropped a section. Recorded here rather than silently corrected because the lesson
-is not *check your citations*: **a mapping made in one pass has exactly the standing of any other
-unverified claim, including when the party relying on it is the party that made it.**
+[^1]: Ignatius, *Spiritual Exercises* (composed c. 1522–1524, first published 1548): a
+sequence of roughly thirty days with hours of the day specified, four or five prayer periods, the
+*examen* twice daily. Given by doctrine, not quoted.
 
-[^2]: ⛔ **THE EVIDENCE LINE READ *"convergent reports across contemplative traditions, some
-    classified research programmes, and a theoretical framework that predicts it"* UNTIL DAY 195.**
-    Repaired. **It was unfalsifiable by construction, unmarked by grade, and it is
-    the exact register II.8's ban list exists to keep out** — in the volume about practice, in a book
-    whose subject is evidence-grading. ★ *"Some classified research programmes"* is the worst clause
-    in the manuscript: it cites evidence **whose inaccessibility is the reason it cannot be checked**,
-    which is IV.7's refused clause — *otherwise, anyone could perceive them* — wearing a security
-    classification instead of a cosmology. **There were two honest options and no third that left the
-    clause standing:** produce the receipt, or cut to what can be said. There is no receipt, so it is
-    cut. ⚠ **The empty practice line beside it was always honest and is untouched**, which is the
-    contrast that makes the defect legible: the same entry could print *none prescribable* without
-    flinching and could not bring itself to print *nothing here confirms it.*
-
-[^3]: **The topology that attention creates — Principles 1–4 of the theory of attention**, which is
-the part of it this chapter is entitled to. ⛔ **Principles 5–7 are the ethics of navigation** and
-they belong to the chapter on other players, not to this one; taking them here would have let a
-chapter about technique absorb the chapter about obligation, which is the specific way a practice book
-usually loses its ethics.
-
-[^4]: The *Spiritual Exercises* (composed c. 1522–1524, first published 1548) really is a dated
-sequence of roughly thirty days with hours of the day specified — four or five prayer periods, the
-*examen* twice daily — and that concreteness is the whole point being made here. ⚠ Named from standard
-reference scholarship; the text is **not** consulted at first hand.
-[^5]: **The closing distinction of the taxonomy:** psychedelics are a
-single lever pulling on the entire bottleneck simultaneously; TI is a set of precision dials, each
-adjusting a specific parameter. ★ This is the sentence that gave beat three a mechanism instead of
-an exhortation, and it arrives with its own bound already attached, which is the reason it is usable:
-the caution stands in the same breath as the claim, and is taken here with it. **A
-mechanism separated from the caution it shipped with is a different and weaker claim wearing the
-stronger one's evidence.** ⚠ `psychedelic` occurred **zero** times in the sixty-two chapters preceding
-this one — seven volumes arguing that the restriction is modulable, and no mention of the most common
-way human beings actually modulate it.
- ⚠ **The receipt that used to be lodged here has its own note now, and the reason it could not have one is the reason it is worth recording that it does.** It was written into this note because VIII.3's markers were out of sequence in the body and a new note could not be inserted without renumbering; a receipt about a source was therefore filed under an argument about restriction, where no reader looking for either would find it. The first version of that admission also understated the defect by a factor of four — it named two inversions, the seventh marker arriving ahead of the fifth and sixth, when the measured body order was **1, 8, 2, 3, 4, 7, 5, 6: eight inversions**, and the marker that jumped furthest was the *second* endnote reference in the chapter and went unmentioned. ★ **Both are paid.** The resequence ran across all eleven affected chapters on Day 205 and this chapter's markers now read 1 through 8 in the order a reader meets them; the receipt is at the schedule claim where it belongs. **The deferral was priced against a quarter of the defect and the measurement is what unblocked it** — which is this chapter's argument about editing, arriving as a worked example rather than as a claim.
-[^6]: **The Class VIII caution, and it is this book's own:** the thirty-three state
-protocols are theoretical starting points, not validated destinations. The Δf table, the
-posterior-cingulate alpha mechanism and the six-stage protocol sequence stand or fall with it.
-⛔ **Grade, stated plainly: the physics of the interference envelope is established, the alpha/DMN
-association is well-attested, and the mapping from stimulation parameter to navigational state is a
-prediction.** Those are three different evidence grades in a single paragraph and the card
-does not average them. Nothing in this chapter should be read as a recommendation to run a protocol;
-what is recommended is the safety sequence, which is the part with the strongest warrant and the least
-appeal.
-★ **PRIMARY SOURCES, added Day 191, and the top grade splits in two.** The paragraph above was the
-one empirical claim in Book VIII about a real technology and it carried no primary citation at
-all, which is an assertion wearing a grade's clothes. The mechanism — two kHz-range fields, an
-envelope amplitude-modulated at the difference frequency, focal response at the intersection — is
-Grossman *et al.*, "Noninvasive Deep Brain Stimulation via Temporally Interfering Electric Fields,"
-*Cell* 169:6 (2017), 1029–1041, doi:10.1016/j.cell.2017.05.024; validated by modeling and physics
-experiments, and demonstrated in the hippocampus of **living mice** without recruiting overlying
-cortex. ⚠ **That is not the same claim as the one in the body.** *Six to eight centimetres deep in a
-human head* is a separate result and it has its own paper: Violante *et al.*, "Non-invasive temporal
-interference electrical stimulation of the human hippocampus," *Nature Neuroscience* 26 (2023),
-doi:10.1038/s41593-023-01456-8 — field modeling plus **human cadaver measurement** for the focality,
-then fMRI and behaviour in living subjects. Wessel *et al.*, doi:10.1038/s41593-023-01457-7, is an
-independent human demonstration at the striatum published alongside it. For how much is established
-across human applications as a class, Demchenko *et al.*, *Brain Stimulation* (2025),
-doi:10.1016/j.brs.2025.10.023, is a systematic review. ⛔ **One correction the sources forced on the
-body text, and it is made above rather than noted here.** It read *"without touching the cortex above
-it."* Violante's finding is **minimal exposure**, not none, so the body now says minimal exposure. The
-stronger word was not in the evidence and it was the word a reader would have checked first.
-
-[^7]: The wording this chapter declined is *non-consensual neural modulation is coercive capture at the
-substrate level*. ⛔ **Rendered rather than
-quoted in the body, for a lexicon reason and not a stylistic one:** `substrate` is a retired term
-here — Bostrom's word for the hardware, and a bare synonym for the Ground — licensed only in
-*substrate-independence*. Its use in this section would have been the **anatomical** sense, which the
-retirement did not contemplate and which is arguably a different word. **That argument is not made
-here, because the party who would benefit from making it is the drafter who wanted to use the
-word.** Recorded for the revision pass, which is where a reader who did not write the sentence can
-rule on it. The rendered form is also stronger: what makes the act coercive is that it operates
-beneath the level at which consent could be given.
-
-[^8]: **Method 2, tradition-switching** — deferred to this chapter by the
-previous one's screen, on the grounds that taking it there would strand this one. **The role of
-tradition** supplies the mechanism and the four optimisation examples. ⚠ Before VIII.2 named it as Method 2, the phrase
-*tradition-switching* had occurred only in our planning, never in the prose.
-
-[^9]: **The insight the taxonomy turns on**, taken for sense and not for wording: different
-classes access different dimensions, the null space of each class is different, and therefore
-complementary practices illuminate each other's blind spots. ⛔ The retinal phrase in that sentence
-is spent — it belongs to the chapter on the era's render, where it carries eleven occurrences and an
-argument — so the sense is used here and the words are not. This is the argument for why the taxonomy
-is a taxonomy rather than a list of options: if the classes all reached the same dimensions by
-different routes, choosing among them would be a matter of taste.
+[^2]: The mechanism (two kHz-range fields, an envelope amplitude-modulated at the difference
+frequency, focal response at the intersection): Grossman *et al.*, "Noninvasive Deep Brain
+Stimulation via Temporally Interfering Electric Fields," *Cell* 169:6 (2017), 1029–1041,
+doi:10.1016/j.cell.2017.05.024, by modelling and physics experiments, and in the hippocampus of
+living mice without recruiting overlying cortex. The depth in a human head and the minimal exposure
+of the cortex above: Violante *et al.*, "Non-invasive temporal interference electrical stimulation of
+the human hippocampus," *Nature Neuroscience* 26 (2023), doi:10.1038/s41593-023-01456-8, by field
+modelling and human cadaver measurement for the focality, then fMRI and behaviour in living subjects.
+An independent human demonstration at the striatum: Wessel *et al.*, doi:10.1038/s41593-023-01457-7.
+Across human applications as a class: Demchenko *et al.*, *Brain Stimulation* (2025),
+doi:10.1016/j.brs.2025.10.023, a systematic review. Given by doctrine, not quoted [[OWED: a
+first-hand reading of Grossman 2017 and Violante 2023 for the depth and focality claims; then "read
+in the original"]].
