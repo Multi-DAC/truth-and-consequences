@@ -102,7 +102,7 @@ of a three-valued scheme to quantum mechanics, with the third value named *indet
 carefully distinguished from *unknown*, is Hans Reichenbach's, in 1944.[^5]
 
 And the quantum logic that John von Neumann actually built, with Garrett Birkhoff, in 1936, **is
-not three-valued at all.** Every proposition in it takes one of two values. What they gave up was
+not three-valued at all.** It adds no third truth value, and it keeps the laws of negation. What they gave up was
 something else entirely: the distributive law.[^6] In their lattice, *the particle is in region A
 or in region B* can be flatly true while neither disjunct is true — not unknown, not indeterminate,
 not maybe. True, with no true part.
@@ -478,8 +478,9 @@ California Press, 1944). Given by doctrine, not quoted.
 [^6]: Garrett Birkhoff and John von Neumann, "The Logic of Quantum Mechanics," *Annals of
 Mathematics* 37, no. 4 (1936): 823–843. The propositions form an orthocomplemented lattice in which
 distributivity fails; Birkhoff and von Neumann proposed modularity in its place, and the modern
-standard treatment weakens this further to orthomodularity. **The system is two-valued throughout.**
-Given by doctrine, not quoted.
+standard treatment weakens this further to orthomodularity (given by doctrine, not quoted). The paper adds
+no third value: its laws of negation, L71–L73, stand (p. 830), and it names the distributive identities,
+not negation, as "the weakest link in the algebra of logic" (p. 837). Read in the original.
 
 [^7]: D. David Bourland Jr., "A Linguistic Note: Writing in E-Prime," *General Semantics Bulletin*
 (1965) [[OWED: volume and pages]]. Korzybski's proposal to abolish the *is* of identity: *Science and
