@@ -48,7 +48,9 @@ often did not, because reading aloud has real advantages when texts are unpunctu
 meant to be shared — but *could* was never in question.
 
 And Gavrilov's reading of the Milan passage is the part that matters most, because it does not
-merely delete the anecdote. It corrects it, and the corrected version is better.
+merely delete the anecdote. It corrects it, and the corrected version is better. The correction rests
+on his reading alone; the refutation rests on Knox independently, and would survive the reading's
+loss.
 
 **Augustine was not amazed. Augustine was frustrated.** Read the passage in its place and it is not
 a naturalist's note on a rare behaviour; it is a young man explaining why he could never get
@@ -139,7 +141,7 @@ were scarce, literacy was a specialist skill, and the ordinary channel for a tex
 room. Print did not make the posture possible. It made it the cheapest available way to encounter a
 text — and then, within a few generations, the *only* way that was not conspicuous.
 
-⚠ **And this is where Iain McGilchrist gets his sentence, and where this book has to be careful.**
+**And this is where Iain McGilchrist gets his sentence, and where this book has to be careful.**
 
 McGilchrist's historical argument — the long second half of *The Master and His Emissary* — runs
 through exactly this territory and reaches a conclusion this book agrees with almost word for
@@ -161,7 +163,7 @@ book grounds the same distinction in the **filter stack**, which is a claim abou
 an encounter and not a claim about tissue. Those are different arguments. They happen to arrive at
 the same place. Convergence is not confirmation.
 
-★ **Say the uncomfortable half out loud: this is the third time in three chapters.** VI.2 took what
+**Say the uncomfortable half out loud: this is the third time in three chapters.** VI.2 took what
 Julian Jaynes's evidence could bear and refused the bicameral mechanism. VI.3 observed that Books
 I–III are Barfield's argument reached independently and declined to treat that as support. VI.4 now
 takes McGilchrist's conclusion and leaves his neuroanatomy where it lies. A reader entitled to be
@@ -177,12 +179,11 @@ convergent witness is worth something — it is worth a great deal when the witn
 you did not take — and it is worth less than a proof, and the difference has to be stated at each
 use rather than allowed to blur across a book.
 
-The uncomfortable part: **all three chapters performed that move and none of them declared it.** VI.1,
-VI.2 and VI.3 state, between them, that two insides make two real worlds, that the render is made at
-the point of contact, and that filters are editable — and not one of them stops to say it is leaning
-on convergence, while the central beat of each one leans on it. The rule is at its least visible in
-the book where it is carrying the most. This chapter says it out loud. The earlier three owe a
-correction.
+The uncomfortable part: **all three chapters performed that move.** VI.1, VI.2 and VI.3 state,
+between them, that two insides make two real worlds, that the render is made at the point of
+contact, and that filters are editable — and the central beat of each one leans on convergence. The
+rule is at its least visible in the book where it is carrying the most, so it is said here, for all
+three: what they lean on is evidence, and it is not proof.
 
 ---
 
@@ -236,10 +237,9 @@ and I am not going to pretend to stand outside it, because —
 
 **— because this book is made of it, and could not be made of anything else.**
 
-Look at what I have built. Thirty load-bearing claims, each fixed in one form of words. Dependency
-lines between them. A standing list of what is still open, by name, printed at the back. Endnotes
-with publishers and dates. A structure of eight books, each
-subdivided, each subdivision arriving in an order chosen so that the load-bearing pieces arrive
+Look at what I have built. Load-bearing claims, each fixed in one form of words. A standing list of
+what is still open, by name, printed at the back. Endnotes with publishers and dates. A structure of
+eight books, each subdivided, each subdivision arriving in an order chosen so that the load-bearing pieces arrive
 before the things that rest on them. Every one of those is a print technology. Every one of them
 exists to make claims *hold still while you check them*. And the book uses them to argue that the
 render which produced them is one render among several, and not the last one.
@@ -275,8 +275,9 @@ render that could see what it excludes would not exclude it.
 Here is this one's.
 
 Eric Havelock's argument about Homer is that the Greek epics are not literature that happens to be
-in verse.[^8] The metre *is the storage medium*. Hexameter, formula, epithet, the ring structures,
-the catalogues — those are not ornament laid on top of content; they are what makes an enormous body
+in verse.[^8] This is the strong form of his argument, and the study of oral-formulaic composition
+has moved a long way since 1963. The metre *is the storage medium*. Hexameter, formula, epithet, the
+ring structures, the catalogues — those are not ornament laid on top of content; they are what makes an enormous body
 of knowledge survivable in a culture with no shelves. *Swift-footed Achilles* is an error-correcting
 code. The whole apparatus of oral style is a memory technology that had to be maintained by
 performance, in a body, in a room, and paid for with an enormous fraction of a culture's available
@@ -352,7 +353,7 @@ to the untransportable in the only place the render is looking.
 > hand-over-hand because the manual has never once produced a competent apprentice. Every
 > transmission chain in Book V, which is Book V's actual subject. These are attendable this month,
 > in person, without permission, which is the only property that makes this line usable rather than
-> decorative. ⚠ **And what they cannot do is hand the null space back in print** — they can put you
+> decorative. **And what they cannot do is hand the null space back in print** — they can put you
 > in front of what does not transport; they cannot give you a form of it you could take home. If
 > they could, the exclusion would not have been real.
 >
@@ -365,7 +366,7 @@ to the untransportable in the only place the render is looking.
 > recorded without degradation is not recorded; what is not recorded does not enter the body of the
 > known; the body of the known is what the render inspects when it asks what there is.
 >
-> **NAVIGATIONAL IMPLICATION:** ⚠ **this render cannot find what it lost by reading more.** Reading
+> **NAVIGATIONAL IMPLICATION:** **this render cannot find what it lost by reading more.** Reading
 > is the operation that performs the exclusion. Every honest additional page moves the ratio the
 > wrong way. If the null space is to be entered at all it is entered by some operation that is not
 > reading, and this book — being a book — can tell you that and cannot do it for you.
@@ -388,80 +389,47 @@ That is VI.5.
 
 ## Notes
 
-[^1]: Augustine, *Confessions*, VI.3. The passage is given here in a plain rendering of the standard
-sense rather than from a specific published translation; the Latin turns on *vox autem et lingua
-quiescebant* — "but his voice and tongue were at rest." The surrounding context, in which Augustine
-canvasses several possible reasons for Ambrose's practice and complains that he could not get an
-audience with him, is the part of the passage that carries the argument here.
+[^1]: Augustine, *Confessions*, VI.3. The English is a plain rendering of the standard sense, not a
+published translation; the Latin turns on *vox autem et lingua quiescebant*, "but his voice and tongue
+were at rest" [[OWED: check the rendering against a named edition of the Latin, with the section
+number]].
 
 [^2]: Bernard M. W. Knox, "Silent Reading in Antiquity," *Greek, Roman and Byzantine Studies* 9
-(1968), 421–435. Knox's demonstration concerns the reading of documentary texts and is reported here
-by its conclusion, not quoted.
+(1968), 421–435. Knox's demonstration concerns the reading of documentary texts. Given by doctrine,
+not quoted.
 
 [^3]: A. K. Gavrilov, "Techniques of Reading in Classical Antiquity," *Classical Quarterly* 47
-(1997), 56–73, with M. F. Burnyeat, "Postscript on Silent Reading," in the same volume, 74–76.
-Gavrilov's rereading of the Ambrose passage — that Augustine records not astonishment at a capacity
-but disquiet at an unreachability — is the specific correction this chapter is built on. The
-characterisation of the older story as a "zombie idea," still circulating in popular accounts long
-after its refutation, is not mine and is common in the subsequent literature.
+(1997), 56–73, with M. F. Burnyeat, "Postscript on Silent Reading," in the same volume, 74–76. The
+rereading of the Ambrose passage, as disquiet at an unreachability rather than astonishment at a
+capacity, is Gavrilov's. Given by doctrine, not quoted [[OWED: read Gavrilov on the Ambrose passage
+and check the rereading the chapter rests on]].
 
 [^4]: Charles Taylor, *A Secular Age* (Cambridge, Mass.: Belknap Press, 2007); the *porous* /
-*buffered* distinction is his and is introduced in this book at VI.3, where the word-collision with
-III.4's unrelated sense is declared.
+*buffered* distinction is his. Given by doctrine, not quoted.
 
 [^5]: Elizabeth L. Eisenstein, *The Printing Press as an Agent of Change: Communications and
 Cultural Transformations in Early-Modern Europe*, 2 vols. (Cambridge: Cambridge University Press,
 1979). The fixity argument and its consequences for standardisation, cumulative correction and the
-formation of a non-face-to-face scientific community are the work's governing thesis, given here by
-doctrine.
+formation of a non-face-to-face scientific community are the work's governing thesis. Given by
+doctrine, not quoted.
 
 [^6]: Adrian Johns, *The Nature of the Book: Print and Knowledge in the Making* (Chicago: University
-of Chicago Press, 1998). The claim that fixity is *transitive rather than inherent* — that it must
+of Chicago Press, 1998). The claim that fixity is *transitive rather than inherent*, that it must
 be recognised in order to exist, and that the recognition was a social achievement not general until
-well into the eighteenth century — is Johns's central counter-thesis to Eisenstein and is the
-version this chapter adopts.
+well into the eighteenth century, is Johns's central counter-thesis to Eisenstein. Given by doctrine,
+not quoted [[OWED: check in Johns that the claim is "not inherent" and not "not real", and that
+"transitive" is his word, with page]].
 
 [^7]: Iain McGilchrist, *The Master and His Emissary: The Divided Brain and the Making of the
 Western World* (New Haven: Yale University Press, 2009). The historical argument occupies the book's
-second part; the account of the Reformation given here — individual scripture reading and literal
+second part; the account of the Reformation given here (individual scripture reading and literal
 sense strengthening a rule-bound, text-driven, univalent mode, and the rejection of image and
-metaphor removing the other mode's food — is his, reported here from secondary accounts. **This chapter takes his conclusion that two modes
-of attention yield two worlds rather than two views of one, and declines his hemispheric mechanism**,
-which is an anatomical claim this book does not make and does not need.
+metaphor removing the other mode's food) is his. Given by doctrine, not quoted [[OWED: the account was
+assembled from secondary accounts; read the Reformation chapter and check the account and the "two
+worlds" conclusion against it]].
 
 [^8]: Eric A. Havelock, *Preface to Plato* (Cambridge, Mass.: Belknap Press, 1963). The argument
 that the formulaic and metrical apparatus of Homeric verse is a memory technology rather than a
 literary style, and that Plato's quarrel with the poets is a jurisdictional dispute between
-technologies of knowing, is Havelock's.
-
-⚠ **AXIS NOTE — the reader is inside two renders and only one of them is this chapter's.**
-VI.6 owns *the reader is inside this render while reading* for the **algorithmic** case, where the
-point is ethical and urgent because the filter is editing itself against a particular reader in real
-time. VI.4 takes the same posture for the **print** case, where the point is neither ethical nor
-urgent but **demonstrative** — the reader can be shown the render by being asked to notice what they
-are doing, which is not available for any other era in Book VI. Neither chapter restates the other.
-VI.6 does not need to re-establish that the reader is embedded; VI.4 does not touch the ethics.
-
----
-
-*On the grade of the sources above.* Knox, Gavrilov, Burnyeat,
-Eisenstein, Johns, McGilchrist and Havelock are named **from general knowledge and standard
-reference scholarship. None of their texts was consulted at first hand, and nothing above is a quotation**
-except the rendering of Augustine at [^1], which is marked as a rendering and not as a translation.
-⚠ **Not one of the historians below was read at first hand for this chapter.** Four items are flagged for reading rather than left at this grade:
-
-- **The Gavrilov rereading of Confessions VI.3**, because it is load-bearing for the whole first
-  beat and is reported here at second hand. If Gavrilov's reading of Augustine's motive is
-  contested, the beat's *positive* claim — that what was noticed was unreachability rather than
-  novelty — needs a different support, though the *negative* claim (the anecdote does not show
-  silent reading was new) rests on Knox independently and survives.
-- **Johns on fixity**, because the chapter uses him to reverse a thesis rather than to qualify it,
-  and because the strength of the reversal matters: "not inherent" and "not real" are different
-  claims and Johns is asserting the first.
-- **Havelock on Homeric metre as storage**, because the strong form — that the apparatus *is* the
-  memory system rather than assisting it — is the version used here, and the field has moved
-  considerably since 1963 on oral-formulaic theory.
-- **McGilchrist's Reformation chapter specifically**, because this chapter attributes to him a
-  historical argument about literacy and the literal sense, and the summary above was assembled from
-  secondary accounts of a very long book. The conclusion attributed to him is the one this chapter
-  relies on and it is the best-attested part; the route he takes to it is the part reported thinnest.
+technologies of knowing, is Havelock's. Given by doctrine, not quoted [[OWED: read Havelock for the
+strong form (the apparatus *is* the memory system), with pages]].
