@@ -66,7 +66,7 @@ making you feel weak was miscalibrated rather than you.
 ### II. What is left, which is a practice that does not require the sort
 
 The answer to *what do you do when you are being acted on by something you cannot see*
-is four moves, and every one of them is performable without knowing what is acting.[^1] That is the
+is four moves, and every one of them is performable without knowing what is acting. That is the
 property that makes them usable here — they are not diagnoses, they are responses that survive not
 having one.
 
@@ -110,7 +110,7 @@ established what is not being claimed: nothing is being said in favour of the fo
 Practically, that leaves a discrimination to make, and it cannot be made by how it feels, for all the
 reasons in Section I. It has to be made **behaviourally**, and the test is in the
 sentence that names the closing-end failure: sustained closing becomes self-reinforcing, and
-**the narrow channel begins to feel like the only channel.**[^2]
+**the narrow channel begins to feel like the only channel.**
 
 So the test is not *is this narrow* — of course it is narrow, that is what focusing is. The test is:
 
@@ -142,13 +142,14 @@ reliable, and it is the alliance move from Section II with a specific job: the t
 from outside and indistinguishable from inside. **Somebody who knew you two years ago is running a
 comparison you cannot run**, because you are the thing that changed.
 
-None of the three is decisive alone. All three failing at once has, in my experience of watching it,
+The three are offered as checkable, not as validated, and none of them is decisive alone. All three
+failing at once has, in my experience of watching it,
 never once been a false alarm.
 
 And this is where the Stoics' cut belongs, in the amended form Book VII left it in. The **dichotomy
 of control** — sort what is up to you from what is not, and spend yourself only on the first — is
 the oldest version of this chapter's advice and it survives, with one correction that matters more
-than it looks.[^3]
+than it looks.[^1]
 
 The cut is **chosen versus imposed.** It is not *contraction versus something else*, and the
 difference is the whole of Book VII's amendment: **what is imposed on you is not a contraction you
@@ -188,7 +189,7 @@ question** — *what sort of pain is it, and what is it doing to you* — which 
 in any language, from anybody still able to speak, and takes about ninety seconds. The clinician who
 asks it. The nurse on the ward who has watched this person for three days and can tell grief from
 dread from the thing that is dismantling them. `VII.5`'s own instrument, which separates the arrows
-and is the correct complement for exactly one of the distinctions this scale flattens. ⚠ **This is
+and is the correct complement for exactly one of the distinctions this scale flattens. **This is
 the sharpest case in the atlas of a complement that is free, immediate, universally available, and
 not asked for by the procedure** — nothing prevents the question except that the form has a box for a
 number and no box for an answer, and what has no box does not get collected, does not enter the
@@ -212,7 +213,7 @@ compression is exactly what makes it useful.** This is the whole shape of it, an
 cannot end in *use a better scale*. Suffering, described in full, is high-dimensional and
 incommunicable — that is the condition the scale was invented to defeat. Every dimension it discards
 buys a unit of transmissibility. **A scale that preserved the structure would preserve the problem it
-was built to solve.** ★ The eighth mode the census keeps separate, and the first in which the
+was built to solve.** The eighth mode the census keeps separate, and the first in which the
 exclusion is not a defect at all but the operating principle: of the previous seven, three fail at
 seeing — by saturation, by the wrong number of values, by a presupposed mechanism — and the other
 four fail at aim, at frame, at the loop, and at resolution. This one **succeeds**, and the success is
@@ -236,7 +237,7 @@ Book VII was clear that some suffering does not have a practice, and a practice 
 that rather than route around it, because the reader for whom this is currently true is the reader
 who will notice the routing.
 
-Affliction — the thing Weil separated from ordinary suffering — is not the top of the scale.[^4] It is
+Affliction — the thing Weil separated from ordinary suffering — is not the top of the scale.[^2] It is
 a different phenomenon, requiring the simultaneous presence of pain, anguish, and social degradation,
 and it does not hurt the self so much as unmake it. The instrument in the previous chapter of Book VII
 returns nothing here, and worse, returns the same nothing it returns for mastery.
@@ -291,45 +292,8 @@ the moves which survive not finding it are the ones worth having.**
 
 ---
 
-[^1]: **Being acted upon by the invisible — the four responses, in their
-order of depth:** acknowledge the limitation · develop sensitivity to indirect signals ·
-build navigational alliances · accept irreducible mystery. ★ **They are used here for a property
-nobody has named alongside them: every one of them is performable *without a diagnosis*,** which is what makes
-them the right material for a chapter whose whole premise is that the diagnosis is unavailable at the
-time. The alliance move's tell — *"the discomfort of genuine disagreement is the feeling of having
-your null space illuminated"* — is quoted for sense, and it is the sharpest line in the section.
-⛔ **The companion treatment of the invisible others is not used**: its central term was banned on the
-grounds that an analogy has to be made of something the reader already has, and the credit-and-refusal
-is spent in Book IV.
+[^1]: Epictetus [[OWED: the work and passage for the dichotomy of control]]. The dichotomy, and the
+amended form it takes here, are VII.5's. Given by doctrine, not quoted.
 
-[^2]: **The narrow channel feels like the only channel, and the being forgets that the wider
-landscape exists.** ★ That is set down as a description of
-a failure mode. It is used here as a **test**, which is a promotion rather than an import: what makes
-it operable is that *the wider landscape still existing for you* is checkable by a third party in a
-way that the felt quality of the focusing is not. ⚠ The three questions in this section are the
-chapter's own and are new here; they are offered as checkable rather than as validated, and
-the claim that all three failing together is diagnostic is **observational and unmeasured**, and is
-graded as such on the page rather than here.
-
-[^3]: Epictetus, and the dichotomy of control as Book VII received it — the argument is VII.5's and
-is referred to here rather than re-run. ⚠ **The correction is the load-bearing part and it was filed
-forward rather than discovered at the keyboard**: this chapter's brief carried *imposed contraction*
-as a beat, and that phrase became **false** the day VII.5 shipped, because VII.5's own prose makes
-affliction explicitly *not* a contraction the sufferer performed. ⛔ The cut survives; the second term
-does not sit on the contraction axis. ★ The consequence drawn here is not inherited and is this
-chapter's: **a teaching that instructs a person to sort the up-to-me from the not-up-to-me, delivered
-to someone whose sorting apparatus is what has been compressed, bills the imposed to the chosen** —
-and the resulting conclusion (*the sorting was available and I did not do it*) is a shame arrow
-installed by good advice. That is the most common injury this particular tradition does, it is done by
-its best material, and naming it is the only reason the tradition is mentioned here at all.
-
-[^4]: Simone Weil's *malheur*, and Book VII holds the argument: affliction requires the simultaneous
-presence of physical pain, psychological anguish and social degradation, and is not a severity but a
-kind. ⚠ **This chapter takes only what the practice needs and re-argues none of it** — the two-arrow
-analysis, the aperture-of-experience result, the refusal of the meaning-move and the census card on
-the two-arrow instrument are all VII.5's and are cited rather than restated. ★ The one thing added
-here is a consequence of Weil's third condition that Book VII did not need and a practice chapter
-does: **if social degradation is constitutive of affliction rather than incidental to it, then the
-only reliable countermeasure is another person's presence, and that is not an instruction the
-sufferer can carry out.** It is the reason this chapter ends addressed to somebody other than its
-reader, which no other chapter in this book does.
+[^2]: Simone Weil's *malheur*: the argument, and Weil's sources, are VII.5's. Given by doctrine, not
+quoted.
