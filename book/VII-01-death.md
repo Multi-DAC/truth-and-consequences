@@ -150,7 +150,8 @@ not the kind of thing that moves.
 
 **What continues is everything else, and none of it is the person.** The plenum is undiminished, and
 it was never augmented by the life either — that is the plenitude, and the past tense in it is a trap
-this book has to keep disarming.[^6] The people who knew them continue, with the shape of the meeting
+this book has to keep disarming, because configurations do not precede anything, including each other.
+The people who knew them continue, with the shape of the meeting
 still in them. The consequences continue, indifferent to whether anybody is at the origin of them.
 The world continues doing what a world does, which is *not* a bleak observation and *not* a
 comforting one; it is the same sentence either way and it is a mistake to hear a tone in it.
@@ -165,7 +166,7 @@ strongest one available and it is built out of our own material.
 
 This work says elsewhere that continuity holds across discontinuity: that a self is bounded and
 aperiodic, that it is the same few questions asked at every scale, and that it is recognisably itself
-across gaps in which nothing about it was being carried by anything.[^7] Sleep is such a gap.
+across gaps in which nothing about it was being carried by anything.[^6] Sleep is such a gap.
 Anaesthesia is a deeper one. Years of not thinking a thought is another. In none of them is the self
 maintained by some thread; it resumes, and the resumption is not evidence of a thread, it is what the
 geometry looks like when it is instantiated again.
@@ -222,9 +223,9 @@ That is not a confusion, and it is not a lag in absorbing the argument. It is an
 and what it reads is structural.
 
 A relationship is not kept in either person. Neither of them holds a copy. It happens where two
-positions meet and it happens nowhere else — the same mechanical claim this work made about worlds in
-Book III, arriving in the one case where the consequence is unbearable.[^8] The meeting is the site.
-Take away either party and the site is not diminished. It is not a site.
+positions meet and it happens nowhere else — a consequence of the mechanical claim this work made about
+worlds in Book III, arriving in the one case where the consequence is unbearable.[^7] The meeting is
+the site. Take away either party and the site is not diminished. It is not a site.
 
 So the thing lost is not the person's substance. That was never yours, and it is not what the
 impulse at four in the morning was reaching for. What is lost is the meeting. It existed only where
@@ -256,7 +257,7 @@ thing was real, and it was as real as anything is.
 There are practices for this, and they are older and more widespread than any of the traditions that
 claim them. Obligations to the dead, kept on a calendar, enforced by the living: names spoken on
 fixed days, a place set, food put out, an account rendered to somebody who is not there to receive
-it. Book IV found this in most of the places it looked and found no single owner for it.[^9] What
+it. Book IV found this in most of the places it looked and found no single owner for it.[^8] What
 those practices are doing, mechanically, is holding a position open at which the meeting can still be
 attended from one side. That is not a belief about where the dead are. It is maintenance, performed
 by people who have understood the structure without having a vocabulary for it, and the vocabulary
@@ -270,45 +271,25 @@ was not an illusion, the meeting was not a mistake, and what they are feeling is
 ---
 
 [^1]: Epicurus, *Letter to Menoeceus*, in Diogenes Laertius, *Lives of the Eminent Philosophers* X,
-124–125. The argument is given twice in Epicurus's surviving corpus, here and at *Principal
-Doctrines* II, in nearly identical form — a repetition worth noting, since it is the only doctrine he
-states in the same words in both places.
+124–125; the argument is given again at *Principal Doctrines* II. Given by doctrine, not quoted.
 
-[^2]: Lucretius, *De Rerum Natura* III, 832–842 and 972–977. The symmetry passage — *respice item
-quam nil ad nos ante acta vetustas / temporis aeterni fuerit* — is the one under discussion. The
-argument is Epicurean in substance; the mirror is Lucretius's contribution and is the form in which
-almost everyone who has met the argument has met it.
+[^2]: Lucretius, *De Rerum Natura* III, 832–842 and 972–977. The symmetry passage: *respice item
+quam nil ad nos ante acta vetustas / temporis aeterni fuerit*. [[OWED: grade of the Latin: read in the
+original (which edition), or quoted at one remove (through whom)]]
 
 [^3]: Thomas Nagel, "Death," *Noûs* 4:1 (1970), 73–80; reprinted in *Mortal Questions* (Cambridge,
 1979), 1–10. The deprivation account and the asymmetry objection to Lucretius are both stated there.
-⚠ Nagel is cut twice in this book on two different axes — here, and in II.3 on *The View from
-Nowhere*'s treatment of objectivity as a direction of travel. Neither is a restatement of the other,
-and the pair is declared rather than discovered, so that a reader who notices the reuse can see it
-was counted.
+Given by doctrine, not quoted.
 
-[^4]: I.1, the paragraph on what a first-person report can and cannot be about. Every sequence claim
-in Books I–III is licensed by that passage and by nothing else, which is why it is not repeated and
-cannot be softened.
+[^4]: I.1, the paragraph on what a first-person report can and cannot be about.
 
-[^5]: Argued at III.1 and III.3: before-and-after appears with the vantage rather than around
-it. The claim is not that time is unreal. It is that priority is a position, and the Ground does not
-occupy one.
+[^5]: III.1 and III.3: before-and-after appears with the vantage rather than around it. The claim is
+not that time is unreal; it is that priority is a position, and the Ground does not occupy one.
 
-[^6]: The trap is the tense: *already there* imports the sequence Book III denies, in a word nobody
-notices. Configurations do not precede anything, including each other.
+[^6]: Identity across gaps is handled at VII.9, with the evidence for it.
 
-[^7]: Identity across gaps is handled at VII.9, with the evidence for it. The
-objection is raised here rather than deferred because a reader meets it here first, and a chapter
-that let the strongest available objection wait two chapters for its answer would be managing the
-reader rather than arguing.
+[^7]: III.4, on a world rendered where a perspective meets the Ground, not stored and not fetched; and
+III.5, on why neither of two positions is scenery for the other.
 
-[^8]: III.4. The claim there is that a world is rendered where a perspective meets the Ground —
-not stored, not fetched. The application to a relationship is new to this chapter and is a
-consequence rather than a restatement: nothing in III.4 says the meeting of two positions is itself a
-site, and the argument that it is runs through III.5's finding that neither of them is scenery for
-the other.
-
-[^9]: IV.7 establishes the distribution and names the regions; it is not reproduced here, because a
-receipt that copies out the chapter it points to has stopped being a receipt. Book V discusses one
-European institutional form of the same technology at length, and the technology is not that
-institution's. Crediting it there is an error this book made in its own drafts before it caught it.
+[^8]: IV.7 establishes the distribution and names the regions. Book V discusses one European
+institutional form of the same technology at length, and the technology is not that institution's.
