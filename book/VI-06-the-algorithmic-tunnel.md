@@ -10,7 +10,8 @@ chamber is sealed, it is getting tighter, and it explains the condition of publi
 
 Eli Pariser gave the frame its name in 2011 and it is one of the most successful pieces of
 vocabulary of the century.[^1] It is also, in the strong form just stated, the most thoroughly
-tested claim in the whole of media studies — and it has mostly failed the tests.
+tested claim in the whole of media studies — and it has mostly failed the tests. It named a real
+mechanism and mis-specified its magnitude and its location.
 
 That is not a comfortable sentence to write in a chapter whose entire subject is that renders
 differ. But this book has now taken three corrections in three chapters, and the discipline is the
@@ -70,7 +71,11 @@ inference drawn is that the algorithm was not doing anything.
 
 The direction has been run the other way, and by researchers this chapter has already cited.[^4]
 It matters enough to state before the turn rather than after it, because the result points the
-other way from the one this chapter is about to build on.
+other way from the one this chapter is about to build on. Liu, Guess and colleagues built a platform
+serving real YouTube videos, deliberately created filter-bubble and rabbit-hole conditions for some
+nine thousand participants, and found that "even heavy-handed (although short-term) perturbations of
+real-world recommendations have limited causal effects on policy attitudes." They argue that the
+burden of proof for algorithm-induced polarization has shifted.
 
 In February 2026, Germain Gauthier, Roland Hodler, Philine Widmer and Ekaterina Zhuravskaya
 published a field experiment on X that ran *both* directions.[^5] Just under five thousand active
@@ -117,6 +122,15 @@ The debunking literature was not measuring whether the filter works. It was meas
 turning it off restores what was there before.** It does not. That was reported as an absence of
 effect for two and a half years, and it is very close to the opposite: it is the signature of an
 effect that has finished writing itself into a substrate that does not need the writer any more.
+
+Two experiments have now switched the algorithm on, and they disagree, and nothing here settles it.
+Two differences are available. Liu and colleagues ran short sessions, and ran them on a platform with
+no persistent social graph, where the mechanism Gauthier and colleagues report — follows that
+outlive the algorithm — cannot occur, because there is nothing to follow. If that is the difference,
+their null measures the persuasion channel this chapter says is not the operative one, and is
+consistent with the structural claim rather than contrary to it. That is a hypothesis. And the
+structural claim rests on one experiment, on one platform, in one country, over seven weeks: a
+single study carrying a chapter's spine, which is the configuration this book distrusts elsewhere.
 
 ---
 
@@ -273,7 +287,8 @@ particular account of who intended it or what should be done about it.
 But it does not answer the ethical question, and neither does anything else currently on offer,
 which is why this chapter names it rather than resolving it. What is owed to a person by the party
 holding the inventory is genuinely open, the frameworks that exist address the wrong act, and the
-arrangement is running at global scale on approximately four billion people while the question sits
+arrangement is running at global scale on approximately four billion people [[OWED: a source for the
+number of people under algorithmic feeds]] while the question sits
 unformulated. VII.2 will take up what is owed to positions that cannot register that anything is
 owed to them. This is the inverse and it is nearer: what is owed to a position that *can* register
 it, is registering it right now, and cannot see the mechanism from inside.
@@ -329,7 +344,7 @@ from their neighbour's, so the exclusion cannot be recovered by comparing notes.
 stops being a public fact.** This is the era's actual novelty, and it is not personalization of
 content — it is individuation of absence.
 
-**COMPLEMENTS:** ⚠ **this is the card where IV.1's stated cost
+**COMPLEMENTS:** **this is the card where IV.1's stated cost
 arrives in full, and it is recorded rather than smoothed.** A complement here must be a position that
 sees a *distribution* rather than a person, because the exclusion is individuated and no single
 viewer holds enough of it. Three exist. **The operator's own instrumentation** sees the whole surface
@@ -358,7 +373,7 @@ misdescribed.
 switching the mechanism off is nothing, because the mechanism's product is downstream of it and
 persists without it. **What must be edited is what was accumulated, not what did the accumulating.**
 
-⚠ **Seam to VI.7:** the natural defence against a render you cannot see out of is to hold no model
+The natural defence against a render you cannot see out of is to hold no model
 at all — to treat every picture as one arbitrary tunnel among others and decline to stand anywhere.
 That posture has a name, a serious tradition behind it, and a price this book pays in full in the
 next chapter. It is not the answer, and the reason it is not is more interesting than the posture.
@@ -366,120 +381,45 @@ next chapter. It is not the answer, and the reason it is not is more interesting
 ---
 
 [^1]: Eli Pariser, *The Filter Bubble: What the Internet Is Hiding from You* (New York: Penguin
-Press, 2011). The term and the strong form of the claim are Pariser's; the empirical record
-summarized here is largely subsequent to the book and largely against it, which is a fate the book
-did not deserve — it named a real mechanism and mis-specified its magnitude and its location.
+Press, 2011). The term and the strong form of the claim are Pariser's. Given by doctrine, not quoted.
 
 [^2]: Eytan Bakshy, Solomon Messing and Lada A. Adamic, "Exposure to Ideologically Diverse News and
 Opinion on Facebook," *Science* 348, no. 6239 (5 June 2015): 1130–1132. N = 10.1 million US users.
-The quoted sentence — "individuals' choices played a stronger role in limiting exposure to
-cross-cutting content" — is from the abstract. The paper does not license the reading that the
-algorithm contributed nothing, and is often cited as though it did.
+The quoted sentence is from the abstract. Read in the original (abstract only) [[OWED: the full text,
+for the magnitudes of the decomposition: friends, ranking, and individual choice]].
 
 [^3]: Andrew M. Guess et al., "How do social media feed algorithms affect attitudes and behavior in
 an election campaign?" *Science* 381 (27 July 2023), doi:10.1126/science.abp9364. Three-month
 randomized substitution of reverse-chronological for algorithmic feeds on Facebook and Instagram
-during the 2020 US election. Large changes in exposure and engagement; null effects on issue
-polarization, affective polarization and political knowledge. Note the direction of the
-intervention — off only — which is the limitation [^5] identifies.
+during the 2020 US election. Read in the original (abstract only), with secondary summaries [[OWED:
+the full text, for the exposure and attitude results as the chapter reports them]].
 
 [^4]: Naijia Liu, Xinyi Hu, Yasemin Savas, Matthew Baum, Adam J. Berinsky, Allison J. B. Chaney,
-Christopher Lucas, Rei Mariman, Justin de Benedictis-Kessner, **Andrew M. Guess**, Dean Knox and
+Christopher Lucas, Rei Mariman, Justin de Benedictis-Kessner, Andrew M. Guess, Dean Knox and
 Brandon M. Stewart, "Short-term exposure to filter-bubble recommendation systems has limited
 polarization effects: Naturalistic experiments on YouTube," *PNAS* 122, no. 8 (18 February 2025),
 doi:10.1073/pnas.2318127122. Four experiments, ~9,000 participants, 130,000 experimentally
 manipulated recommendations, 31,000 platform interactions, on a custom YouTube-like platform
 serving real YouTube videos with the real recommendation algorithm's output captured and slanted.
-This is the **on**-direction: the design deliberately *creates* filter-bubble and rabbit-hole
-conditions rather than removing them, and does so specifically to break the supply-and-demand
-feedback loop the authors name as the confound in the off-only literature. Their verdict is the
-opposite of [^5]'s on-arm: *"even heavy-handed (although short-term) perturbations of real-world
-recommendations have limited causal effects on policy attitudes,"* and they argue the burden of
-proof for algorithm-induced polarization has therefore shifted.
-
-⚠ **Added Day 201, 2026-08-20, and the way it was found is the reason it is flagged rather than
-absorbed.** It was not found by reading; it was found by a citation-lineage query against the
-authors this chapter already cites — the same instrument that caught an unrelated miss in the
-Hessdalen work five days earlier. The mechanism of the original miss is measurable: [^3] has 330
-citations and surfaced in every search behind this chapter; this paper has 15 and surfaced in none.
-Search rank is a popularity measure, and within a research lineage popularity tracks age.
-
-**WHAT IS NOT RESOLVED, stated plainly rather than reconciled cheaply.** [^5] and [^4] both
-manipulate in the on-direction and disagree. Two differences are available and this chapter does
-not claim either settles it: [^4] runs short sessions on a synthetic platform with **no persistent
-social graph**, and the mechanism [^5] reports — users acquire durable *follows* that survive the
-algorithm's removal — cannot occur where there is nothing to follow. If that reading is right, [^4]
-measures the persuasion channel this chapter says is not the operative one, and its null is
-consistent with, not contrary to, the structural claim. **That is a hypothesis. Neither full text
-has been read**, and the note on grade below does not exempt this footnote from itself.
+Read in the original (abstract only) [[OWED: the full text, for the design (session length, the
+absence of a persistent social graph) on which the chapter's reconciling hypothesis rests]].
 
 [^5]: Germain Gauthier, Roland Hodler, Philine Widmer and Ekaterina Zhuravskaya, "The political
 effects of X's feed algorithm," *Nature* 652, no. 8109 (2026): 416–423,
 doi:10.1038/s41586-026-10098-2. Field experiment, N = 4,965 completing both surveys (from 13,265
-contacted), fieldwork July–September 2023, mean duration 7 weeks. Both directions run. All effect
-sizes quoted in this chapter are from this paper, as are the three quoted sentences. ⚠ **Corrected
-Day 190, on an outside read, and the correction is worth more than the word it changes.** This note
-and the body text said the trial was *stratified by baseline feed*. It was not: assignment was
-simple randomization with equal probability, and initial feed setting enters as a covariate — *"All
-specifications control for respondents' initial feed settings."* The paper's own balance table
-proves it, reporting a two-point imbalance in exactly that variable across arms (77% vs 75%), which
-a stratified design forecloses by construction. **The paper contains no instance of "stratif-" in
-any form.** Verified against the PMC full text (PMC13061628) rather than the abstract, which is the
-first full text read for this chapter and revises the grade note below by one source. The error ran
-in the safe direction — controlling is weaker than stratifying, so the chapter had *over*-credited
-the design — but it was an invented methodological detail, which is the defect class this book
-spends VI.7 diagnosing in other people.
+contacted), fieldwork July–September 2023, mean duration 7 weeks. Both directions run; assignment
+by simple randomization with equal probability, initial feed setting entering as a covariate. All
+effect sizes and quoted sentences attributed to the authors in this chapter are from this paper.
+Read in the original (the open-access full text, PMC13061628) [[OWED: the limitations and the
+discussion of external validity, read in full]].
 
 [^6]: Jennifer Allen, Baird Howland, Markus Mobius, David Rothschild and Duncan J. Watts,
 "Evaluating the fake news problem at the scale of the information ecosystem," *Science Advances* 6,
-no. 14 (3 April 2020): eaay3539. The 0.15% figure is of total daily media diet across mobile,
-desktop and television on a nationally representative sample — a much larger denominator than the
-platform-only figures usually quoted, which is the methodological point of the paper.
+no. 14 (3 April 2020): eaay3539. Read in the original (abstract only).
 
 [^7]: Nir Grinberg, Kenneth Joseph, Lisa Friedland, Briony Swire-Thompson and David Lazer, "Fake
 news on Twitter during the 2016 U.S. presidential election," *Science* 363, no. 6425 (25 January
-2019): 374–378. 1% of users accounted for 80% of fake-news exposures; 0.1% for 80% of sharing.
+2019): 374–378. The 1% / 80% and 0.1% / 80% figures are theirs. Read in the original (abstract only).
 
 [^8]: Shoshana Zuboff, *The Age of Surveillance Capitalism* (New York: PublicAffairs, 2019). Taken
-here for the commodity-form analysis only. Her account of intent, her historical periodization and
-her remedies are not adopted, and the argument of this chapter does not depend on any of them.
-
----
-
-*On the grade of the sources above.* Pariser, Bakshy, Guess, Gauthier,
-Allen, Grinberg, Zuboff and Liu et al. [^4] are named from **primary sources consulted at abstract and
-press-summary level on Day 190, not from full texts held at first hand.** ★ This is a
-**different and better grade than VI.1–VI.5**, all of which named their sources from general
-knowledge with nothing consulted. Here the bibliographic details, effect sizes, sample sizes and
-the three quoted sentences at [^5] were retrieved and checked against the publishing venue rather
-than recalled. **What has *not* been done: no full text has been read.** The Gauthier et al.
-figures come from the open-access PMC deposit, which is the full text; the Bakshy, Guess, Allen and
-Grinberg figures come from abstracts and reputable secondary summaries. Anything in this chapter
-that depends on a paper's *interior* — its robustness checks, its limitations section, its
-pre-registration — is unverified and is not relied on.
-
-⚠ **The reading behind this chapter fails in a third direction, and it is the sharpest of the
-three.** Zuboff and Hoffman are worked at length; the empirical literature the chapter leans on
-hardest to make its central negative case — Bakshy, Sunstein, Bail, Tufekci — is given by report
-and not by text. The chapter is best-read where it is least-sourced.
-
-★ **VI.4 had the topics and not the sources. VI.5 had the later discourse and not its history. This
-corpus has the indictment and not the evidence.** Zuboff at 52 and every empirical test of the
-mechanism at 0. The critique is thoroughly attested; the literature that would tell you whether the
-critique is *true*, in what magnitude, and in which direction, is absent entirely. That is the most
-dangerous of the three shapes, because unlike the other two it is **self-confirming**: a body of
-reading composed of critique and no measurement will return the same verdict every time it is
-consulted, and will never once produce the asymmetry in [^5], which is the finding that actually
-matters and which no amount of further reading in the attested material could have surfaced.
-
-Two items are flagged for reading rather than left at this grade:
-
-- **Gauthier et al. in full**, specifically the limitations and the discussion of external validity.
-  This chapter's central structural claim — that the product is the follow graph and outlives the
-  mechanism — rests on one experiment, on one platform, in one country, over seven weeks, and the
-  authors' own hedge about platform-specificity is quoted second-hand here. **A single study
-  carrying a chapter's spine is exactly the configuration this book distrusts elsewhere**, and it
-  should not be resolved by the fact that its result is convenient for the thesis.
-- **Bakshy et al.'s actual decomposition**, because "individuals' choices played a stronger role"
-  is a ranking and this chapter uses it as one, but the magnitudes were not retrieved and the
-  sentence would carry more if they were.
+here for the commodity-form analysis only. Given by doctrine, not quoted.
