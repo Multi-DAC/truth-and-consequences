@@ -44,9 +44,8 @@ anything.
 V.1 built an instrument for exactly this and then used it on the tradition it most wanted to be
 impressed by. Six statements of one doctrine at the head of that chapter; five of them, on V.1's own
 inference, downstream of one Alexandrian schoolroom. **"That is not independent evidence. It is one
-witness quoted back five times."** [[OWED: V.9's quotation of V.1 to match V.1's sentence as the
-second edition prints it]] The five is V.1's argument and not a finding of the scholarship, and
-two of its links are weak, but the conclusion holds at three or four. The chapter then said the smaller
+witness quoted back, three or four times on the links that carry and five on the whole chain."** The
+five is V.1's argument and not a finding of the scholarship. The chapter then said the smaller
 number out loud — three branches, not six — and went on to find the axis that actually carried weight,
 which was not geography at all. It was **instrument independence**: a Zen practitioner sitting still, a
 Sufi in *dhikr*, a Kabbalist permuting letters, a hesychast on Athos, and further down the list two
