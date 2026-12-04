@@ -21,7 +21,7 @@ failed attempt at exactly this — which half of what they already tried was loa
 
 ---
 
-### I. Three things that are not on offer, and the awkward fact that this book's own inheritance offered all three
+### I. Three things that are not on offer, and a framework near this one that offers all three
 
 Begin with the subtractions, because the reader has been promised for seven books that this account
 does not buy more than it has.
@@ -41,34 +41,31 @@ not play.
 office standing empty with your name over it, and no register in which your compliance is being
 recorded.
 
-Now the awkward part, and it is awkward enough that it should be said before the argument rather
-than buried in a note: **the material this book was quarried from supplied all three of those, and
-we are taking them back.**
+Now the awkward part, and it should be said before the argument rather than after it: **a framework
+standing on much of this book's ground can supply all three of those, and this one refuses them.**
 
-Its culminating section put the telos as *to overcome the very limitations that
-define its individuality and return to a state of integrated unity with its ground.* That is a summit, and
-it is the summit this book has refused since Book I, stated in our own voice under a heading
-reading *Reintegration*.[^1] Four subsections later it reverses itself — *the
-culmination is not a terminal state of static reintegration* — and says explicitly that it is
-refining the traditional teleological account. It is. It leaves the earlier statement standing
-anyway, thesis sentence and heading both, which is how a framework ends up holding two positions and
-citing whichever one the local paragraph needs.
+Take a framework of that kind. Its culminating section puts the telos as *to overcome the very
+limitations that define its individuality and return to a state of integrated unity with its
+ground.* That is a summit, and it is the summit this book has refused since Book I, stated under a
+heading reading *Reintegration*. Four subsections later it reverses itself — *the culmination is not
+a terminal state of static reintegration* — and says explicitly that it is refining the traditional
+teleological account. It is. It leaves the earlier statement standing anyway, thesis sentence and
+heading both, which is how a framework ends up holding two positions and citing whichever one the
+local paragraph needs.
 
 **This costs us something worth paying, and the currency is not correctness but originality.** Our
-refusal of the summit is right, and it is less unaccompanied than this manuscript has implied,
-because the earlier account arrived at the same conclusion by a different and weaker route: the impulse
-toward differentiation is as eternal as the impulse toward unity, so the oscillation never
-terminates. That is an argument from the perpetuity of a drive. Ours is an argument from what
-being-the-case requires. Ours is stronger, and it should be described as stronger rather than as
-solitary, because a book that presents an accompanied position as a lonely one has misrepresented
-the evidence in its own favour and will be caught by the first reader who checks.
+refusal of the summit is right, and it is not the only road to that conclusion: the same framework's
+reversal arrives there by a different and weaker route — the impulse toward differentiation is as
+eternal as the impulse toward unity, so the oscillation never terminates. That is an argument from
+the perpetuity of a drive. Ours is an argument from what being-the-case requires. Ours is stronger,
+and it should be described as stronger rather than as solitary.
 
-And then the third subtraction, which the earlier account does not merely fail to make but actively reverses.
-The same culminating paragraph reads:
+And then the third subtraction, which the same framework does not merely fail to make but actively
+reverses. The same culminating paragraph reads:
 
 > Every finite experience, no matter how painful or contracted, possesses ultimate meaning and
 > value. It contributes a unique and irreplaceable quality to the cosmic totality, imbuing all of
-> existence with profound and inalienable purpose.[^2]
+> existence with profound and inalienable purpose.
 
 That is an assignment. *Inalienable purpose* is a mandate in the strict sense — a point that holds
 whether or not anybody occupies a position from which it holds, issued to all of existence by
@@ -78,7 +75,7 @@ so there is nobody to have imbued anything.
 Two chapters ago this same passage was quoted in full and refused on a different charge. VII.5 took
 it apart as a **theodicy** — a justification of suffering assembled out of true steps, which is
 more dangerous than one assembled out of false ones, and which our framework is better equipped to
-build than a theist is to build the classical kind.[^3] That argument is not repeated here. **What
+build than a theist is to build the classical kind.[^1] That argument is not repeated here. **What
 is new is that the same six sentences carry a second and separable defect**, and it is worth pausing
 on the fact that they carry two. A culminating paragraph is where a framework tries to do
 consolation and purpose and closure at once, in the register of a coda, where nobody screens
@@ -116,36 +113,31 @@ tired.
 
 ---
 
-### III. The existentialist gets exactly that half wrong, and this book's own census already said so
+### III. The existentialist gets exactly that half wrong, and its own null space says so
 
 The tradition that told the reader to invent it is the existentialist one, and it is a great
 tradition that has been right about several things this book depends on. It was right that existence
 is not preceded by an essence, right that bad faith is the appeal to a nature one does not have, and
-right — as this account concedes in a passage that is better than the one it contradicts — that *the
-boundaries are generative. They create the conditions for experience, meaning, and value. Asserting
-individual existence is not delusion.*[^4]
+right — as the framework of section I concedes, in a passage that is better than the one it
+contradicts — that *the boundaries are generative. They create the conditions for experience,
+meaning, and value. Asserting individual existence is not delusion.*[^2]
 
 So where is the fault? Not in the freedom. In the solitude.
 
-And here is the part that ought to have been noticed years ago: **this project's own census card on
-that tradition names the fault, first in its list, and no chapter of this book has ever cited it.**
-That card covers the existential philosophy of suffering — Kierkegaard, Heidegger, Frankl, Weil —
-and the very first entry under its null space reads: *communal suffering (existentialism is almost
-entirely individualist — Kierkegaard's "single individual," Heidegger's Dasein, Sartre's pour-soi,
-Camus's rebel all face their crises alone; Ubuntu, intergenerational trauma, broken reciprocity are
-invisible).*[^5]
+**Draw the census card for that tradition, and it names the fault first in its list.** The card
+covers the existential philosophy of suffering — Kierkegaard, Heidegger, Frankl, Weil — and the very
+first entry under its null space reads: *communal suffering (existentialism is almost entirely
+individualist — Kierkegaard's "single individual," Heidegger's Dasein, Sartre's pour-soi, Camus's
+rebel all face their crises alone; Ubuntu, intergenerational trauma, broken reciprocity are
+invisible).*[^3] Frankl's three pathways to meaning — creative work, experiential encounter, and the
+attitude taken toward unavoidable suffering — are on the same card, and are the tradition's partial
+exception to its own blindness.
 
 Read that against the three-in-the-morning failure and the diagnosis is already complete. **The
 tradition that instructed the reader to author his own meaning has a structural blindness to the
 only thing that would have made an authored meaning hold.** Its heroes all fail alone because its
 instrument cannot render anybody else in the room. The reader did what the tradition told him and
 got the result the tradition's own null space predicts.
-
-This is the fifth or sixth time in this manuscript that a thing the book worked out has turned out
-to be sitting in the inherited material, unindexed, in a section nobody had reason to open. It stops being a
-coincidence at about the third. What it is evidence of is not that the inherited material is smarter than the
-book; it is that a census of null spaces, once built, contains findings its builder did not make,
-and nobody has been reading it as a place to look things up.
 
 ---
 
@@ -154,11 +146,11 @@ and nobody has been reading it as a place to look things up.
 Two positions competed for this reader before we did, and both took him seriously, and both lost him.
 They belong together because they fail at the same joint.
 
-**Opponent X: the absurd.** Camus states it cleanly. The absurd is not a property of the world and
-not a property of the mind; it is the confrontation between the human demand for meaning and the
-universe's unreasonable silence. The world is not absurd and man is not absurd — the *relation* is.
-And the honest response is neither suicide nor a leap into faith but revolt: to hold the
-confrontation open and live in it. One must imagine Sisyphus happy.[^6]
+**The first opponent: the absurd.** Camus states it cleanly. The absurd is not a property of the
+world and not a property of the mind; it is the confrontation between the human demand for meaning
+and the universe's unreasonable silence. The world is not absurd and man is not absurd — the
+*relation* is. And the honest response is neither suicide nor a leap into faith but revolt: to hold
+the confrontation open and live in it. One must imagine Sisyphus happy.[^4]
 
 Our answer is not that Camus is wrong about the silence. He is right about the silence — sections I
 and II of this chapter grant it in stronger terms than he does, because we have removed the intender
@@ -181,13 +173,13 @@ counterfactual we deny at the level of ontology**, and once the environment has 
 players, revolt stops being the highest available posture, because revolt is what you do when the
 only thing left in your control is your attitude, and it is not.
 
-**Opponent IX: the meaning crisis.** This one is much closer, and it is the rival worth taking most
-seriously, because it agrees with a great deal of the structure. The diagnosis is broadly this: what
-was lost in the modern West was not belief but *participation* — the practices, the ecology of
-ritual and attention and communal form through which people were embedded in something that
-answered. Meaning on this account is a matter of fit between an agent and an arena, cultivated by
-practices, and the crisis is the collapse of the practices rather than the falsification of a
-doctrine.[^7]
+**The second opponent: the meaning crisis.** This one is much closer, and it is the rival worth
+taking most seriously, because it agrees with a great deal of the structure. The diagnosis is
+broadly this: what was lost in the modern West was not belief but *participation* — the practices,
+the ecology of ritual and attention and communal form through which people were embedded in
+something that answered. Meaning on this account is a matter of fit between an agent and an arena,
+cultivated by practices, and the crisis is the collapse of the practices rather than the
+falsification of a doctrine.[^5]
 
 Almost all of that we accept, and Book VI is largely a long-form version of the historical half.
 The difference is one clause, and it matters.
@@ -218,7 +210,7 @@ same property being claimed for meaning three sections from now, arriving early.
 absurdism was reacting against — *"if there is no God, everything is permitted"* and *"there is no
 God, therefore nothing means anything"* are the same instrument producing its two available
 readings. It is also the instrument of every secular disenchantment narrative and of the reader at
-three in the morning. ★ **This is the second card in two chapters whose owners are fierce
+three in the morning. **This is the second card in two chapters whose owners are fierce
 opponents**, and it is worth naming as a kind: VII.7's node instrument is shared by libertarian,
 compatibilist and hard determinist. **In a debate that has run for centuries without moving, the
 parties are the people who agree most — they agree about the instrument, which is why they can
@@ -240,7 +232,7 @@ Book V's practice lineages, whose meaning is in the doing and survives the colla
 cosmological warrant they were once issued under, which several of them have now outlived. **These
 witnesses are everywhere and they are almost never asked, because the question this render puts to
 them — *by what authority?* — is one they have no answer to and do not need**, and the absence of
-an answer reads to the instrument as the absence of the thing. ⚠ **The complement is reachable and
+an answer reads to the instrument as the absence of the thing. **The complement is reachable and
 the interview is the part that goes wrong.** Ask what they do and how long they have done it; the
 render's own question returns nothing here and returns it confidently.
 
@@ -259,7 +251,7 @@ is invisible from inside because both questions are asked in the same words.
 **Mechanism of the exclusion:** what the render identifies with what. It identifies meaning with
 **authorization**. Given that identification, the absence of an authorizer is not evidence about
 meaning — it is *definitionally* the absence of meaning, and the conclusion arrives feeling like a
-discovery when it was carried in with the instrument. ⚠ **Distinguish this from the previous
+discovery when it was carried in with the instrument. **Distinguish this from the previous
 chapter's card, which fails differently and should not be collapsed into it:** the node instrument
 **saturates** — it has a range and plenitude is off the end of it. This one is not saturated; it is
 **binary in a domain with three values**, and reports confidently either way. Same family as VII.6's
@@ -285,7 +277,7 @@ The test is eternal recurrence: if you were told that this life, in every detail
 sentence and this hour, would recur infinitely and identically, would you be crushed by it or would
 you take it as the highest confirmation? The doctrine is not an astronomical claim. It is an
 instrument for measuring whether a person affirms his own life, and it is a brutally good one,
-because it removes every possible appeal to a better future in which the present is redeemed.[^8]
+because it removes every possible appeal to a better future in which the present is redeemed.[^6]
 
 Here is what our metaphysics does to it, and it is not what one would expect.
 
@@ -324,7 +316,7 @@ this chapter's positive thesis better than the chapter would have stated it alon
 MacIntyre's argument in *After Virtue* is that a human life is intelligible as an **enacted
 narrative** — that the unit of ethical assessment is not the isolated act but the life understood as
 a whole with a shape, and that the modern collapse into emotivism followed directly from losing the
-framework in which such a shape was legible.[^9] The consequence for us is one sentence:
+framework in which such a shape was legible.[^7] The consequence for us is one sentence:
 
 **Meaning is neither decreed from outside nor invented ex nihilo. It is what the traversal turns out
 to have been.**
@@ -340,7 +332,7 @@ audience of others whose lives are enacted in the same idiom. Withdraw them and 
 there is a sequence of preferences with nothing to make one better than another. That is emotivism,
 and it is the reader's three in the morning stated as a cultural diagnosis forty years early.
 
-⚠ **And the difference, which has to be stated or the borrowing is a theft.** MacIntyre's answer is
+**And the difference, which has to be stated or the borrowing is a theft.** MacIntyre's answer is
 **social and historical**: what holds a life together is a tradition, a community of practice, a set
 of virtues whose point is legible from inside a shared form of life. Ours is **structural**: what
 holds a life together is a terrain with real features, on which coherence is a fact rather than an
@@ -354,7 +346,7 @@ not need to win it to use his sentence.
 
 *(One link upstream sits Ricoeur, whose narrative identity and whose distinction between the self as
 sameness and the self as self-constancy are the apparatus VII.8's answer and VII.9's problem share.
-He belongs to the next chapter and is pointed at rather than spent here.)*[^10]
+He belongs to the next chapter and is pointed at rather than spent here.)*[^8]
 
 ---
 
@@ -363,14 +355,14 @@ He belongs to the next chapter and is pointed at rather than spent here.)*[^10]
 Now the positive account, and it comes down to a single property that the reader can check against
 his own history tonight.
 
-The sharpest statement of the position sits in the census, in the entry on what every framework's
-null space has in common:
+The sharpest statement of the position belongs in the census, as the entry on meaning in an
+inventory of what every framework's null space has in common:
 
 > Shannon information theory explicitly excludes meaning. Physics has no concept of purpose.
 > Mathematics has no concept of significance. Every framework treats meaning as either epiphenomenal
-> or as a category error. [Our] navigational framework — conscious attention as constitutive, not
+> or as a category error. Our navigational framework — conscious attention as constitutive, not
 > merely observational — is the assertion that **meaning is a real feature of configuration space,
-> not a projection onto it.**[^11]
+> not a projection onto it.**
 
 *A real feature, not a projection.* Take that seriously and a consequence follows immediately that
 neither of the failed accounts can produce:
@@ -449,85 +441,37 @@ gets asked about the reader.
 
 ---
 
-[^1]: **The journey of return, in the formulation this chapter refuses:** the ultimate goal, or telos,
-is to overcome the very limitations that define individuality and return to a state of integrated
-unity with the ground. ⚠ **A second and incompatible formulation stands beside it** — *the culmination
-is not a terminal state of static reintegration* — and that one is explicitly refining the traditional
-teleological account. It is; and the first sentence has gone on standing unrepaired. The
-manuscript had been using the half it agrees with. Filed for the Book VIII pass on the chapters that
-establish the telos: VIII.1 states it and must not present the refusal as unaccompanied.
-The specific correction owed is about **originality, not correctness** — our route (a metaphysics in
-which being-the-case requires a vantage cannot name the elimination of vantage as its goal) is
-stronger than the received one (the Promethean impulse is eternal, so the oscillation never terminates),
-and the honest claim is *stronger*, not *only*.
+[^1]: VII.5, where this same passage is quoted in full and refused as a theodicy under the standing
+prohibition, together with the finding that Book V's dissolution of the *God-shaped* theodicy is a
+narrower alibi than it looks and leaves the mechanical kind untouched.
 
-[^2]: **The culmination is the ongoing oscillation and not a terminal state** — stated in the body
-exactly as it stands here.
+[^2]: VIII.7, on the Fundamental Oscillation (Theorem 16) and its *do be do be do* formulation.
 
-[^3]: VII.5, where this same passage is quoted in full and refused as a theodicy under the standing
-prohibition, together
-with the finding that Book V's dissolution of the *God-shaped* theodicy is a narrower alibi than it
-looks and leaves the mechanical kind untouched. Not re-argued here. **The observation that the
-passage carries two separable defects — a theodicy and a mandate — is this chapter's**, and it is
-the reason a culminating paragraph deserves more screening than a body one rather than less.
+[^3]: Sartre's *pour-soi*, being-for-itself: Jean-Paul Sartre, *L'Être et le néant* (1943). Frankl's
+three pathways to meaning [[OWED: Frankl's work, edition and page for the three pathways]]. Given by
+doctrine, not quoted.
 
-[^4]: **The resolution of the mystic–existentialist debate**, taken as stated. ★
-Theorem 16 (the Fundamental Oscillation) and its *do be do be do* formulation are **VIII.7's**
-and are pointed at rather than spent here; this chapter needs only the verdict on which half of
-the existentialist survives.
-
-[^5]: **The census card for the existential philosophy of suffering — Kierkegaard, Heidegger,
-Frankl, Weil — NULL SPACE, first entry.** ★★ **The card diagnoses the exact defect
-this chapter's central argument turns on, and no chapter of this
-manuscript had used it before now.** Frankl's three pathways to meaning — creative work,
-experiential encounter, and the attitude taken toward unavoidable suffering — are on the same card
-and are the tradition's partial exception to its own blindness; `Frankl` occurred zero times across
-fifty-eight chapters, `Camus` zero, `MacIntyre` zero, `Sisyphus` zero, `eternal recurrence`
-zero. That pattern, sixth firing, and this time in a chapter whose plan predicted every one
-of the zeros — which is progress of a kind: the planning caught what the drafting would have missed,
-and it only caught it because someone counted.
- ⚠ **The receipt owed for Sartre, added Day 191:** *pour-soi* — being-for-itself — is Sartre's, from *L'Être et le néant* (1943), and it reaches this chapter **inside the census card's own sentence, not from a reading of Sartre.** That is the honest provenance and it is the reason he is not argued with here: the card cites him as an instance of existentialism's individualist default, this chapter takes the card's diagnosis, and **a name that arrives through a quotation is owed the note that says so.**
-[^6]: Albert Camus, *Le Mythe de Sisyphe* (1942): the absurd as the confrontation between the human
+[^4]: Albert Camus, *Le Mythe de Sisyphe* (1942): the absurd as the confrontation between the human
 demand for clarity and the world's *silence déraisonnable*; the refusal of both suicide and the
-philosophical leap; revolt as the sustained holding-open of the confrontation. ⚠ Receipt status:
-given from the argument rather than from the text in hand, and the endnote retrofit owes a primary
-check, particularly on the placement of the absurd in the *relation* rather than in either term —
-which is Camus's own emphasis and is what makes the objection in the body a fair one rather than a
-straw man.
+philosophical leap; revolt as the sustained holding-open of the confrontation. Given by doctrine, not
+quoted [[OWED: primary check of *Le Mythe de Sisyphe*, especially the absurd placed in the relation
+rather than in either term, and the locus of *silence déraisonnable*]].
 
-[^7]: The meaning-crisis discourse, characterised here at the level of its shared shape — meaning as
-participatory fit between agent and arena, cultivated by an ecology of practices, with the crisis
-diagnosed as the collapse of the practices rather than the falsification of a doctrine. ⚠ **Receipt
-status, and it is weaker than this book's usual and is marked rather than smoothed:** this is a
-living body of work by living authors, characterised from its general shape and not from a cited
-text, and the divergence claimed in the body — agnosticism about whether the arena is populated — is
-a claim about the *account's commitments*, not a quotation of anyone's position. It is stated as the
-place we differ so that a reader who knows the literature can check it and say we have it wrong. The
-retrofit owes a primary citation here more than anywhere else in this chapter.
+[^5]: The meaning-crisis discourse, at the level of its shared shape: meaning as participatory fit
+between agent and arena, cultivated by an ecology of practices, with the crisis diagnosed as the
+collapse of the practices rather than the falsification of a doctrine. Given by doctrine, not quoted
+[[OWED: a cited text (author, work, page) for the shared shape and for its agnosticism about whether
+the arena is populated]].
 
-[^8]: Nietzsche: *amor fati* (*Die fröhliche Wissenschaft* §276, 1882) and eternal recurrence (§341,
-the *demon* passage; *Also sprach Zarathustra*, 1883–85). ⚠ Receipt status: loci given from argument;
-primary check owed. The claim in the body that plenitude delivers the *feature* recurrence isolates
-without delivering recurrence itself — permanence without a cycle — is this chapter's and is not
-Nietzsche's; so is the consequence that the object of the love has changed from necessity to
-actuality, and with it the posture.
+[^6]: Friedrich Nietzsche, *Die fröhliche Wissenschaft* (1882), §276 (*amor fati*) and §341 (eternal
+recurrence, the *demon* passage); *Also sprach Zarathustra* (1883–85). Given by doctrine, not quoted
+[[OWED: primary check of the loci §276 and §341]].
 
-[^9]: Alasdair MacIntyre, *After Virtue* (1981): the narrative unity of a human life, the
+[^7]: Alasdair MacIntyre, *After Virtue* (1981): the narrative unity of a human life (chapter 15), the
 intelligibility of an action as an episode in a history, and emotivism as the residue left when the
-teleological framework is withdrawn. ⚠ Receipt status: from the argument; the retrofit owes a
-primary check, and it owes one on the *narrative unity* material specifically, which is chapter 15
-and is the part being used. The disagreement stated in the body — tradition as ground floor versus
-tradition as an instrument for reading a floor beneath it — is a real one and MacIntyre would not
-grant our side of it.
+teleological framework is withdrawn. Given by doctrine, not quoted [[OWED: primary check, chapter 15
+on narrative unity]].
 
-[^10]: Paul Ricœur, *Soi-même comme un autre* (1990): narrative identity, and the distinction
-between *idem* (sameness, permanence of the same) and *ipse* (selfhood, self-constancy through
-change). VII.9's problem. Pointed at, not spent.
-
-[^11]: **The universal null spaces, the entry on Meaning** — taken entire apart
-from the bracketed substitution of the framework's name. This is the positive half of the meaning
-claim, and it is the
-only place the claim is made about what meaning
-*is* rather than about what follows from the telos. ★ That it appears in an inventory of what *other*
-frameworks cannot see, rather than in the section on purpose, is the same pattern as note 5: the
-census contains findings its builder did not make.
+[^8]: Paul Ricœur, *Soi-même comme un autre* (1990): narrative identity, and the distinction between
+*idem* (sameness, permanence of the same) and *ipse* (selfhood, self-constancy through change). Given
+by doctrine, not quoted.
