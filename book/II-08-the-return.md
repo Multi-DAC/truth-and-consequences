@@ -73,7 +73,7 @@ And there is a further consequence, past the cosmology, which is the one this bo
 hardest — because it is the one that will be quoted back to us as agreement. **Their knowledge does
 not only end a predicament. It dissolves the many.** The *Gospel of Truth* says so without flinching:
 by knowledge the knower *purifies itself of diversity with a view towards unity, devouring matter
-within itself like fire.*[^3] Multiplicity is the impurity; oneness is the cure. **Ours runs the other
+within itself like fire …*[^3] Multiplicity is the impurity; oneness is the cure. **Ours runs the other
 way and has to.** The many are not a contamination to be burned off on the way home — they are what
 there is to be, and the whole of what the walking is for. A destination with no perspective left
 standing in it is not the fullest state available to anything. **It is the one state in which nothing
@@ -207,47 +207,21 @@ length refusing. Not how it ends. Who made it.
 
 ## Notes
 
-[^1]: Irenaeus of Lyon, *Adversus haereses* I.21.4, in the Ante-Nicene Fathers translation
-(Roberts–Rambaut). ⚠ **The numbering is Massuet's**, which is the scheme ANF and nearly all English
-citation follow; Harvey's edition divides the same text differently, and a reader sent to Harvey
-with a Massuet locus will not find the passage. This book has been bitten by exactly that once
-already and the scheme is therefore stated at every Irenaeus citation rather than assumed. The
-context matters and is not visible in the quoted clause: Irenaeus is reporting the Marcosian
-doctrine of redemption in order to attack it, and the sentence is his summary of an opponent, which
-is what makes the *Gospel of Truth* corroboration in the next note worth having.
+[^1]: Irenaeus of Lyon, *Adversus haereses* I.21.4, in Massuet's numbering (Harvey's edition divides the
+text differently), where Irenaeus summarises the Marcosian doctrine of redemption. The Ante-Nicene Fathers
+translation (Roberts–Rambaut) [[OWED: grade — was the translation read first-hand, or quoted at one
+remove?]].
 
-[^2]: *The Gospel of Truth*, Nag Hammadi Codex I,3, page 24, in Robert M. Grant's translation. The
-codex was among the thirteen recovered near Nag Hammadi in December 1945. The attribution to
-Valentinus himself is not settled and the body's *very possibly* is doing real work: the text is
-Valentinian beyond serious dispute, and Valentinus's own authorship is a strong minority position
-resting largely on Irenaeus's report (*Adv. haer.* III.11.9, Massuet) that the Valentinians had a
-gospel of that name. ⚠ The reference here is to the **codex page**, which is what the standard
-citation format gives together with a line range; the line numbers have **not** been checked
-against a critical edition for this note and are therefore not printed rather than guessed.
+[^2]: *The Gospel of Truth*, Nag Hammadi Codex I,3, page 24, in Robert M. Grant's translation. On the
+attribution to Valentinus: Irenaeus, *Adv. haer.* III.11.9 (Massuet), on the Valentinians' gospel of that
+name. Read in translation (Grant).
 
-[^3]: *Gospel of Truth*, NHC I,3, page 25, Grant translation — the same translation as the previous
-note, checked rather than assumed, because two quotations from one text in one chapter taken from
-two different English versions would make the shift in vocabulary between them look like a shift in
-the Coptic. The full clause continues past where the body cuts it: "…devouring matter within itself
-like fire and darkness by light, death by life." The cut is marked here because the omitted half
-strengthens the chapter's point rather than weakening it, and a reader is entitled to know which
-direction an ellipsis runs. Attridge and MacRae render the same passage "purify himself from
-multiplicity into Unity, consuming matter within himself like fire," which is the more common
-English and says the same thing.
+[^3]: *Gospel of Truth*, NHC I,3, page 25. Read in translation (Grant).
 
-[^4]: Paul, Colossians 1:19 — *in him all the fullness of God was pleased to dwell* — with the
-cognate statement at 2:9. *Pleroma* (πλήρωμα) is the same word in both the epistle and the
-Valentinian system, which is the whole of the difficulty: it is not a Gnostic coinage borrowed by a
-church, nor the reverse, but a term with two developed uses and no arbitrator. C. G. Jung's use is
-the third route by which a modern reader meets it — *Septem Sermones ad Mortuos* (privately
-printed, 1916), written in the Basilidean voice and opening on the Pleroma; Jung's later Gnostic
-reading runs through *Aion* (1951) and *Answer to Job* (1952).
+[^4]: Colossians 1:19, with the cognate statement at 2:9; *pleroma* (πλήρωμα) is the word in both and in
+the Valentinian system [[OWED: grade — which English version is quoted, and how was it read?]]. C. G.
+Jung: *Septem Sermones ad Mortuos* (privately printed, 1916), written in the Basilidean voice and opening
+on the Pleroma; *Aion* (1951) and *Answer to Job* (1952). Given by doctrine, not quoted.
 
-[^5]: James Ladyman and Don Ross, with David Spurrett and John Collier, *Every Thing Must Go:
-Metaphysics Naturalised* (Oxford: Oxford University Press, 2007). Ontic structural realism as taken
-above: relational structure is fundamental, individual objects are not, and a thing's identity is
-conferred by its position in the structure rather than brought to it. The break stated in the body
-is a break about *realism* and not about structure — their structure is what the mathematics
-quantifies over and is fully itself unobserved, which is precisely what makes their position a
-realism and this account not one. Attributing the position to the two named authors follows their
-own division of the book; the volume has four.
+[^5]: James Ladyman and Don Ross, with David Spurrett and John Collier, *Every Thing Must Go: Metaphysics
+Naturalised* (Oxford: Oxford University Press, 2007). Given by doctrine, not quoted.
