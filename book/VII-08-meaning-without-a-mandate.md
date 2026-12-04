@@ -356,11 +356,13 @@ Now the positive account, and it comes down to a single property that the reader
 his own history tonight.
 
 The sharpest statement of the position belongs in the census, as the entry on meaning in an
-inventory of what every framework's null space has in common:
+inventory of what every framework's null space has in common [[OWED: one decision with VII.5 and
+section I of this chapter: this entry is not in Book IV, and the passage is quoted from a text the
+reader cannot see; house it in the census or state it as a constructed example]]:
 
 > Shannon information theory explicitly excludes meaning. Physics has no concept of purpose.
 > Mathematics has no concept of significance. Every framework treats meaning as either epiphenomenal
-> or as a category error. Our navigational framework — conscious attention as constitutive, not
+> or as a category error. [Our] navigational framework — conscious attention as constitutive, not
 > merely observational — is the assertion that **meaning is a real feature of configuration space,
 > not a projection onto it.**
 
@@ -445,9 +447,14 @@ gets asked about the reader.
 prohibition, together with the finding that Book V's dissolution of the *God-shaped* theodicy is a
 narrower alibi than it looks and leaves the mechanical kind untouched.
 
-[^2]: VIII.7, on the Fundamental Oscillation (Theorem 16) and its *do be do be do* formulation.
+[^2]: The resolution of the mystic–existentialist debate, taken as stated [[OWED: one decision with
+VII.5 and the rest of this chapter: the framework's passages are quoted from a text the reader cannot
+see; state them as constructed examples or give them an owner]]. The Fundamental Oscillation
+(Theorem 16) and its *do be do be do* formulation are VIII.7's.
 
-[^3]: Sartre's *pour-soi*, being-for-itself: Jean-Paul Sartre, *L'Être et le néant* (1943). Frankl's
+[^3]: Sartre's *pour-soi*, being-for-itself, from *L'Être et le néant* (1943), reaches this chapter
+inside the census card's own sentence, not from a reading of Sartre: quoted at one remove (through
+the census card). Frankl's
 three pathways to meaning [[OWED: Frankl's work, edition and page for the three pathways]]. Given by
 doctrine, not quoted.
 
@@ -459,11 +466,13 @@ rather than in either term, and the locus of *silence déraisonnable*]].
 
 [^5]: The meaning-crisis discourse, at the level of its shared shape: meaning as participatory fit
 between agent and arena, cultivated by an ecology of practices, with the crisis diagnosed as the
-collapse of the practices rather than the falsification of a doctrine. Given by doctrine, not quoted
-[[OWED: a cited text (author, work, page) for the shared shape and for its agnosticism about whether
+collapse of the practices rather than the falsification of a doctrine. The divergence the body claims,
+agnosticism about whether the arena is populated, is a claim about the account's commitments, not a
+quotation of anyone's position, and a reader who knows the literature can check it. Given by
+doctrine, not quoted [[OWED: a cited text (author, work, page) for the shared shape and for its agnosticism about whether
 the arena is populated]].
 
-[^6]: Friedrich Nietzsche, *Die fröhliche Wissenschaft* (1882), §276 (*amor fati*) and §341 (eternal
+[^6]: Nietzsche, *Die fröhliche Wissenschaft* (1882), §276 (*amor fati*) and §341 (eternal
 recurrence, the *demon* passage); *Also sprach Zarathustra* (1883–85). Given by doctrine, not quoted
 [[OWED: primary check of the loci §276 and §341]].
 

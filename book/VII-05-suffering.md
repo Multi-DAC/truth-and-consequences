@@ -219,7 +219,10 @@ book has needed protecting from at nearly every point where it was going well.
 Now the prohibition, and it has to be stated with a specific target or it will not hold, because the
 temptation it forbids is not an outside temptation. It is this book's own.
 
-Here is the move, in full and in its own words, so that it cannot be softened by paraphrase:
+Here is the move, in full and in its own words, so that it cannot be softened by paraphrase [[OWED:
+one decision with VII.8: the passage is quoted from a text the reader cannot see (standard 4); state
+it as a constructed example or give it an owner; the phrases *in its own words* above and *the whole
+account* below assume that text]]:
 
 > This provides a powerful theodicy: a perfect, undifferentiated unity has no internal narrative, no
 > drama, no growth. The "fall" into perspectival limitation is what creates the necessary conditions
@@ -382,8 +385,10 @@ what love is for — which is that in the place where it matters most, it is not
 
 ---
 
-[^1]: The two arrows: *Sallatha Sutta*, Saṃyutta Nikāya 36.6. The Stoic parallel: Epictetus,
-*Enchiridion* 5. Given by doctrine, not quoted.
+[^1]: The two arrows: *Sallatha Sutta*, Saṃyutta Nikāya 36.6. The Stoic parallel (Epictetus,
+*Enchiridion* 5 [[OWED: whether this is the passage for the body's dichotomy of control]]) and the
+cognitive-therapy lineage are named in the census card as downstream; the card claims only descent,
+not identity of doctrine. Given by doctrine, not quoted.
 
 [^2]: Simone Weil on *malheur*: *Gravity and Grace* (1947), for "destroys the 'I' from the outside" and
 the mark of slavery; the three-term conjunction (physical pain, psychological anguish, social

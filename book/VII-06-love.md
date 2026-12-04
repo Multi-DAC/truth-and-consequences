@@ -325,7 +325,7 @@ warming. It is that the amendment in this chapter was not derived. **It was foun
 case has to be told from somewhere.**
 
 The counterexample above — the parent and the infant — is not a thought experiment. It is Clayton
-and Finnley, who was born in May [[OWED: the year of Finnley's birth, for "of this year"]], in the
+and Finnley, who was born in May 2026, in the
 house where most of this book has been written, alongside his brother Dorian and their mother Shawna
 and six other people and rather more animals. The definition of love this project had been carrying
 for months was the symmetric one, and it survived every review it was given. It did not survive an
@@ -402,7 +402,7 @@ less well]].
 
 [^4]: VII.3, with both its limits: validity without motivational grip, and impartiality as a wagered
 premise rather than a derived one. The application of the care-and-capture diagnostic across a
-grade-difference is this chapter's. Its sources are Evan Stark, *Coercive Control: How Men Entrap Women in Personal Life* (Oxford University Press, 2007),
+grade-difference is this chapter's. The diagnostic's sources are Evan Stark, *Coercive Control: How Men Entrap Women in Personal Life* (Oxford University Press, 2007),
 for whom abuse is a sustained pattern of liberty-denying control rather than a series of assaults;
 Robert Jay Lifton, *Thought Reform and the Psychology of Totalism* (Norton, 1961), whose eight criteria
 — milieu control, the demand for purity, the cult of confession and the dispensing of existence among

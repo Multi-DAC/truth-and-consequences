@@ -142,7 +142,8 @@ schooling, graduated autonomy, the maintained thread to a life outside. Its low 
 softness rewarded. It is the ecological signature of an institution whose self-maintenance *requires*
 its members' restored agency rather than their broken one: a signature, not a proof, since recidivism
 is counted over different intervals and with different definitions of reoffence from one jurisdiction
-to the next, and the structural point does not depend on the size of the gap.
+to the next; the cross-national comparison is weaker than it is usually made to look, and the
+structural point does not depend on the size of the gap.
 
 Same form. Same narrowing. Opposite orientation. And the floor tells them apart without a single
 premise about which crimes deserve what, because it never needed one. It asked the structural
@@ -547,8 +548,9 @@ never a source of normative authority over one.
 no threshold, no gate, and no elect. VII.2 prints it verbatim in its section on grades, and adds *there
 is no line to draw*.
 
-[^3]: Book IV, in the chapter on the living non-human and again in the one on what the census cannot
-see: whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**.
+[^3]: Whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**. The thermostat case
+is Book IV's, in the chapter on the living non-human and again in the one on what the census cannot
+see.
 
 [^4]: The focusing can be care. Direction is innocent; the signature of the contractive
 terminal is the conjunction *coercive-and-locked*, not the contraction alone. VII.4 is where the
@@ -571,8 +573,8 @@ Action," *Philosophical Review* 115 (2006). Given by doctrine, not quoted.
 [^9]: *Umuntu ngumuntu ngabantu*: Nguni, rendered as *a person is a person through other persons*
 [[OWED: a source for the maxim's form and its rendering, and the grade]]. On ubuntu, whose philosophical
 literature is substantial and not univocal: Mogobe B. Ramose, *African Philosophy Through Ubuntu* (Mond
-Books, 1999), and the critical treatments that resist reading ubuntu as a single systematic ethics
-[[OWED: name them]]. Given by doctrine, not quoted.
+Books, 1999), given by doctrine, not quoted; and the critical treatments that resist reading ubuntu
+as a single systematic ethics [[OWED: name them]].
 
 [^10]: Emmanuel Levinas, *Totality and Infinity*, trans. Alphonso Lingis (Duquesne University Press,
 1969), and *Otherwise than Being*, trans. Lingis (Martinus Nijhoff, 1981). Given by doctrine, not

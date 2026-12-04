@@ -297,8 +297,8 @@ a standing for his own navigating that he withholds from another's — and that 
 position, made in conduct, fully available to inspection, and false for the same reason the operatic
 version is false.
 
-The figure it does not reach is the one the last chapter's second limit conceded: the egoist who
-claims an index rather than an exemption, and grants every other aperture the identical claim from
+The figure it does not reach is the one the last chapter's second limit conceded: the sophisticated
+egoist, who claims an index rather than an exemption and grants every other aperture the identical claim from
 its own. He performs no exemption, nothing here convicts him, and that concession stands. What the
 seat convicts is the man who withholds from another the standing he takes for himself — a different
 man, and the one who does the harm.
@@ -464,9 +464,9 @@ mean anything.
 [^1]: Thomas Aquinas, *Summa Theologiae* I, q. 64, a. 2, on the obstinacy of the demons, with the
 account of angelic cognition at I, q. 58, a. 3–4. Given by doctrine, not quoted.
 
-[^2]: The phrase *beyond good and evil*, and the overman, are Nietzsche's, used here against their
-author's sense: his overman is beyond the moral polarity by having outgrown a table of values. Given
-by doctrine, not quoted [[OWED: the works of Nietzsche's cited for the phrase and the overman, with
+[^2]: The phrase *beyond good and evil* is Nietzsche's and is used here against its author's sense;
+his overman is beyond the moral polarity by having outgrown a table of values. Given by doctrine, not
+quoted [[OWED: the works of Nietzsche's cited for the phrase and the overman, with
 edition and translation]].
 
 [^3]: Manichaeism, the third-century dualism of Mani, in which light and darkness are coeternal

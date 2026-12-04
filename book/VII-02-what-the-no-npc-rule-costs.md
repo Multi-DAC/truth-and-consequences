@@ -547,7 +547,9 @@ read as one.
 Leopold's move relocates rather than answers. Under the land ethic the river gets standing as a
 *member*, and what is owed is owed to the biotic community; the individual river's
 non-addressability never comes up because the individual river was never the unit. That is a real
-solution to a different problem, and it has a known cost that Leopold's critics named early: a
+solution to a different problem, and it has a known cost that Leopold's critics named early [[OWED: which critics, and where; first
+edition n.16 said only that the objection was pressed hard within environmental ethics within a
+generation]]: a
 holistic criterion can sacrifice the member for the integrity of the whole, which is the same
 structure as the sorting this chapter's second section refused, wearing green.
 

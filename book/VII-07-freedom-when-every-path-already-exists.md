@@ -393,7 +393,8 @@ That is a real thing to be and it is not the same as being a terminus, and the d
 exactly where you would expect: in the ethics. It is why the floor established at VII.3 is thin
 rather than high, why the distinction that carries the moral weight is *through* and *over* rather
 than *guilty* and *innocent*, and why this book's account of the two evils could not be a theory of
-desert.[^5] The reader who wants a metaphysics that underwrites blame in its retributive form should
+desert.[^5] The claim here is only that the non-termination of explanation at the agent is **why** the
+floor could not have been built on desert. The reader who wants a metaphysics that underwrites blame in its retributive form should
 know that this one does not, and that the loss is here, in this paragraph, rather than in the
 chapter where it was cashed.
 
@@ -424,9 +425,9 @@ it is a retreat to the only ground there is. That is a genuine defence of the mo
 strongest one available, and it does not fully rescue it, because the theorem as stated takes the
 retreat without giving this argument for it — it sidesteps and moves on, leaving the reader to supply
 the ontology that makes the sidestep legitimate. **The move is right and the warrant was left out.**
-The warrant rests on there being no stuff, only arrangement, and on Book II's account of
-being-the-case as requiring a vantage; a reader who rejects the no-stuff claim should read this
-second point as a hedge restated.
+The warrant depends entirely on there being no stuff, only arrangement, and on Book II's account of
+being-the-case as requiring a vantage, and it is not available to a reader who has not accepted
+those; a reader who rejects the no-stuff claim should read this second point as a hedge restated.
 
 **And the third: you never remove, but something on the other end of the traversal is in a shape it
 was not in before.** The previous chapter ended by putting this in public and it is the answer to
@@ -462,7 +463,9 @@ you and the view. They are what makes there be a view.
 
 Which means freedom has a ceiling, and the ceiling is not imposed from outside. **Expansion is real
 and it is bounded by the fact that the expander is a boundary.** Push far enough — and the framework
-is explicit that this is reachable rather than theoretical — and the null space goes to zero, and
+is explicit that this is reachable rather than theoretical, and reads nirvana, Christian mystical
+annihilation and high-dose ego death as independent reports of the same approach from different
+navigational traditions — and the null space goes to zero, and
 so does the identity that was doing the navigating. The being who could see everything would be
 everything, which is indistinguishable from nothing at all from the position of any particular
 being. This is the dissolution limit, and the verdict goes without hedging: it is
@@ -487,7 +490,9 @@ established: the path is the one part of the arrangement that is yours.
 
 ---
 
-[^1]: Theorem 6, Navigational Freedom, and its gloss, quoted in full.
+[^1]: Theorem 6, Navigational Freedom, and its gloss, quoted in full [[OWED: Theorems 5, 6 and 16
+(VII.7, VII.8, VIII.7) number a list no chapter states; add the list or drop the numbers, one decision
+across Books VII and VIII]].
 
 [^2]: Theorem 6 in full: free will is the capacity of a stream to navigate toward or away from its own
 coherence. The configuration space provides the possibility landscape; the stream provides the
