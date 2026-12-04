@@ -41,8 +41,9 @@ faces. **Correspondence was not a poetic technique in that world. It was the mec
 And there was a floor under your feet that was also a line in the sky. Below the Moon: generation
 and corruption, the four elements, change, decay, everything that begins and ends. Above the Moon:
 incorruptible matter in perfect circular motion, unchanging, ungenerated. The universe was not
-uniform. It had a boundary running through it about eighty diameters up, and on the far side of
-that boundary, nothing died.
+uniform. It had a boundary running through it about eighty diameters up [[OWED: the Moon's distance
+in the medieval model, in earth diameters, from Lewis or his sources]], and on the far side of that
+boundary, nothing died.
 
 Now hold that steadily for a moment and notice what a man inside it **cannot have.** He cannot have
 the experience of cosmic indifference. Not because he has argued himself out of it — because the
@@ -70,9 +71,11 @@ discrimination — clerics argued about false relics constantly, and the argumen
 relics can do anything* but *whether this one is what it is claimed to be.* That is the argument of
 someone operating a causal theory, not the argument of someone in a fog. Miracle in the developed
 scholastic account is not a violation of nature by something outside it. It is a superior order of
-causation operating on a lower one, which is the same shape as the Moon's sphere governing the
-tides — and the tides were understood as governance by the Moon, correctly, by the way, and by a
-route that included the correspondence doctrine.
+causation operating on a lower one [[OWED: a scholastic source for miracle as a superior order of
+causation]], which is the same shape as the Moon's sphere governing the tides — and the tides were
+understood as governance by the Moon, correctly, by the way, and by a route that included the
+correspondence doctrine. The scholastics were not unanimous on miracle, and the position tightened
+across the thirteenth century.
 
 So here is the load-bearing sentence of this beat.
 
@@ -221,7 +224,10 @@ things taken away. A thing was *built*, and it took the disciplining of a whole 
 inner life to build it, and calling the result "what was left" is the winner's description of a
 war.
 
-Taylor's pair of terms is the one this chapter has been circling from the first paragraph.
+Taylor's pair of terms is the one this chapter has been circling from the first paragraph. The
+second is not III.4's *buffered*, a render delivered slightly ahead of the present as a video buffer
+runs ahead of playback; the word here is Taylor's, and the two senses have nothing to do with each
+other.
 
 The **porous** self has no sealed boundary. Meanings, powers, influences, spirits and moods cross
 into it from outside, because they are *out there* to begin with. This is why a curse can land, why
@@ -293,7 +299,8 @@ about somebody else's render is an accusation, and a card about your own is an i
 > **COMPLEMENTS:** Every tradition in Book V, which trained people to receive rather than to
 > assign. Ethnography, which keeps returning from participatory cultures with reports it can only
 > file as belief. The aesthetic tradition from Kant forward, which is largely a four-century
-> attempt to give the buffered self a legal way to say *the beauty is in the thing*. And, quietly,
+> [[OWED: the span from Kant's aesthetics to now, in centuries]] attempt to give the buffered self a
+> legal way to say *the beauty is in the thing*. And, quietly,
 > the practice of the render's own operators, who routinely make private exceptions for art, for
 > landscape and for persons — which is a boundary being respected, not a refutation.
 > **BOUNDARY:** It holds wherever the question is *how does this work*. It fails wherever the
@@ -341,58 +348,30 @@ then taught them to prefer it there.
 ## Notes
 
 [^1]: C. S. Lewis, *The Discarded Image: An Introduction to Medieval and Renaissance Literature*
-(Cambridge: Cambridge University Press, 1964). The account of the spheres, the intelligences, the
-sublunary boundary and the inversion of *up* and *in* is Lewis's, given here by doctrine and not
-quoted. Lewis's own framing is that the model's chief quality is its orderliness, and that the
-medievals were organisers rather than dreamers — the correction this section leans on.
+(Cambridge: Cambridge University Press, 1964). The spheres, the intelligences, the sublunary boundary,
+the inversion of *up* and *in*, and the reading of the medievals as organisers rather than dreamers
+are Lewis's. Given by doctrine, not quoted.
 
 [^2]: Max Weber, *Wissenschaft als Beruf*, delivered as a lecture in Munich in November 1917 and
-published in 1919. The tram example and the comparison with the "savage" who knows his tools better
-are Weber's own illustrations of the point that disenchantment is not an increase in knowledge;
-they are given here by doctrine, not quoted, and the German phrase *die Entzauberung der Welt* is
-the only text reproduced.
+published in 1919. The tram and the comparison with the "savage" who knows his tools better are
+given by doctrine, not quoted [[OWED: locate both illustrations in the lecture, with the page, in the
+German or a named translation]]; the phrase *die Entzauberung der Welt* is the only text reproduced.
 
-[^3]: The "Great War" between Barfield and Lewis is a documented exchange of philosophical papers
-and letters running through the 1920s; it is named as such by both men and by the scholarship on
-the Inklings. Lewis's *Discarded Image* [^1] and Barfield's work in this section therefore stand in
-a closer relation than their placement in this chapter suggests.
+[^3]: The "Great War" between Barfield and Lewis: an exchange of philosophical papers and letters
+through the 1920s, so named by both men. Given by doctrine, not quoted [[OWED: a source for the
+exchange: an edition of the papers, or a study of the Inklings, with pages]].
 
 [^4]: Owen Barfield, *Poetic Diction: A Study in Meaning* (London: Faber & Gwyer, 1928). The
 argument about the undivided ancient meaning, the direction of semantic change from unity toward
-multiplicity, and metaphor as fossil rather than invention is the book's central thesis.
+multiplicity, and metaphor as fossil rather than invention is the book's central thesis. Given by
+doctrine, not quoted [[OWED: check in *Poetic Diction* the negative claim that no stratum shows
+*pneuma*, *spiritus* or *ruach* meaning breath alone]].
 
 [^5]: Owen Barfield, *Saving the Appearances: A Study in Idolatry* (London: Faber & Faber, 1957).
 The rainbow, the unrepresented, original participation, idolatry and final participation are all
-from this book.
+from this book. Given by doctrine, not quoted.
 
 [^6]: Charles Taylor, *A Secular Age* (Cambridge, Mass.: Belknap Press of Harvard University Press,
 2007). The subtraction story, and the porous/buffered distinction, are Taylor's; the argument that
 the modern condition is a construction with positive content rather than a residue is the book's
-governing thesis.
-
-⚠ **A word collision, declared rather than avoided.** *Buffered* is used at III.4 in an unrelated
-sense — a render delivered slightly ahead of the present, as a video buffer runs ahead of playback.
-Taylor's *buffered self* has nothing to do with that and the two must not be read together. The
-term is kept here anyway, because it is his and it is the standing one, and a book that renames
-another man's concept to protect its own vocabulary has made the reader's problem worse in order to
-make its own index tidier.
-
----
-
-*On the grade of the sources above.* Lewis, Weber, Barfield and Taylor are
-named **from general knowledge and standard reference scholarship. None of their texts was consulted at first
-hand, and nothing above is a quotation** — each is given by doctrine, with a date and a
-publisher. Three items are flagged for reading rather than left at this grade:
-
-- **Barfield's semantic claim**, because it carries the whole of beat three and is the deepest of
-  the three philological counts this book runs on. The claim that there is *no stratum* in which
-  *pneuma* means only breath is a strong negative about the historical record, reported here at
-  second hand, and a strong negative is exactly the kind of claim that decays into overstatement
-  when repeated. It should be checked in *Poetic Diction* directly.
-- **Weber's tram and the "savage" comparison**, because they are being used to reverse the popular
-  reading of his most-quoted phrase. If the illustrations are not his, the reversal is still
-  correct on the argument but loses its receipt.
-- **The scholastic account of miracle** as superior causation rather than violation of nature. It
-  is given above as the developed position and it is the thinnest thing in this chapter — the
-  scholastics were not unanimous, the position tightens considerably across the thirteenth century,
-  and no single source is cited because none was consulted.
+governing thesis. Given by doctrine, not quoted.
