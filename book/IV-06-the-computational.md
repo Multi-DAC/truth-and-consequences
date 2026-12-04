@@ -58,7 +58,7 @@ Bill first.
 
 **The objection.**
 
-It is John Searle's, it is forty-six years old, and it was aimed by name at the object printed in the
+It is John Searle's, it dates from 1980, and it was aimed by name at the object printed in the
 first five lines of this book's fourth part.
 
 In *Minds, Brains, and Programs* (1980) Searle is arguing against the position he calls strong AI,

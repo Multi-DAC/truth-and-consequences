@@ -137,7 +137,8 @@ that knows.** You are, at this moment, holding a description of the mechanism. I
 nothing. The clock still hangs. Knowing about the backdating does not put a seam in the picture,
 and knowing about the swapped photograph does not make your own reasons arrive with a label on
 them. The knowledge is real and it is not an instrument. It goes into the stack with everything
-else and is rendered along with the rest.
+else and is rendered along with the rest. That is the book's claim, not the literature's: an argument
+from the structure of the findings, and it should be read as one.
 
 ---
 

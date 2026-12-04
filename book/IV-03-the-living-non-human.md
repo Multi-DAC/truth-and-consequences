@@ -136,7 +136,8 @@ where the framework has something to say that it could not have said one chapter
 In the Malheur National Forest in eastern Oregon there is a single individual of the honey fungus
 *Armillaria ostoyae* covering something over two thousand acres — nearly four square miles of
 ground — aged, from how fast it grows, at somewhere between two and nine thousand years. Nearly all
-of it is thread. It is the largest organism anyone has found.[^6]
+of it is thread. It is the largest organism anyone has found [[OWED: a source for "the largest organism anyone
+has found", and on what measure]].[^6]
 
 A fungus does not have a shape it is growing toward. It has a rule about where to put the next
 hypha, applied at every tip at once, and the body is the accumulated history of that rule meeting the
@@ -211,7 +212,9 @@ window. Densely filled windows, seamless experience. Windows arriving nearly emp
 And there is one place the test runs clean on co-measured numbers, which is your own eye. At night
 you see with rods: refresh around fifteen per second, pooling over about a tenth of a second. In
 daylight, cones: refresh near sixty, pooling over something between fifteen and fifty milliseconds.
-The rate goes up fourfold and the window comes down fourfold and the product does not move. **You
+The rate goes up fourfold and the window comes down fourfold [[OWED: the integration figures given
+(about 100 ms; 15–50 ms) make the window ratio two- to nearly sevenfold; a psychophysics source for
+"fourfold"]] and the product does not move. **You
 change sampling speed by a factor of four every evening and time does not change texture at dusk.**
 
 Then the part that has to be told against ourselves, because it is the reason the finding is worth
@@ -367,7 +370,7 @@ including — especially — by the position it describes.
 [^1]: Jennifer Böhm, Sönke Scherzer, Elzbieta Krol *et al.*, "The Venus Flytrap *Dionaea muscipula*
 Counts Prey-Induced Action Potentials to Induce Sodium Uptake," *Current Biology* 26 (2016): 286–95: two
 action potentials shut the trap, the third triggers jasmonate signalling, and from the fifth the gland
-turns to hydrolases and transporters, scaled to the count. Given by doctrine, not quoted.
+transcriptome turns to hydrolases and transporters, scaled to the count. Given by doctrine, not quoted.
 
 [^2]: Böhm *et al.* (2016), for the two-spike threshold and the decay: the count is carried by a rising
 cytosolic signal that drains between excitations. The dependence on the speed of the deflection is from

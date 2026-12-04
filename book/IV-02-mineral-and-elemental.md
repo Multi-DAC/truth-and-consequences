@@ -57,7 +57,9 @@ A granite carries the pace of its own cooling in the size of its grains. A vein 
 pressure that opened the crack it filled. An agate carries the order its bands arrived in — in order,
 banded, unedited, none of it revised afterwards to make a better story. Ice carries actual air from
 a year eight hundred thousand years gone, sealed in a bubble, still that air.[^3] Strata carry the
-sequence of everything ever laid down on them, in the sequence it was laid down. There is no organ
+sequence of everything ever laid down on them, in the sequence it was laid down [[OWED: a petrology
+reference for granite grain against cooling rate, the quartz vein, agate banding and the order of
+strata]]. There is no organ
 in any animal that keeps a record at this fidelity over this duration, and it is not close, and it
 is not a contest.
 

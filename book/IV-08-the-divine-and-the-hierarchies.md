@@ -78,9 +78,10 @@ disqualifying the word its later title was built on.[^2] Eckhart's German sermon
 *Gott* — God as encountered, addressed, prayed to — from *Gottheit*, the Godhead, which is not encountered at all. Mahāyāna arrives at the same fence
 from the far side with *śūnyatā*: no phenomenon, including a god, holds independently.[^3]
 
-Five traditions and the same cut, from at most three lineages with no channel between them: Advaita
-and Mahāyāna are in documented contact, and Eckhart is downstream of the Dionysius this chapter reads
-below.[^4] On one side: the gods, who are met. On the other: something that is not met, and about
+Five traditions and the same cut, from at most three lineages with no channel between them —
+Advaita-with-Mahāyāna as one lineage, Kabbalah, the *Laozi*: Advaita and Mahāyāna are in documented
+contact, and Eckhart is downstream of the Dionysius this chapter reads below as a case, so he cannot
+also be called as a witness.[^4] On one side: the gods, who are met. On the other: something that is not met, and about
 which the traditions say, with unusual unanimity, that the word *entity* does not apply.
 
 **The census takes that cut and makes it load-bearing.** What is on the far side of it has no card
@@ -204,7 +205,8 @@ Read the whole span and not the last clause of it.
 The most detailed hierarchy of non-physical entities in the Western tradition opens by stating that
 how many there are is known only to God and not knowable by the author. It then says the nine come
 from *appellations* — the count is a count of names occurring in scripture, arrived at by reading,
-not by observation. And the arrangement into three triads is credited to a teacher: *our Divine
+not by observation. (*Scripture* is Parker's "The Word of God" for *ἡ θεολογία*: standard for
+Dionysius's usage, and still a translator's gloss doing argumentative work.) And the arrangement into three triads is credited to a teacher: *our Divine
 Initiator divides.* Not *I divide.* The section that follows attributes the grouping again, four
 more times, to somebody else.[^7] The teacher is Hierotheus, whom the scholarship takes to be a
 literary fiction of the same pseudonymous author, so the crediting is a fact about the text and licenses
@@ -287,7 +289,8 @@ extreme contraction, and they are all states in which attention flows in reliabl
 exploring. The constraint is elegant and is the sort of thing that makes a framework feel like it is
 working: total contraction is useless to a parasite, because a position that has stopped navigating
 generates nothing to take. The host has to be afraid and functioning, addicted and consuming. Which
-is, in every tradition without exception, what possession is reported to look like — agitation,
+is, in every tradition without exception [[OWED: a source for "in every tradition without
+exception"]], what possession is reported to look like — agitation,
 never stillness.
 
 That paragraph is the most persuasive-feeling thing in this chapter and it is where the book is in
@@ -352,7 +355,8 @@ and European *fae*: beautiful, dangerous, generous, lethal, in no fixed order. J
 which range from the numinous to the comic and resist sorting so thoroughly that the resistance is
 their most-noted feature. West African and Native American tricksters.[^9] The cross-cultural
 convergence is the strongest in this entire tier — every tradition on record reports morally
-ambiguous non-humans, and reports them as ordinary rather than exceptional.
+ambiguous non-humans, and reports them as ordinary rather than exceptional [[OWED: a source for "every
+tradition on record"; the four populations named are given by doctrine, not read]].
 
 **And that convergence is the least useful thing in the chapter, for a reason that is worth being
 precise about.**
@@ -511,13 +515,15 @@ Given by doctrine, not quoted.
 
 [^4]: The channel between Advaita and Mahāyāna: Gauḍapāda's *Māṇḍūkya Kārikā* (Gauḍapāda was the teacher
 of Śaṅkara's teacher) carries Mahāyāna vocabulary and argument, and Śaṅkara's Vedāntin opponents called
-him *pracchanna-bauddha*, a crypto-Buddhist. Given by doctrine, not quoted.
+him *pracchanna-bauddha*, a crypto-Buddhist, which is polemic, but polemic about a real contact. Given
+by doctrine, not quoted.
 
 [^5]: The Dionysian corpus is placed c. 480–530: it quotes Proclus (d. 485) and surfaces at the Colloquy
 of Constantinople in 532/533. Its author wrote as Dionysius the Areopagite, the Athenian converted by
 Paul at Acts 17:34, and addressed the treatises to "fellow-presbyter Timothy". It reached the Syriac and
 then the Arabic world through Sergius of Reshaina (c. 536); Jewish angelology has Merkavah and *3 Enoch*
-strata that precede it. Given by doctrine, not quoted.
+strata that precede it; Quranic angelology is not downstream of him at all. Given by doctrine, not
+quoted.
 
 [^6]: Pseudo-Dionysius the Areopagite, *On the Heavenly Hierarchy*, Caput VI, in *The Works of Dionysius
 the Areopagite*, Part II, trans. Rev. John Parker (London: James Parker and Co., 1899), pp. 23–24. Read

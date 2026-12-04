@@ -298,7 +298,8 @@ continuum to be the boring end.
 England Journal of Medicine* 317 (19 November 1987): 1321–29, from the Department of Anaesthesia at
 Harvard Medical School and Children's Hospital, Boston. On the rationale for withholding (that the
 neonatal nervous system was too immature for what was observed to be pain) and the recommendation that
-local and general anaesthesia be used during invasive procedures. Given by doctrine, not quoted
+the standard of care be re-evaluated in favour of local and general anaesthesia during invasive
+procedures. Given by doctrine, not quoted
 [[OWED: journal, volume, pages and date are checked; confirm the rationale and the recommendation on the
 article's own pages, then the grade becomes "read in the original"]].
 

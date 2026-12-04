@@ -158,7 +158,7 @@ the action for the result, since the emanated one is *sprul sku*, the word that 
 — is a twentieth-century Theosophical adaptation layered onto a fragment of Tibetan doctrine, and
 runs to us through her book rather than through any monastic curriculum. The atlas has not gone to a
 Tibetological primary source for this and grades it accordingly: encyclopedic and secondary, held at
-that strength, flagged for anyone who can do better.
+that strength, flagged for anyone who can do better.[^2]
 
 Which settles what the book calls these things. *Tulpa* is named once, here, credited to the
 tradition it was taken from and to the traveller who mistranslated it, and then not used as a term —
@@ -171,7 +171,7 @@ duty ever since for a practice its source language did not name, is a poor instr
 establishing that an entity is what it is said to be. It cannot even establish that about itself.
 
 The book's word is **thought-form**, which Besant and Leadbeater fixed in English with their book of
-1901, and which says what it means in two words the reader already owns.[^2] It is a tradition's word rather than
+1901, and which says what it means in two words the reader already owns.[^3] It is a tradition's word rather than
 the marketing layer's, and it is glossable, and those are the two tests.
 
 ---
@@ -265,7 +265,7 @@ the remainder, and if there is no remainder, the card is wrong.
 
 Here the atlas has to do something it has not had to do anywhere else in Book IV: refuse to average.
 
-Take a layout of the kind this subject produces: three readings of what persists after a death,
+Suppose a layout offers three readings of what persists after a death,
 presented as a scale of confidence — minimum, medium, maximum — as though a cautious reader should take the first
 and a bold one the third and everyone else something in between. They are not three settings on one
 claim. **They are three different claims, and they are not about the same thing, and the sliding is
@@ -285,7 +285,7 @@ in a defined area of mid-Wales and published the result in the *British Medical 
 "The hallucinations of widowhood": of two hundred and ninety-three people, 46.7 per cent reported
 encounters with their dead spouse — most often a sense of presence, sometimes seen, sometimes heard —
 and a third of the sample were still having them at interview [[OWED: no source for this clause at
-any grade; read Rees 1971 in full]].[^3]
+any grade; read Rees 1971 in full]].[^4]
 
 The finding that matters for the census is in the same paper and is usually left out of the citation.
 Sixty-nine per cent found the experiences helpful. Six per cent found them unsettling. **Which makes
@@ -307,7 +307,7 @@ in the plural and never cited. Beischel, Boccuzzi, Biuso and Rock, *Anomalous in
 by research mediums under blinded conditions II*, in EXPLORE, volume 11, number 2, 2015, pages
 136–142: fifty-eight readings, five levels of blinding, a significant difference between target and
 decoy readings at p = .01. It is a real study, methodologically more careful than its subject matter
-usually attracts, and it replicates an earlier result from the same group.[^4]
+usually attracts, and it replicates an earlier result from the same group.[^5]
 
 **And it is one small laboratory, and the prior against it is enormous, and none of that is the
 census's objection.** The census's objection is structural and it survives even if the result is
@@ -400,11 +400,11 @@ individually because they are individual. Norse practice had the *landvættir*, 
 one redaction of the Icelandic *Landnámabók* preserves a provision of the old heathen law requiring
 a ship to take down any prow-carving with a gaping mouth before it came in sight of land, so as not
 to frighten them — a record made around 1306 of a custom already centuries dead, which is the grade
-of the evidence and is stated rather than smoothed.[^5] Greece had dryads in named trees and nymphs in
+of the evidence and is stated rather than smoothed.[^6] Greece had dryads in named trees and nymphs in
 named springs. Indigenous animist traditions worldwide have their own, in numbers no catalogue will
 finish. And in the twentieth century the Findhorn community in Scotland reported working
 horticultural instructions received from what they called the devas of particular plants, which is
-the same claim arriving in a context with a control group available.[^6]
+the same claim arriving in a context with a control group available.[^7]
 
 Later occult literature gathers all of them under *elementals* and sorts them by the four classical
 elements. None of the traditions above needed that word or that sorting, and neither will this
@@ -612,7 +612,7 @@ and Ibn ʿArabī, he found a category the modern West had lost: an intermediate 
 al-mithāl, which he rendered in Latin as *mundus imaginalis* — "a world as ontologically real as the
 world of the senses and the world of the intellect, a world that requires a faculty of perception
 belonging to it, a faculty that is a cognitive function, a noetic value, as fully real as the
-faculties of sensory perception or intellectual intuition."[^7]
+faculties of sensory perception or intellectual intuition."[^8]
 
 The trouble was that any English or French word for that faculty dragged the whole thing back into
 fiction on arrival. As he put it, the faculty in question is "the one we must avoid confusing with
@@ -645,13 +645,18 @@ clause this chapter is in the market for.**
 In establishing the mode of being of what is in that world, Corbin writes, in Leonard Fox's
 translation: "It should be acknowledged
 that forms and shapes in the mundus imaginalis do not subsist in the same manner as empirical
-realities in the physical world; otherwise, anyone could perceive them."[^8]
+realities in the physical world; otherwise, anyone could perceive them."[^9]
 
 Read the *otherwise*. The reason nobody can check is built into the same sentence that establishes
 the thing — not appended later under pressure, not a retreat, but load-bearing structure. It is the
 identical shape as the standoff the previous chapter could not resolve: a claim whose confirming
 evidence is generated by the party making it, and whose failure to be confirmed by anyone else is
-predicted in advance by the claim.
+predicted in advance by the claim. That reading needs *could* — a claim about capacity. The earlier
+English version, condensed by the author's permission, has "otherwise anyone would have the right to
+perceive them": a claim about entitlement, that a mode of being requires an appropriate faculty and is
+not owed to every observer, which does not pre-emptively excuse anyone's failure to replicate. On that
+translation there is substantially less to refuse [[OWED: the French of the *Cahiers* text, 1964, for
+this clause: capacity ("could perceive") or entitlement ("the right to perceive")]].
 
 The atlas is in the market for that clause. It would excuse every entry in this chapter at a stroke:
 *of course the herdsman's report does not replicate; of course the mediumship result is small and
@@ -710,35 +715,39 @@ University Books edition and whose verso running head reads WITH MYSTICS AND MAG
 and Magicians in Tibet* (London: John Lane / The Bodley Head, 1931). Read in translation [[OWED: the
 translator of the English edition, for "read in translation (whose)"]].
 
-[^2]: Annie Besant and C. W. Leadbeater, *Thought-Forms: A Record of Clairvoyant Investigation* (London:
+[^2]: The Tibetan etymology — *sprul pa* as emanation, Sanskrit *nirmita*, *sprul sku* → *tulku* — and the
+correction that David-Néel took the action for the result: encyclopedic and secondary, given by doctrine,
+not quoted [[OWED: a Tibetan–English lexicographic source on *sprul pa* / *sprul sku*, and a philological
+treatment of the term's Theosophical adaptation]].
+
+[^3]: Annie Besant and C. W. Leadbeater, *Thought-Forms: A Record of Clairvoyant Investigation* (London:
 Theosophical Publishing Society, 1901). The word is older than the book: Annie Besant, "Thought-Forms",
 *Lucifer*, September 1896. Given by doctrine, not quoted.
 
-[^3]: W. Dewi Rees, "The hallucinations of widowhood," *British Medical Journal* 4, no. 5778 (2 October
+[^4]: W. Dewi Rees, "The hallucinations of widowhood," *British Medical Journal* 4, no. 5778 (2 October
 1971): 37–41. The abstract, read in the original: 227 widows and 66 widowers, in "a defined area, in
 mid-Wales"; "almost half the people interviewed had hallucinations or illusions of the dead spouse." The
 46.7, 69 and 6 per cent: given by doctrine, not quoted [[OWED: the three percentages are carried from
 secondary accounts; confirm them in the paper's full text]].
 
-[^4]: Julie Beischel, Mark Boccuzzi, Adam Biuso and Adam J. Rock, "Anomalous Information Reception by
+[^5]: Julie Beischel, Mark Boccuzzi, Adam Biuso and Adam J. Rock, "Anomalous Information Reception by
 Research Mediums Under Blinded Conditions II: Replication and Extension," *EXPLORE: The Journal of Science
 & Healing* 11, no. 2 (March–April 2015): 136–142: n = 58; P = .01 for blinded target against decoy
 readings; the design is described by the authors as quintuple-blinded. Given by doctrine, not quoted.
 
-[^5]: *Landnámabók*, in the Hauksbók redaction (written by Haukr Erlendsson, c. 1306–1308; the
+[^6]: *Landnámabók*, in the Hauksbók redaction (written by Haukr Erlendsson, c. 1306–1308; the
 thirteenth-century Sturlubók, c. 1275–80, does not carry the passage): the preamble to the Úlfljótslög,
 on ships with heads (*höfuðskip*) and their *gínandi trjónum*. Given by doctrine, not quoted.
 
-[^6]: The Findhorn community, Moray, from the late 1960s on [[OWED: an edition of the community's own
+[^7]: The Findhorn community, Moray, from the late 1960s on [[OWED: an edition of the community's own
 literature for the devas and the horticultural instruction; and whether any controlled comparison was
 run]].
 
-[^7]: Henry Corbin, "Mundus Imaginalis, or the Imaginary and the Imaginal," delivered at the Colloquium
+[^8]: Henry Corbin, "Mundus Imaginalis, or the Imaginary and the Imaginal," delivered at the Colloquium
 on Symbolism, Paris, June 1964, and printed in *Cahiers internationaux de symbolisme* 6 (Brussels,
 1964): 3–26. The English: Leonard Fox's translation, in Corbin, *Swedenborg and Esoteric Islam* (West
 Chester, PA: Swedenborg Foundation, 1995). Read in translation (Fox).
 
-[^8]: Corbin, as in the previous note, in Fox's translation. The earlier anonymous English version,
+[^9]: Corbin, as in the previous note, in Fox's translation. The earlier anonymous English version,
 condensed by the author's permission and printed in *Spring* (Zürich, 1972), reads "otherwise anyone
-would have the right to perceive them." Read in translation (Fox) [[OWED: the French of the *Cahiers*
-text, 1964, for this clause: capacity ("could perceive") or entitlement ("the right to perceive")]].
+would have the right to perceive them." Read in translation (Fox).
