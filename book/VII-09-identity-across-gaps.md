@@ -26,8 +26,9 @@ examined.
 
 Ask anyone what makes them the same person they were ten years ago and the answers converge on a
 single shape: **something got carried.** Memory is the usual candidate — Locke's, and still the
-folk theory three centuries later: I am the person who did that because I can remember doing it,
-and the chain of such rememberings is the self.[^1] The soul traditions offer a different carrier,
+folk theory three centuries later: I am the person who did that because I can remember doing it.[^1]
+Locke asked for a memory that reaches the deed itself; the later version, Parfit's among them, makes
+the self a chain of overlapping rememberings. The soul traditions offer a different carrier,
 continuous and indivisible. The neuroscientific version offers a third: a substrate, physically
 persistent, in which the pattern is stored between uses.
 
@@ -38,16 +39,18 @@ Derek Parfit spent a book taking that assumption apart with more rigour than any
 and the results are the background of this chapter.[^2] His method was to construct cases in which
 the carrier does something strange and then ask what we want to say. A machine scans you on Earth,
 destroys the original, and assembles an exact replica on Mars, psychologically continuous with you
-in every respect. Is that you? Now suppose the scanner malfunctions and does not destroy the
-original: there are two of you, equally continuous, and identity — which is a one-to-one relation —
-cannot hold with both. Something that was supposed to be the deepest fact about you turns out to
-depend on whether a machine on Earth happened to fire.
+in every respect. Is that you? Now suppose a newer scanner leaves the original standing and only
+damages its heart: you walk out, talk to the replica on Mars, and learn that you will die in a few
+days, and the replica, who seemed to be you a moment ago, now seems plainly someone else. Or divide a
+brain between two bodies: there are two of you, equally continuous, and identity — which is a
+one-to-one relation — cannot hold with both. Something that was supposed to be the deepest fact about
+you turns out to depend on what happened to a body on Earth, or on whether one person came out or two.
 
 Parfit's conclusion is the one this chapter builds on and it is worth stating in his own register
 because it is easy to soften: **identity is not what matters.** What matters in survival is
-psychological continuity and connectedness — Relation R — and the further question *but will it be
+psychological continuity and connectedness — Relation R — and in the hard cases the further question *but will it be
 me?* is, he argued, empty. Not unanswerable. Empty: there is nothing further to know once you know
-all the facts about connectedness. He described the conclusion as a liberation and said the walls of
+the facts about physical continuity and psychological connectedness. He described the conclusion as a liberation and said the walls of
 his glass tunnel had disappeared.
 
 We take Parfit's demolition and we do not take his replacement, and the reason is that Relation R is
@@ -261,8 +264,8 @@ it is not load-bearing here. The floor does all the work and it does it without 
 Forward: and this is the part that is new, and is the hand-off to Book VIII.
 
 **You owe your own future instantiations, and the obligation is real without being an obligation to
-a person who exists.** Not because they are you in some thick sense — Parfit is right that the
-further fact is empty, and this chapter does not try to restore it. The obligation is structural.
+a person who exists.** Not because they are you in some thick sense — Parfit is right that
+there is no further fact, and this chapter does not try to restore one. The obligation is structural.
 The attractor's shape is produced by the dynamics, the dynamics are what your orientation is doing,
 and the orientation you hold today is the initial condition for the trajectory that runs tomorrow.
 In a system with sensitive dependence, that is not a weak influence. It is the only influence there
@@ -340,19 +343,21 @@ difference between navigating and sightseeing.
 ---
 
 [^1]: John Locke, *An Essay Concerning Human Understanding* (1690), II.xxvii, "Of Identity and
-Diversity": personal identity as continuity of consciousness, extended by memory, and explicitly
-distinguished from identity of substance and identity of man. Locke's own position is more careful than
-the folk theory that descends from it, and this chapter uses him as the origin of that theory. Given by
-doctrine, not quoted. [[OWED: primary check of Locke, *Essay* II.xxvii, against this note and the body's
-"the chain of such rememberings is the self"]]
+Diversity", a chapter added in the second edition (1694): personal identity as continuity of
+consciousness, extended by memory, and explicitly distinguished from identity of substance and identity
+of man. Identity reaches "as far as this consciousness can be extended backwards to any past action or
+thought" (§9), and what "I cannot recollect" is no more mine than another's (§24): a direct reach, not a
+chain. Read in the original, in A. C. Fraser's edition (Oxford, 1894), vol. 1, from p. 439.
 
-[^2]: Derek Parfit, *Reasons and Persons* (1984), Part III: the reductionist account, the
-teletransportation and branching cases, Relation R (psychological connectedness and continuity with
-any cause), and the thesis that identity is not what matters in survival. The distinction this chapter
-draws — that Relation R removes the requirement of a *single indivisible* carrier but not the
-requirement of *transport* — is this chapter's characterisation and Parfit does not put it that way.
-Given by doctrine, not quoted. [[OWED: primary check of Parfit, *Reasons and Persons* Part III, against
-this note and the body's account of the cases and of the further fact]]
+[^2]: Derek Parfit, *Reasons and Persons* (1984), Part III: the reductionist account; Relation R,
+"psychological connectedness and/or continuity, with the right kind of cause", and, as a separate claim,
+with any cause (§79); the thesis that identity is not what matters in survival. The cases: Simple
+Teletransportation and the Branch-Line Case (§75), My Division (§§89–90); the overlapping chains (§78);
+the empty question (§79); no further fact (§94); the glass tunnel (§95). Half of the distinction this
+chapter draws is nearly Parfit's own: "the carrier of psychological continuity is not indivisible"
+(§89). The other half, that he did not remove the requirement of *transport*, is this chapter's
+characterisation, and Parfit does not put it that way. Read in the original (Oxford paperback, 1987
+corrected reprint), cited by section; printed pages not obtained.
 
 [^3]: Edward Lorenz, "Deterministic Nonperiodic Flow," *Journal of the Atmospheric Sciences* 20 (1963):
 bounded, nonperiodic trajectories with sensitive dependence on initial conditions, and the attractor as
