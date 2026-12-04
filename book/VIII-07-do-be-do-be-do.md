@@ -9,10 +9,11 @@ they are running in a life rather than listed on a page — and the shape is a r
 with being.** Not as a discipline you impose on the doing, and not as a reward at the end of it. As the
 actual structure of a consciousness that is getting anywhere at all.
 
-The book's source compressed this into three syllables and attributed the compression, with a straight
-face, to Frank Sinatra by way of Kurt Vonnegut by way of Alfred North Whitehead: *do be do be do*.[^1]
-The joke is load-bearing, so it is worth being clear about which part is the joke. That the phrase is a
-scat lyric is the joke. That the lyric is the correct formula is not.
+Compressed, the rhythm is three syllables, and the compression comes with a straight-faced attribution
+to Frank Sinatra by way of Kurt Vonnegut by way of Alfred North Whitehead [[OWED: the source of the
+Sinatra / Vonnegut / Whitehead attribution chain]]: *do be do be do*. The joke is load-bearing, so it
+is worth being clear about which part is the joke. That the phrase is a scat lyric is the joke. That
+the lyric is the correct formula is not.
 
 ---
 
@@ -32,8 +33,8 @@ absence, not blankness, but the perceptual state in which the boundaries you hav
 relax and what shows up is the field rather than the figures in it. This is the mode in which nothing
 happens and something is nevertheless the case.
 
-The gloss is the best short one available and it is worth having exactly: *being is the
-inhale, doing is the exhale, and consciousness is the breathing itself.*[^2]
+The best short gloss is a breath: being is the inhale, doing is the exhale, and consciousness is the
+breathing itself.
 
 Take the metaphor seriously enough to notice what it rules out. **You cannot inhale as a lifestyle.**
 A breath held at the top is not a deeper breath; it is a stopped one, and it kills you at almost exactly
@@ -50,15 +51,14 @@ the constant partial suppression of a rhythm that was going to happen anyway.
 
 ### II. The pair this book cannot use
 
-Here is where the argument nearly went wrong, and it went wrong in a way worth performing rather than
-quietly avoiding, because the error is available to any reader who has been paying attention and would
+Here is where the argument can go wrong, and the error is worth performing rather than quietly
+avoiding, because it is available to any reader who has been paying attention and would
 be *invisible* to one who has not.
 
 The natural way to write the oscillation, in the vocabulary this book has built, is: *radiance and
 contraction*. It sounds right. It has the correct shape — an opening and a closing, an outward and an
 inward, one word for the phase that reaches and one for the phase that gathers. It is also how the
-source glosses the oscillation at small scale, where it speaks of attention *expanding and
-contracting*.[^3]
+oscillation is naturally glossed at small scale, as attention *expanding and contracting*.
 
 **It is wrong here, and it is the one weld this book has already stood up an entire section to refuse.**
 
@@ -85,11 +85,10 @@ practice. Alternating.
 That sentence is not a rhetorical flourish; it is what the words mean here, and they mean it four
 chapters after they were defined.
 
-The defect has a name and a history in this account: one word, two referents. It is worth noting that
-it did not arrive here through carelessness. **It arrived by quotation.** The word is innocent
-where it was carried in from — a vocabulary with no ethical polarity for it to collide with, which used
-*contracted* in at least three unrelated senses across its own closing pages. Borrowing a term is borrowing whatever
-else it is attached to at the other end, and the other end is not visible from here.
+The defect has a name and a history in this account: one word, two referents. It does not need
+carelessness to arrive. **It arrives by borrowing.** *Contracting* is innocent in a vocabulary with no
+ethical polarity for it to collide with. Borrowing a term is borrowing whatever else it is attached to
+at the other end, and the other end is not visible from here.
 
 So the pair is struck. What replaces it is not a synonym.
 
@@ -185,7 +184,13 @@ helps is not more introspection. What helps is the thing VIII.6 established — 
 contractive rest has a signature that is almost always visible to somebody else first: it *costs someone*.
 Radiant rest costs nobody. If you cannot tell which one you are in, the question is not *how do I feel*;
 it is *who is currently paying for this* — which is *over* asked in civilian words, and unlike a feeling
-it has an answer you can go and find.[^4]
+it has an answer you can go and find.
+
+That test has a limit, and it is the sharpest one in the chapter: *who is currently paying for this*
+requires that somebody be paying. For a reader who is genuinely alone — no dependents, no colleagues,
+nobody with a claim — it returns nothing, and it returns nothing in exactly the direction that reads as
+a pass. That reader is not rare, and is not incidentally the one most likely to be sealing themselves
+in. This book has no second test to offer them.
 
 ---
 
@@ -229,7 +234,7 @@ went dead, which is the practice the previous seven chapters were.
 There is a claim this account has been organised around from the beginning and has, until now, been
 stated only in its parts. It belongs here, because the oscillation is the form it takes in a life.
 
-**Coherent multi-scale systems hold matters open until an informed measurement collapses them.**[^5]
+**Coherent multi-scale systems hold matters open until an informed measurement collapses them.**
 
 Every load-bearing word in that sentence was bought earlier in this book, which is the reason it can be
 said this way. *Open* is II.7's: a matter is open when more than one way it could go is still live, which
@@ -247,7 +252,9 @@ II.6's distance between where a thing is and where its own going is taking it, w
 Settling early makes the measurement at a grade that had not arrived yet; never settling leaves the
 matter live past the point where keeping it live was doing anything, which is §V's dead phase at the
 size of a whole system. **That is the part of the sentence that can be wrong**, and it goes wrong the
-day somebody finds a thing that holds to its own going better by settling sooner.
+day somebody finds a thing that holds to its own going better by settling sooner. This book does not
+contain the apparatus that would test it: a test has to declare how the distance is measured, and the
+shape of the space being compared on decides which measure is right.
 
 Held still, that same condition reads as a coupling, and the coupling is the form most of this book has
 used it in. A system has a *structure* — what it is, its boundaries, its form, the distinctions that make
@@ -307,9 +314,10 @@ because *do, then be, then do* on its own is a fortune cookie, and it stops bein
 know what is doing the oscillating, what the boundaries are made of, why there is nobody above the game
 to be doing this for, and what the other players are.
 
-The last image is the right one to end on, and it is taken alone, severed from the
-paragraphs around it, which this account has refused elsewhere and does not get to quietly re-adopt at
-the close.[^6] The image survives the severance intact:
+The last image is the right one to end on, read for what it says and no more. It says the music does
+not stop. It does not say the music is *for* anything: that would be the wholesale redemption of
+suffering VII.5 refused and the purpose imbued in all of existence VII.8 refused, and the distinction
+between the two readings is the whole subject of VII.8. Read for what it says, the image stands:
 
 > **a symphony that does not end, but plays on, *do be do be do*, forever.**
 
@@ -320,94 +328,3 @@ not resignation. It is to take the next breath, which you were going to take any
 once, and then get on with it — that the breathing was never the interruption of the work.
 
 It was the work.
-
----
-
-[^1]: **Frank Sinatra, via Kurt Vonnegut, via Alfred
-North Whitehead, compressed this into three syllables: *Do be do be do*. It is not a lyric. It is an
-ontological formula.** ★ The attribution chain is inherited and is preserved rather than tidied,
-including its order. **Whitehead occurs nowhere else in this manuscript** — he is credited here for the
-lineage of a phrase and is not otherwise an ancestor of this account, which is the honest version and
-the reason he is not in the ancestor register.
-
-[^2]: **Theorem 16, the Fundamental Oscillation:**
-*Consciousness, at every scale, oscillates between unity-directed and differentiation-directed modes.
-Being (the recognition of wholeness) and Doing (the creation of boundaries that enable movement) are
-not opposites but complementary phases of a single oscillatory process.* The inhale/exhale gloss
-belongs with it: *Being is the inhale — the recognition that it is all one room. Doing is the
-exhale — the creation of perspective, boundary, and therefore movement. Consciousness is the breathing
-itself.* ⚠ **The adjudication of the mystic/existentialist dispute is NOT re-run here.** It was
-spent at VII.8, which said in its own endnote that the theorem was being left for this chapter; the debt goes
-both directions and is now discharged. That adjudication is used for one thing only — its verdict that the target is
-neither maximum unity nor maximum separation but *optimal oscillation* — which is the warrant for
-§V's claim that the rhythm has no fixed period.
-
-[^3]: **On the oscillation across scales:** *within a single moment of
-consciousness, attention expanding and contracting.* ⛔ **Recorded here specifically to say where §II's
-struck pair came from, rather than to use it.** That *contracting* is innocent where it stands —
-no ethical polarity is attached to the word there — while the same vocabulary elsewhere uses *a contracted
-consciousness* for a third distinct thing, one paragraph from the image quoted at the close. This manuscript reassigned
-`contraction` to the ethical axis, and VII.4's *"The word that must not be welded to the other word"*
-built the fence between it and the focusing. Importing that gloss would have knocked the fence
-down from the opposite side, in the final chapter, twelve chapters after it was built. ★ **The general
-form is worth the endnote: a borrowed word arrives carrying whatever it is attached to at the other end,
-and the other end is not visible from the borrowing side.**
-
-[^4]: ⛔ **This chapter's null space, declared because the book's own rule is that every aperture
-has one and the closing chapter does not get an exemption from it.** Three things it cannot do.
-**(1)** It cannot tell you which phase you are in while you are in it. §IV says why, and the reason is
-architectural rather than a shortage of effort, so none of the introspection this book has already
-discounted will close it. **(2)** It gives no period, no threshold and no schedule, because §V's
-refusal of the metronome forbids one: it can say that a phase held past its life goes dead, and it
-cannot tell you when yours did. ⚠ **(3) And the sharpest, because it is a limit on the only test the
-chapter offers:** *who is currently paying for this* requires that somebody be paying. It is a real
-check — it converts a feeling into a question with an answer outside your own head — and it is
-**unavailable to a reader who is genuinely alone.** No dependents, no colleagues, nobody with a claim:
-the test returns nothing, and it returns nothing in exactly the direction that reads as a pass. That
-reader is not rare, and is not incidentally the one most likely to be sealing themselves in. **This
-book has no second test to offer them.** ★ Said here rather than covered, because a chapter that hands
-over one instrument and declines to say where it fails has done the thing Book VI spends eight
-chapters describing.
-
-[^5]: **The Coherence Principle. This is the statement VIII.4 deferred to this
-chapter**, and it is given in this manuscript's own words for a stated reason: the older
-wording routes the claim through *superposition*, a term this account has ruled out of its prose, on
-the ground that the term has no civilian life and so transfers authority rather than meaning. **A principle that cannot be
-said without a banned word has a problem, and the fix is not an exemption.** ⚠ **The fix is also not a subtraction, and the
-first attempt at this restatement was one.** That version delivered the structure/process coupling alone
-— the coupling, the multi-scale invariance, the diagnosability of decoupling before visible failure, all
-of which are real and all of which are kept above — and it dropped the *until*. The canonical claim has
-a **terminator**; a coupling with the terminator removed is a static statement wearing a dynamic one's
-clothes, and the note that shipped it said it *carried the same content*, which is the disclosure
-failure rather than the wording one. The statement above restores the terminator and pays for it in
-vocabulary the reader has held since Book II: **II.7 bought both *open* and *collapse* at length, and
-refused *superposition* in the same passage**, on the stated ground that a collapse is something the
-reader has already seen happen and a superposition is not. The word that was banned is still banned. The
-structure it was carrying is not. ★ `balance` and `harmony` are both refused in the text above for the same reason and it is the
-bicycle's: the condition is maintained dynamically, and every static metaphor for it smuggles in a
-resting point the account does not have. ⚠ **The comparative clause in the text above is the testable
-half of this, and the apparatus that would test it is not in this book.** It exists: the same claim
-has a formal statement in the foundational volume *The Coherence Principle*, at §9.1, where *nearer*
-is made exact as the divergence between the path a system actually took and the path its own bias
-implies, across a stated interval, for two systems set on one space. **That is the operational and
-test form; the sentence above is the canonical prose one**, and the split between them is the
-ordinary one between a principle and the law by which it is checked. ⛔ **Two things are owed with
-it.** The formal side does not fix a single divergence — which one is right is settled by the shape
-of the space being compared on, and that choice has to be declared for a comparison to mean
-anything. And the volume is unpublished, so this is a pointer **a reader cannot presently go and
-follow** — said plainly, because the book's own gate on self-citation is that an invoked thing must
-be written here in full and carry its weight on the page where it appears. ★ **It is. The sentence
-above is made in the text and does not rest on this note**, which is a locus and not a warrant.
-
-[^6]: **The culmination, the ongoing oscillation — closing sentence taken
-entire.** ⛔⛔ **The severance is deliberate and the surrounding text was read before the image was taken.**
-The paragraph immediately above the quoted line contains the theodicy in as many words — *"This provides
-a powerful theodicy… Every finite experience, no matter how painful or contracted, possesses ultimate
-meaning and value"* — and **VII.5 refuses exactly that move**, at length, on the grounds that an account
-which redeems suffering wholesale has stopped being able to see any particular instance of it. The same
-paragraph closes on *"imbuing all of existence with profound and inalienable purpose,"* which **VII.8
-refuses.** The image of the unresolved symphony does not depend on either claim: it says the music does
-not stop, not that the music is *for* anything, and the distinction between those two is the entire
-subject of VII.8. ⚠ Taking a good image out of a paragraph whose argument you have rejected is legitimate
-and is also exactly how an unearned consolation gets back into a book at the end — so the severance is
-stated here rather than performed silently.
