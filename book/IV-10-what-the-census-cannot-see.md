@@ -14,7 +14,7 @@ entry.
 
 The answer is that a whole tier is absent, that it sits immediately above the tier this chapter was
 given, and that **the way to find it was not to think harder about the list.** It was to put the
-list beside another list and count: a tiered list of the kind this territory produces, laid beside
+list beside the other list and count: a tiered list, laid beside
 the nine chapters. The entry it carries between the human and the boundary entities is named in none
 of the nine, and none of them declines it or defers it.
 
@@ -35,7 +35,7 @@ of the atlas would go back over the whole count and ask what it missed. Four dec
 chapters of counting, and now the return. One at a time, and two of the four come back different
 from how they went out.
 
-**One: we cannot see what we have no vocabulary for.** This was declared absolute — unestimable,
+**One: we cannot see what we have no vocabulary for.** This was declared as pure ∅ — unestimable,
 because estimating it would need the vocabulary we do not have, and a difference no word marks is a
 difference the book passes over *without the passing-over leaving a trace*.
 
@@ -87,7 +87,7 @@ It is still deferred and there is now a down payment on it, and the down payment
 chapter opened with. **The inheritance did not show up where it was expected.** It was expected in
 the content — in the census agreeing with a tradition about something, where the agreement might be
 an echo rather than a convergence. That is a real risk and it remains one. What actually happened is
-that the inheritance showed up in the *shape*: the chapter list follows a tiered list of that kind
+that the inheritance showed up in the *shape*: the chapter list follows the other list
 almost exactly, entry for entry, and it follows so closely that the one entry with no chapter
 produced no gap in the sequence.
 
@@ -103,14 +103,16 @@ you can see is an influence, and an inheritance you cannot see is a floor.
 
 **The tier that is missing, and what it contains.**
 
-A list of that kind puts, between the human entry and the boundary entities, an entry for
+The other list puts, between the human entry and the boundary entities, an entry for
 non-human intelligences that are physically manifest. Craft, artifacts, radar returns, physical
 traces. Encounter reports across cultures. Sensor data. Governmental acknowledgement in the last
 several years, in named hearings, on the record.
 
 It is a substantial entry. It carries three interpretive frames — visitors from elsewhere in
 physical space, travellers whose access is wider than ours and who intersect our slice of it, and
-navigators from a different position in time — and it declines, deliberately, to choose among them,
+navigators from a different position in time [[OWED: the list attributes this frame by name
+("the Burisch hypothesis"), a named and contestable attribution; carry the attribution into the body,
+or check it first]] — and it declines, deliberately, to choose among them,
 on the grounds that the framework does not require choosing. It carries a dual-frame problem stated
 with real care: reports of this kind must be held as *both* possibly literal and possibly
 encounters with stable features of the landscape, because a literal traveller passing through the
@@ -121,7 +123,9 @@ of this book is otherwise told a tier is missing and handed nothing to weigh it 
 a handful of cases, and which establish an unidentified track and not an occupant. **Testimony at
 scale**, cross-culturally convergent, which is the same grade this census has assigned to testimony
 everywhere else in it and gets no better treatment here for being modern. And **governmental
-acknowledgement** — named offices, hearings on the record, sworn statements — which sounds like the
+acknowledgement** — named offices, hearings on the record, sworn statements [[OWED: the list names its
+offices (AARO, Congressional hearings, Grusch testimony); carry the names into the body, or check them
+first]] — which sounds like the
 strongest of the three and is the weakest for this question, because it is evidence that an
 institution is investigating and testifying, which is a fact about the institution. What the
 tier is worth is Book V's problem. What it contains is this one's, and this is it.
@@ -161,7 +165,7 @@ given everywhere else can be trusted.
 
 It is not about the past. **The organ is working now, it operated on this census, and what it
 removed was not a hedge or a qualifier. It removed a tier.** The material in that entry is the
-single most reputationally expensive content in a list of that kind. It is the one where a reader's
+single most reputationally expensive content in the other list. It is the one where a reader's
 prior is loudest and least argued. And it is the one that vanished, from a census that had already
 given five thousand words to the interior life of a corporation and eight thousand to beings with no
 bodies, without the vanishing producing a sentence anywhere.
@@ -218,7 +222,7 @@ Two sentences about them have to be read exactly, because this book has learned 
 running that the damage in a piece of received text is never in the content and always in the
 connective tissue.
 
-The first is the one an entry of that kind gives them: *the persistent failure to produce physical
+The first is the one the other list gives them: *the persistent failure to produce physical
 specimens despite centuries of sightings is predicted by the framework if these entities' primary
 coherence is non-physical.*
 
@@ -249,14 +253,13 @@ everyone else is the softest available form of not taking somebody seriously. It
 because it felt like respect while it was being written. That is the whole mechanism, and there is
 no version of it that announces itself.
 
-The Sts'ailes account is an account of a co-inhabitant, and by the standard accounts of it a
+The Sts'ailes account is an account of a co-inhabitant, and in the reported Sts'ailes understanding a
 co-inhabitant that moves between the physical and the spiritual. On that point the sentence partly
 reports the tradition rather than exempting it, and the charge is the narrower one: it adopts the
 tradition's ontology and uses it as the alibi for its own null result. The account is offered as
 knowledge about the world. Knowledge about the world is the kind of thing that can be right, which
 means it is the kind of thing that can be wrong, and a frame that has removed the second has removed
-the first along with it. **You cannot credit a claim made incapable of failing, whoever made it
-so.**[^2]
+the first along with it. **You cannot credit a claim you have made incapable of failing.**[^2]
 
 Book V opens by promising no condescension, no debunking, and no hedge. This is the
 fourth thing that list needed and did not have, and it is installed here, one book early: **no
@@ -267,13 +270,13 @@ French Islamicist writing about the world of images — *otherwise, anyone could
 clause that predicts, in advance, that no one else will be able to check.[^3]
 
 It was refused in a borrowed text. Then it came back twice, and the two returns are not the same
-object, which is the finding. **Once in an entry of that kind**, in the tier this chapter was
+object, which is the finding. **Once in the other list**, in the tier this chapter was
 given. **Once in our own words, pointed at the very traditions Book V exists to credit.** **The
 escalation is the finding.**
 
 There is a third thing in that entry, smaller and sharper. It gives the boundary entities a profile
-on four axes, in words rather than scores, and on physical presence the words are *intermittent
-physical-spatial coherence (appear and disappear)*. The previous chapter caught a table handing back
+on four axes, in words rather than scores, and on physical presence the words are *Intermittent
+Physical-Spatial coherence (appear and disappear)*. The previous chapter caught a table handing back
 a confident score for an entity whose card had just come apart in its hands, and gave the reason: a
 field with a scale in it has no way to decline.
 
@@ -322,7 +325,9 @@ team led by Neil Gemmell took some two hundred and fifty water samples [[OWED: t
 250 and as 259, and whether nearby lochs were sampled as controls]] from Loch Ness, from the shore,
 the centre, and down toward two hundred metres, and sequenced the environmental DNA in all of them
 against the reference databases. The results, announced in 2019 and not published in a reviewed
-journal, detected the loch's entire known community: all eleven fish species recorded there, frogs,
+journal [[OWED: confirm that no reviewed publication of the survey exists; none was found]],
+detected the loch's entire known community: all eleven fish species recorded there [[OWED: the
+species count; the list of eleven names brown trout and sea trout separately]], frogs,
 toads, ducks, deer, badgers, foxes, rabbits, voles, many birds, and abundant cattle, dog and human
 DNA from the shoreline. **The instrument worked. It is not a story about an instrument that failed.**[^6]
 
@@ -473,7 +478,7 @@ Sanderson), coined by John E. Wall in 1983, in a letter to the *ISC Newsletter*.
 not quoted.
 
 [^2]: The Sts'ailes (Chehalis) are a Halkomelem-speaking people of the lower Harrison River, British
-Columbia. *Sasquatch* is an anglicisation of *Sasq'ets*, *wild man* or *hairy man*; in the Sts'ailes
+Columbia. *Sasquatch* is an anglicisation of *Sasq'ets*, *wild man* or *hairy man*; in the reported Sts'ailes
 understanding Sasq'ets moves between the physical and the spiritual. Given by doctrine, not quoted
 [[OWED: an ethnographic source for the Sts'ailes account, and the spelling of Sasq'ets; then the
 grade]].
@@ -491,13 +496,14 @@ Evidence for a New Orangutan Species", *Current Biology* 27 (22): 3487–3498 (2
 and dental characters of the Batang Toru specimen compared against 33 adult males, with
 population-genomic analysis; fewer than 800 individuals survive. Given by doctrine, not quoted.
 
-[^6]: The Loch Ness environmental-DNA survey led by Neil Gemmell (University of Otago), sampled in
+[^6]: The Loch Ness environmental-DNA survey led by Neil Gemmell, sampled in
 2018: results announced at a press conference at Drumnadrochit on 5 September 2019 and in a
-University of Otago news release; no peer-reviewed publication. The fish: eel, pike, stickleback,
+University of Otago news release; no peer-reviewed publication [[OWED: confirm that no reviewed
+publication of the survey exists; none was found]]. The fish: eel, pike, stickleback,
 lamprey, minnow, char, perch and roach, with salmon, brown trout and sea trout as visitors. Given by
 doctrine, not quoted.
 
-[^7]: Gemmell, at the announcement: "There is no shark DNA in Loch Ness… There is also no catfish
+[^7]: Gemmell: "There is no shark DNA in Loch Ness… There is also no catfish
 DNA… We can't find any evidence of sturgeon either"; "There is a very significant amount of eel DNA…
 eel DNA found at pretty much every location sampled." Quoted at one remove [[OWED: the report these
 words are taken from]].

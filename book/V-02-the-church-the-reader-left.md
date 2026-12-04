@@ -313,7 +313,8 @@ The reader lost both at once. Only one of them was ever a question about truth.
     is Quint's *Deutsche Werke*, and the locus classicus is Pr. 52, *Beati pauperes spiritu*. The
     crisper formulation a reader will meet, *God and the Godhead are as different as heaven and
     earth*, comes down through Pfeiffer's nineteenth-century collection, a corpus Quint's edition
-    treats with heavy suspicion and from which Spamer showed several treatises to be by other hands.
+    treats with heavy suspicion and from which Spamer showed several treatises to be by other hands
+    [[OWED: the status of the Pfeiffer sermon carrying this line; not settled]].
     Eckhart's vernacular audiences after 1313 were Dominican nuns, beguines and lay listeners; the
     choir nuns had liturgical Latin. Given by doctrine, not quoted.
 
