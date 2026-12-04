@@ -225,7 +225,9 @@ entire time, under whatever was on top of it — and what is usually on top of i
 extended past its own useful length because stopping felt like losing, or a being that has been extended
 past its own because starting felt like exposure. The work is not to install a rhythm. The work is to
 stop holding one phase open past the point where it went dead, which requires being able to feel that it
-went dead, which is the practice the previous seven chapters were.
+went dead, which is the practice the previous seven chapters were. This chapter gives no period, no
+threshold and no schedule: it can say that a phase held past its life goes dead, and it cannot tell
+you when yours did.
 
 ---
 

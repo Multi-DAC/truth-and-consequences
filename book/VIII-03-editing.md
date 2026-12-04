@@ -289,10 +289,11 @@ accessible. Enhance it and the restriction tightens: more focus, firmer sense of
 accessible. Theta reaches memory and spaciousness; gamma reaches binding. **No other class can move
 one of those and hold the rest still.** Class IV opens everything; Class I changes only the aim. This
 one is the first dial in a room that previously contained a single switch. Three grades sit in this
-field and do not average: the physics of the interference envelope is established, the alpha
-association at the posterior cingulate is well attested [[OWED: a source for the posterior-cingulate
-alpha association, VIII.3 card]], and the step from a stimulation parameter to a navigational state
-is a prediction.
+field and do not average: the physics of the interference envelope is established, the alpha/DMN
+association is well attested [[OWED: a source for the alpha/DMN association, VIII.3 card]], and the
+step from a stimulation parameter to a navigational state is a prediction. The posterior-cingulate
+alpha mechanism stands or falls with the caution that the state protocols are theoretical starting
+points, not validated destinations.
 
 **Complement — who has been where the parameter opens:** the traditions holding maps of the region,
 which is the entire content of Book V and is why Book V is in this book. A teacher inside one of
@@ -345,8 +346,9 @@ one parameter deliberately. Do not use it for what the chart promises, because t
 hypothesis with electrode positions. Phantom validation and the safety test come before any
 exploratory work, and the safety infrastructure — battery isolation, hardware current limits,
 emergency cutoff — is not bureaucracy attached to the practice; **it is the only part of the practice
-that is currently validated**. Nothing in this card recommends running a state protocol; what it
-recommends is the safety sequence, the part with the strongest warrant and the least appeal. And the
+that is currently validated**. Nothing in this chapter should be read as a recommendation to run a
+protocol; what is recommended is the safety sequence, which is the part with the strongest warrant and
+the least appeal. And the
 ethical diagnostic is the same one every other class runs
 under, with no special exemption for the fact that this one has hardware: the question is whether the
 practice expands or contracts navigational agency. Self-directed use, with informed consent and the
@@ -470,7 +472,7 @@ which. **The edit is to the filter. The filter is yours. What comes through it n
 
 ---
 
-[^1]: Ignatius of Loyola, *Spiritual Exercises* (composed c. 1522–1524, first published 1548): a
+[^1]: Ignatius, *Spiritual Exercises* (composed c. 1522–1524, first published 1548): a
 sequence of roughly thirty days with hours of the day specified, four or five prayer periods, the
 *examen* twice daily. Given by doctrine, not quoted.
 

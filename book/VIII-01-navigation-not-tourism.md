@@ -25,7 +25,8 @@ this has either quietly redefined success or has a very high attrition rate that
 
 **It will not give you a timeline.** Nothing here says *in eight weeks*. The developmental arc an account
 like this one describes is measured in years, is non-monotonic, and includes a phase in which competence
-temporarily gets worse — which is a real finding and is also exactly what a bad practice would say
+temporarily gets worse — which is a real finding [[OWED: a source for the developmental arc: measured
+in years, non-monotonic, a phase in which competence temporarily gets worse]] and is also exactly what a bad practice would say
 about its own failures. We cannot separate those two from here, and we say so rather than choosing
 the flattering reading.
 

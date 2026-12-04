@@ -111,8 +111,8 @@ can absorb whatever the first rejects, which is how an apparatus stops being fal
 looking more rigorous; the protection is that a contour is *narrower* than a card and keeps the
 falsifier.
 
-**thought-form** — Besant and Leadbeater's 1901 coinage, used in place of *tulpa*. **Refused as
-terms, each credited once:** *tulpa* (no civilian life, and it entered English through a
+**thought-form** — fixed in English by Besant and Leadbeater with their book of 1901, used in place
+of *tulpa*. **Refused as terms, each credited once:** *tulpa* (no civilian life, and it entered English through a
 mistranslation of *sprul pa*) · *egregore* (no civilian life; the lineage through *1 Enoch*'s
 ἐγρήγοροι and the French orders is credited) · *elemental* as a noun. The book's words are the plain
 ones — *a movement, a company, a country, nature spirits* — and **the plainness is the argument.**
@@ -122,7 +122,7 @@ ones — *a movement, a company, a country, nature spirits* — and **the plainn
 
 ### THE ETHICS REGISTER — Book VII
 
-**navigate / navigator** — *ruled at VII.4.* **The cut is GROUNDING, not ENTRY:** it says where
+**navigate / navigator** — *ruled at VII.3.* **The cut is GROUNDING, not ENTRY:** it says where
 bindingness comes from, not who is admitted to a moral circle. **Forbids** reading it as a test that
 sorts beings into the circle and the furniture.
 

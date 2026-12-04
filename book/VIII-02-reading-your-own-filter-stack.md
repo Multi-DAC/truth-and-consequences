@@ -125,7 +125,9 @@ mechanism below and the reason this line is not optional.
 It surveys what is present to consciousness — that is not a limitation of technique, it is what the
 operation *is* — and a thing absent from consciousness is therefore absent from the survey. It also
 cannot render the *cause* of what it renders: it delivers the state and, on request, delivers a
-reason, and the reason is generated rather than read.[^2] The claim is structural: it is about what
+reason, and the reason is generated rather than read.[^2] The empirical dispute about the scope of
+the 1977 result is real, and this chapter does not need its strong reading. The claim is structural:
+it is about what
 the operation can sample, not about how often it errs, and it would hold if every subject in every
 study of such reports had been accurate.
 
@@ -215,8 +217,8 @@ it is not repeated here.[^1]
 **Method 2 — tradition-switching.** Adopt, deeply enough to inhabit, a practice whose restriction
 differs from yours. That is the next chapter's entire subject and taking it here would strand it.
 
-**Method 3 — null-space mapping.** Even though you cannot see the contents of your null space, infer
-its shape from the edges. Where do your perceptions end? What questions can you not even formulate?
+**Method 3 — null-space mapping.** Even though you cannot see the contents of your null space, you
+can often infer its shape from the edges. Where do your perceptions end? What questions can you not even formulate?
 On this method, the boundary of your perception is the silhouette of your null space.
 
 That is the only one left, it is the only one you can perform alone, and it does not work.
@@ -358,8 +360,9 @@ Vulcan — and the honest form of that card is `IV.8`'s, *"The census declines t
 occurs exactly once in the atlas.
 
 **And *named* is not the whole of what the law asks.** `IV.1` demands a complement that can be *gone
-to*, and naming one is not reaching it. The census holds the weak form at two cards only, both of
-them the thermostat, and argues for it on the page. *Nobody has looked* and *the card declines, and
+to*, and naming one is not reaching it. The census holds the weak form deliberately at two cards,
+both of them the thermostat, and argues for it on the page; two more are marked partial on the page
+where they occur. *Nobody has looked* and *the card declines, and
 says why* are opposite states, and a page that printed them as one would be committing the error this
 chapter is named for.
 

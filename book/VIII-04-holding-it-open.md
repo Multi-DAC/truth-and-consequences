@@ -39,8 +39,9 @@ answer, the research is not going to settle anything, however long it takes.
 *the case*. A finding you receive, file, and continue exactly as before did not land, and a matter
 that a finding fails to land on was not open. It was already closed and you had not noticed.
 
-The book holds that this is one structure at every grade, the subatomic case included. Nothing in
-this chapter rests on that, and every instruction in it would stand without it.
+The expensive part of the claim is that the settling of an open matter is one structure at every
+grade, and that the subatomic case is its most studied instance and not its source. Nothing in this
+chapter rests on that identification, and every instruction in it would stand without it.
 
 Run those three against something you are currently *undecided* about. In my experience most of what
 sits in that pile fails the first condition outright: there is no contact available, no new thing due
@@ -71,7 +72,9 @@ fact about a restricted being and not about the world. The relevant unit is not 
 I spend deliberating*. It is **how much of me was allocated, in the background, for how many weeks.**
 That is why three unresolved matters can leave a person with no capacity while a single enormous
 decision leaves them fine. The bill is not per decision. It is per open matter, per day, whether or
-not it is being worked on. That the draw is continuous rather than per-episode is the load-bearing
+not it is being worked on. The standing-allocation model is attentional scarcity applied to a matter
+held rather than to a thing attended, which is a small extension. That the draw is continuous rather
+than per-episode is the load-bearing
 claim here and the least established: it is consistent with the scarcity of attention and matches
 what people report, and this book has not measured it. It is argued, not demonstrated.
 
@@ -219,7 +222,10 @@ resolution is wrong by construction rather than by degree. A disposition is meas
 across many situations and averaging — that averaging is not an artefact, it is the operation that
 makes the number a trait — and the situational information a particular decision turns on is
 precisely what gets averaged away. Asking it about Thursday is asking a climate record what to wear.
-The exclusion follows from the trait/state distinction alone, and would hold if every psychometric
+Whether the scale measures one dimension or several has been contested since Neuberg and colleagues'
+critique in the late 1990s, and the card does not need the unidimensional reading. What the card
+needs is that the instrument is a trait measure, which no party to that dispute contests. The
+exclusion follows from the trait/state distinction alone, and would hold if every psychometric
 question about the scale were resolved in its favour. **This is the seventh distinct failure mode in
 seven consecutive chapters, and the first that fails on resolution rather than on coverage or on aim.** The instrument is accurate. It is accurate about a
 different-sized object than the one in front of you, and nothing about using it announces the change
@@ -304,5 +310,5 @@ critique by Neuberg and colleagues (late 1990s). Given by doctrine, not quoted [
 publications, with years and pages: Kruglanski and Webster on the scale; Neuberg and colleagues'
 critique]].
 
-[^3]: John Keats, letter to George and Tom Keats, December 1817, in a passage about Shakespeare
+[^3]: Keats, letter to George and Tom Keats, December 1817, in a passage about Shakespeare
 [[OWED: an edition of the letters for the quotation and its page; then the grade]].
