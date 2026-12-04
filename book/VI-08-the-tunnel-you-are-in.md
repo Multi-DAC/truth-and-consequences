@@ -19,7 +19,7 @@ You are the last case, and you are the only one where the finding cannot be deli
 Start with what it does superbly, because a filter nobody would buy does not get installed, and
 every era in this book was bought.
 
-Ours delivers **scale**. You can be told true things about seven billion people, check them against
+Ours delivers **scale**. You can be told true things about seven billion people [[OWED: the population figure]], check them against
 a second source in ninety seconds, and be right. You can know the infant mortality rate of a country
 you will never visit, the mechanism of a disease you do not have, the current price of a metal you
 will never hold. No previous structure of attention could be right about that much at once. When
@@ -84,7 +84,7 @@ is situated, the sociology of knowledge is situated, and the man writing it is s
 particular with his own null space, and there is no view from which he could check. Clifford Geertz
 later gave this its standard name — **Mannheim's paradox** — and put it in the company where it
 belongs: a result that unsettles the objectivity of a whole field the way Zeno unsettled a whole
-method.[^2] His own escape, a better conceptual apparatus for meaning that treats ideology as an
+method.[^2] Geertz's own proposed escape, a better conceptual apparatus for meaning that treats ideology as an
 ordered system of cultural symbols, is a serious alternative to this chapter's answer, and it is not
 taken here.
 

@@ -9,9 +9,9 @@ the agreeable. Two neighbours open the same application and receive two incompat
 chamber is sealed, it is getting tighter, and it explains the condition of public life.
 
 Eli Pariser gave the frame its name in 2011 and it is one of the most successful pieces of
-vocabulary of the century.[^1] It is also, in the strong form just stated, the most thoroughly
-tested claim in the whole of media studies — and it has mostly failed the tests. It named a real
-mechanism and mis-specified its magnitude and its location.
+vocabulary of the century.[^1] It named a real mechanism and mis-specified its magnitude and its
+location. It is also, in the strong form just stated, the most thoroughly tested claim in the whole
+of media studies [[OWED: a source for this superlative]] — and it has mostly failed the tests.
 
 That is not a comfortable sentence to write in a chapter whose entire subject is that renders
 differ. But this book has now taken three corrections in three chapters, and the discipline is the
@@ -385,7 +385,7 @@ Press, 2011). The term and the strong form of the claim are Pariser's. Given by 
 
 [^2]: Eytan Bakshy, Solomon Messing and Lada A. Adamic, "Exposure to Ideologically Diverse News and
 Opinion on Facebook," *Science* 348, no. 6239 (5 June 2015): 1130–1132. N = 10.1 million US users.
-The quoted sentence is from the abstract. Read in the original (abstract only) [[OWED: the full text,
+The quoted sentence is from the abstract. Read in the original (abstract only), with secondary summaries [[OWED: the full text,
 for the magnitudes of the decomposition: friends, ranking, and individual choice]].
 
 [^3]: Andrew M. Guess et al., "How do social media feed algorithms affect attitudes and behavior in
@@ -410,16 +410,16 @@ doi:10.1038/s41586-026-10098-2. Field experiment, N = 4,965 completing both surv
 contacted), fieldwork July–September 2023, mean duration 7 weeks. Both directions run; assignment
 by simple randomization with equal probability, initial feed setting entering as a covariate. All
 effect sizes and quoted sentences attributed to the authors in this chapter are from this paper.
-Read in the original (the open-access full text, PMC13061628) [[OWED: the limitations and the
-discussion of external validity, read in full]].
+Read in the original (the figures and quoted sentences, from the open-access PMC deposit,
+PMC13061628) [[OWED: the limitations and the discussion of external validity, read in full]].
 
 [^6]: Jennifer Allen, Baird Howland, Markus Mobius, David Rothschild and Duncan J. Watts,
 "Evaluating the fake news problem at the scale of the information ecosystem," *Science Advances* 6,
-no. 14 (3 April 2020): eaay3539. Read in the original (abstract only).
+no. 14 (3 April 2020): eaay3539. Read in the original (abstract only), with secondary summaries.
 
 [^7]: Nir Grinberg, Kenneth Joseph, Lisa Friedland, Briony Swire-Thompson and David Lazer, "Fake
 news on Twitter during the 2016 U.S. presidential election," *Science* 363, no. 6425 (25 January
-2019): 374–378. The 1% / 80% and 0.1% / 80% figures are theirs. Read in the original (abstract only).
+2019): 374–378. The 1% / 80% and 0.1% / 80% figures are theirs. Read in the original (abstract only), with secondary summaries.
 
 [^8]: Shoshana Zuboff, *The Age of Surveillance Capitalism* (New York: PublicAffairs, 2019). Taken
 here for the commodity-form analysis only. Given by doctrine, not quoted.

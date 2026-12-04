@@ -198,7 +198,8 @@ Russian has no single word covering the range of English *blue*: it has *goluboy
 and *siniy* for the dark, as separate basic terms rather than as shades. Russian speakers are
 reliably faster at telling two blues apart when the pair straddles that lexical line than when both
 fall inside one category — an advantage that disappears under verbal interference, and which English
-speakers, tested identically, do not show.[^4] Comparable categorical effects have been found in
+speakers, tested identically, do not show.[^4] The verbal-interference condition is the part that
+matters: it is what distinguishes a perceptual effect from a naming strategy. Comparable categorical effects have been found in
 speakers of Berinmo and Himba, whose colour boundaries fall in different places again.[^5]
 
 That is the whole thesis of Book VI at a scale where it can be instrumented: an installed filter
@@ -267,7 +268,7 @@ instruction.
 
 ## Notes
 
-[^1]: W. E. Gladstone's three volumes on Homer (1858) [[OWED: title, volume and pages of Gladstone's colour
+[^1]: William Gladstone's three volumes on Homer (1858) [[OWED: title, volume and pages of Gladstone's colour
 count]]. Homer is counted as Gladstone had him: the *Iliad* and the *Odyssey* in their nineteenth-century
 printed Greek, not a modern critical text. Given by doctrine, not quoted.
 

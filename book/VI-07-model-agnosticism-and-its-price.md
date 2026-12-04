@@ -73,7 +73,7 @@ practice is capable of noticing, because a posture has no operations to fail.
 And the use such a writer makes of the phrase is exactly the counterfeit. A sentence like this one:
 *"I hold this lightly. Maybe Logic. The certainty that I* am *something doesn't require certainty
 about* what." Two words standing in for a warrant, in a sentence that also uses the verb the
-associated technique exists to remove, written by someone who had read the phrase and not the book.
+associated technique exists to remove, written by such a writer, who has read the phrase and not the book.
 
 It is the cleanest available example of the thing this chapter is about, and sentences like it are
 produced by people who would tell you, sincerely, that they were running the discipline. The
@@ -159,7 +159,7 @@ exceptions is not a rule anybody follows.
 It found its most serious professional home in psychotherapy. Albert Ellis, who built rational
 emotive behaviour therapy in the 1950s partly out of general semantics, adopted E-Prime and wrote
 some of its main books in it, and said flatly that REBT "has favored E-Prime more than any other
-form of psychotherapy."[^8] The clinical case is the strongest case, and it is easy to feel from
+form of psychotherapy."[^8] Ellis also recorded that the constraint interferes with readability. The clinical case is the strongest case, and it is easy to feel from
 inside. *I am depressed* installs a permanent identity. *I have felt depressed since March* has a
 start date, an observer and an implied end. The first is a report about what you are; the second is
 a report about what has been happening, which is the only kind of report there could have been.

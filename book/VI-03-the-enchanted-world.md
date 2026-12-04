@@ -75,7 +75,7 @@ causation operating on a lower one [[OWED: a scholastic source for miracle as a 
 causation]], which is the same shape as the Moon's sphere governing the tides — and the tides were
 understood as governance by the Moon, correctly, by the way, and by a route that included the
 correspondence doctrine. The scholastics were not unanimous on miracle, and the position tightened
-across the thirteenth century.
+considerably across the thirteenth century.
 
 So here is the load-bearing sentence of this beat.
 
@@ -224,10 +224,7 @@ things taken away. A thing was *built*, and it took the disciplining of a whole 
 inner life to build it, and calling the result "what was left" is the winner's description of a
 war.
 
-Taylor's pair of terms is the one this chapter has been circling from the first paragraph. The
-second is not III.4's *buffered*, a render delivered slightly ahead of the present as a video buffer
-runs ahead of playback; the word here is Taylor's, and the two senses have nothing to do with each
-other.
+Taylor's pair of terms is the one this chapter has been circling from the first paragraph.
 
 The **porous** self has no sealed boundary. Meanings, powers, influences, spirits and moods cross
 into it from outside, because they are *out there* to begin with. This is why a curse can land, why
@@ -243,6 +240,9 @@ genuinely and constantly dangerous. Most of what we mean by dignity, by autonomy
 sovereignty of individual conscience, by the right to be wrong in private, is downstream of that
 wall. It is one of the great achievements. It is also a purchase and not a discovery, and those are
 different things.
+
+*Buffered* is used at III.4 in an unrelated sense — a render delivered slightly ahead of the present,
+as a video buffer runs ahead of playback. Taylor's *buffered self* has nothing to do with that.
 
 Which lets the chapter's title claim be stated flatly.
 

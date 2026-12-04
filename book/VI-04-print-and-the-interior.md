@@ -179,11 +179,14 @@ convergent witness is worth something — it is worth a great deal when the witn
 you did not take — and it is worth less than a proof, and the difference has to be stated at each
 use rather than allowed to blur across a book.
 
-The uncomfortable part: **all three chapters performed that move.** VI.1, VI.2 and VI.3 state,
-between them, that two insides make two real worlds, that the render is made at the point of
-contact, and that filters are editable — and the central beat of each one leans on convergence. The
-rule is at its least visible in the book where it is carrying the most, so it is said here, for all
-three: what they lean on is evidence, and it is not proof.
+The uncomfortable part: **all three chapters performed that move and none of them declared it.** VI.1,
+VI.2 and VI.3 state, between them, that two insides make two real worlds, that the render is made at
+the point of contact, and that filters are editable — and not one of them stops to say it is leaning
+on convergence, while the central beat of each one leans on it. The rule is at its least visible in
+the book where it is carrying the most. This chapter says it out loud. [[OWED: VI.1 and VI.2 to
+declare at the point of use that they lean on convergence; VI.3 already does so for Barfield ("That
+convergence is evidence of something ... It is not confirmation"), so "none of them declared it" is
+to be checked against VI.3; step 4]]
 
 ---
 
