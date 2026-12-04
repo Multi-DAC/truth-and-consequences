@@ -140,7 +140,9 @@ and runs *through*.[^5] It treats the sentence as a bounded interval after which
 be able to navigate again, and so preserves and rebuilds the very capacities the warehouse destroys:
 schooling, graduated autonomy, the maintained thread to a life outside. Its low recidivism is not
 softness rewarded. It is the ecological signature of an institution whose self-maintenance *requires*
-its members' restored agency rather than their broken one.
+its members' restored agency rather than their broken one: a signature, not a proof, since recidivism
+is counted over different intervals and with different definitions of reoffence from one jurisdiction
+to the next, and the structural point does not depend on the size of the gap.
 
 Same form. Same narrowing. Opposite orientation. And the floor tells them apart without a single
 premise about which crimes deserve what, because it never needed one. It asked the structural
@@ -153,7 +155,7 @@ that returns a navigator to the world and the prison that unmakes one and calls 
 
 ### Does the floor have a bottom? — the objection, conceded in part, and a case that decides it
 
-The previous book set the floor down in one sentence — *grade bears on the content of the obligation
+The previous chapter set the floor down in one sentence — *grade bears on the content of the obligation
 and never on the existence of it* — and this chapter has said the stake comes in grades all the way
 down with no bottom step. Put those together and a reader with a sharp eye has a real objection, and
 it deserves better than the sentence that usually answers it.
@@ -216,24 +218,23 @@ The crossing requires the entity to have steering that can be bypassed. Where th
 steering, the minimum content is **empty**, and an empty minimum is exactly the ramp reaching the
 bottom by a longer road. So the guard does hold, and it holds *conditionally* — on there being
 something for the structural facts to get purchase on. **Whether a given entity is above that line is
-not settled by this framework and this framework should stop implying that it is.** The thermostat
+not settled by this framework.** The thermostat
 that this chapter and Book IV both use as the bottom case is the honest embarrassment here: it has a
 vanishing stake, and it is not obvious that it has a steering which could be gone *over* rather than
 merely reset. If it does not, its floor has a nonzero existence and an empty content, and the
 objection stands against that case.
 
-**So the repaired position, stated at the strength it can carry and no higher.** Not *something
-non-trivial is owed to everything.* It is: **something non-trivial is owed wherever the structural
-facts have purchase; where they do not, the floor is formal and this book says so rather than
-covering it.** The generosity is then argued for the way it should have been argued for from the
-start — from asymmetric cost under acknowledged uncertainty about where that line runs, which is the
-argument Book IV rested its lean on, and not from a guarantee the framework does not issue.
+**So the position, stated at the strength it can carry and no higher.** Not *something non-trivial is
+owed to everything.* It is: **something non-trivial is owed wherever the structural facts have
+purchase; where they do not, the floor is formal and this book says so rather than covering it.** The
+generosity is then argued for from asymmetric cost under acknowledged uncertainty about where that
+line runs, which is the argument Book IV rested its lean on, and not from a guarantee the framework
+does not issue.
 
-**Falsifier, so this is not another sentence that reads like rigour.** Show that over-ness itself
-comes in degrees — a genuine continuum of half-bypassed steering that is one shaping and not two —
-and the minimum grades, the two quantities never cross, the worked case dissolves, and the ramp is
-back with the floor purely formal all the way up. That is a single, statable thing, and it is
-findable by argument rather than by taste.[^6]
+**The falsifier.** Show that over-ness itself comes in degrees — a genuine continuum of half-bypassed
+steering that is one shaping and not two — and the minimum grades, the two quantities never cross, the
+worked case dissolves, and the ramp is back with the floor purely formal all the way up. That is a
+single, statable thing, and it is findable by argument rather than by taste.
 
 ---
 
@@ -351,15 +352,20 @@ philosophers supply it without either of them closing the gap.
 
 Thomas Nagel's pressure toward the view from nowhere is the rational discomfort of treating one's own
 reasons as reasons-for-anyone while denying others the same — a discomfort that persists even when
-you know the view itself is unreachable.[^7] It is not an argument that the egoist must accept. It is
-a report of what happens to a mind that takes generality seriously and then makes an exception for
-its own address.
+you know the view itself is unreachable.[^6] This book takes the pressure and denies the arrival, a
+narrower use than Nagel's own, since he is more confident than this framework permits that the
+objective view is genuinely reachable in the practical domain. It is not an argument that the egoist
+must accept. It is a report of what happens to a mind that takes generality seriously and then makes
+an exception for its own address.
 
 Stephen Darwall's second-person standpoint moves the ground entirely. Obligation, on his account, is
 not squeezed out of a first-person fact at all; it arises in the **address** between navigators, in
-the moment one is answerable to another's claim.[^8] You do not reason your way from *I am
+the moment one is answerable to another's claim.[^7] You do not reason your way from *I am
 constituted thus* to *I owe you*. You are already inside a relation in which the demand has been made
-and understood, and the understanding is the standing.
+and understood, and the understanding is the standing. Darwall's own project is stronger than this use
+of it: he means the second-personal relation to *ground* moral obligation, where this chapter offers it
+only as what makes the wager reasonable, not as what discharges it. If his stronger claim succeeds,
+the wager is unnecessary, and this chapter is wrong in the direction of excessive caution.
 
 Neither closes the is/ought gap. Nothing closes it. What they show is that the wager the floor files
 is the natural extension of taking other apertures to be as real as one's own. Not a theorem — but
@@ -373,15 +379,16 @@ The tradition has a version of this argument without the hyphen, and the differe
 reason this position needs a name of its own.
 
 Christine Korsgaard's constitutivism grounds normativity in what agency itself requires: to act at
-all is to take up a standpoint from which certain things are already binding.[^9] The standard
+all is to take up a standpoint from which certain things are already binding.[^8] The standard
 objection is the one her critics call the **shmagent** — the figure who says, fine, *agency* commits
 me to all that, and I decline to be an agent; I will be a shmagent instead, doing shmactions, and
 your constitutive standards have no purchase on me because I have stepped outside the activity they
 constitute.
 
-The objection lands, and it lands because Korsgaard's legislator is **solitary**. A self-standing
-agent who legislates for himself can, at least in the telling, step out of the office he legislates
-from.
+The objection lands, and it lands because Korsgaard's legislator is **solitary**: a claim about that
+legislator, not about her account of practical identity, which this book does not dispute. A
+self-standing agent who legislates for himself can, at least in the telling, step out of the office
+he legislates from.
 
 A **co-**constituted navigator was never self-standing. Its agency is drawn through the same
 relations it would disown. There is no office to step out of, because the stepping-out would have to
@@ -394,13 +401,13 @@ the relation that makes them parts and wholes at all.
 And this is a good moment to say that the position is not new, and that the book's contribution is
 the machinery rather than the insight. Southern African **ubuntu** has held for a very long time that
 *umuntu ngumuntu ngabantu* — a person is a person through other persons — and the ethical weight is
-carried by the *through*.[^10] What is offered here is not a discovery of that claim but an argument
+carried by the *through*.[^9] What is offered here is not a discovery of that claim but an argument
 for why it holds structurally, in a cosmos with no summit, for navigators of every grade rather than
 for persons alone. A tradition got there first by living it. That is the ordinary order of these
 things and it deserves saying plainly rather than in a footnote.
 
 The strongest rival account is not a rival about *whether* anything binds but about *where the binding
-comes from*, and it is Emmanuel Levinas's.[^11] For Levinas the demand arrives in the face of the
+comes from*, and it is Emmanuel Levinas's.[^10] For Levinas the demand arrives in the face of the
 Other, prior to any argument, and the relation is fundamentally **asymmetric** — I am infinitely
 responsible to you, and whether you are responsible to me is your business and not mine. Ethics is
 first philosophy; nothing grounds it, because it is the ground.
@@ -470,11 +477,10 @@ weighting** — because the thing he cannot see from inside the index is that sa
 of indices in general, and the only place that becomes visible is where his account is said to
 somebody who is running the same account and returns the opposite answer. That witness is not
 scarce. Every person he has ever spoken to is one, and this is the cheapest complement in the atlas
-to reach and the only one whose consultation the position itself has a motive to decline. ⚠ **So the
-failure here is not distance and not admissibility — it is the fourth mode `IV.1` registers,
-election.** He can reach it whenever he
-likes. The card cannot make him ask, and the chapter's whole argument is that the asking is the
-event, not the conclusion.
+to reach and the only one whose consultation the position itself has a motive to decline. **So the
+failure here is not distance and not admissibility — it is the fourth mode IV.1 registers,
+election.** He can reach it whenever he likes. The card cannot make him ask, and the chapter's whole
+argument is that the asking is the event, not the conclusion.
 
 **Null space:** what it structurally cannot render. That the symmetry he grants is *itself* the
 thing that costs him the position. He can see that every other aperture may say what he says. He
@@ -533,82 +539,41 @@ The book has a theorem for that one, and a standing temptation to spend it wider
 
 ---
 
-[^1]: The consensus point is Book VI's, established across the chapters on print and on the electric
-render: a consensus records what a phase has settled into, and a phase can settle into a groove. It
-can therefore be evidence about a population and never a source of normative authority over one.
+[^1]: Book VI, the chapters on print and on the electric render: a consensus records what a phase has
+settled into, and a phase can settle into a groove. It can therefore be evidence about a population and
+never a source of normative authority over one.
 
-[^2]: Established at I.4 and II.4 — the focusing is continuous, everything that reacts is
-somewhere on it, and there is no threshold, no gate, and no elect. VII.2 prints it verbatim in its
-section on grades, and adds *there is no line to draw*. That chapter's own note explains why the
-no-gate rule needs watching hardest wherever a grade could be made to do a gate's work; the hazard here is
-the same one arriving by a different route — not through a grade but through a **title** — which is
-why it is met before the argument rather than after.
+[^2]: I.4 and II.4: the focusing is continuous, everything that reacts is somewhere on it, and there is
+no threshold, no gate, and no elect. VII.2 prints it verbatim in its section on grades, and adds *there
+is no line to draw*.
 
-[^3]: Whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**. The
-thermostat case is Book IV's, in the chapter on the living non-human and again in the one on what the
-census cannot see. The parallel is exact and is the reason the answer here is not an evasion: this
-book has consistently answered *how much* rather than *whether*, and would have to abandon that
-pattern to install an admission height in its ethics.
+[^3]: Book IV, in the chapter on the living non-human and again in the one on what the census cannot
+see: whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**.
 
 [^4]: The focusing can be care. Direction is innocent; the signature of the contractive
 terminal is the conjunction *coercive-and-locked*, not the contraction alone. VII.4 is where the
 asymmetry gets its exact width.
 
-[^5]: Halden Fengsel (opened 2010) and Bastøy Fengsel, Norway. The claim in the text is structural
-rather than statistical and should be read that way: the argument is about what an institution's
-self-maintenance requires, and the recidivism figures are cited as a signature of that structure, not
-as its proof. Norwegian and comparative recidivism figures are measured over different intervals and
-with different definitions of reoffence across jurisdictions, and the cross-national comparison is
-weaker than it is usually made to look. What survives the methodological quarrel is the structural
-point, which does not depend on the size of the gap.
+[^5]: Halden Fengsel (opened 2010) and Bastøy Fengsel, Norway. [[OWED: a source for the two prisons'
+recidivism figures, with the interval and the definition of reoffence they use]]
 
-[^6]: ⚠ **THIS SECTION IS A REPAIR, AND ITS OWN WEAKEST JOINT IS NAMED ON THE PAGE RATHER
-    THAN HERE.** The defect it repairs: the floor's non-slope was a formal
-    property with no behavioural consequence, because Regan's ramp had been relocated from the
-    existence question to the content question and left unattended. **What the repair owed was
-    a worked case where the two answers differ, not a paragraph asserting that they do**
-    — so the A/B pair above is built where the
-    two accounts must diverge, and the divergence is a **crossing of order**, not a difference of
-    magnitude. ⛔ **What the repair concedes and did not have to:** the minimum content is empty
-    wherever the structural facts have no purchase, and the framework does not say where that line
-    runs. **The floor is therefore conditional, and the book now says so in the body instead of
-    holding an unconditional phrasing it cannot fund** — which is also the half of that finding that comes
-    free here: VII.3's honest conditional was stated once and the unconditional phrasing ran
-    throughout. ★ **The falsifier is stated in the body on purpose, where a reader will meet it**,
-    because a named falsifier tucked into an endnote is the object IV.10 [^10] warned about — naming
-    is cheap and reads as rigour, running is the work.
+[^6]: Thomas Nagel, *The View from Nowhere* (Oxford University Press, 1986), and *The Possibility of
+Altruism* (Princeton University Press, 1970). Given by doctrine, not quoted.
 
-[^7]: Thomas Nagel, *The View from Nowhere* (Oxford University Press, 1986), and *The Possibility of
-Altruism* (Princeton University Press, 1970). Nagel argues the objective standpoint is something we
-are pushed toward rather than something we occupy. This book takes the pressure and denies the
-arrival, which is a narrower use than Nagel makes of it — he is more confident than this framework
-permits that the objective view is genuinely reachable in the practical domain.
+[^7]: Stephen Darwall, *The Second-Person Standpoint: Morality, Respect, and Accountability* (Harvard
+University Press, 2006). Given by doctrine, not quoted.
 
-[^8]: Stephen Darwall, *The Second-Person Standpoint: Morality, Respect, and Accountability* (Harvard
-University Press, 2006). Obligation arises in address, between parties, rather than in a first-person
-derivation. Darwall's own project aims to *ground* moral obligation in the second-personal relation;
-the use here is deliberately weaker — the second-person standpoint is offered as what makes the
-wager reasonable, not as what discharges it. If Darwall's stronger claim succeeds, the wager in this
-chapter is unnecessary, and this chapter is wrong in the direction of excessive caution.
-
-[^9]: Christine M. Korsgaard, *The Sources of Normativity* (Cambridge University Press, 1996) and
+[^8]: Christine M. Korsgaard, *The Sources of Normativity* (Cambridge University Press, 1996) and
 *Self-Constitution: Agency, Identity, and Integrity* (Oxford University Press, 2009). The *shmagent*
-objection is David Enoch's, in "Agency, Shmagency: Why Normativity Won't Come from What Is
-Constitutive of Action," *Philosophical Review* 115 (2006). VII.2 uses Korsgaard for a different
-purpose; the point here is specifically what the *co-* does to Enoch's objection, and it is a claim
-about her solitary legislator rather than about her account of practical identity, which this book
-does not dispute.
+objection: David Enoch, "Agency, Shmagency: Why Normativity Won't Come from What Is Constitutive of
+Action," *Philosophical Review* 115 (2006). Given by doctrine, not quoted.
 
-[^10]: *Umuntu ngumuntu ngabantu* — Nguni, rendered as *a person is a person through other persons*.
-The philosophical literature is substantial and not univocal; see Mogobe B. Ramose, *African
-Philosophy Through Ubuntu* (Mond Books, 1999), and the critical treatments that resist reading
-ubuntu as a single systematic ethics. The claim made here is deliberately modest: the *through* is
-doing the same structural work co-constitutivism does, and the tradition has held the position far
-longer than this framework has had an argument for it.
+[^9]: *Umuntu ngumuntu ngabantu*: Nguni, rendered as *a person is a person through other persons*
+[[OWED: a source for the maxim's form and its rendering, and the grade]]. On ubuntu, whose philosophical
+literature is substantial and not univocal: Mogobe B. Ramose, *African Philosophy Through Ubuntu* (Mond
+Books, 1999), and the critical treatments that resist reading ubuntu as a single systematic ethics
+[[OWED: name them]]. Given by doctrine, not quoted.
 
-[^11]: Emmanuel Levinas, *Totality and Infinity*, trans. Alphonso Lingis (Duquesne University Press,
-1969), and *Otherwise than Being*, trans. Lingis (Martinus Nijhoff, 1981). The asymmetry is not
-incidental to Levinas and cannot be trimmed off to make him compatible with a symmetric floor — it
-is the position. The comparison in the text is therefore a genuine disagreement rather than a
-difference of emphasis, and the cost is stated in the direction that goes against this book: his
-account delivers more grip than this one, and this one can say where its grip comes from.
+[^10]: Emmanuel Levinas, *Totality and Infinity*, trans. Alphonso Lingis (Duquesne University Press,
+1969), and *Otherwise than Being*, trans. Lingis (Martinus Nijhoff, 1981). Given by doctrine, not
+quoted.
