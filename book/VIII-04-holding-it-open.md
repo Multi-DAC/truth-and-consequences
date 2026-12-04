@@ -23,7 +23,7 @@ one way it could go is still live.** Not when you have not concluded. When more 
 remains genuinely available.
 
 And the settling of an open matter — the moment it stops being more-than-one-way — has three
-conditions, all of them necessary.[^1]
+conditions, all of them necessary.
 
 **Contact.** Something reaches you that was not already inside the part of you doing the asking. Not a
 new inference from what you had; new arrival. Turning the same material over produces conclusions and
@@ -38,6 +38,9 @@ answer, the research is not going to settle anything, however long it takes.
 **It lands.** What arrived changes what is now the case for you — not what you know about, what is
 *the case*. A finding you receive, file, and continue exactly as before did not land, and a matter
 that a finding fails to land on was not open. It was already closed and you had not noticed.
+
+The book holds that this is one structure at every grade, the subatomic case included. Nothing in
+this chapter rests on that, and every instruction in it would stand without it.
 
 Run those three against something you are currently *undecided* about. In my experience most of what
 sits in that pile fails the first condition outright: there is no contact available, no new thing due
@@ -54,7 +57,7 @@ this book has already ruled out.
 
 The obvious framing is that indecision costs you because the world is waiting — that possibilities
 are perishable, that the configuration you want is being held for you and the hold expires. It is a
-vivid picture and it is false here. **There is no runtime.**[^2] The configurations are not being
+vivid picture and it is false here. **There is no runtime.** The configurations are not being
 generated while you deliberate, they are not queued, and nothing is standing by. Whatever is the case
 about the state of affairs you are hesitating over is the case whether you spend a week or a year.
 Undecided time is not the world pausing on your account. It has never once done that.
@@ -64,11 +67,13 @@ So the cost is entirely yours, and it is exact.
 **Attention is the only thing an open matter spends, and it spends it continuously.** Not at the
 moment you think about it. Continuously — a matter you are holding open occupies a standing
 allocation, and it is drawn from the same finite pool as everything else, because the scarcity is a
-fact about a restricted being and not about the world.[^3] The relevant unit is not *how much time did
+fact about a restricted being and not about the world. The relevant unit is not *how much time did
 I spend deliberating*. It is **how much of me was allocated, in the background, for how many weeks.**
 That is why three unresolved matters can leave a person with no capacity while a single enormous
 decision leaves them fine. The bill is not per decision. It is per open matter, per day, whether or
-not it is being worked on.
+not it is being worked on. That the draw is continuous rather than per-episode is the load-bearing
+claim here and the least established: it is consistent with the scarcity of attention and matches
+what people report, and this book has not measured it. It is argued, not demonstrated.
 
 This has a practical consequence that inverts the usual advice. Closing a matter *badly* is sometimes
 cheaper than holding it open *well*, and the arithmetic is not close: a bad answer, taken, releases
@@ -113,7 +118,7 @@ signal that anything is being paid.
 
 Buridan's ass is the standard picture of this and it is worth refusing, because it has taught
 everybody the wrong shape. The ass starves between two identical bales, and the paradox depends on the
-symmetry being exact.[^4] **Real indecision is essentially never symmetric.** One option is nearly
+symmetry being exact.[^1] **Real indecision is essentially never symmetric.** One option is nearly
 always somewhat better and the person can usually say which. The paralysis is not caused by a tie; it
 is caused by the difference being *small enough that closing would require accepting a loss you can
 name.* Which is a different problem with a different treatment, and treating it as a tie sends you
@@ -130,8 +135,8 @@ dial is not decisiveness. It is tolerance for a loss you have to watch yourself 
 
 ### IV. Both ends are real, and neither one is the good end
 
-This has to be blunt and it is worth taking whole: **expansion is not always good;
-contraction is not always bad.**[^5] They are two navigational modes with structural consequences,
+This has to be blunt, and both halves at once: **expansion is not always good;
+contraction is not always bad.** They are two navigational modes with structural consequences,
 not a virtue and a vice.
 
 Opening broadens what you can see and it has a limit that this book established in Book II: taken far
@@ -143,8 +148,8 @@ holds everything open holds nothing in particular, and the diffuseness they expe
 failure of discipline, it is the predicted phenomenology of a restriction being under-used.
 
 Closing narrows and buys intensity. It is the mechanism of expertise, of devotion, of survival, and
-of every hard thing anyone has ever finished. Its characteristic danger is also structural and the
-source states it precisely: sustained closing is self-reinforcing, and **the narrow channel begins to
+of every hard thing anyone has ever finished. Its characteristic danger is also structural and can
+be stated precisely: sustained closing is self-reinforcing, and **the narrow channel begins to
 feel like the only channel.** Not like the chosen one. The only one. That transition has no
 announcement.
 
@@ -154,7 +159,7 @@ close to move, open to see what the moving revealed, close to engage with it.
 
 That oscillation is the practical form of **coherence**, which is this book's word for the structural
 agreement of a thing's levels with one another *and* the felt rightness of going the way one goes —
-one property met from its two sides.[^6] The connection is not decorative. Coherence is a property of
+one property met from its two sides. The connection is not decorative. Coherence is a property of
 a thing in motion, and a thing that has stopped moving between its modes has no way to hold its levels
 in agreement: the permanently open person's levels are not in disagreement so much as unengaged, and
 the permanently closed person's are in agreement about a channel that has become the only one they can
@@ -173,9 +178,9 @@ something. If no, it is closed and the holding is paying for nothing.
 **Whose:** the need-for-closure scale — the psychometric instrument built to measure a person's
 standing preference for a settled answer over an unsettled one. Its two facets are the two failure
 modes named above almost exactly: **seizing**, the tendency to take the first available answer, and
-**freezing**, the tendency to hold an answer against later information.[^7] Not a folk category; a
+**freezing**, the tendency to hold an answer against later information.[^2] Not a folk category; a
 measured, replicated, decades-old instrument, and the only one anybody has built for the question
-this chapter's fourth beat asks.
+*which failure is mine*.
 
 **Renders:** what it renders, and it renders it well. **A disposition, across situations, relative
 to other people.** It can tell you that you sit high on the dial and it can tell you that the person
@@ -191,7 +196,7 @@ outstanding. The person on the other side of the question, who knows what they h
 and whether it is coming. Anyone who has run this particular kind of decision before and can say what
 usually turns up after the point where you are minded to close. This is the most reachable complement
 in the book and the shortest-lived: **it decays, because it is information about a live matter and it
-is only true this week.** ⚠ **And the render discounts it in a characteristic direction** — these
+is only true this week.** **And the render discounts it in a characteristic direction** — these
 witnesses are interested parties, which is exactly why they hold the situational detail and exactly
 what makes them easy to set aside in favour of a number that is about nobody in particular. A trait
 score is disinterested and irrelevant; they are interested and relevant, and the instrument reads
@@ -214,13 +219,14 @@ resolution is wrong by construction rather than by degree. A disposition is meas
 across many situations and averaging — that averaging is not an artefact, it is the operation that
 makes the number a trait — and the situational information a particular decision turns on is
 precisely what gets averaged away. Asking it about Thursday is asking a climate record what to wear.
-★ **This is the seventh distinct failure mode in seven consecutive chapters, and the first that fails
-on resolution rather than on coverage or on aim.** The instrument is accurate. It is accurate about a
+The exclusion follows from the trait/state distinction alone, and would hold if every psychometric
+question about the scale were resolved in its favour. **This is the seventh distinct failure mode in
+seven consecutive chapters, and the first that fails on resolution rather than on coverage or on aim.** The instrument is accurate. It is accurate about a
 different-sized object than the one in front of you, and nothing about using it announces the change
 of scale.
 
 **Navigational implication:** run it once, on yourself, for the thing it is for — **finding out which
-failure is yours.** That is beat four's whole job and this is the only instrument that does it. Then
+failure is yours.** That is its whole job, and this is the only instrument that does it. Then
 put it away and never let it into a specific decision, because there it will function as
 sophisticated permission. **And check the reading against a person who has watched you decide
 things**, which is the cheaper instrument and the better one: the two failure modes are conspicuous
@@ -234,7 +240,7 @@ exploit for free.
 The best description of the competence is two hundred years old, comes from a letter rather than a
 treatise, and was written by someone describing a working condition rather than recommending a
 virtue: **negative capability** — *being in uncertainties, mysteries, doubts, without any irritable
-reaching after fact and reason.*[^8]
+reaching after fact and reason.*[^3]
 
 Take the whole phrase, because the load is on one word and it is not the one people quote. The
 failure Keats names is not *reaching after fact and reason* — that is the enterprise, and he was not
@@ -288,74 +294,15 @@ are rather than by telling you what to do.
 
 ---
 
-[^1]: The definition, in this book's own words: a measurement is a contact that closes an open matter
-*for* a perspective, on three necessary conditions — contact, could-have-come-out-otherwise, and
-landing — and a matter is open when more than one way it could go is still live. ⚠ **This chapter
-leans on that definition and did not begin with it**: it had four beats instructing a practice of
-staying open and no statement of what *open* meant.
-⛔ **The expensive part of the claim is that the settling of an open matter is one structure at every
-grade, and that the subatomic case is its most studied instance and not its source** — the misreading
-it invites is that the physics is doing the work. Nothing in this chapter rests on that identification, no
-quantum vocabulary appears in it, and if the identification were withdrawn tomorrow every instruction
-above would stand exactly as written. That is the direction of dependence and it is stated here rather
-than assumed.
-
-[^2]: This chapter also leans on the plenitude. ⚠ The misreading that claim invites is
-**the past tense**, and it has an exact form here: undecided time may not be described as the world
-*pausing*, *holding*, or *waiting*, because all three import a runtime the claim denies. The cost
-model in this section was rebuilt around that constraint and is better for it — the intuitive version
-(*possibilities are perishable*) is both false on our premises and, separately, the engine of most
-bad urgency.
-
-[^3]: **Principle 2 — attentional scarcity is perspectival:** attention is
-finite *for you*, because you are a restricted being, and not because attention is a limited quantity
-in the world. The standing-allocation model in this section is that principle applied to a matter
-held rather than to a thing attended, which is a small extension and is flagged as one. ★ The claim
-that the draw is **continuous rather than per-episode** is the load-bearing one and it is the least
-established: it is consistent with the principle, it matches what people report, and it has not been
-measured here. Grade: argued, not demonstrated.
-
-[^4]: The example is medieval and its attribution to Jean Buridan is traditional rather than textual —
+[^1]: The example is medieval and its attribution to Jean Buridan is traditional rather than textual:
 the ass does not appear in his surviving works, and the case circulated as a satire of his position on
-moral determinism. ⚠ It is used here **as the refused model**, so its provenance matters less than
-usual; what matters is that the symmetric-tie picture has become the default image of indecision and
-that the default image is wrong about nearly every real case. `Buridan` occurs nowhere else in this
-manuscript.
+moral determinism. Given by doctrine, not quoted [[OWED: a source for the attribution history]].
 
-[^5]: **Both halves, and they are held together on purpose — expansion is not always good;
-contraction is not always bad** — together with the closing-end failure: *the narrow channel feels
-like the only channel, and the being forgets that the wider landscape exists.* ⛔ The opening-end
-failure is this book's own completeness result from Book II and is a separate sentence. ★ Note what the
-pair does that most practice writing does not: it names the failure mode of the mode it prefers, in
-the same breath, without softening. That is the reason this section could be written at all.
+[^2]: Arie W. Kruglanski and Donna M. Webster, the need-for-closure scale (early 1990s), and its
+two facets, *seizing* and *freezing*. On whether the scale measures one dimension or several: the
+critique by Neuberg and colleagues (late 1990s). Given by doctrine, not quoted [[OWED: the
+publications, with years and pages: Kruglanski and Webster on the scale; Neuberg and colleagues'
+critique]].
 
-[^6]: **The Coherence row, and the definition it fixes:** *"the structural agreement of a
-thing's levels with one another and the felt rightness of going the way one goes — the claim is that
-these are one thing, met from its two sides."* ⚠ **Recorded because it is a finding about the
-manuscript rather than about this chapter: **the Coherence Principle** is this project's own name for
-the book's most-repeated structural claim, and it had occurred ZERO times in sixty-three chapters when
-this one was written.** The claim is
-everywhere in the prose and its name is nowhere, which is a different defect from a claim that went
-missing and is easier to miss: nothing is absent, so nothing reads as absent. ⛔ Named here once,
-minimally, because this chapter needs its practical form. **The full statement is VIII.7's
-and is not taken here** — that chapter is the oscillation, and pre-spending its subject to satisfy a
-word count in this one is the specific error the source-mapping screens exist to catch.
-
-[^7]: Arie W. Kruglanski and Donna M. Webster, whose need-for-closure scale dates from the early
-1990s and whose two-facet description — *seizing* and *freezing* — is the part this chapter uses.
-⚠ **Grade, and the dispute is real and named rather than buried: whether the scale measures one
-dimension or several has been contested since Neuberg and colleagues' critique in the late 1990s**,
-and the card does not need the unidimensional reading. What the card needs is that the instrument is
-a **trait** measure, which no party to that dispute contests, and the exclusion argued above follows
-from the trait/state distinction alone — it would hold if every psychometric question about the scale
-were resolved in its favour tomorrow. `Kruglanski`, `need for closure` and `seizing` occur nowhere
-else in this manuscript.
-
-[^8]: Keats to George and Tom Keats, December 1817 — the phrase occurs once, in a private letter,
-in a passage about Shakespeare, and was not a doctrine its author ever developed. ⚠ It is used here
-for the adjective, which is the part that is almost always dropped in quotation: **irritable**
-reaching after fact and reason, not reaching after fact and reason. Dropping it converts a distinction
-between two motives into a recommendation against inquiry, which is the opposite of what the letter
-says and is how the phrase is now most often deployed. `Keats` and `negative capability` occur nowhere
-else in this manuscript, and the rule against borrowed authority keeps him off the ancestors page, so this is the only
-place he is paid.
+[^3]: John Keats, letter to George and Tom Keats, December 1817, in a passage about Shakespeare
+[[OWED: an edition of the letters for the quotation and its page; then the grade]].
