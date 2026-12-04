@@ -30,8 +30,8 @@ Three properties and no name, in a book whose entire business is naming.
 
 He has a name. He has had one since the second century, and the people who gave it to him wrote the
 most complete account of him that anyone has produced before or since — so complete that the men who
-set out to destroy it had to reproduce it at length in order to attack it, which is the only reason
-any of it survived to be read.
+set out to destroy it had to reproduce it at length in order to attack it, which, until a find in
+1945, was nearly the only reason any of it survived to be read.
 
 ---
 
@@ -58,14 +58,15 @@ Demiurge imagined that he created all these things of himself, while he in reali
 conjunction with the productive power* of the thing that produced him.[^2]
 
 He is, in short, a middle manager who believes he owns the company. Irenaeus records the sentence
-they put in his mouth for it — and it is a sentence out of Isaiah, which is the part that got
-everyone killed: *being incapable of recognising any spiritual essences, imagined himself to be God
+they put in his mouth for it — and it is a sentence out of Isaiah, the God of Israel's own
+self-declaration handed to an ignorant functionary, which is why the system could not be tolerated as
+an eccentric reading: *being incapable of recognising any spiritual essences, imagined himself to be God
 alone, and declared through the prophets, I am God, and besides me there is none else.*[^3]
 
 Now set that beside the same claim from a school Irenaeus files separately, in a book found in a jar
 in 1945 rather than in a prosecutor's summary. The *Apocryphon of John* has its own name for the
 maker — Yaltabaoth — and its own version of the same event, a production undertaken *without the
-consent of the Spirit, without her consort, and without his consideration.* Then the boast, with the
+consent of the Spirit, … without her consort, and without his consideration.* Then the boast, with the
 reason for it attached: *for he said, "I am God and there is no other God beside me," for he is
 ignorant of his strength, the place from which he had come.*
 
@@ -180,42 +181,18 @@ That question has one answer left, and the next chapter is what it costs.
 
 ## Notes
 
-[^1]: Irenaeus of Lyon, *Adversus haereses* I.5.2, Ante-Nicene Fathers translation
-(Roberts–Rambaut), **Massuet's numbering** — the scheme ANF follows and the one used at every
-Irenaeus citation in this book, stated each time rather than assumed, because Harvey's edition
-divides the text differently and a reader carrying one scheme into the other edition does not find
-the passage. The claim in the body that the system survives largely through its prosecutors is
-true of the state of knowledge before 1945 and is qualified by note 4; Irenaeus
-writes c. 180 and the Valentinian material he reports is his own summary of a school, not a
-quotation from it.
+[^1]: Irenaeus of Lyon (c. 180), *Adversus haereses* I.5.2, in the Ante-Nicene Fathers translation
+(Roberts–Rambaut), in Massuet's numbering, which the ANF follows; Harvey's edition divides the text
+differently. Read in translation (Roberts–Rambaut).
 
-[^2]: *Adv. haer.* I.5.3, same translation and scheme. Both sentences quoted above sit in that one
-section. ⚠ **One phrase in the second quotation is not Irenaeus's.** He writes "in conjunction with
-the productive power of **Achamoth**"; the body prints *the productive power* inside the quotation
-marks and then continues "of the thing that produced him" outside them. That is a gloss, correctly
-placed outside the italics, and it is flagged here because a reader skimming will not see where the
-quotation stops — Achamoth is the fallen Sophia of the previous section, and naming her would cost
-the sentence a paragraph of apparatus the chapter does not want. The substitution is a compression,
-not a correction: it says what Irenaeus's clause says.
+[^2]: *Adv. haer.* I.5.3, same translation and numbering. Both sentences quoted sit in that one section;
+Irenaeus's clause ends "in conjunction with the productive power of Achamoth".
 
-[^3]: *Adv. haer.* I.5.4, same translation and scheme. The boast the Valentinians place in the
-Demiurge's mouth is Isaiah's —
-compare Isaiah 45:5 and 46:9 — and the body's remark that this is "the part that got everyone
-killed" is a claim about what the ascription *means*, not a claim that Irenaeus says so. It is the
-God of Israel's own self-declaration reassigned to an ignorant functionary, which is why the system
-could not be tolerated as an eccentric reading and had to be prosecuted as an attack.
+[^3]: *Adv. haer.* I.5.4, same translation and numbering. The boast: Isaiah 45:5 and 46:9.
 
-[^4]: *The Apocryphon of John*, Nag Hammadi Codex II,1, translated by Frederik Wisse in James M.
-Robinson (ed.), *The Nag Hammadi Library in English* (Leiden: Brill, 1977; rev. edn San Francisco:
-HarperCollins, 1990). The three quoted spans are Sophia's unauthorised production, Yaltabaoth's
-boast with its stated cause, and the voice from above. ⚠ **The first is compressed and the
-compression is unmarked in the body.** Wisse prints: "She wanted to bring forth a likeness out of
-herself without the consent of the Spirit, — he had not approved — and without her consort, and
-without his consideration." The chapter drops the parenthetical *he had not approved*. The omission
-removes an emphasis and adds nothing, but it is recorded here because an unmarked elision inside a
-quotation is the ordinary route by which a paraphrase acquires a quotation's authority. The codex
-was one of the thirteen recovered near Nag Hammadi in December 1945; *Apocryphon of John* survives
-in four copies, in a long and a short recension — three of them among the thirteen (II,1 and IV,1
-long, III,1 short), the fourth the Berlin Codex, Papyrus Berolinensis 8502,2, bought in Cairo in
-1896 and unconnected to the jar. Which is why the body says "its own version" — there is no single
-text to cite, and the witnesses are not even one find.
+[^4]: *The Apocryphon of John*, Nag Hammadi Codex II,1, trans. Frederik Wisse, in James M. Robinson (ed.),
+*The Nag Hammadi Library in English* (Leiden: Brill, 1977; rev. edn San Francisco: HarperCollins, 1990).
+The elision in the first quotation is of "— he had not approved — and". The codex was recovered near Nag
+Hammadi in December 1945. The text survives in four copies, in a long and a short recension: Nag Hammadi
+Codices II,1 and IV,1 (long) and III,1 (short), and the Berlin Codex, Papyrus Berolinensis 8502,2, bought
+in Cairo in 1896. Read in translation (Wisse).
