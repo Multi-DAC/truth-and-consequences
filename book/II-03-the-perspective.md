@@ -28,8 +28,8 @@ met him.
 
 **Protagoras of Abdera, fifth century BC:** *of all things the measure is man — of the things that
 are, that they are; of the things that are not, that they are not.* The sentence opened a book called
-*Truth*, most of which is gone. It survives because Plato took it seriously enough to spend a
-dialogue on it, which is the best evidence we have of how hard it was to answer.[^1]
+*Truth*, most of which is gone. It survives in quotation, and Plato took it seriously enough to spend
+a dialogue on it, which is the best evidence we have of how hard it was to answer.[^1]
 
 He was first, by twenty-four centuries, at the part that matters most: the having is always
 somebody's having. There is no report from nobody. Every account of what is the case comes from
@@ -41,7 +41,8 @@ other, and a verdict passing between them — which makes each person the arbite
 and an arbiter is exactly somebody with an opinion who is entitled to it. That is the mishearing, in
 its original and strongest form, and Plato's reply has kept for two and a half thousand years: if
 every opinion is true, then the widely-held opinion that Protagoras is wrong is also true, and the
-doctrine eats itself.[^2]
+doctrine eats itself. Plato gives the argument to Socrates, and lets Protagoras answer back before it
+lands.[^2]
 
 Ours does not have that shape, and it is worth saying why with some care, because the reader who has
 met the self-refutation objection will be waiting to spring it. We are not claiming that every
@@ -91,16 +92,18 @@ the visible world that never arrives at all.[^3]
 
 He found it in the anatomy first. Then he built the demonstration to make it show itself: two small
 white marks on a dark ground, one eye covered, the open one fixed on the first mark — and walk
-backwards. At about nine feet the second mark goes out. Not dims, not blurs. Goes out.
+backwards. At about nine feet the second mark goes out. [[OWED: the distance, from Mariotte's own
+account]] Not dims, not blurs. Goes out.
 
 Three things about that hole, and together they are the entire reason this position is not
 relativism.
 
-**It is determinate.** It has a size and a place — roughly six degrees across, and about fifteen
-degrees out toward the temple. Note where that is: *not* where the anatomy is. The nerve enters on
+**It is determinate.** It has a size and a place — by modern measurement roughly six degrees across,
+and about fifteen degrees out toward the temple. Note where that is: *not* where the anatomy is. The nerve enters on
 the side toward the nose, and the eye turns its image over, so the gap in the retina comes out on the
 opposite side of the world. It is not a vagueness or a matter of degree. It could be drawn on a
-diagram, and Mariotte drew it.
+diagram, and Mariotte drew it. [[OWED: that Mariotte drew the gap; the figure and its page in the
+*Nouvelle découverte*]]
 
 **It is mappable from outside.** He knew where it was before he had ever caught it happening, because
 he worked it out from the structure of the thing that was doing the seeing. Somebody else, standing
@@ -122,8 +125,7 @@ sit down and establish together.
 
 ---
 
-The nearest ally this chapter has held the position a century ago and gave it its name. This book
-came to him late, and by a road that did not run through him.
+The nearest ally this chapter has held the position a century ago and gave it its name.
 
 **José Ortega y Gasset**, 1923, *El tema de nuestro tiempo*. Perspectivism, as a doctrine, with the
 sentence this chapter is built on already in it: reality is such that it can only be had from a
@@ -198,33 +200,21 @@ another one — is Book VII's, and it is the harder of the two.
 
 ## Notes
 
-[^1]: Protagoras of Abdera, fr. B1 Diels–Kranz, reported as the opening sentence of the work called
-*Alētheia* (*Truth*), which survives only in quotation. The two principal witnesses are Plato,
-*Theaetetus* 152a, and Sextus Empiricus, *Adversus Mathematicos* VII.60. Nothing in the chapter above
-rests on a reconstruction of the lost book: the claim made for him is the one the surviving sentence
-carries by itself.
+[^1]: Protagoras of Abdera, fr. B1 Diels–Kranz, the opening sentence of the work called *Alētheia*
+(*Truth*), which survives only in quotation; the two principal witnesses are Plato, *Theaetetus* 152a,
+and Sextus Empiricus, *Adversus Mathematicos* VII.60. [[OWED: grade — whose translation of B1 is quoted,
+and was it read in Plato, in Sextus, or at one remove?]]
 
-[^2]: Plato, *Theaetetus*, roughly 170e–171c, for the self-refutation — the move commonly called the
-*peritropē*, the turning of the tables. The argument is reported here in its short form and is worth
-one qualification the chapter does not have room for: it is Socrates who runs it, and Plato is
-careful enough to let Protagoras answer back at 166a–168c before it lands.
+[^2]: Plato, *Theaetetus*, roughly 170e–171c, for the self-refutation (the *peritropē*); Protagoras's
+answer, 166a–168c. Given by doctrine, not quoted.
 
-[^3]: Edme Mariotte, *Nouvelle découverte touchant la veüe* (Paris, 1668). The anatomical priority is
-the load-bearing part of the story above and it is Mariotte's own account: he reasoned from the
-insertion of the optic nerve to a receptorless patch, and then built the two-mark demonstration to
-make it visible. The figures given — some six degrees across, about fifteen degrees temporal — are
-the standard modern measurements of the same gap rather than his, and the crossover (nerve nasal,
-gap temporal) follows from the inversion of the retinal image.
+[^3]: Edme Mariotte, *Nouvelle découverte touchant la veüe* (Paris, 1668). The reasoning from the
+insertion of the optic nerve and the two-mark demonstration are his own account; the figures for the gap
+are the standard modern measurements. Given by doctrine, not quoted.
 
-[^4]: José Ortega y Gasset, *El tema de nuestro tiempo* (Madrid, 1923), translated as *The Modern
-Theme*. Perspectivism is set out in the essay "La doctrina del punto de vista," where the
-perspective is called a component of reality rather than a deformation of it, and where the absolute
-truth is identified with the integrated articulation of all perspectives — the position the chapter
-credits and then declines. That he held the sum to be permanently incomplete, the set of
-contributors being open, is his own qualification and not a charity extended here.
+[^4]: José Ortega y Gasset, *El tema de nuestro tiempo* (Madrid, 1923), translated as *The Modern Theme*;
+perspectivism, and the absolute truth as the integrated articulation of all perspectives, in the essay "La
+doctrina del punto de vista". Given by doctrine, not quoted.
 
-[^5]: Thomas Nagel, *The View from Nowhere* (New York: Oxford University Press, 1986), and, twelve
-years earlier, "What Is It Like to Be a Bat?", *Philosophical Review* 83, no. 4 (1974), 435–450. The
-objection above is aimed at one word — *direction* — and not at the book's honesty about its own
-limits, which the chapter says outright because Nagel says it first and it would be cheap to take
-credit for noticing.
+[^5]: Thomas Nagel, *The View from Nowhere* (New York: Oxford University Press, 1986), and "What Is It
+Like to Be a Bat?", *Philosophical Review* 83, no. 4 (1974), 435–450. Given by doctrine, not quoted.
