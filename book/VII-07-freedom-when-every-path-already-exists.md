@@ -110,8 +110,8 @@ whole time he thought he was worrying about branch points.
 
 **So the trade is this: a binary quantity at an instant, exchanged for a continuous quantity across
 a life.** That is not a consolation prize handed over after the real thing was lost. It is a larger
-object. Whether it is larger *enough* is the question beat four settles, and it is settled by
-counting the losses honestly, not by admiring the gain.
+object. Whether it is larger *enough* is settled further on, by counting the losses honestly, not by
+admiring the gain.
 
 Now the mechanism, because "maintenance of a direction" is a phrase and not yet an account.
 
@@ -136,12 +136,11 @@ event and the person living it experiences the reverse.
 
 ### III. The existentialist we are using and the one we are not
 
-The engine has a name, it has been named exactly once, and it has not appeared in this manuscript
-before now: Sartre. The mechanism set out above is deeply informed by the existentialist
-philosophy of Jean-Paul Sartre — specifically the concept of the **project** and the dictum that
-**existence precedes essence** — that a person is not born with a nature and instead becomes one
-through choices, continuously, without ever arriving at a fixed thing that could be described in
-advance.[^3]
+The engine has a name, and it has not appeared in this book before now: Sartre. The mechanism set out
+above is deeply informed by the existentialist philosophy of Jean-Paul Sartre — specifically the
+concept of the **project** and the dictum that **existence precedes essence** — that a person is not
+born with a nature and instead becomes one through choices, continuously, without ever arriving at a
+fixed thing that could be described in advance.[^3]
 
 The mechanism is exactly right and the attribution needs correcting — against this book's own
 interest, and in a way that makes the position stronger rather than weaker.
@@ -155,10 +154,10 @@ would make the choice for you — is **bad faith**. A Sartre handed an *entelech
 toward the expansion of perspective, is a Sartre with the floor put back under him. He spent seven
 hundred pages taking that floor out.
 
-So the synthesis just set out — the *what* is inherited and teleological, the *how* is authored and
-Sartrean — is not a reconciliation of Aristotle and Sartre.[^4] It is the use of Sartre's
-**mechanism** against Sartre's **conclusion**. We take the account of self-creation through project
-and we refuse the groundlessness that motivated it.
+So the synthesis this account makes — the *what* is inherited and teleological, an Aristotelian
+entelechy, and the *how* is authored and Sartrean — is not a reconciliation of Aristotle and Sartre. It
+is the use of Sartre's **mechanism** against Sartre's **conclusion**. We take the account of
+self-creation through project and we refuse the groundlessness that motivated it.
 
 That is a defensible theft and it should be conducted in daylight rather than under a borrowed
 authority. The defence is this. Sartre's groundlessness is a consequence of his ontology, not an
@@ -180,19 +179,18 @@ orientation is metabolically expensive and drifting is free. That is less dramat
 more true, and it is the version Book VIII can actually work with, because you cannot build a
 practice on anguish and you can build one on the observation that the default is drift.
 
-One more name, and a correction to how this book used him one chapter ago. **Frankfurt** appeared at
+One more name, and one this book used differently one chapter ago. **Frankfurt** appeared at
 VII.6 as a foil — his account of love as conferring value was refused there, because on our axioms
 nothing confers value that was not already there to be seen. He appears here as **support**, on a
 different work and a different argument: the hierarchical theory of freedom, in which what matters
 is not whether you could have done otherwise but whether you *want to want* what you want — whether
-your first-order desires are endorsed by your second-order ones.[^5] He belongs at exactly
-this point, and the citation is the right one, because hierarchical freedom is orientation described from
-the inside of a single agent at a single time. Frankfurt got to the same structure through a
-question about addiction; we get to it through a question about configuration space. **The turn from
-foil to ally in adjacent chapters is declared here so that it reads as two arguments rather than as
-one inconsistency**, and the reason the same author can be wrong about love and right about freedom
-is that his error at VII.6 was about where value comes from and his insight here is about how a will
-is layered, and those are separable.
+your first-order desires are endorsed by your second-order ones.[^4] He belongs at exactly
+this point, because hierarchical freedom is orientation described from the inside of a single agent
+at a single time. Frankfurt got to the same structure through a question about addiction; we get to
+it through a question about configuration space. **The turn from foil to ally in adjacent chapters is
+two arguments and not one inconsistency**: the same author can be wrong about love and right about
+freedom because his error at VII.6 was about where value comes from and his insight here is about how
+a will is layered, and those are separable.
 
 ---
 
@@ -248,7 +246,7 @@ evidence comes in its favour, because no evidence could have come otherwise.**
 That asymmetry is the whole of what is available here, and it is less than a proof and more than a
 preference. It is precisely the grade this book has committed to naming every time: convergence and
 survival are evidence, not demonstration, and the chapter that pretends otherwise is the chapter a
-careful reader stops trusting.[^6] Navigation is the account that put something at risk. Fatalism is
+careful reader stops trusting. Navigation is the account that put something at risk. Fatalism is
 the account that did not. On this book's own standard for grading claims, that is a real difference
 and it is not a decisive one, and both halves of that sentence are load-bearing.
 
@@ -285,7 +283,7 @@ his half of it. The difference between a signature given freely and one given at
 entire apparatus of legal responsibility, which works, and which no account developed in this
 chapter could replace or would want to. At the scale where human beings actually adjudicate each
 other, the node-based instrument is not merely serviceable — it is the correct tool, and its
-readings are the ones this book's own ethics defers to.[^7]
+readings are the ones this book's own ethics defers to.[^5]
 
 **Complement — who sees the interval between the nodes:** every position that samples a life
 continuously instead of at the moment of decision. **The biographer**, whose entire craft is reading
@@ -295,7 +293,7 @@ traditions of Book V, which have never had a doctrine of the decisive instant an
 everything around what is being formed between instants. The therapist doing longitudinal work —
 notably *not* the therapist doing crisis work, who is at a node. And the most ordinary one:
 **anybody who has known you for fifteen years**, who can date the change to a period and would
-find the question *which moment* faintly beside the point. All reachable, several of them free. ⚠
+find the question *which moment* faintly beside the point. All reachable, several of them free.
 **What no complement supplies is the metaphysical case** — the configuration in which no alternative
 is ever closed has no witness at all, because a witness is a position and the claim is about the
 whole. That half of the null space stays uncovered, and the card says so rather than letting the
@@ -320,7 +318,7 @@ stopped measuring.
 catastrophic where it is total: presented with plenitude, an availability-detector does not report
 maximum freedom, it **saturates**, and a saturated instrument is indistinguishable from a dead one.
 The classical debate reads plenitude as the abolition of freedom for exactly this reason. It is not
-reading a fact about freedom. It is reading its own ceiling and calling it a floor. ★ **This is the
+reading a fact about freedom. It is reading its own ceiling and calling it a floor. **This is the
 second instrument in Book VII to fail by returning a confident negative where it should have
 returned an error** — VII.6's symmetric account of love did the same on the parent and the infant —
 and the pair is worth naming as a kind: an instrument that has no error state answers every question,
@@ -395,7 +393,8 @@ That is a real thing to be and it is not the same as being a terminus, and the d
 exactly where you would expect: in the ethics. It is why the floor established at VII.3 is thin
 rather than high, why the distinction that carries the moral weight is *through* and *over* rather
 than *guilty* and *innocent*, and why this book's account of the two evils could not be a theory of
-desert.[^7] The reader who wants a metaphysics that underwrites blame in its retributive form should
+desert.[^5] The claim here is only that the non-termination of explanation at the agent is **why** the
+floor could not have been built on desert. The reader who wants a metaphysics that underwrites blame in its retributive form should
 know that this one does not, and that the loss is here, in this paragraph, rather than in the
 chapter where it was cashed.
 
@@ -420,13 +419,15 @@ in an account this uniform, the one thing that varies is the thing worth studyin
 It looked like one in section I and the difference is now stateable. In a framework where being-the-
 case requires a vantage — where there is no fact about the afternoon that is not a fact for some
 inside — *phenomenologically real* is not a demotion from *really real*. It is the only grade of
-reality on offer for anything, including tables.[^8] The retreat to the phenomenological
-in the theorem reads as a retreat because the classical debate has trained everyone to hear it as one.
-On our axioms it is a retreat to the only ground there is. That is a genuine defence of the
-move and it is the strongest one available, and it does not fully rescue it, because the theorem as
-first written took the retreat without giving this argument for it — it sidesteps and moves on, leaving the
-reader to supply the ontology that makes the sidestep legitimate. **The move is right and the
-warrant was left out**, which has been the shape of a good deal of what this book has had to do.
+reality on offer for anything, including tables. The retreat to the phenomenological in the theorem
+reads as a retreat because the classical debate has trained everyone to hear it as one. On our axioms
+it is a retreat to the only ground there is. That is a genuine defence of the move and it is the
+strongest one available, and it does not fully rescue it, because the theorem as stated takes the
+retreat without giving this argument for it — it sidesteps and moves on, leaving the reader to supply
+the ontology that makes the sidestep legitimate. **The move is right and the warrant was left out.**
+The warrant depends entirely on there being no stuff, only arrangement, and on Book II's account of
+being-the-case as requiring a vantage, and it is not available to a reader who has not accepted
+those; a reader who rejects the no-stuff claim should read this second point as a hedge restated.
 
 **And the third: you never remove, but something on the other end of the traversal is in a shape it
 was not in before.** The previous chapter ended by putting this in public and it is the answer to
@@ -457,16 +458,18 @@ the good news.
 Freedom in the sense developed here is the capacity to navigate. Navigation requires a navigator —
 a bounded, limited, positioned stream, which is to say the Promethean structure this book has been
 carrying since Book IV: to be someone is to not be everything else, and the limitation is not a
-defect in the arrangement but the arrangement itself.[^9] The keyholes are not what stands between
+defect in the arrangement but the arrangement itself.[^6] The keyholes are not what stands between
 you and the view. They are what makes there be a view.
 
 Which means freedom has a ceiling, and the ceiling is not imposed from outside. **Expansion is real
 and it is bounded by the fact that the expander is a boundary.** Push far enough — and the framework
-is explicit that this is reachable rather than theoretical — and the null space goes to zero, and
+is explicit that this is reachable rather than theoretical, and reads nirvana, Christian mystical
+annihilation and high-dose ego death as independent reports of the same approach from different
+navigational traditions — and the null space goes to zero, and
 so does the identity that was doing the navigating. The being who could see everything would be
 everything, which is indistinguishable from nothing at all from the position of any particular
 being. This is the dissolution limit, and the verdict goes without hedging: it is
-real, it is reachable, and it is not the goal.[^10]
+real, it is reachable, and it is not the goal.[^7]
 
 So the shape of the thing, complete:
 
@@ -487,86 +490,30 @@ established: the path is the one part of the arrangement that is yours.
 
 ---
 
-[^1]: **Theorem 6, Navigational Freedom, and its gloss — taken in
-full.** ⚠ The full sentence matters and this manuscript nearly shipped a truncated one: the plan for
-this chapter carried the quote ending at *"whether navigation feels directed,"* which is not where
-the sentence ends. The remainder — *and whether that felt direction has phenomenological
-consequences* — is the theorem's only move beyond pure report, and cutting it made the position look
-worse than it is. Caught before drafting by reading the theorem entire rather than the plan. The
-indictment survives the correction because the consequences named are consequences for experience,
-which is the same circle in a wider radius; but it survives weaker, and the difference between an
-indictment that is right and one that is overcharged is the difference between a reader who trusts
-the next chapter and one who does not.
+[^1]: Theorem 6, Navigational Freedom, and its gloss, quoted in full [[OWED: Theorems 5, 6 and 16
+(VII.7, VII.8, VIII.7) number a list no chapter states; add the list or drop the numbers, one decision
+across Books VII and VIII]].
 
-[^2]: **Theorem 6 in full:** free will is the capacity of a stream to
-navigate toward or away from its own coherence. The configuration space provides the possibility
-landscape; the stream provides the navigational direction. The choice is genuine, and the
-consequences are phenomenologically real. ⚠ **The reading of this as an exchange of a binary quantity
-at an instant for a continuous quantity across a life is this chapter's own, and is new here.** The
-theorem as stated does not compare the two measurements, and nothing in it registers that it has
-changed what freedom is measured in.
+[^2]: Theorem 6 in full: free will is the capacity of a stream to navigate toward or away from its own
+coherence. The configuration space provides the possibility landscape; the stream provides the
+navigational direction. The choice is genuine, and the consequences are phenomenologically real.
 
-[^3]: **The mechanism is deeply informed by the existentialist philosophy of Jean-Paul Sartre**,
-and specifically by his concept of the *project*: Sartre, *L'Être et le
-Néant* (1943). ⚠ Receipt status: the account of consciousness as *néant*, of anguish as the
-discovery of groundlessness, and of *mauvaise foi* as the appeal to a nature one does not have, is
-given here from the argument rather than from the text in hand, and the endnote retrofit owes a
-primary check on all three. ⚠ **`Sartre` occurred zero times across the fifty-seven chapters
-before this one**, together with `dramaturgy` at zero and `existence precedes essence` at zero. Ruling
-141's pattern, fifth firing, and the worst of the five by a distance: the previous four were
-ornaments the book had declined to pick up, and this is the chapter's own declared engine —
-named in the very passage that sets the mechanism up, and silent through a whole Book whose
-subject is traditions. Three consecutive chapters have now turned one of these up, every time
-because someone counted rather than because anything counted for him. That is not a rate; it is the
-absence of a rate, which is what an unscheduled check produces.
+[^3]: Jean-Paul Sartre, *L'Être et le Néant* (1943): consciousness as *néant*, anguish as the
+discovery of groundlessness, and *mauvaise foi* as the appeal to a nature one does not have. Given by
+doctrine, not quoted [[OWED: first-hand check of the three in *L'Être et le Néant*, of the body's "seven hundred pages", and
+a source for the dictum *existence precedes essence*; then the grade]].
 
-[^4]: **The teleology–existentialism synthesis:** the *what* inherited and
-teleological — Aristotelian entelechy — the *how* self-determined through the Sartrean project.
-⚠ **The characterisation of this as the use of Sartre's mechanism against Sartre's conclusion is this
-chapter's own, and it is a correction rather than a restatement.** The synthesis presents itself as a
-reconciliation of two traditions; it is better described as a selective borrowing
-from one of them, and saying so costs the argument nothing it was entitled to keep.
+[^4]: Harry G. Frankfurt, "Freedom of the Will and the Concept of a Person," *The Journal of
+Philosophy* 68, no. 1 (1971): 5–20. The hierarchical account: second-order volitions, and the wanton
+as the being who has first-order desires and no second-order stance toward them. Given by doctrine,
+not quoted, through the secondary literature [[OWED: first-hand reading of the article, including the
+addiction case; then the grade]].
 
-[^5]: Harry G. Frankfurt, "Freedom of the Will and the Concept of a Person," *The Journal of
-Philosophy* 68, no. 1 (1971): 5–20 — an article, not a book, and italicised as one here until the
-Day-191 outside read caught it. The hierarchical
-account: second-order volitions, and the wanton as the being who has first-order desires and no
-second-order stance toward them. Cited at Theorem 6. ⚠ This is Frankfurt's second
-appearance one chapter after his first, on a different work and in the reversed role — VII.6 spent
-*The Reasons of Love* (2004) as the foil whose conferral thesis the no-NPC rule refuses. Both readings reach this
-manuscript through the secondary literature rather than from the texts directly; the retrofit owes a
-primary check on both, and they are separate debts.
+[^5]: VII.3, the floor, with both its limits; and the *through*/*over* distinction that carries the
+moral weight there and at VII.4.
 
-[^6]: The convergence discipline — evidence and not proof, said out loud at each use — applied here to
-this book's own position rather than to a tradition it is grading. The asymmetry argument — that navigation could have failed and did not, while fatalism
-could not have failed — is a falsifiability point of the ordinary kind and is not offered as more
-than that. It is stated here rather than in a note because a chapter that buries its own evidence
-grade in the apparatus has not really declared it.
+[^6]: Theorem 5, the Promethean Configuration: to be someone is to not be everything else, and to see
+something is to not see everything else. IV.9 and VII.6. The emanation parallel, Plotinus and
+Tzimtzum: Book V (V.1, V.3, V.6, V.9, V.10).
 
-[^7]: The floor, established at VII.3 with both its limits, and the *through*/*over* distinction that
-carries the moral weight there and at VII.4. The claim in this section is only that the
-non-termination of explanation at the agent is **why** the floor could not have been built on
-desert. That connection is drawn here for the first time; VII.3 and VII.4 each stated their half
-without stating the link, which is the same shape once more — two halves of one argument, correct in
-both places, joined in neither.
-
-[^8]: There is no stuff; what there is, is arrangement. The defence of *phenomenologically
-real* as a full grade rather than a hedge depends entirely on that and on II's account of
-being-the-case as requiring a vantage, and it is not available to a reader who has not accepted
-those. A reader who rejects the no-stuff claim should read section VI's second point as a hedge
-restated, and should be told so rather than left to discover it.
-
-[^9]: **The price of being someone:** to be someone is to not be
-everything else, and to see something is to not see everything else. Theorem 5, the Promethean
-Configuration, is part-spent at IV.9 and again at VII.6 and is pointed at rather than re-argued
-here. Plotinus and Tzimtzum carry the emanation parallel and are **housed in Book
-V** — eighteen occurrences across V.1, V.3, V.6, V.9 and V.10 — and are deliberately not re-spent in
-Book VII.
-
-[^10]: **The dissolution limit, and the position this book holds: it is real, it is reachable, and
-it is not the goal.** ⚠ **First housing in the manuscript: the claim
-had zero occurrences across fifty-seven chapters.** It carries with it the reading of
-nirvana, Christian mystical annihilation and high-dose ego death as independent reports of the same
-approach from different navigational traditions; that material is the telos's territory and is pointed at
-here rather than developed, because the refused summit belongs to VIII.1 and this chapter needs only
-the ceiling, not the argument against aiming at it.
+[^7]: The refused summit, and the argument against aiming at the dissolution limit: VIII.1.

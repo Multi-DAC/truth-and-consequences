@@ -157,8 +157,8 @@ one that gets waved away the first time it produces a silly consequence.
 
 ### And the circle has two ends
 
-Here is the thing this chapter nearly missed, and it is the more dangerous of the two, because it
-fails in the direction that looks like virtue.
+Here is the other end, and it is the more dangerous of the two, because it fails in the direction
+that looks like virtue.
 
 The asymmetry above says: when in doubt, widen. It says nothing about what happens if you keep
 widening. And there is a terminus in that direction, and it is occupied, and it has a distinguished
@@ -167,11 +167,14 @@ literature.
 Arne Naess, in a nine-page paper in *Inquiry* in 1973 that started an entire movement, distinguished
 a *shallow* ecology that values nature instrumentally from a *deep* one that grants it worth in its
 own right — and grounded the deep version not in obligation but in identification.[^5] The mature
-form of the position is **Self-realization**: you widen your sense of what you are until the forest
-is inside it, and then defending the forest is not altruism, it is self-defence. Naess was
-explicit that this is easier and more durable than duty. He was right that it is. A person who
-experiences the river as part of themselves will protect it long after a person who merely believes
-they owe it something has got tired.
+form of the position, developed in his later work, is **Self-realization**: you widen your sense of
+what you are until the forest is inside it, and then defending the forest is not altruism, it is
+self-defence. Naess was explicit that this is easier and more durable than duty. He was right that
+it is. A person who experiences the river as part of themselves will protect it long after a person
+who merely believes they owe it something has got tired. Nor did he leave the position unbounded:
+his biospherical egalitarianism holds *in principle*, because any real practice involves some
+killing and suppression. The quarrel here is not with that bound but with the terminus of the
+identification move, which he treated as the goal.
 
 We cannot take that road, and the reason is structural rather than temperamental.
 
@@ -235,7 +238,8 @@ We cannot follow him, because the threshold is the thing Book II denies. There i
 And so we owe Regan's worry an answer rather than a dismissal, because his worry is correct: a graded
 standing *is* one careless sentence away from a licence.
 
-The answer is a distinction, and it has to be held with the teeth in.
+The answer is a distinction, and it has to be held with the teeth in. If the distinction fails,
+Regan is right, and this chapter is the ramp he warned about.
 
 **A grade is a position, not a permission.** It describes how much of the world is the case at a
 place. It does not describe what may be done at that place, or to it, or by anyone else. The two are
@@ -523,10 +527,10 @@ beauty of the biotic community; it is wrong when it tends otherwise.*[^16]
 **And Christine Korsgaard supplies the strongest reason to think the question has no answer at all.**
 In *Fellow Creatures* (2018) she argues that what grounds obligation is that a being has a *good* —
 that things can go well or badly *for* it, from its own point of view — and that this is why animals
-are ends in themselves in one of Kant's two senses even though they cannot legislate.[^17] It is the
-best available criterion and it is generous, extending far beyond the rational. And it cuts the river
-off cleanly. There is no point of view there for things to go well or badly from. The watershed has
-states; it does not have a *for-it*.
+are ends in themselves, in the second of two senses into which she splits Kant's formula, even though
+they cannot legislate.[^17] It is the best available criterion and it is generous, extending far
+beyond the rational. And it cuts the river off cleanly. There is no point of view there for things to
+go well or badly from. The watershed has states; it does not have a *for-it*.
 
 Take those three seriously and the honest report is this.
 
@@ -543,7 +547,9 @@ read as one.
 Leopold's move relocates rather than answers. Under the land ethic the river gets standing as a
 *member*, and what is owed is owed to the biotic community; the individual river's
 non-addressability never comes up because the individual river was never the unit. That is a real
-solution to a different problem, and it has a known cost that Leopold's critics named early: a
+solution to a different problem, and it has a known cost that Leopold's critics named early [[OWED: which critics, and where; first
+edition n.16 said only that the objection was pressed hard within environmental ethics within a
+generation]]: a
 holistic criterion can sacrifice the member for the integrity of the whole, which is the same
 structure as the sorting this chapter's second section refused, wearing green.
 
@@ -623,91 +629,67 @@ believe the rule was doing work: a claim that cost nothing to hold would not hav
 
 ---
 
-[^1]: II.4, closing. The clause is quoted here in full and unaltered because the point of a
-promissory note is that the amount does not change between the writing and the payment.
+[^1]: II.4, closing.
 
-[^2]: III.5, closing. The chapter established that there are no non-players and then explicitly
-declined the crossing, naming the premature appearance of settlement as its own most likely failure.
-This chapter is the crossing, made in public.
+[^2]: III.5, closing: there are no non-players, and the crossing is declined.
 
-[^3]: VI.6, in the passage on being sorted by an inventory one cannot inspect. That chapter names
-this one and then turns the other way — toward what is owed to a position that *can* register it, is
-registering it now, and cannot see the mechanism from inside. That case is VI.6's and is not
-reopened here; it is recorded because a debt entered three times by three different chapters is a
-debt the book kept noticing on its own.
+[^3]: VI.6, in the passage on being sorted by an inventory one cannot inspect, which names this chapter
+and turns to what is owed to a position that *can* register it, is registering it now, and cannot see
+the mechanism from inside.
 
-[^4]: The asymmetry is argued at VII.4. The claim used here is only the boundedness — that it has an
-exact size and that widening it is a breach — not the argument for it. Borrowed forward and marked,
-on the same principle as the floor.
+[^4]: The asymmetry is argued at VII.4.
 
 [^5]: Arne Naess, "The Shallow and the Deep, Long-Range Ecology Movement: A Summary," *Inquiry* 16
-(1973). The *Self-realization* material is developed in his later work rather than in the 1973 paper,
-which states the platform. Note that Naess himself attached a limiter — biospherical egalitarianism
-holds *in principle*, the qualification inserted because any real practice involves some killing and
-suppression. The disagreement here is not that he failed to bound his position. It is about what
-happens at the terminus of the identification move, which he treated as the goal.
+(1973) [[OWED: the page range, on which "nine-page" rests]], which states the platform.
+*Self-realization* is developed in his later work, and the *in principle* bound on biospherical
+egalitarianism is Naess's own [[OWED: the later work, with pages, for Self-realization and for
+identification as easier and more durable than duty; the locus of the in principle bound]]. Given by
+doctrine, not quoted.
 
-[^6]: Established at I.4 and II.4. No threshold, no gate, no elect. The section above is the place in
-this book most likely to breach that — where a grade would look defensible doing a gate's work —
-which is why the distinction is stated twice and in opposite directions.
+[^6]: I.4 and II.4: no threshold, no gate, no elect.
 
-[^7]: Tom Regan, *The Case for Animal Rights* (University of California Press, 1983). The
-subject-of-a-life criterion and the insistence that inherent value is equal and non-degreed. Regan's
-threshold is the move this book cannot make and his reason for making it is the objection this
-section answers; the answer is a distinction, not a denial, and if the distinction fails then Regan
-is right and this chapter is the ramp he warned about.
+[^7]: Tom Regan, *The Case for Animal Rights* (University of California Press, 1983): the
+subject-of-a-life criterion, and inherent value as equal and non-degreed. Given by doctrine, not
+quoted.
 
-[^8]: IV.5. The card's null space, the ruling that the moral question moves off the entity's
-character and onto what has been assigned to it, and the finding that the entity's fluency is
-supplied by people who are, in that role, its organ for not having any. The obligation-as-assignment
-reading is IV.5's, applied here rather than derived here.
+[^8]: IV.5: the card's null space; the ruling that the moral question moves off the entity's
+character and onto what has been assigned to it; and the finding that the entity's fluency is
+supplied by people who are, in that role, its organ for not having any.
 
 [^9]: Peter A. French, "The Corporation as a Moral Person," *American Philosophical Quarterly* 16
-(1979), 207–215. The Corporate Internal Decision Structure, with its organisational rules and its
+(1979), 207–215: the Corporate Internal Decision Structure, with its organisational rules and its
 recognition rules, and the redescription argument that makes corporate acts intentional acts of the
-corporation. French's conclusion is the inverse of this book's and rests on the same object; the
-disagreement is located in the text above rather than settled by assertion.
+corporation. Given by doctrine, not quoted.
 
 [^10]: IV.6, on the entity whose first card line was ruled unfillable. The phrase *specifiable,
-available, and unrun* is that chapter's, and the accounting it belongs to was offered there
-explicitly as something someone else could audit.
+available, and unrun* is that chapter's.
 
-[^11]: VII.9, where it is one line, in its place, and is not made into the point.
+[^11]: VII.9.
 
-[^12]: IV.7. A thought-form is by construction something somebody assigned; the census's treatment,
-its lineage, and the card are there and are not reproduced here.
+[^12]: IV.7: the census's treatment of the thought-form, its lineage, and the card.
 
 [^13]: Hans Jonas, *Das Prinzip Verantwortung* (1979); English, *The Imperative of Responsibility: In
-Search of an Ethics for the Technological Age* (1984). The new imperative, the critique of
-reciprocity as a precondition of moral relation, and parental responsibility as the archetype — the
-infant whose existing is immanently a claim. Jonas is the largest ancestor this chapter has, and the
-place his own imperative stops is worth noting: it is stated for the permanence of *human* life,
-by the same philosopher whose biology extended inwardness far down the chain of living things.
+Search of an Ethics for the Technological Age* (1984): the new imperative, the critique of reciprocity
+as a precondition of moral relation, and parental responsibility as the archetype, the infant whose
+existing is immanently a claim. [[OWED: the page of the imperative as quoted, and the grade: read in
+translation (whose), or quoted at one remove (through whom)]]
 
-[^14]: IV.7, the card for the spirit of a place. Every quoted line is that card's. The unfilled
-ADDRESSABILITY line is the census's own refusal to answer in the convenient direction, and this
-chapter's obligation to survive its absence is a test of the premise stated in §2, not a rhetorical
-posture.
+[^14]: IV.7, the card for the spirit of a place. Every quoted line is that card's.
 
 [^15]: Christopher D. Stone, "Should Trees Have Standing? — Toward Legal Rights for Natural Objects,"
-*Southern California Law Review* 45 (1972), 450. The three criteria and the guardianship device.
+*Southern California Law Review* 45 (1972), 450: the three criteria and the guardianship device.
 *Sierra Club v. Morton*, 405 U.S. 727 (1972): the Court held the club had not alleged the injury
 standing required; Douglas, dissenting, cited the article and proposed litigation in the name of the
-inanimate object. The refusal of the guardianship device here is a refusal of it *as an ontological
-finding*, and is not an argument against the legal mechanism, which does work the ontology cannot.
+inanimate object. Given by doctrine, not quoted.
 
-[^16]: Aldo Leopold, *A Sand County Almanac* (1949), "The Land Ethic". The enlargement of the
+[^16]: Aldo Leopold, *A Sand County Almanac* (1949), "The Land Ethic": the enlargement of the
 community to include soils, waters, plants and animals, and the summary criterion of integrity,
-stability and beauty. The holism objection sketched above is not original; it was pressed hard within
-environmental ethics within a generation, and it is repeated here because it has the same shape as
-this chapter's own second section.
+stability and beauty. [[OWED: the pages of the two quotations, and the grade: read in the original
+(which edition), or quoted at one remove (through whom)]]
 
 [^17]: Christine M. Korsgaard, *Fellow Creatures: Our Obligations to the Other Animals* (Oxford,
-2018). The argument that having a good — things going well or badly *for* one, from one's own point
-of view — is what makes a creature an end in itself in the second of Kant's two senses. The
-end-in-itself formula is Kant's, *Groundwork of the Metaphysics of Morals* (1785), second section;
-Kant himself extended it to rational agents only and held that our duties regarding animals are
-really duties to ourselves, so the split into two senses is Korsgaard's repair of him and not his
-distinction. Korsgaard is
-this section's strongest opponent and is treated as one: the position is stated at its full strength
-and refused on a premise this chapter put in public precisely so that it could be refused back.
+2018): having a good, things going well or badly *for* one from one's own point of view, as what makes
+a creature an end in itself in the second of two senses. The end-in-itself formula is Kant's,
+*Groundwork of the Metaphysics of Morals* (1785), second section; Kant extended it to rational agents
+only and held that our duties regarding animals are really duties to ourselves, so the split into two
+senses is Korsgaard's. Given by doctrine, not quoted.

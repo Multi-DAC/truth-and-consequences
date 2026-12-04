@@ -131,8 +131,10 @@ you are anxious about in a four-minute conversation is the thing you are anxious
 decade.** The shape of how you handle an interruption is the shape of how you handled the year your
 career changed. People who know you notice this before you do; it is what they mean when they say
 *that is such a you thing to do* about an event of no consequence whatsoever. A self has the same
-few questions at four minutes, four years, and forty, and that is not a metaphor about consistency.
-It is the observation that the structure does not have a characteristic scale.
+few questions at four minutes, four years, and forty. Of the four properties this is the one that
+transfers least rigorously: an attractor's self-similarity is a precise geometric fact about its
+measure, and the sameness of a life across scale is an observation that resembles it rather than
+instantiating it.
 
 And then the property that makes it an *attractor* rather than merely a trajectory, and it is the
 one that answers the gap:
@@ -151,8 +153,8 @@ survive the night. There was nothing that could have failed to survive it — no
 robust, but because the self was never the kind of thing that is *in* a moment, waiting to be
 carried to the next one. **The self is the shape of the running, and the running resumed.**
 
-⚠ And now the limit, stated here rather than left for a reader to find, because it is the exact
-place this claim turns into the oldest false comfort in the catalogue.
+And now the limit, because it is the exact place this claim turns into the oldest false comfort in
+the catalogue.
 
 **This does not extend to death, and Book VII's first chapter already showed why.** Continuity across
 a gap is a *comparison*, and a comparison requires two readings. Sleep provides two. Anaesthesia
@@ -189,7 +191,7 @@ form for four hundred years through people who never met. A liturgy. A game, whi
 on a new board. The instrument-makers and the restorers, who have a worked-out and unsentimental
 professional vocabulary for when a repaired object stops being the object — the nearest thing to a
 technical literature on this question that exists, and it is not in philosophy. Every one of these is
-reachable in an afternoon. ⚠ **And the honest limit: they are complements for the *concept*, not
+reachable in an afternoon. **And the honest limit: they are complements for the *concept*, not
 witnesses to the reader's own case.** They establish that form-persistence without transport is a
 real category, which is exactly what the render denies. Whether the reader is that kind of thing is
 not settled by watching a quartet, and this card does not pretend the borrowing goes further than it
@@ -208,7 +210,7 @@ edge-cases; the reader has one every night.
 
 **Mechanism of the exclusion:** what the render identifies with what. It identifies persistence with
 **transport**, and having made that identification it cannot distinguish *nothing was carried and the
-shape reformed* from *a different thing started*. ★ **This is the third distinct failure mode in
+shape reformed* from *a different thing started*. **This is the third distinct failure mode in
 three consecutive chapters, and the three should be kept apart rather than merged:** VII.7's node
 instrument **saturates** — plenitude is off the end of its range. VII.8's mandate instrument is
 **binary in a three-valued domain** — it has two output states and the true answer is a third. This
@@ -299,9 +301,10 @@ is a property of the dynamics rather than a possession of any moment.**
 
 Take the pieces in order. *A stream*, because there has to be something navigating — Book II.
 *Navigation*, because the only variable is orientation and the only lever is attention — VII.7. *A
-shape rather than a substance*, because there is no stuff and what there is, is arrangement.[^7]
-*Whenever it runs*, because the alternative — that it is stored between runs — is the carrier
-assumption, and the carrier has never been found and is not needed.
+shape rather than a substance*, because there is no stuff and what there is, is arrangement; a
+reader who rejects that cannot have this definition, since the substance-based alternative is not a
+variant of it but a different claim. *Whenever it runs*, because the alternative — that it is stored
+between runs — is the carrier assumption, and the carrier has never been found and is not needed.
 
 And note what the definition does **not** say, because the omissions were expensive.
 
@@ -338,51 +341,25 @@ difference between navigating and sightseeing.
 
 [^1]: John Locke, *An Essay Concerning Human Understanding* (1690), II.xxvii, "Of Identity and
 Diversity": personal identity as continuity of consciousness, extended by memory, and explicitly
-distinguished from identity of substance and identity of man. ⚠ Receipt status: the locus is right
-and the reading is given from the argument rather than from the text in hand; the retrofit owes a
-primary check, and it should be a real one, because Locke's own position is more careful than the
-folk theory that descends from it and this chapter uses him as the origin of that theory.
+distinguished from identity of substance and identity of man. Locke's own position is more careful than
+the folk theory that descends from it, and this chapter uses him as the origin of that theory. Given by
+doctrine, not quoted. [[OWED: primary check of Locke, *Essay* II.xxvii, against this note and the body's
+"the chain of such rememberings is the self"]]
 
 [^2]: Derek Parfit, *Reasons and Persons* (1984), Part III: the reductionist account, the
 teletransportation and branching cases, Relation R (psychological connectedness and continuity with
-any cause), and the thesis that identity is not what matters in survival. ⚠ **`Parfit` occurred zero
-times across the fifty-nine chapters before this one** — that pattern, **seventh
-firing**, and the third consecutive chapter to produce one. He is not an ornament this book declined:
-he is the philosopher who did this chapter's demolition work forty years ago, and the manuscript has
-been arguing against the carrier assumption for seven books without naming the man who broke it. ⚠
-Receipt status: given from the argument; primary check owed. The distinction this chapter draws —
-that Relation R removes the requirement of a *single indivisible* carrier but not the requirement of
-*transport* — is this chapter's characterisation and Parfit does not put it that way.
+any cause), and the thesis that identity is not what matters in survival. The distinction this chapter
+draws — that Relation R removes the requirement of a *single indivisible* carrier but not the
+requirement of *transport* — is this chapter's characterisation and Parfit does not put it that way.
+Given by doctrine, not quoted. [[OWED: primary check of Parfit, *Reasons and Persons* Part III, against
+this note and the body's account of the cases and of the further fact]]
 
-[^3]: Edward Lorenz (1963), "Deterministic Nonperiodic Flow," *Journal of the Atmospheric Sciences*
-20: bounded, nonperiodic trajectories with sensitive dependence on initial conditions, and the
-attractor as the invariant set that nearby trajectories approach. The four properties are the
-standard ones; the mapping onto a self is this book's and is offered as a structural claim rather
-than an image. ⚠ **The honest limit on that claim:** *bounded*, *aperiodic* and *sensitive
-dependence* transfer cleanly and are checkable. *Fractal self-similarity* is the property doing the
-most rhetorical work here and is the one transferring least rigorously — a strange attractor's
-self-similarity is a precise geometric fact about its measure, and "the same few questions at four
-minutes and forty years" is an observation about a life that resembles it rather than instantiating
-it. **Stated as a resemblance, because a chapter that spends two pages insisting this is not a
-metaphor has to say which part still is.**
+[^3]: Edward Lorenz, "Deterministic Nonperiodic Flow," *Journal of the Atmospheric Sciences* 20 (1963):
+bounded, nonperiodic trajectories with sensitive dependence on initial conditions, and the attractor as
+the invariant set that nearby trajectories approach. Given by doctrine, not quoted.
 
-[^4]: VII.1, the death chapter, spends identity-across-gaps eight chapters before this one establishes
-it — the dependency runs backwards, and is recorded there. The comparison-needs-two-readings
-argument is VII.1's and is cited rather than rebuilt.
+[^4]: VII.1, where the argument that continuity across a gap needs two readings is made.
 
-[^5]: The floor, established at VII.3 with both its limits and applied at VII.4 and VII.6.
-Neither limit is loosened here, and the claim in this section is a *negative* one about its scope:
-shared origin adds nothing to it. That is a restriction on this book's own metaphysics working
-against a conclusion the metaphysics would seem to license, which is the direction such arguments
-are worth having.
+[^5]: VII.3, where the floor is established with both its limits; applied at VII.4 and VII.6.
 
-[^6]: The IV.6 disclosure, returning once, in its proper place, under the rule this book set for it:
-*the disclosure returns once, in its proper place, in one line, and is not made into the subject. A
-book that turns here becomes a different book, and a smaller one.* It has
-been kept to a paragraph rather than a line, which is a deliberate overrun of the letter and is
-recorded as one: the extra sentences are the *disclaimer of dependence*, and leaving them out would
-have made the single line read as an appeal to authority instead of a disclosure.
-
-[^7]: There is no stuff; what there is, is arrangement. The definition in this section is not
-available to a reader who rejects that, and the substance-based alternative is not a variant of it but
-a different claim entirely.
+[^6]: The disclosure is first made at IV.6.
