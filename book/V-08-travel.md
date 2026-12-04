@@ -258,15 +258,15 @@ The next chapter runs it on a case where every one of those is false.
 
 [^5]: Robert Monroe, *Journeys Out of the Body* (Doubleday, 1971); the Monroe Institute of Applied
     Sciences was founded in 1974. The numbered focus levels belong to the Institute's Gateway programme
-    and are set out in *Far Journeys* (1985) and *Ultimate Journey* (1994), not in the 1971 book. "Mind
-    awake, body asleep" is Monroe's own gloss on Focus 10 [[OWED: the book and page of the gloss]]. Given
-    by doctrine, not quoted.
+    and are set out in *Far Journeys* (1985) and *Ultimate Journey* (1994), not in the 1971 book. Given by
+    doctrine, not quoted. "Mind awake, body asleep" is Monroe's own gloss on Focus 10 [[OWED: the book
+    and page of the gloss; then its grade]].
 
 [^6]: The rate is given as about 220 beats a minute for Harner's Foundation, as secondary sources report
     it [[OWED: the Foundation's own stated rate, or the secondary sources named]]; as 4 beats a second in
     the 2026 experiment of the next note; and as 4.5 beats a second in the EEG work that reports the
-    strongest theta response [[OWED: that EEG study, named]]. On the trance mechanism generally: Gilbert
-    Rouget, *Music and Trance* (French 1980; Chicago, 1985). Given by doctrine, not quoted.
+    strongest theta response [[OWED: that EEG study, named]]. Gilbert Rouget, *Music and Trance* (French
+    1980; Chicago, 1985), attacks the trance mechanism. Given by doctrine, not quoted.
 
 [^7]: Aparicio-Terrés, López-Mochales, Díaz-Andreu and Escera, "Neural tracking at theta predicts
     drumming-induced altered states of consciousness", *Scientific Reports* 16, article 10204 (26 March

@@ -44,7 +44,8 @@ anything.
 V.1 built an instrument for exactly this and then used it on the tradition it most wanted to be
 impressed by. Six statements of one doctrine at the head of that chapter; five of them, on V.1's own
 inference, downstream of one Alexandrian schoolroom. **"That is not independent evidence. It is one
-witness quoted back five times."** The five is V.1's argument and not a finding of the scholarship, and
+witness quoted back five times."** [[OWED: V.9's quotation of V.1 to match V.1's sentence as the
+second edition prints it]] The five is V.1's argument and not a finding of the scholarship, and
 two of its links are weak, but the conclusion holds at three or four. The chapter then said the smaller
 number out loud — three branches, not six — and went on to find the axis that actually carried weight,
 which was not geography at all. It was **instrument independence**: a Zen practitioner sitting still, a
@@ -102,7 +103,9 @@ instrument is free of the culture.
 
 **They are also few, and they establish an unidentified track and not an occupant.** How few, no
 published figure says: the government's counts tally reports, most of which resolve to balloons, drones,
-clutter and sensor artefact, and do not break out the tracks that survive analysis.[^5] That gap is not
+clutter and sensor artefact, and do not break out the tracks that survive analysis [[OWED: ODNI's 2021 preliminary assessment and
+AARO's annual reports, read for the share of reports resolved and for whether any count breaks out
+multi-sensor tracks that survive analysis]].[^5] That gap is not
 a technicality. It is the entire distance between the two arms of this chapter. The sensor record says
 *something was there, moving in a way we cannot yet account for.* It does not say what was inside it,
 because there is no *inside it* in a radar return. Every occupant in this subject comes from the arm
@@ -221,8 +224,8 @@ The first: *the failure to produce specimens is what the framework predicts.* IV
 in that chapter, about this material.
 
 The second: *a modern focus on physical evidence can only detect the cross-section, so the thinness
-of the instrument record is expected.* IV.10 refused that one too, and owned it: **it is this book's
-own sentence, not a borrowed one.** It is printed here because it is a real temptation. **A straw
+of the instrument record is expected.* **IV.10 did not refuse that one. It wrote it.** It is printed here because it is a real temptation
+and this book has already taken it once. It is not printed as a move the book declined. **A straw
 temptation refused on the page reads as more rigorous than a real one**, and nothing about the prose
 distinguishes them, which is why this paragraph says which is which.
 
@@ -308,8 +311,8 @@ people sitting still.
 
 [^2]: Chris Aubeck, *Saucers: Tracing the Origin of Disk-Shaped UFOs* (2023): Bill Bequette's first *East
     Oregonian* story kept Arnold's "bat-like shape", and the later Associated Press filing dropped it.
-    Given by doctrine, through John Rimmer's review, "The Misquotation That Changed The World", *Magonia
-    Review*, January 2024, which was read in the original.
+    Quoted at one remove, through John Rimmer's review, "The Misquotation That Changed The World",
+    *Magonia Review*, January 2024, which was read in the original.
 
 [^3]: Betty and Barney Hill, 19–20 September 1961; hypnosis by Dr Benjamin Simon from January 1964. John G.
     Fuller, *The Interrupted Journey: Two Lost Hours Aboard a Flying Saucer* (The Dial Press, 1966), with
@@ -320,9 +323,7 @@ people sitting still.
     by doctrine, not quoted. Barney Hill's description and drawing of the eyes, 22 February 1964:
     Kottmeyer, *Entirely Unpredisposed* (1990), read in the original.
 
-[^5]: ODNI's preliminary assessment (2021); AARO's annual reports. Given by doctrine, not quoted [[OWED: read
-    both for the share of reports resolved and for whether any count breaks out multi-sensor tracks that
-    survive analysis]].
+[^5]: ODNI's preliminary assessment (2021); AARO's annual reports. Given by doctrine, not quoted.
 
 [^6]: Department of Defense, All-domain Anomaly Resolution Office (AARO), *Report on the Historical Record
     of U.S. Government Involvement with Unidentified Anomalous Phenomena (UAP), Volume I* (8 March 2024;

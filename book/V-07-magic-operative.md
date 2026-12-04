@@ -249,7 +249,7 @@ circuits — is not used in this book.[^8] Not because it is disreputable, and n
 raise an eyebrow at it. It is out because the ladder is asserted rather than found: the grading
 records a real observation about the ordering of states, the neurology was bolted on afterwards and
 was never the evidence for it, and adopting the package means carrying a claim about brains that its
-own author arrived at by introspection. We do not hold it. The graded observation underneath it is a
+own author, Timothy Leary, arrived at by introspection. We do not hold it. The graded observation underneath it is a
 different matter, and Book VI has to deal with that on its own terms.
 
 ---
@@ -301,7 +301,7 @@ Something was on the other side of it that did not do as it was told.
 
 [^3]: Peter Carroll, *Liber Null* (1978), and *Psychonaut*. Given by doctrine, not quoted.
 
-[^4]: Aleister Crowley, *Magick in Theory and Practice* (*Book 4*, Part III, *Liber ABA*), Introduction,
+[^4]: Crowley, *Magick in Theory and Practice* (*Book 4*, Part III, *Liber ABA*), Introduction,
     in the section "Definitions and Theorems"; the illustration is set there as a parenthesis that opens
     *(Illustration:*. Read in the original.
 
@@ -316,5 +316,6 @@ Something was on the other side of it that did not do as it was told.
     signed by all four, survives in Dee's hand: British Library, Cotton Appendix MS XLVI. Given by
     doctrine, not quoted.
 
-[^8]: The eight-circuit model: Timothy Leary, *Neurologic* (1973) and *Exo-Psychology* (1977); Robert
-    Anton Wilson, *Prometheus Rising* (1983). Given by doctrine, not quoted.
+[^8]: The eight-circuit model is Timothy Leary's: *Neurologic* (1973) and *Exo-Psychology* (1977). Robert
+    Anton Wilson is its populariser, not its author; *Prometheus Rising* (1983). Given by doctrine, not
+    quoted.
