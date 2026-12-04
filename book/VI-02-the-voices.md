@@ -35,7 +35,8 @@ of himself as an agent, no unified will, no responsibility — collapses on cont
 Homeric characters deliberate; they are praised and blamed; they feel shame, which is the emotion of
 a being that knows itself seen and judged. Agamemnon offers restitution, which is unintelligible
 unless someone did something. **The absence of a word is not the absence of a thing.** English had no
-word for *altruism* until 1853 and English speakers had been doing it anyway. A vocabulary is a
+word for *altruism* until 1853 [[OWED: a source for the first English use of *altruism*]] and
+English speakers had been doing it anyway. A vocabulary is a
 record of what a culture found worth distinguishing, not an inventory of what its members could
 undergo.
 
@@ -67,7 +68,7 @@ yourself to yourself, place yourself in a remembered past and an imagined future
 before acting — is **not a biological given.** It is a learned operation built on metaphor, invented
 in history, and datable. Before it, humans ran a different architecture. In any situation novel
 enough that habit would not carry it, the decision was generated in the right temporal lobe — in the
-region corresponding to Wernicke's area on the left — and delivered to the left hemisphere as **an
+region corresponding to Wernicke's area on the left[^5] — and delivered to the left hemisphere as **an
 auditory hallucination**: a voice, heard as sound, arriving from outside, carrying the authority of a
 king or a parent or a god, and obeyed without the possibility of refusal, because there was no
 interior standpoint from which to consider refusing. This is the bicameral mind: two chambers, one
@@ -115,7 +116,8 @@ from outside, as having a specific identity, and as carrying an authority that a
 touch — which is a strange property for a thought to have, and Jaynes's account of *why* a voice would
 feel that way is better than any account that begins by calling it a malfunction. And there is a
 neurological line under it: right-hemisphere temporal activity is observed in auditory verbal
-hallucination, and the lateralisation he predicted is at minimum not absurd.
+hallucination [[OWED: a study for right-hemisphere temporal activity in auditory verbal
+hallucination]], and the lateralisation he predicted is at minimum not absurd.
 
 **What does not hold, stated as plainly.** The dating is the weakest joint in the structure. The
 composition history of the Homeric poems is contested, the strata cut in more than one direction, and
@@ -164,8 +166,8 @@ described, which is the point of doing it here.
 
 **One: say what the evidence carries, at the grade it carries it, in a sentence with no softener in
 it.** The *Iliad*'s psychological lexicon differs from the *Odyssey*'s in the ways Snell describes.
-That is not *arguably*. It is countable, and Snell counted it — at second hand here, and checkable by anyone. The next
-claim down — that this reflects a difference in how deciding was experienced — is weaker, is a
+That is not *arguably*. It is countable, and Snell counted it — at second hand here, and checkable by
+anyone. The next claim down — that this reflects a difference in how deciding was experienced — is weaker, is a
 reading, and gets said as a reading. The claim below that — that the mechanism was auditory
 hallucination generated in the right temporal lobe — is weaker still and is where the evidence stops
 being able to decide. **Three claims, three grades, three different sentences.** The failure that
@@ -211,7 +213,8 @@ by default, a symptom.
 > of the hallucination's form, when in the hearer's report it is the single most important thing
 > about it and the thing that most needs explaining.
 > **COMPLEMENTS:** Population epidemiology, which keeps finding voice-hearing at rates well above
-> any diagnosis rate. The voice-hearing movement, which was founded on the observation that many
+> any diagnosis rate [[OWED: a source and a rate for voice-hearing in the general population above
+> diagnosis rates]]. The voice-hearing movement, which was founded on the observation that many
 > hearers are not ill and that the ones who cope have a *relationship* with the voice rather than a
 > war against it. Ethnography, which keeps finding cultures where the voice is an office rather than
 > an affliction. Every tradition in Book V that trained people to hear something and treated the
@@ -259,34 +262,21 @@ world, in stock.
 [^1]: Bruno Snell, *Die Entdeckung des Geistes: Studien zur Entstehung des europäischen Denkens bei
 den Griechen* (Hamburg: Claassen & Goverts, 1946); translated by T. G. Rosenmeyer as *The Discovery
 of the Mind* (Oxford: Blackwell, 1953). The lexical argument about *sōma* and about the plurality of
-psychic terms is in the opening chapter.
+psychic terms is in the opening chapter. Given by doctrine, not quoted [[OWED: read the opening
+chapter and check the lexical claims (*sōma*, *guia*, *melea*, *chrōs*, the five psychic terms) against
+Snell and the Greek]].
 
-[^2]: *Iliad* I, the intervention of Athena at the quarrel with Agamemnon. Given by the episode and
-not quoted; no translation is being relied on for any word of the argument above.
+[^2]: *Iliad* I, the intervention of Athena at the quarrel with Agamemnon. Given by doctrine, not
+quoted.
 
 [^3]: Bernard Williams, *Shame and Necessity* (Berkeley: University of California Press, 1993),
 Sather Classical Lectures 57. The attack on the "progressivist" reading of Homeric psychology,
-Snell's included, runs through the first two chapters.
+Snell's included, runs through the first two chapters. Given by doctrine, not quoted.
 
 [^4]: Julian Jaynes, *The Origin of Consciousness in the Breakdown of the Bicameral Mind* (Boston:
 Houghton Mifflin, 1976). Book I sets out the architecture; Book II the historical case and the
 Mesopotamian and Homeric material; Book III the vestiges, including the schizophrenia chapter
-criticised above.
+criticised above. Given by doctrine, not quoted.
 
-*On the grade of the sources above.* Snell, Williams and Jaynes are
-named **from general knowledge and standard reference scholarship. None of their texts was consulted at first
-hand, and nothing above is a quotation** — each is given by doctrine, with a date and a
-publisher, and no words are put in anyone's mouth. Three items are flagged for reading rather than
-left at this grade, and the flag is not decoration:
-
-- **Snell's lexical claim**, because beat one is load-bearing for the whole of Book VI and is
-  reported here at second hand. The counts are checkable and should be checked.
-- **The auditory-verbal-hallucination lateralisation literature**, because the sentence above says
-  right-temporal involvement is *observed* and stops there deliberately. No specific study is cited,
-  because none was consulted; the claim is at the grade of general report and must not be upgraded
-  without one.
-- **The population prevalence of voice-hearing above diagnosis rate**, cited in the card's
-  COMPLEMENTS line. It is a well-known finding and it is given here without a number for that
-  reason. **A card line resting on an uncited rate is the thinnest thing in this chapter** and is
-  recorded as such rather than smoothed over.
- ⚠ **The receipt owed for Wernicke, added Day 191:** *Wernicke's area* is used here purely as an anatomical landmark — the posterior superior temporal region of the language-dominant hemisphere, after Carl Wernicke's 1874 *Der aphasische Symptomencomplex* — because Jaynes's claim is about the RIGHT-hemisphere region corresponding to it. **Nothing in the bicameral argument rests on Wernicke's own account of aphasia**, and the name is doing locational work rather than evidential work. Named from standard reference scholarship; the 1874 text is Not consulted at first hand.
+[^5]: Carl Wernicke, *Der aphasische Symptomencomplex* (1874). The name is used as an anatomical
+landmark only. Given by doctrine, not quoted.
