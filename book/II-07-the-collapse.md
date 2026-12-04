@@ -76,8 +76,9 @@ An age that hears *possible* and reaches straight for *unknown* has lost somethi
 And in one place he had the whole of it. In the psychology, not the metaphysics: the activity of the
 sensible object and the activity of the percipient sense, he says, are one and the same activity,
 though what it is to be each of them stays distinct. The sounding of the thing and the hearing of
-the animal are not two events that meet. They are one event described from its two ends. That is a
-measurement in this book's sense, exactly, stated twenty-three centuries early.[^2]
+the animal are not two events that meet. They are one event described from its two ends. That is the
+shape of a measurement in this book's sense, exactly, stated twenty-three centuries early, in a
+passage about perception that proposes no doctrine of measurement.[^2]
 
 **The cut is that he never let it out of the room.** In the metaphysics, actualisation is a thing's
 own form arriving — the potential is a power *in* the acorn, and the oak is what happens when it
@@ -251,76 +252,41 @@ territory before is owed the list, and owed it before the arguments start rather
 
 ## Notes
 
-[^1]: Aristotle, *Metaphysics* Θ (Book IX), where *dynamis* and *energeia* are worked out as a
-paired doctrine, with the definition of motion as the actuality of the potential *qua* potential at
-*Physics* III.1, 201a10–11. The half credited above is the realist half: potentiality is a
-determination of the thing, not a name for the observer's ignorance about it. The half refused is
-in the same books — actualisation there is a thing's own form arriving, with no second party in the
-account, which is exactly what makes the *De Anima* passage in the next note an anomaly inside his
-own system rather than a summary of it.
+[^1]: Aristotle, *Metaphysics* Θ (Book IX), on *dynamis* and *energeia*; the definition of motion as the
+actuality of the potential *qua* potential, *Physics* III.1, 201a10–11. Given by doctrine, not quoted.
 
-[^2]: Aristotle, *De Anima* III.2, 425b26–426a26. The load-bearing sentence is that the activity of
-the sensible object and the activity of the sense are one and the same activity, though their being
-is not the same — stated of sound and hearing, then generalised. The chapter's claim is about the
-*shape* of that structure and not about Aristotle's intention: he is solving a problem about
-perception, not proposing that settling is relational, and nothing in the passage is a doctrine of
-measurement. It is used here as a case of the structure appearing and not being carried out of the
-room, which is a claim about the *De Anima*'s relation to the *Metaphysics* and is the chapter's
-own.
+[^2]: Aristotle, *De Anima* III.2, 425b26–426a26, stated of sound and hearing, then generalised. Given by
+doctrine, not quoted.
 
-[^3]: John von Neumann, *Mathematische Grundlagen der Quantenmechanik* (Berlin: Springer, 1932),
-ch. VI; English as *Mathematical Foundations of Quantum Mechanics*, trans. Robert T. Beyer
-(Princeton: Princeton University Press, 1955). The result reported above is the arbitrariness of
-the placement of the boundary between observed system and observer: the predictions are unchanged
-wherever the division is drawn. ⚠ *Heisenberg cut* is the standard later name for it and is not von
-Neumann's own term; the chapter says so in the sentence rather than in this note, and it is
-repeated here because a borrowed name is the ordinary route by which a later reading gets
-attributed to an earlier author. The reading of von Neumann as *concluding* something about minds
-belongs to London and Bauer, *La théorie de l'observation en mécanique quantique* (Paris: Hermann,
-1939), and to Wigner after them — not to the 1932 book, whose silence is the whole of what is
-claimed above.
+[^3]: John von Neumann, *Mathematische Grundlagen der Quantenmechanik* (Berlin: Springer, 1932), ch. VI;
+English as *Mathematical Foundations of Quantum Mechanics*, trans. Robert T. Beyer (Princeton: Princeton
+University Press, 1955). The reading that draws a conclusion about minds is London and Bauer's, *La
+théorie de l'observation en mécanique quantique* (Paris: Hermann, 1939), and Wigner's after them. Given
+by doctrine, not quoted.
 
 [^4]: Eugene P. Wigner, "Remarks on the Mind-Body Question," in I. J. Good (ed.), *The Scientist
-Speculates: An Anthology of Partly-Baked Ideas* (London: Heinemann, 1961), 284–302; reprinted in
-Wigner, *Symmetries and Reflections* (Bloomington: Indiana University Press, 1967), and in *The
-Collected Works of Eugene Paul Wigner*, Part B, vol. 6, *Philosophical Reflections and Syntheses*,
-ed. Jagdish Mehra, annot. Gérard G. Emch (Berlin: Springer, 1995). The friend sealed in the
-laboratory is introduced there.
+Speculates: An Anthology of Partly-Baked Ideas* (London: Heinemann, 1961), 284–302; reprinted in Wigner,
+*Symmetries and Reflections* (Bloomington: Indiana University Press, 1967), and in *The Collected Works of
+Eugene Paul Wigner*, Part B, vol. 6, *Philosophical Reflections and Syntheses*, ed. Jagdish Mehra, annot.
+Gérard G. Emch (Berlin: Springer, 1995). The friend sealed in the laboratory is introduced there. Given by
+doctrine, not quoted.
 
-[^5]: The retraction, which is the chapter's load-bearing historical claim and is therefore given in
-full. **(a)** In a lecture of 1982 Wigner treats solipsism as sufficient reason to repudiate his
-earlier position on measurement — Collected Works vol. 6, pp. 73–74, and again p. 230. **(b)** In a
-paper of 1984 he writes: "This writer's earlier belief that the role of the physical apparatus can
-always be described by quantum mechanics […] implied that 'the collapse of the wave function' takes
-place only when the observation is made by a living being — a being clearly outside the scope of
-our quantum mechanics." **(c)** The argument that moved him is Zeh's, cited across the volume at
-pp. 66, 75, 215–216, 271, 334, 338, 341, 583, 606 and 615. The underlying paper is H. D. Zeh, "On
-the Interpretation of Measurement in Quantum Theory," *Foundations of Physics* 1 (1970), 69–76.
-⚠ **Standing of this note:** the three findings above are taken from Michael Esfeld, "Essay Review:
-Wigner's View of Physical Reality," *Studies in History and Philosophy of Modern Physics* 30B
-(1999), 145–154, whose page references are to the Collected Works volume. That is **one witness
-reading the primary**, not a check of the primary — the volume itself has not been opened for this
-note. The chapter's sentence in the body is safe at that grade, because Esfeld quotes Wigner
-directly and gives loci; a reader wanting the primary should go to pp. 73–74 and 230.
+[^5]: The 1982 lecture: Wigner, *Collected Works*, vol. 6, pp. 73–74, and p. 230. The 1984 paper [[OWED:
+title and place of Wigner's 1984 paper]]: "This writer's earlier belief that the role of the physical
+apparatus can always be described by quantum mechanics […] implied that 'the collapse of the wave
+function' takes place only when the observation is made by a living being — a being clearly outside the
+scope of our quantum mechanics." Zeh's argument is cited across the volume at pp. 66, 75, 215–216, 271,
+334, 338, 341, 583, 606 and 615; H. D. Zeh, "On the Interpretation of Measurement in Quantum Theory,"
+*Foundations of Physics* 1 (1970), 69–76. Quoted at one remove (through Michael Esfeld, "Essay Review:
+Wigner's View of Physical Reality," *Studies in History and Philosophy of Modern Physics* 30B (1999),
+145–154, whose page references are to the *Collected Works* volume).
 
-[^6]: Carlo Rovelli, "Relational Quantum Mechanics," *International Journal of Theoretical Physics*
-35 (1996), 1637–1678. The three moves used above are all his: that *observer-independent state* is
-the notion doing the damage; that all physical systems are equivalent, with no privileged observer
-and no observer/observed distinction; and that Wigner's friend is not a paradox to be resolved but
-a case where the outcome is definite relative to one system and not to another. What is *not* his
-is anything about grades, about what a perspective is, or about what any of it licenses — the
-paragraph after this marker states that debt in the body, and it is stated there rather than here
-because a cut that only appears in an endnote is a cut the reader is not being shown.
+[^6]: Carlo Rovelli, "Relational Quantum Mechanics," *International Journal of Theoretical Physics* 35
+(1996), 1637–1678. Given by doctrine, not quoted.
 
 [^7]: Christopher A. Fuchs, N. David Mermin and Rüdiger Schack, "An Introduction to QBism with an
 Application to the Locality of Quantum Mechanics," *American Journal of Physics* 82, no. 8 (2014),
-749–754. The relativisation there is to an *agent* and the quantum state is that agent's degree of
-belief about that agent's own future experience — which is why the position is near this chapter's
-in form and its opposite in content. The distinction the body insists on, *relative is not
-subjective*, is a distinction QBism does not need to make and this account cannot survive without.
+749–754. Given by doctrine, not quoted.
 
-[^8]: Hugh Everett III, "'Relative State' Formulation of Quantum Mechanics," *Reviews of Modern
-Physics* 29, no. 3 (1957), 454–462. Taken above at its own strength rather than as a foil: on
-Everett's account no outcome is selected, every branch is actual, and the appearance of a single
-result is what occupying one branch is like. The chapter's refusal is a refusal to pay a price, not
-a refutation, and it is marked as such in the body.
+[^8]: Hugh Everett III, "'Relative State' Formulation of Quantum Mechanics," *Reviews of Modern Physics*
+29, no. 3 (1957), 454–462. Given by doctrine, not quoted.
