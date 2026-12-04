@@ -70,7 +70,8 @@ something you could have said plainly. His counter-view is that the metaphor's o
 whole system of implications with it, and that the system does work on the thing being described.
 One link upstream and he says so himself: the interaction he is describing he takes from **I. A.
 Richards**, *The Philosophy of Rhetoric*, 1936 — Richards' two ideas *active together* — and Black's
-contribution is to say what they are active *with*.[^1]
+contribution is to say what they are active *with* (this chapter's summary of his argument, not a
+phrase of his).[^1]
 
 His example is not a poem. It is this chapter's problem, arriving seventy years early:
 
@@ -107,8 +108,8 @@ written down. Taste will not do it.
 
 The word carries a boundary. Every game anyone has played is bounded — it starts, it ends, it takes
 place somewhere, and there is a life it is not. That is not an accident of the games that happen to
-exist. It is close to being the definition, and the man who made it one was **Johan Huizinga**, in
-*Homo Ludens* in 1938:
+exist. It is close to being the definition, and the man who made it one was **Johan Huizinga** — a claim
+about the book's influence, not about a sentence in it — in *Homo Ludens* in 1938:
 
 > …play is not "ordinary" or "real" life. It is rather a stepping out of "real" life into a temporary
 > sphere of activity with a disposition all of its own.
@@ -256,11 +257,11 @@ in Black, *Models and Metaphors: Studies in Language and Philosophy* (Ithaca: Co
 Rhetoric* (London: Oxford University Press, 1936), for the interaction view and *active together*: quoted
 at one remove (through Black).
 
-[^2]: Black, "Metaphor," pp. 288–289.
+[^2]: Black, "Metaphor," pp. 288–289. Read in the original.
 
 [^3]: Johan Huizinga, *Homo Ludens* (Haarlem: Tjeenk Willink, 1938), first published in Dutch; both
 passages are from ch. 1, "Nature and Significance of Play as a Cultural Phenomenon". Read in translation
 ([[OWED: the translator and edition of the English text the passages were checked against]]).
 
 [^4]: Black, "Metaphor," pp. 289–290, in the discussion of the shifts in attitude that follow from
-metaphorical language.
+metaphorical language. Read in the original.

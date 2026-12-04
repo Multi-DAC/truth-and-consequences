@@ -273,8 +273,10 @@ not quoted.
 [^3]: Nick Bostrom, "Are You Living in a Computer Simulation?", *Philosophical Quarterly* 53, no. 211
 (2003), 243–255. Given by doctrine, not quoted.
 
-[^4]: Paul Tillich, *Systematic Theology*, vol. 1 (Chicago: University of Chicago Press, 1951). *Ultimate
-concern*: *Dynamics of Faith* (New York: Harper, 1957). Given by doctrine, not quoted.
+[^4]: Paul Tillich, *Systematic Theology*, vol. 1 (Chicago: University of Chicago Press, 1951), where
+God is "the ground of being" and explicitly not a being among beings. *Ultimate concern*: *Dynamics of
+Faith* (New York: Harper, 1957). [[OWED: grade: "the ground of being" and *ultimate concern*, read in
+the original or at one remove?]]
 
 [^5]: F. W. J. Schelling, *Philosophical Investigations into the Essence of Human Freedom* (1809), which
 takes Böhme's *Ungrund* into German idealism. Tillich's two doctoral dissertations were on Schelling: *The

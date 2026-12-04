@@ -240,28 +240,29 @@ It is what the whole game is like where something has met it, and that meeting i
 de senderos que se bifurcan* (Buenos Aires: Sur, 1941). The English throughout this chapter is
 *Labyrinths*, ed. Donald A. Yates and James E. Irby (New York: New Directions, 1962): "The Library of
 Babel" in Irby's translation, "The Garden of Forking Paths" in Yates's. Andrew Hurley's later translation
-(*Collected Fictions*, New York: Viking, 1998) words these passages differently. The narrator gives the
-symbols as twenty-five ("the space, the period, the comma, the twenty-two letters of the alphabet") and,
-in the passage quoted, as twenty-odd. Read in translation (Irby; Yates).
+(*Collected Fictions*, New York: Viking, 1998) words these passages differently. The librarian of genius enumerates
+"the space, the period, the comma, the twenty-two letters of the alphabet", which is twenty-five; the
+narrator states the figure as twenty-five elsewhere and, in the passage quoted, as twenty-odd. Read in translation (Irby; Yates).
 
 [^2]: "The Library of Babel", footnote 3, Irby. The footnote goes on to an example about ladders.
+Read in translation (Irby).
 
-[^3]: "The Library of Babel", the first of the librarian's axioms, Irby.
+[^3]: "The Library of Babel", the first of the librarian's axioms, Irby. Read in translation (Irby).
 
 [^4]: "The Library of Babel", footnote 4, Irby: a single volume of ordinary format "printed in nine or ten
 point type" would be sufficient, "containing an infinite number of infinitely thin leaves". The
-footnote's parenthesis credits the geometry to Cavalieri.
+footnote's parenthesis credits the geometry to Cavalieri. Read in translation (Irby).
 
 [^5]: Borges, "The Garden of Forking Paths" (*El jardín de senderos que se bifurcan*), 1941, trans. Donald
 A. Yates; first in English in the *Michigan Alumnus Quarterly Review*, spring 1958, then in *Labyrinths*.
-Stephen Albert's exposition.
+Stephen Albert's exposition. Read in translation (Yates).
 
 [^6]: "The Garden of Forking Paths", Yates: the *We do not exist in the majority of these times* passage
 and Albert's last line. The two are not adjacent; Yu Tsun's sight of Madden approaching falls between
 them. The shot: "for the moment his back was to me. I had readied the revolver. I fired with extreme
-caution."
+caution." Read in translation (Yates).
 
 [^7]: "The Garden of Forking Paths", Yates: the chess riddle, Albert's, in the exchange about Ts'ui Pên's
-refusal to use the word *time*.
+refusal to use the word *time*. Read in translation (Yates).
 
-[^8]: "The Library of Babel", Irby; the narrator's sentence.
+[^8]: "The Library of Babel", Irby; the narrator's sentence. Read in translation (Irby).

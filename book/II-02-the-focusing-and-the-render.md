@@ -180,8 +180,9 @@ quoted.
 
 [^2]: *Elite* (Acornsoft, 1984), David Braben and Ian Bell, written for the BBC Micro in roughly 22
 kilobytes; the eight galaxies of 256 systems each are generated from a seed rather than stored. The cut
-from the larger design to eight galaxies, and the reason for it: [[OWED: the source that documents the
-original number of galaxies and who pressed for the cut, and why]]. Given by doctrine, not quoted.
+from the larger design to eight galaxies, and the reason for it: [[OWED: a source for: the design
+originally ran to some 282 trillion galaxies, and it was the publisher who pressed for the cut to eight
+on the grounds that the larger number was unmanageable and meaningless to a player]]. Given by doctrine, not quoted.
 
 [^3]: Jakob von Uexküll, *Streifzüge durch die Umwelten von Tieren und Menschen* (1934), trans. Joseph D.
 O'Neil as *A Foray into the Worlds of Animals and Humans: With a Theory of Meaning* (Minneapolis:
@@ -189,4 +190,5 @@ University of Minnesota Press, 2010). The tick and its three signals open the bo
 fast is his report of ticks held at the Zoological Institute at Rostock. Given by doctrine, not quoted.
 
 [^4]: Immanuel Kant, *Kritik der reinen Vernunft* (1781; 2nd ed. 1787), for the thing-in-itself.
-Uexküll calls his biology Kantian in the introduction to the *Foray*. Given by doctrine, not quoted.
+Uexküll described his own biology as Kantian, and the introduction to the *Foray* says so in those
+terms. Given by doctrine, not quoted.

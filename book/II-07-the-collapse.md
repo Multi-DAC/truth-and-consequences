@@ -108,7 +108,7 @@ somewhere, and these two are somewhere else from each other. What has actually h
 Von Neumann, in 1932, proved something that is still the honest starting point: the mathematics
 permits the collapse to be placed anywhere along the chain. Particle to apparatus, apparatus to
 photographic plate, plate to retina, retina to whatever comes after — the formalism gives the same
-predictions wherever the division is placed — the *Heisenberg cut*, in the standard name — and
+predictions wherever the division is placed — the *Heisenberg cut*, in the standard later name, not von Neumann's own term — and
 offers no way to find where it truly goes. He drew no conclusion about minds. He reported that the
 location was unfixed.[^3]
 
@@ -275,9 +275,10 @@ doctrine, not quoted.
 title and place of Wigner's 1984 paper]]: "This writer's earlier belief that the role of the physical
 apparatus can always be described by quantum mechanics […] implied that 'the collapse of the wave
 function' takes place only when the observation is made by a living being — a being clearly outside the
-scope of our quantum mechanics." Zeh's argument is cited across the volume at pp. 66, 75, 215–216, 271,
+scope of our quantum mechanics." The argument that moved him is Zeh's, cited across the volume at pp. 66, 75, 215–216, 271,
 334, 338, 341, 583, 606 and 615; H. D. Zeh, "On the Interpretation of Measurement in Quantum Theory,"
-*Foundations of Physics* 1 (1970), 69–76. Quoted at one remove (through Michael Esfeld, "Essay Review:
+*Foundations of Physics* 1 (1970), 69–76. [[OWED: whether the 1984 paper itself credits Zeh, as the body
+says]] Quoted at one remove (through Michael Esfeld, "Essay Review:
 Wigner's View of Physical Reality," *Studies in History and Philosophy of Modern Physics* 30B (1999),
 145–154, whose page references are to the *Collected Works* volume).
 

@@ -261,12 +261,14 @@ the whole, and none of it is happening anywhere but under your feet.
 ## Notes
 
 [^1]: Antonio Machado, *Proverbios y cantares* XXIX, in *Poesías completas* (1917). The series is in the
-first edition of *Campos de Castilla* (Madrid: Renacimiento, 1912), where it ends at XXVII. Read in the
-original [[OWED: the two lines, punctuation included, against a scholarly edition of the 1917 *Poesías
-completas*]]. The English is this book's rendering, not a published translation.
+first edition of *Campos de Castilla* (Madrid: Renacimiento, 1912), where it ends at XXVII. The English is
+this book's rendering, not a published translation. Read in the original [[OWED: the two lines,
+punctuation included, against a scholarly edition of the 1917 *Poesías completas*]].
 
 [^2]: Varela, Thompson and Rosch, *The Embodied Mind* (Cambridge, Mass.: MIT Press, 1991), at the close
-of the argument of ch. 9; ch. 11 is titled "Laying Down a Path in Walking". Read in the original.
+of the argument of ch. 9; ch. 11 is titled "Laying Down a Path in Walking". Read in the original. [[OWED: the absence of Machado
+rests on a word search of two digitisations (*Machado*, *caminante*, *camino*: none); check against a
+printed copy]]
 
 [^3]: Bernard Suits, "What Is a Game?", *Philosophy of Science* 34, no. 2 (1967), 148–156; the definition
 is in §7, "The Definition", p. 156, and is also the paper's abstract. Read in the original.

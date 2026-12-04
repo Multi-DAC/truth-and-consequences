@@ -246,17 +246,17 @@ Human Experience* (Cambridge, Mass.: MIT Press, 1991), ch. 9, p. 206, the enacti
 three standing questions. Read in the original. [[OWED: the page numbers in these notes are taken from the
 page markers of digitised copies; check each against a printed copy of the 1991 edition]]
 
-[^2]: *The Embodied Mind*, ch. 9, p. 197, in the account of structural coupling.
+[^2]: *The Embodied Mind*, ch. 9, p. 197, in the account of structural coupling. Read in the original.
 
-[^3]: *The Embodied Mind*, ch. 8, around p. 171, on colour categories, including *yellow-with-green*.
+[^3]: *The Embodied Mind*, ch. 8, around p. 171, on colour categories, including *yellow-with-green*. Read in the original.
 
-[^4]: *The Embodied Mind*, ch. 9, p. 197.
+[^4]: *The Embodied Mind*, ch. 9, p. 197. Read in the original.
 
 [^5]: *The Embodied Mind*, ch. 8, pp. 151–157, for Bittorio and the odd-sequence recogniser; the
-disclaimer is at p. 156.
+disclaimer is at p. 156. Read in the original.
 
-[^6]: *The Embodied Mind*, ch. 9, pp. 202–203.
+[^6]: *The Embodied Mind*, ch. 9, pp. 202–203. Read in the original.
 
 [^7]: *The Embodied Mind*, ch. 8, p. 183, for the colour argument and *one possible and viable phylogenic
 pathway among many others* (*phylogenic* is their spelling); ch. 9, p. 205, for *not optimal; they are,
-rather, simply viable*.
+rather, simply viable*. Read in the original.

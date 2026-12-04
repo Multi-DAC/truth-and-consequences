@@ -51,8 +51,8 @@ was known mostly through the men who wrote it out in order to attack it, and Ire
 the doctrine like this: *since both defect and passion flowed from ignorance, the whole substance of
 what was thus formed is destroyed by knowledge.*[^1] Then in 1945 a jar came out of the ground at Nag
 Hammadi with their own books inside it, and the sentence that makes this the hardest cut in the book
-can be read without a prosecutor standing in the room. The *Gospel of Truth* — very possibly
-Valentinus's own hand — puts it: *since this incompleteness came about because they did not know the
+can be read without a prosecutor standing in the room. The *Gospel of Truth* — Valentinian beyond
+serious dispute, and very possibly Valentinus's own hand, which is a strong minority position — puts it: *since this incompleteness came about because they did not know the
 Father, so when they know the Father, incompleteness, from that moment on, will cease to exist.*[^2]
 
 **Read that again with our vocabulary in your hand. It is the Return.** Not a distant relative of it

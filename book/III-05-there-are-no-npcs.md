@@ -378,20 +378,23 @@ Human Experience* (Cambridge, Mass.: MIT Press, 1991). The floor is the autopoie
 Maturana and Varela, *Autopoiesis and Cognition: The Realization of the Living* (Dordrecht:
 Reidel, 1980). Given by doctrine, not quoted.
 
-[^2]: Giordano Bruno, *De la causa, principio et uno* (London, 1584), second dialogue. The English is
-taken to be Jack Lindsay's, *Cause, Principle and Unity* (Castle Hedingham: Daimon Press, 1962) [[OWED:
-the attribution to Lindsay is inferred from the wording, not checked; check this and the next two
-passages against a copy of Lindsay, then the grade is "read in translation (Lindsay)"]]. Robert de
-Lucca's translation (Cambridge: Cambridge University Press, 1998) renders the same passages in other words.
+[^2]: Giordano Bruno, *De la causa, principio et uno* (London, 1584), second dialogue. Robert de Lucca's
+translation (Cambridge: Cambridge University Press, 1998) renders the same passages in other words. The
+English is taken to be Jack Lindsay's, *Cause, Principle and Unity* (Castle Hedingham: Daimon Press, 1962)
+[[OWED: the attribution to Lindsay is inferred from the wording, not checked; check this and the next two
+passages against a copy of Lindsay, then the grade is "read in translation (Lindsay)"]].
 
 [^3]: Same dialogue and translation. The bracketed English of the Latin is the translator's.
+[[OWED: as note 2: check against a copy of Lindsay, then "read in translation (Lindsay)"]]
 
-[^4]: Same dialogue and translation; Teofilo is replying to Dicsono.
+[^4]: Same dialogue and translation; Teofilo is replying to Dicsono. [[OWED: as note 2: check
+against a copy of Lindsay, then "read in translation (Lindsay)"]]
 
 [^5]: *Ācārāṅga Sūtra*, Book I, Lecture 5, Lesson 5, verses 4 and 5, trans. Hermann Jacobi, in *Jaina
 Sūtras*, Part I, Sacred Books of the East, vol. 22 (Oxford: Clarendon, 1884). Jacobi's parentheses mark
 what he supplies and the Prakrit does not say in so many words. The usual estimate for the text's oldest
-layers is the fourth or third century BCE; given by doctrine. Read in translation (Jacobi).
+layers is the fourth or third century BCE; given by doctrine, not quoted. Read in translation
+(Jacobi).
 
 [^6]: *Ācārāṅga Sūtra*, Book I, Lecture 1, Lesson 2, on earth-bodies, trans. Jacobi, with his
 parentheses. Read in translation (Jacobi).
@@ -403,4 +406,5 @@ ch. XV, "Schopenhauer and Nietzsche", pp. 165ff. Read in translation [[OWED: the
 publisher and year of the English edition the pages are from]].
 
 [^8]: *Civilization and Ethics*, p. 256, in the section on the unresolved conflicts of reverence for life,
-immediately before the discussion of men and animals. Read in translation, in the same edition.
+immediately before the discussion of men and animals. Read in translation [[OWED: the translator, as
+note 7]].

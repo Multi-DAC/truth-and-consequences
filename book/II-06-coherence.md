@@ -264,5 +264,6 @@ reached Arabic. Given by doctrine, not quoted.
 [^5]: René Descartes, *Principia philosophiae* (Amsterdam, 1644), Part II, art. 37: the first law of
 nature, that each thing, *quantum in se est*, always remains in the same state. The same Latin is at
 *Ethics* E3p6. Spinoza's exposition: *Renati des Cartes Principiorum philosophiae pars I et II, more
-geometrico demonstratae* (Amsterdam, 1663), the only book he published under his own name. Given by
-doctrine, not quoted.
+geometrico demonstratae* (Amsterdam, 1663), the only book he published under his own name. [[OWED: grade:
+the Latin *quantum in se est* at *Principia* II.37 and *Ethics* E3p6, read in the original or at one
+remove?]]

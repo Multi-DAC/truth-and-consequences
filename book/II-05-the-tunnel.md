@@ -214,7 +214,7 @@ reorganization during the first year of life," *Infant Behavior and Development*
 Thompson River Salish. Given by doctrine, not quoted.
 
 [^2]: Robert Anton Wilson, *Prometheus Rising* (Phoenix: Falcon Press, 1983). Wilson attributes the term
-*reality tunnel* to Timothy Leary himself. Given by doctrine, not quoted.
+*reality tunnel* to Timothy Leary and says so himself. Given by doctrine, not quoted.
 
 [^3]: Alfred Korzybski, "A Non-Aristotelian System and its Necessity for Rigour in Mathematics and
 Physics," a paper read before the American Mathematical Society at the American Association for the

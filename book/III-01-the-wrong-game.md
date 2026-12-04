@@ -59,8 +59,7 @@ conjunction with the productive power* of the thing that produced him.[^2]
 
 He is, in short, a middle manager who believes he owns the company. Irenaeus records the sentence
 they put in his mouth for it — and it is a sentence out of Isaiah, the God of Israel's own
-self-declaration handed to an ignorant functionary, which is why the system could not be tolerated as
-an eccentric reading: *being incapable of recognising any spiritual essences, imagined himself to be God
+self-declaration reassigned to an ignorant functionary, which is the part that got everyone killed: *being incapable of recognising any spiritual essences, imagined himself to be God
 alone, and declared through the prophets, I am God, and besides me there is none else.*[^3]
 
 Now set that beside the same claim from a school Irenaeus files separately, in a book found in a jar
@@ -183,12 +182,15 @@ That question has one answer left, and the next chapter is what it costs.
 
 [^1]: Irenaeus of Lyon (c. 180), *Adversus haereses* I.5.2, in the Ante-Nicene Fathers translation
 (Roberts–Rambaut), in Massuet's numbering, which the ANF follows; Harvey's edition divides the text
-differently. Read in translation (Roberts–Rambaut).
+differently. The Valentinian material he reports is his own summary of a school, not a quotation from it.
+Read in translation (Roberts–Rambaut).
 
 [^2]: *Adv. haer.* I.5.3, same translation and numbering. Both sentences quoted sit in that one section;
-Irenaeus's clause ends "in conjunction with the productive power of Achamoth".
+Irenaeus's clause ends "in conjunction with the productive power of Achamoth". Read in translation
+(Roberts–Rambaut).
 
-[^3]: *Adv. haer.* I.5.4, same translation and numbering. The boast: Isaiah 45:5 and 46:9.
+[^3]: *Adv. haer.* I.5.4, same translation and numbering. The boast: Isaiah 45:5 and 46:9. Read in
+translation (Roberts–Rambaut).
 
 [^4]: *The Apocryphon of John*, Nag Hammadi Codex II,1, trans. Frederik Wisse, in James M. Robinson (ed.),
 *The Nag Hammadi Library in English* (Leiden: Brill, 1977; rev. edn San Francisco: HarperCollins, 1990).

@@ -291,14 +291,14 @@ into the Army Air Forces in 1942, his direction of the Motion Picture Research U
 Psychology Program, whose first assignment was visual aptitude tests for screening pilot applicants, and
 his death on 11 December 1979; given by doctrine, not quoted.
 
-[^2]: *Ecological Approach*, p. 129 (Classic Edition p. 121).
+[^2]: *Ecological Approach*, p. 129 (Classic Edition p. 121). Read in the original (Classic Edition).
 
 [^3]: *Ecological Approach*, p. 129 (Classic Edition p. 121), the last sentence of the section, before the
 heading "Man's Alteration of the Natural Environment". The environment as prior to animals and invariant
-for their evolution: p. 128 (Classic Edition p. 120).
+for their evolution: p. 128 (Classic Edition p. 120). Read in the original (Classic Edition).
 
 [^4]: *Ecological Approach*, pp. 138–139 (Classic Edition p. 130), in the section on the concept's
-antecedents. Kurt Koffka, *Principles of Gestalt Psychology* (New York: Harcourt, Brace, 1935), p. 353,
+antecedents; read in the original (Classic Edition). Koffka, *Principles of Gestalt Psychology* (New York: Harcourt, Brace, 1935), p. 353,
 the postbox that "invites" the posting of a letter: quoted at one remove (through Gibson). Gibson treats
 Koffka's *demand character* together with *Aufforderungscharakter*, which is Kurt Lewin's coinage; given
 by doctrine, not quoted.
