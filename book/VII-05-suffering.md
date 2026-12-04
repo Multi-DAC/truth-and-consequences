@@ -106,7 +106,7 @@ watched, in sentences, without a scale. The traditions that debrief the far side
 Book V holds several, and their reports agree with each other more than the literature expects. **All
 of them are reachable and none of them are asked**, because the practical advice this render supplies
 is addressed to the sufferer, and the one person who by construction cannot supply the missing
-reading is the sufferer. ⚠ **A card that says *ask someone else* to a reader in affliction has
+reading is the sufferer. **A card that says *ask someone else* to a reader in affliction has
 already failed. It is written for the person beside them, and that is the only form in which this
 line can be delivered.**
 
@@ -186,7 +186,7 @@ Everything above raises a question about permissions that this book has been cir
 and now has to state as a rule, because from here to the end of the work it is the rule that does the
 most restraining.
 
-**A truth is not an answer unless it is true at the altitude the question was asked from.**[^4]
+**A truth is not an answer unless it is true at the altitude the question was asked from.**
 
 The propositions in this book are, as far as I can argue them, true. They are true about the
 structure of things — about grounds, plenums, positions, the completeness of what is realizable. That
@@ -217,23 +217,21 @@ book has needed protecting from at nearly every point where it was going well.
 ### No theodicy
 
 Now the prohibition, and it has to be stated with a specific target or it will not hold, because the
-temptation it forbids is not an outside temptation. It is this book's own, and the source these books
-were built from succumbed to it in its final section.
+temptation it forbids is not an outside temptation. It is this book's own.
 
-Here is the move, quoted in full so that it cannot be softened by paraphrase:
+Here is the move, in full and in its own words, so that it cannot be softened by paraphrase:
 
 > This provides a powerful theodicy: a perfect, undifferentiated unity has no internal narrative, no
 > drama, no growth. The "fall" into perspectival limitation is what creates the necessary conditions
 > for the drama of choice, striving, and self-creation. **Every finite experience, no matter how
 > painful or contracted, possesses ultimate meaning and value.** It contributes a unique and
 > irreplaceable quality to the cosmic totality, imbuing all of existence with profound and inalienable
-> purpose.[^5]
+> purpose.
 
-I am refusing that, and refusing it here rather than quietly declining to repeat it, because it is not
-a stray sentence. It is a culmination — the last thing said before the argument turns to evidence, and
-it is welded to the most load-bearing image in the whole account. That is precisely the position from
-which a false sentence does the most damage, and the reason a reader would accept it is that
-everything around it is true.
+I am refusing that, and refusing it here rather than quietly declining to say it, because it is not a
+stray sentence. It is a culmination, and it is welded to the most load-bearing image in the whole
+account. That is precisely the position from which a false sentence does the most damage, and the
+reason a reader would accept it is that everything around it is true.
 
 The refusal is not that the metaphysics is wrong. Take the metaphysics as given: the plenum, the
 differentiation, the contribution of each perspective's quality to a whole that would be poorer
@@ -263,7 +261,7 @@ arise for us, because we have no omnipotent benevolence to defend. That is true.
 narrower alibi than it looks, and mistaking its scope is how a book like this ends up with a theodicy
 it thinks it is immune to.** The Book V argument dissolves the *God-shaped* theodicy. It says nothing
 whatever about a *mechanical* one — a theodicy with no deity in it at all, which justifies suffering
-not by an author's purposes but by the structure's own productivity. That is what the quoted passage
+not by an author's purposes but by the structure's own productivity. That is what the passage above
 is. There is no God in it. It is a theodicy anyway, and Book V's argument does not touch it.
 
 The second is worse and is the reason the refusal of theodicy is a standing prohibition rather than a note. **This book is
@@ -320,7 +318,7 @@ this chapter owes is the consequence, which the previous one deliberately held b
 rather than a permission.
 
 **The full focusing of a perspective onto one other perspective, with nothing withheld and nothing
-gained by it, is not a diminishment of the person doing it. It is what care is made of.**[^6] Attention is
+gained by it, is not a diminishment of the person doing it. It is what care is made of.** Attention is
 not a preliminary to caring, a thing you do in order to then do something helpful. In the cases that
 matter most it is the entire act, because there is nothing helpful to do.
 
@@ -345,7 +343,7 @@ attention is the moral act, and its difficulty is the difficulty of getting the 
 long enough to see something that is not the self. She called that unselfing, and she thought — I
 think rightly — that most moral failure is not a failure of will at the moment of choice but a failure
 of attention long beforehand, such that by the time the choice arrives the person is choosing between
-options a poorer looking has already generated.[^7] Weil is upstream of her and put it more starkly: the
+options a poorer looking has already generated.[^4] Weil is upstream of her and put it more starkly: the
 capacity to give one's attention to a sufferer is rare to the point of being nearly miraculous, and
 almost everyone who believes they possess it does not.
 
@@ -367,7 +365,7 @@ Two arrows. The world fires one and you fire the other, and the entire practical
 chapter concerns the second, because the second is the only one anybody has a handle on. That is a
 small thing to be able to say after six books of cosmology and it is said small on purpose. The
 alternative — a large thing, a sentence that made the first arrow all right — was available, was
-generated by this book's own machinery in its own source, was quoted above, and has been refused.
+generated by this book's own machinery, was set out above, and has been refused.
 
 What the account gives, it gives here: an explanation of why suffering is disproportionate that
 removes the shame from the disproportion; a clean separation of what was done to you from what you are
@@ -384,44 +382,21 @@ what love is for — which is that in the place where it matters most, it is not
 
 ---
 
-[^1]: The two arrows: *Sallatha Sutta*, Saṃyutta Nikāya 36.6. First use of this ancestor in the book;
-the Stoic parallel (Epictetus, *Enchiridion* 5) and the cognitive-therapy lineage are named in the
-census card as downstream and are not separately sourced here, since the card claims only descent, not
-identity of doctrine.
+[^1]: The two arrows: *Sallatha Sutta*, Saṃyutta Nikāya 36.6. The Stoic parallel: Epictetus,
+*Enchiridion* 5. Given by doctrine, not quoted.
 
-[^2]: Simone Weil on *malheur*: *Gravity and Grace* (1947) for "destroys the 'I' from the outside" and
+[^2]: Simone Weil on *malheur*: *Gravity and Grace* (1947), for "destroys the 'I' from the outside" and
 the mark of slavery; the three-term conjunction (physical pain, psychological anguish, social
-degradation) and the attention material are from *Waiting for God* (1950), principally "Reflections on
-the Right Use of School Studies with a View to the Love of God." ⚠ **Receipt status: the two quoted
-phrases reached this chapter through the framework source rather than from Weil's text directly, and
-the attention material is stated in my words rather than quoted for exactly that reason.** This is
-first appearance of Weil in the manuscript and the endnote retrofit owes her a primary check before
-publication. Recorded rather than hidden.
+degradation) and the attention material: *Waiting for God* (1950), principally "Reflections on the
+Right Use of School Studies with a View to the Love of God." The two phrases are quoted at one remove;
+the conjunction and the attention material are given by doctrine, not quoted. [[OWED: first-hand check
+of both phrases and of the conjunction against Weil's text, with the essay of *Waiting for God* that
+carries each; then the grade "read in translation (whose)"]]
 
-[^3]: Suffering as disclosure — the middle territory between ordinary suffering and affliction — is
-Heidegger's, via the analysis of *Angst* in *Being and Time* (1927): anxiety directed at no particular
-object strips the everyday coverings from a position and discloses its contingency. ⚠ **He is named
-here for the first time in the manuscript, and the chapter that most owed him was the one on death,
-which shipped without him.** The disclosure account is used in this chapter only to mark the territory
-the two-arrow card is reliable over; the chapter does not develop it, and VII.1's debt is filed rather
-than paid here.
+[^3]: Suffering as disclosure, the middle territory between ordinary suffering and affliction:
+Heidegger, *Being and Time* (1927), the analysis of *Angst*, in which anxiety directed at no particular
+object strips the everyday coverings from a position and discloses its contingency. Given by doctrine,
+not quoted.
 
-[^4]: The altitude rule is stated canonically here. It has been operative since Book I — it is what
-bars the sustained metaphor from this chapter and from VII.1, and it is behind the ban on consolation
-— but it had no statement anywhere in the work until this paragraph, which is why the statement is in
-the body and not in a note.
-
-[^5]: Established here. The quoted theodicy is from the framework source's own culminating
-section, and the refusal is of our own text rather than of an opponent's — which is why it is quoted
-in full and refused by rule. The Book V refusal of classical theodicy stands and is narrower than it
-reads; the scope correction is in the body above.
-
-[^6]: That the focusing can be care does its doctrinal work in this chapter rather than at the line's
-first appearance in the manuscript, which the previous chapter spent in the course of establishing the
-focusing / contraction distinction. The standing rule — write a claim where its line first appears —
-is answered here on the merits: the hard case is the site where the claim is a claim rather
-than a reassurance, and the easy illustration is already in print one chapter back.
-
-[^7]: Iris Murdoch, *The Sovereignty of Good* (1970), for attention as the moral act and for unselfing.
-Nominated by outside review and routed nowhere until this chapter; landing her here discharges the
-attention half of that routing, with Weil.
+[^4]: Iris Murdoch, *The Sovereignty of Good* (1970), for attention as the moral act and for unselfing.
+Given by doctrine, not quoted.
