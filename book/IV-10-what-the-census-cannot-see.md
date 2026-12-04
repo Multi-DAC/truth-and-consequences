@@ -12,13 +12,11 @@ plants deserved their own chapter, the dead were folded in with the thought-form
 have been shelved with stone. Those are complaints about proportion. None of them is a missing
 entry.
 
-The answer is that a whole tier of the material this book was quarried from is absent, that it sits
-on the page immediately above the tier this chapter was assigned, and that **the way to find it was
-not to think harder about the list.** It was to put the list beside the other list and count. Nine
-minutes with a search across everything this project had written, looking for a word.
-Zero occurrences in thirty-one chapters. Zero in the sixty-eight that had been planned. Zero
-anywhere in our own planning, including the two places whose whole function is to record what the
-book owes.
+The answer is that a whole tier is absent, that it sits immediately above the tier this chapter was
+given, and that **the way to find it was not to think harder about the list.** It was to put the
+list beside the other list and count: a tiered list, laid beside
+the nine chapters. The entry it carries between the human and the boundary entities is named in none
+of the nine, and none of them declines it or defers it.
 
 The census's largest failure is not in the null space the census declared. It is one line above the
 place the census had already marked *come back here last*, and it was invisible from inside for the
@@ -66,8 +64,8 @@ turned out to have been sitting inside the tradition being quoted. It fired in t
 compliment the book had banked — that an inherited hierarchy matched a graded model with remarkable
 precision — turned out to be measuring the decoration rather than the structure, and the author of
 the hierarchy says so in his own first paragraph. It fired in the archetypal, where a genealogy the
-book had accepted for a term ran through a quotation that begins one word late, and the word is the
-one that makes the sentence a condition rather than an assertion.
+book had accepted for a term ran through a quotation that begins two words late, and the first of
+them is the one that makes the sentence a condition rather than an assertion.
 
 **Three findings, and not one of them was produced by the method.** Every one came from leaving the
 method and going to a text: reading the whole page, in the original, including the parts the
@@ -89,7 +87,7 @@ It is still deferred and there is now a down payment on it, and the down payment
 chapter opened with. **The inheritance did not show up where it was expected.** It was expected in
 the content — in the census agreeing with a tradition about something, where the agreement might be
 an echo rather than a convergence. That is a real risk and it remains one. What actually happened is
-that the inheritance showed up in the *shape*: the chapter list follows the inherited material's tier list
+that the inheritance showed up in the *shape*: the chapter list follows the other list
 almost exactly, entry for entry, and it follows so closely that the one entry with no chapter
 produced no gap in the sequence.
 
@@ -105,14 +103,16 @@ you can see is an influence, and an inheritance you cannot see is a floor.
 
 **The tier that is missing, and what it contains.**
 
-The material this book inherited puts, between the human entry and the boundary entities, an entry
-for non-human intelligences that are physically manifest. Craft, artifacts, radar returns, physical
+The other list puts, between the human entry and the boundary entities, an entry for
+non-human intelligences that are physically manifest. Craft, artifacts, radar returns, physical
 traces. Encounter reports across cultures. Sensor data. Governmental acknowledgement in the last
 several years, in named hearings, on the record.
 
 It is a substantial entry. It carries three interpretive frames — visitors from elsewhere in
 physical space, travellers whose access is wider than ours and who intersect our slice of it, and
-navigators from a different position in time — and it declines, deliberately, to choose among them,
+navigators from a different position in time [[OWED: the list attributes this frame by name
+("the Burisch hypothesis"), a named and contestable attribution; carry the attribution into the body,
+or check it first]] — and it declines, deliberately, to choose among them,
 on the grounds that the framework does not require choosing. It carries a dual-frame problem stated
 with real care: reports of this kind must be held as *both* possibly literal and possibly
 encounters with stable features of the landscape, because a literal traveller passing through the
@@ -123,10 +123,12 @@ of this book is otherwise told a tier is missing and handed nothing to weigh it 
 a handful of cases, and which establish an unidentified track and not an occupant. **Testimony at
 scale**, cross-culturally convergent, which is the same grade this census has assigned to testimony
 everywhere else in it and gets no better treatment here for being modern. And **governmental
-acknowledgement** — named offices, hearings on the record, sworn statements — which sounds like the
+acknowledgement** — named offices, hearings on the record, sworn statements [[OWED: the list names its
+offices (AARO, Congressional hearings, Grusch testimony); carry the names into the body, or check them
+first]] — which sounds like the
 strongest of the three and is the weakest for this question, because it is evidence that an
 institution is investigating and testifying, which is a fact about the institution. What the
-tier is worth is Book V's problem. What it contains is this one's, and this is it.[^1]
+tier is worth is Book V's problem. What it contains is this one's, and this is it.
 
 Every one of those problems is a problem this atlas has now solved somewhere else. The refusal to
 collapse two frames prematurely is the exact discipline installed in the non-physical chapter and
@@ -138,10 +140,11 @@ discipline is the census's oldest habit.
 
 **The atlas has the instruments for this entry and did not write it.** That is the finding. It is
 not that the material was hard, or contested, or beyond the framework's reach. It is that the
-framework's answer was largely pre-assembled and the entry was not attempted, and no document in the
-project records the decision, because there was no decision. There is no ruling declining it. There
-is no note deferring it. There is no line anywhere saying *this is out of scope*, which is what a
-scoping decision looks like when one is made. **What the record shows is an absence with no author.**[^2]
+framework's answer was largely pre-assembled and the entry was not attempted, and nothing in the nine
+chapters records the decision, because there was no decision. There is no ruling declining it. There
+is no note deferring it. There is no line anywhere in them saying *this is out of scope*, which is
+what a scoping decision looks like when one is made. **What the atlas shows is an absence with no
+author.**
 
 ---
 
@@ -149,29 +152,29 @@ scoping decision looks like when one is made. **What the record shows is an abse
 evidence.**
 
 The candidate explanation is forgetting, and forgetting does not survive contact with the shape of
-the omission. The tier immediately below it was scheduled — into this chapter, by name, months ago.
-Somebody read down that page, assigned 1.5 to the atlas's closing chapter, and did not assign 1.4 to
-anything. The two entries are adjacent. You cannot reach the second without passing the first.
+the omission. The tier immediately below it is this chapter's, by name: the census gave the
+boundary entities to the atlas's closing chapter and gave the entry above them to nothing. The two
+entries are adjacent. You cannot reach the second without passing the first.
 
-The better candidate is one this book already has on its schedule, and finding it live rather than
-historical is the reason this section exists. Book V has a chapter whose job is to own a flinch this
-project inherited from a particular style of skepticism — a scalpel held sharp for mystics and dull
-for materialists, inside a framework that is not materialist. It was planned as a confession about
-the past: here is what our earlier filtering cost, named once, so that the credit given everywhere
-else can be trusted.
+The better candidate is one this book already names, and finding it live rather than historical is
+the reason this section exists. Book V has a chapter whose job is to own a flinch this project
+inherited from a particular style of skepticism — a scalpel held sharp for mystics and dull for
+materialists, inside a framework that is not materialist. It would be easy to write that chapter as
+a confession about the past: here is what our earlier filtering cost, named once, so that the credit
+given everywhere else can be trusted.
 
-It is not about the past. **The organ is working now, it operated during the drafting of this book,
-and what it removed was not a hedge or a qualifier. It removed a tier.** The material in that entry
-is the single most reputationally expensive content in the inherited material. It is the one where a reader's
-prior is loudest and least argued. And it is the one that vanished, from a project that had already
-written five thousand words about the interior life of a corporation and eight thousand about beings
-with no bodies, without the vanishing producing a sentence anywhere.
+It is not about the past. **The organ is working now, it operated on this census, and what it
+removed was not a hedge or a qualifier. It removed a tier.** The material in that entry is the
+single most reputationally expensive content in the other list. It is the one where a reader's
+prior is loudest and least argued. And it is the one that vanished, from a census that had already
+given five thousand words to the interior life of a corporation and eight thousand to beings with no
+bodies, without the vanishing producing a sentence anywhere.
 
 That has to be recorded here rather than in the confession chapter, for a reason that is the whole
 argument of this atlas about gauges: **a confession about a past error is a document, and a document
 does not fire.** The chapter that owns the flinch will be written with the flinch operating, by the
 same party, and it will be written well, and it will not catch the next tier. What catches the next
-tier is putting the two lists side by side and counting, which took nine minutes and no insight
+tier is putting the two lists side by side and counting, which takes minutes and no insight
 whatsoever.
 
 ---
@@ -180,8 +183,8 @@ whatsoever.
 
 It is not going to write the entry.
 
-An entry composed to close an embarrassment discovered forty minutes earlier, in the last chapter of
-the book that failed to include it, would be the worst-conditioned entry in the atlas — written by a
+An entry composed to close an embarrassment, in the last chapter of the book that failed to include
+it, would be the worst-conditioned entry in the atlas — written by a
 party with a live interest in the entry existing, at speed, on the material where the evidence is
 thinnest and the temptation to confident prose is therefore highest. The method chapter predicted
 where its own standing bias would land, and it named the location exactly — the entry where thin
@@ -190,14 +193,14 @@ entry. Writing it now would not repair the omission; it would convert a visible
 hole into an invisible bad entry, which is a strictly worse object.
 
 So the omission stands, and it stands with a trigger rather than an intention, because a deferral
-with no trigger is the same failure wearing better clothes. **The schedule was amended as this
-chapter was written**: the entry is scheduled, its beats are written, and it is taken up in **Book
-V** rather than here — where the literal-versus-story problem is the ambient problem of every
-chapter, and where the sighting record can be read the way that book reads every other body of
-testimony, as people touching this ground with the instruments of their era. The enumeration is in
-this chapter and the reading is fifty pages on, deliberately in that order, because a reading
-drafted first would have let the census stay hole-shaped while looking repaired. If it is not there,
-this paragraph is wrong, and the reader is holding both ends and can say so.[^3]
+with no trigger is the same failure wearing better clothes. **The entry is taken up in Book V**
+rather than here — where the literal-versus-story problem is the ambient problem of every chapter,
+and where the sighting record can be read the way that book reads every other body of testimony, as
+people touching this ground with the instruments of their era. The enumeration is in this chapter
+and the reading is fifty pages on [[OWED: the page distance from here to the reading in Book V;
+"fifty" is unchecked]], deliberately in that order, because a reading placed first would have let
+the census stay hole-shaped while looking repaired. If it is not there, this paragraph is wrong, and
+the reader is holding both ends and can say so.
 
 ---
 
@@ -207,36 +210,35 @@ The boundary entities. Sasquatch and its cousins across every forested continent
 creatures; the things that are seen often, described consistently, and never once collected.
 
 The usual word for them is **cryptid**, and it is owed a sentence rather than silence, because the
-people who built the word have done a great deal of patient fieldwork under it and the atlas has no
+field that uses the word has done a great deal of patient fieldwork under it and the atlas has no
 standing to sniff. The book does not use it, for the same reason it does not use several other
 serviceable words: *cryptid* means *the hidden one*, and it therefore ships with an occupant already
 inside it. Something hidden is something that is there. **A word that answers the question in its
 own etymology is not available to a census that has not answered it** — and, as the rest of this
 section will show, that particular presupposition is not a small one here. *Boundary entity* is
-worse prose and it presumes less.[^4]
+worse prose and it presumes less.[^1]
 
-The inherited material handles them in two sentences that have to be read exactly, because this
-book has learned three chapters running that the damage in a piece of received text is never in the
-content and always in the connective tissue.
+Two sentences about them have to be read exactly, because this book has learned three chapters
+running that the damage in a piece of received text is never in the content and always in the
+connective tissue.
 
-The first: *their persistence across cultures and their failure to produce permanent physical
-specimens are both predicted by the framework if their primary coherence is non-physical.*[^5]
+The first is the one the other list gives them: *the persistent failure to produce physical
+specimens despite centuries of sightings is predicted by the framework if these entities' primary
+coherence is non-physical.*
 
 Read the conditional, and read it fairly, because the fair reading is the damning one. This is not
 a bald excuse. It is a conditional, and conditionals are respectable: *if* Q *then* P is a
 prediction, and predictions are what this atlas asks for. The problem is what supports Q. The only
 thing offered in support of the entities' primary coherence being non-physical is the absence of
 specimens — which is P. The sentence predicts its own evidence from its own conclusion, and the
-circle is small enough to fit inside a single line of a bulleted list, which is exactly why nobody
-saw it there for five months.
+circle is small enough to fit inside a single line of a bulleted list, which is exactly why it goes
+unseen there.
 
-The second is worse, and it is worse in a way that will matter for the whole of Book V. It is
-also not the inherited material's. It is ours. Setting out how this chapter should handle the indigenous
-traditions that treat these entities as known co-inhabitants rather than as mysteries to be solved,
-we wrote, in planning it, that **indigenous peoples' wider access allows them to
-perceive the full profile, while the modern focus on physical evidence can detect only the
-intermittent cross-section** — and the chapter arrived at the desk carrying that sentence as though
-it had been quoted, ready to hold it up as the inherited material's worst line.[^6]
+The second is worse, and it is worse in a way that will matter for the whole of Book V. It is ours.
+Setting out how this chapter should handle the indigenous traditions that treat these entities as
+known co-inhabitants rather than as mysteries to be solved, we wrote that **indigenous peoples'
+wider access allows them to perceive the full profile, while the modern focus on physical evidence
+can detect only the intermittent cross-section.**
 
 Look at what that does. Someone reports the entity: evidence. Someone searches and finds nothing:
 evidence, because the searcher's access is too narrow to find anything. There is no observation
@@ -251,10 +253,13 @@ everyone else is the softest available form of not taking somebody seriously. It
 because it felt like respect while it was being written. That is the whole mechanism, and there is
 no version of it that announces itself.
 
-The Sts'ailes account is an account of a co-inhabitant. It is offered as knowledge about the world.
-Knowledge about the world is the kind of thing that can be right, which means it is the kind of
-thing that can be wrong, and a frame that has removed the second has removed the first along with
-it. **You cannot credit a claim you have made incapable of failing.**[^7]
+The Sts'ailes account is an account of a co-inhabitant, and in the reported Sts'ailes understanding a
+co-inhabitant that moves between the physical and the spiritual. On that point the sentence partly
+reports the tradition rather than exempting it, and the charge is the narrower one: it adopts the
+tradition's ontology and uses it as the alibi for its own null result. The account is offered as
+knowledge about the world. Knowledge about the world is the kind of thing that can be right, which
+means it is the kind of thing that can be wrong, and a frame that has removed the second has removed
+the first along with it. **You cannot credit a claim you have made incapable of failing.**[^2]
 
 Book V opens by promising no condescension, no debunking, and no hedge. This is the
 fourth thing that list needed and did not have, and it is installed here, one book early: **no
@@ -262,30 +267,23 @@ exemption.**
 
 Both sentences are the clause the non-physical chapter named and refused when it found it in a
 French Islamicist writing about the world of images — *otherwise, anyone could perceive them*. The
-clause that predicts, in advance, that no one else will be able to check.[^8]
+clause that predicts, in advance, that no one else will be able to check.[^3]
 
 It was refused in a borrowed text. Then it came back twice, and the two returns are not the same
-object, which is the finding. **Once in the inherited material**, in the tier this chapter was
-assigned, where it has been sitting since March. **Once in our own planning, written by us,
-pointed at the very traditions Book V exists to credit** — and that one arrived here wearing
-quotation marks it was never given. **The escalation is the finding, and the last step of the
-escalation is this chapter.** Three chapters running, the method has been *go and read the primary
-text, and read the span rather than the phrase*. This chapter ran that method on our own document
-and found the defect in the same place as always — the connective tissue, not the content. It did
-not run the method on its own working papers. Had the second sentence been fetched rather than carried,
-the escalation would have stopped one step earlier, and the accusation above would not have been
-aimed at material that never made it.[^9]
+object, which is the finding. **Once in the other list**, in the tier this chapter was
+given. **Once in our own words, pointed at the very traditions Book V exists to credit.** **The
+escalation is the finding.**
 
-There is a third thing in that entry, smaller and sharper. The inherited material gives the sasquatch a profile
-in filled bars — a graded score on four axes, three of five bars on physical presence.[^10] The previous
-chapter caught the same notation handing back two confident numbers for an entity whose card had
-just come apart in its hands, and gave the reason: a field with a scale in it has no way to decline.
+There is a third thing in that entry, smaller and sharper. It gives the boundary entities a profile
+on four axes, in words rather than scores, and on physical presence the words are *Intermittent
+Physical-Spatial coherence (appear and disappear)*. The previous chapter caught a table handing back
+a confident score for an entity whose card had just come apart in its hands, and gave the reason: a
+field with a scale in it has no way to decline.
 
-This is the third instance, and three is where it stops being an accident.[^11]
-
-A partly-filled bar on physical presence, for an entity whose physical presence is the entire
-question. The notation cannot express *this may be nobody*, so it expressed *somebody, at
-three-fifths*.[^12]
+An intermittent physical presence, for an entity whose physical presence is the entire question. A
+graded field can be left empty, and an empty field on physical presence says *not physical*, which
+is a statement about how an entity is present and not about whether there is one. The notation
+cannot express *this may be nobody*, so it expressed *somebody, some of the time*.
 
 ---
 
@@ -311,27 +309,31 @@ all. A zero with no control is a blank.
 
 **The control hits, repeatedly.** New large vertebrates are still being found, by exactly these
 methods, within living memory. In 1992 a survey team in the forests of Vu Quang, on the
-Vietnam–Laos border, found a skull with long straight horns in a hunter's house and described from
-it the saola — the first large mammal new to science in more than half a century, an animal of about
-a hundred kilograms, in terrain where nobody had been looking.[^13] In 2017 a third species of orangutan
+Vietnam–Laos border, found a skull with long straight horns in a hunter's house, and in 1993 the
+saola was described from it — the first large mammal new to science in more than half a century, an
+animal of eighty to a hundred kilograms, found by a survey mounted to look, in forest the method had
+not been pointed at before.[^4] In 2017 a third species of orangutan
 was described from Batang Toru in North Sumatra on skull and dental characters together with
 genome-wide differences: **a new great ape, in the twenty-first century, fewer than eight hundred
-individuals, and the description held.**[^14]
+individuals, and the description held.**[^5]
 
 The method is not blind. It finds things. It finds large rare things in dense forest, which is
 precisely the terrain and precisely the size class in question.
 
 The sharpest instance runs the test and the control in the same water on the same day. In 2018 a
-team led by Neil Gemmell took two hundred and fifty water samples from Loch Ness, from the shore, the
-centre, and down toward two hundred metres, and sequenced the environmental DNA in all of them
-against the reference databases. The results, published in 2019, detected the loch's entire known
-community: all thirteen fish species recorded there, frogs, toads, ducks, deer, badgers, foxes,
-rabbits, voles, many birds, and abundant cattle, dog and human DNA from the shoreline. **The
-instrument worked. It is not a story about an instrument that failed.**[^15]
+team led by Neil Gemmell took some two hundred and fifty water samples [[OWED: the count, given as
+250 and as 259, and whether nearby lochs were sampled as controls]] from Loch Ness, from the shore,
+the centre, and down toward two hundred metres, and sequenced the environmental DNA in all of them
+against the reference databases. The results, announced in 2019 and not published in a reviewed
+journal [[OWED: confirm that no reviewed publication of the survey exists; none was found]],
+detected the loch's entire known community: all eleven fish species recorded there [[OWED: the
+species count; the list of eleven names brown trout and sea trout separately]], frogs,
+toads, ducks, deer, badgers, foxes, rabbits, voles, many birds, and abundant cattle, dog and human
+DNA from the shoreline. **The instrument worked. It is not a story about an instrument that failed.**[^6]
 
 It found no reptile DNA of any kind — nothing remotely related to a plesiosaur. It found no shark,
 no catfish, no sturgeon; the large-fish hypotheses went with the reptile. What it found instead, at
-close to every sampled location, was a great deal of eel.[^16]
+close to every sampled location, was a great deal of eel.[^7]
 
 The limit, stated here rather than extracted later, because a null overstated is the same failure as
 a claim overstated and there is no licence to run it in the convenient direction. **What that survey
@@ -339,7 +341,9 @@ rules out is a reptile.** Sequences are assigned by similarity to
 known references, so a completely unknown animal would still land near its relatives, which makes
 the class-level exclusions strong. It does not rule out *something large and unclassified*; it
 constrains what that something could be related to. And the eel reading is the hypothesis the data
-failed to refute, which is a weaker status than the one it is usually given.
+failed to refute, which is a weaker status than the one it is usually given. None of it has been
+through review: the figures are the team's announcement, not a checked table, and they weigh as
+that.
 
 That is the honest state of it: **not a debunking, a measurement** — and a measurement that goes,
 with its limits fully stated, in one direction. The search effort on these entities has risen by
@@ -382,8 +386,8 @@ That is what the census cannot see, in the most literal available sense. Not dis
 ineffable ones — **vacancies.** Eight chapters of counting and there is no way, in the instrument,
 to record an empty place. The two failures in this chapter are the same failure pointed in opposite
 directions: a tier that was never listed produced no gap, because the apparatus cannot represent an
-entry that is not there; and an entity that may not exist produced a partly-filled bar, because the
-apparatus cannot represent an occupant who is not there either. **One defect, two symptoms, and the
+entry that is not there; and an entity that may not exist was given an intermittent presence,
+because the apparatus cannot represent an occupant who is not there either. **One defect, two symptoms, and the
 book found it in its last chapter by counting rather than by reasoning.**
 
 ---
@@ -394,9 +398,9 @@ mistaken for.**
 There is a version of this ending that is a courtesy. *Of course the list is incomplete; of course
 we are limited; no doubt much has been missed.* It costs nothing, it commits to nothing, and it is
 indistinguishable from the same sentence written by someone who believed their list was complete and
-wanted to seem modest. The material this book was quarried from ends its own atlas of frameworks with
-a version of it — the room is always larger than any account of it — and the sentence is true, and
-in five months it did not cause one thing to be found.
+wanted to seem modest. An atlas of frameworks can end with a version of it — the room is always
+larger than any account of it — and the sentence is true, and it does not cause one thing to be
+found.
 
 The atlas's claim is narrower and it is not a courtesy.
 
@@ -426,7 +430,7 @@ property of the apparatus, discovered by using it until it failed.
 Book IV closes here, ten chapters and a census, and it closes owing more than it did at the start,
 which is the correct direction for a count to move.
 
-It owes an entry it did not write, now scheduled, with the reason for the omission named as a live
+It owes an entry it did not write, taken up in Book V, with the reason for the omission named as a live
 mechanism rather than a past fault. It owes a notation for the empty place, which does not exist and
 is not invented here, because inventing a second instrument in the chapter that discovered the need
 for it is how the archetypal chapter's declared hazard comes true — a new notation that absorbs
@@ -446,7 +450,7 @@ who expected to find nothing.
 than left to be inferred.** The end of this book claims to be a living thing: released, then
 re-released, revised as it goes. That claim is worth exactly nothing if it is a posture. It is worth
 something if there is a demonstrated mechanism by which the account changes — and the demonstration
-is this chapter, which found a hole large enough to matter, in its own last hour, by a method
+is this chapter, which found a hole large enough to matter, at the atlas's own end, by a method
 anybody can repeat and nobody needs permission for.
 
 Two things follow, and they pull in opposite directions, which is why both have to be said.
@@ -469,264 +473,37 @@ apart.
 
 ---
 
-[^1]: **Tier 1.4 checked line by line, and the chapter is *less* specific than the material it
-is indicting.** The tier in question is *non-human intelligences,
-physically manifest*. Every element the chapter reports is there: the three interpretive frames —
-*Visitors*, *Interdimensional travelers*, *Temporal navigators* — the refusal to choose (*"the
-framework does not require choosing one interpretation"*), the dual-frame problem set out at length,
-and an *Evidence basis* line naming exactly three grades: *scientific observation (military sensor
-data, radar tracks); phenomenological testimony (encounter reports across cultures); governmental
-acknowledgment*. ✅
-⚠ **Two things the inherited material names and the chapter drops, and both cost it.** The governmental line
-names its offices — *AARO, Congressional hearings, Grusch testimony* — so the chapter's *"named
-offices, hearings on the record, sworn statements"* is a paraphrase of a list that had already been
-named, inside a passage whose whole complaint is that specificity is lost in transmission. And the
-temporal-navigator frame is attributed in the inherited material to *"the Burisch hypothesis"*, a named and
-contestable attribution the chapter renders as unattributed *"navigators from a different position in
-time."* **Dropping an attribution makes a claim look more settled than the inherited material made it** — IV.8's
-finding about the inherited hierarchy, running in the opposite direction.
+[^1]: *Cryptid*: from Greek κρυπτός, *hidden*; a back-formation from *cryptozoology* (Heuvelmans,
+Sanderson), coined by John E. Wall in 1983, in a letter to the *ISC Newsletter*. Given by doctrine,
+not quoted.
 
-[^2]: **The measurement is real, it is dated, and it can no longer be reproduced — because the
-repair shipped together with the finding.** The record has it in the past
-tense and in the right place: measured before a word was drafted, the tier occurred zero times
-anywhere in the project. A reader running that count today gets hits, because this chapter and V.9
-both now name the tier.
-⚠ **That is correct engineering and it destroys the evidence.** The only surviving witness to the
-chapter's opening claim is a log line asserting the count — a stamp, not a gauge, which is the exact
-object this book spends eight chapters distrusting. Nothing was done wrong; the note exists because
-**a finding and its fix in one commit leave a reader no way to check the finding**, and that shape
-recurs every time this project repairs something it discovered.
+[^2]: The Sts'ailes (Chehalis) are a Halkomelem-speaking people of the lower Harrison River, British
+Columbia. *Sasquatch* is an anglicisation of *Sasq'ets*, *wild man* or *hairy man*; in the reported Sts'ailes
+understanding Sasq'ets moves between the physical and the spiritual. Given by doctrine, not quoted
+[[OWED: an ethnographic source for the Sts'ailes account, and the spelling of Sasq'ets; then the
+grade]].
 
-[^3]: ✅ **THE DEFERRAL'S TRIGGER FIRED, AND IT WAS PAID PAST THE PROMISE.** The chapter says the
-entry is *scheduled*, not written, and scheduled where the deferral said. Checked: **V.9 exists and
-carries the entry** — it carries the entry, including
-the instrument-record grade this chapter previewed: *"They are also very few, and they establish an
-unidentified track and not an occupant"* (V.9:96), *"Something unidentified has been tracked on
-independent instruments. Grade: real, small"* (V.9:247).
-★ **Recorded because a check that passes is evidence too, and this apparatus has kept almost none.**
-Every finding-note in Books II-IV reports a failure; a retrofit that prints only failures cannot tell
-a reader whether the method works or only whether it is pointed at broken things. This one worked: a
-refusal with a trigger, made in the last chapter of a book, honoured in the next.
+[^3]: Corbin, *Mundus Imaginalis*, in Leonard Fox's translation; the clause is discussed in IV.7. Read
+in translation (Fox).
 
-[^4]: **The etymology is right and the coinage is later than the sentence implies.** *Cryptid* is from
-Greek κρυπτός, *hidden*, so *the hidden one* is fair. ⚠ But it was **not** built by the fieldworkers
-the sentence credits with it: it is a back-formation from *cryptozoology* (Heuvelmans, Sanderson),
-coined by **John E. Wall in 1983** in a letter to the *ISC Newsletter*. *"The people who built the
-word have done a great deal of patient fieldwork under it"* is true of the field and loose about the
-word. The argument does not rest on it.
+[^4]: The saola, *Pseudoryx nghetinhensis*: identified in May 1992 from horns and a skull in a
+hunter's house, during a joint survey by Vietnam's Ministry of Forestry and WWF in Vu Quang Nature
+Reserve, Hà Tĩnh province; described in Dung, Giao, Chinh, Tuoc et al., "A new species of living
+bovid from Vietnam", *Nature* (1993). Adult mass about 80–100 kg. Given by doctrine, not quoted.
 
-[^5]: ⛔ **THE SENTENCE IN ITALICS IS NOT THE SENTENCE IN THE INHERITED MATERIAL.** The chapter says the entry
-*"handles them in two sentences that have to be read exactly"* and then prints, italicised and
-colon-introduced, a rendering with an added conjunct.
-**Source, L2458-2459, verbatim:** *"The persistent failure to produce physical specimens despite
-centuries of sightings is predicted by the framework if these entities' primary coherence is
-non-physical."*
-**Chapter:** *"their persistence across cultures and their failure to produce permanent physical
-specimens are both predicted by the framework if their primary coherence is non-physical."*
-The inherited material predicts **one** thing. The chapter gives it **two**.
-★ **And the alteration runs against the chapter's own case.** The circularity charge that follows —
-*the only thing offered in support of Q is P* — is **stronger** on the real sentence, whose consequent
-is nothing but P. By handing the inherited material an extra prediction, the chapter made the target marginally
-harder to hit. Same class as IV.7's false pedigree, IV.8's two-texts translator and IV.9's misplaced
-locus: **four chapters running, and not one of the four errors flatters the argument.**
-★★ **AND THE PLAN HAD IT RIGHT.** The plan renders the clause as *"the failure
-to produce specimens is predicted by the framework if their primary coherence is non-physical"* —
-**one predicted item, matching the inherited material.** The conjunct was added **between the beat and the
-prose.** So this defect has a location, and it is not research and not planning: it is the act of
-expanding a correct compressed note into a sentence, with the material closed. That is a narrower and
-more actionable diagnosis than *"written from memory"*, and it is the opposite of what I first wrote
-here — I attributed it upstream before checking the upstream file.
+[^5]: Nater, Mattle-Greminger, Nurcahyo, Nowak et al., "Morphometric, Behavioral, and Genomic
+Evidence for a New Orangutan Species", *Current Biology* 27 (22): 3487–3498 (2017): cranio-mandibular
+and dental characters of the Batang Toru specimen compared against 33 adult males, with
+population-genomic analysis; fewer than 800 individuals survive. Given by doctrine, not quoted.
 
-[^6]: ⛔ **THE BODY ATTRIBUTED THIS SENTENCE TO THE INHERITED MATERIAL UNTIL DAY 195, AND THE MATERIAL
-DOES NOT CONTAIN IT.** Repaired (released edition: repair the body, mark the repair). The
-paragraph above read *"the material says that…"* and presented the sentence in bold as quotation,
-with this note carrying the correction two hundred words below — **a fabricated quotation inside an
-accusation, standing in the running text with its refutation in the apparatus.** The argument was
-never the problem and is unchanged; only its target moved, from the inherited material to our own
-working papers, which is where the sentence was in fact written. ⚠ **The correction makes
-the chapter's case stronger, not weaker, and that is the uncomfortable part** — the exemption clause
-this book spends the chapter refusing was produced *here*, under the conditions the chapter says
-produce it, by the party writing the refusal.
-**THE ORIGINAL FINDING, UNCHANGED — THE SECOND SENTENCE IS NOT IN THE INHERITED MATERIAL.** The entry is
-**seventeen lines long** (L2448-2464) and was read in full. It contains no sentence about indigenous perception, no *full profile*, and no contrast
-with *the modern focus on physical evidence*. Measured across the whole 884 KB file: `cryptid` occurs
-**once** (the header, L2448); `indigenous` occurs twenty-odd times, the nearest hit **eighty lines
-away** in the mineral/panpsychism material, the next **380 lines** downstream — neither about boundary
-entities.
-**Positive control, so the null carries weight:** the same extraction preserves this entry's other
-clauses word for word (the *Under DoPI* sentence, the *Theorem 12* dimensional-leakage clause, the
-three-part *Evidence basis*) and preserves the inherited material's box-bar glyphs `■`/`□` elsewhere in the file.
-The pipeline is not eating content in this region.
-⚠ **Limit, stated because it is load-bearing and because it is inherited from IV.9:**
-The drafting record points at earlier material **which is
-no longer at hand.** If a fuller rendering of the entry exists, the sentence may be in it. I cannot
-distinguish that from a sentence that was never written — **and neither can a reader**, which is the
-defect on either reading. ✅ **The *"in two forms"* count is now repaired in the body** — it claimed
-two instances of IV.7's refused clause **in this entry**, and the checkable count in the entry is
-one. The body now says what is true: one in the inherited material, one in our own planning, and they are
-different objects.
-⛔ **AND THIS ONE DID ENTER AT PLANNING.** The sentence was already in the notes this chapter was
-drafted from, near-verbatim, under a heading that asserted the two-forms claim outright. So the
-prose inherited this fabrication rather than producing it — **the opposite of [^5], in the same
-paragraph of the same chapter.** Repairing the chapter alone would have left the error standing
-where the chapter was drafted from. ✅ **It was repaired in the same pass** — the heading no longer
-asserts the two-forms claim, so nothing drafted after it can inherit it again.
+[^6]: The Loch Ness environmental-DNA survey led by Neil Gemmell, sampled in
+2018: results announced at a press conference at Drumnadrochit on 5 September 2019 and in a
+University of Otago news release; no peer-reviewed publication [[OWED: confirm that no reviewed
+publication of the survey exists; none was found]]. The fish: eel, pike, stickleback,
+lamprey, minnow, char, perch and roach, with salmon, brown trout and sea trout as visitors. Given by
+doctrine, not quoted.
 
-[^7]: **The Sts'ailes are not in the inherited material, and the external record complicates the charge rather
-than the principle.** `sasquatch`, `bigfoot`, `sts'ailes` and `chehalis` occur **zero** times in the
-884 KB file. The account the chapter credits and then defends is not one the inherited material cited; it is the
-chapter's own, imported without a locus.
-⚠ **Grade, declared: secondary characterisation. No primary ethnography was opened in this pass.**
-The Sts'ailes (Chehalis) are a Halkomelem-speaking people of the lower Harrison River, British
-Columbia; *Sasquatch* is an anglicisation of **Sasq'ets**, *wild man* / *hairy man*; and the reported
-Sts'ailes understanding is that Sas'q'ets **moves between the physical and the spiritual**.
-★ **That last clause cuts.** The chapter charges the inherited material's frame with *imposing* unfalsifiability
-on a tradition — *"exemption dressed as respect."* If the tradition's own account already holds a
-being that crosses between physical and non-physical, then on this point the frame is partly
-**reporting** the tradition rather than exempting it, and the accusation needs its narrower form: not
-*you made their claim unfalsifiable*, but *you adopted their ontology and then used it as your alibi
-for your own null result*. **The `no exemption` rule survives intact** — a claim made incapable of
-failing is uncreditable whoever made it. The sentence saying the exemption was performed *onto* them
-does not.
-
-[^8]: **The IV.7 cross-reference is live and exact.** *"otherwise, anyone could perceive them"* is
-Corbin, *Mundus Imaginalis*, in **Leonard Fox's translation** — IV.7:646 and its [^9], where the
-clause is diffed against the printed text and the *right*-versus-*capacity* divergence between Fox and
-the earlier anonymous English is set out. Same clause, same job, correctly attributed. ✅
-
-[^9]: ⛔ **AND THIS IS THE SENTENCE THE PASS EXISTS TO CATCH.** *"the first party to have misquoted it
-would have been this chapter, if the clause had been paraphrased from memory instead of fetched."*
-**It was paraphrased.** [^5] shows the first clause materially altered; [^6] shows the second with no
-locus at all. The chapter wrote down the exact condition under which it would be the guilty party,
-asserted the condition was not met, and met it — in the paragraph immediately after the two
-quotations, about those two quotations.
-★ **This is IV.9's [^6] arriving one chapter later in a stronger form**, and the pair settles a class:
-**a chapter that names its own falsifier tends to name it accurately and then not run it.** Naming is
-cheap and reads as rigour; running is the work. Filed as a queue row rather than absorbed here — the
-repair is a check, not a sentence.
-
-[^10]: ⛔ **THERE IS NO SASQUATCH PROFILE, AND THE TIER ENTRIES DO NOT USE BARS AT ALL.** Two
-measurements. (a) The inherited material contains no sasquatch — see [^7]. (b) The filled-bar notation the chapter
-describes is real and occurs **exactly three times in 884 KB**, all three in the Decomposers material:
-`Profile: NS ■■■■■  VI ■■■■■  AC ■■■■ □ CE ■■■■■` (L3897, Divine), L3906 (Trickster), L3913
-(Intimate). **None is a tier entry.** The tier entries — 1.4, 1.5, 2.1, and the archetype entry IV.9
-audited — carry a prose `Dimensional profile:` line instead; for 1.5 it reads *"Intermittent
-Physical-Spatial coherence (appear and disappear), high Narrative-Mythic coherence… moderate
-Emotional-Relational… variable Numinous-Sacred."* Four axes, **described, not scored.**
-So *"three of five bars on physical presence"* has no cell behind it — **the identical defect IV.9
-filed as its own sharpest finding, committed one chapter later, inside the paragraph calling it a
-settled pattern.**
-⚠ **This one is the drafter's alone, and I checked rather than assumed.** Nothing upstream of the
-chapter carries a sasquatch, the bars, or *"three of five"*; what it carries is the **count** (*"the
-third instance of IV.9's filled-table finding"* — see [^11]). The specimen and the notation are the
-drafter's invention at the sentence. **My first version of this note blamed the plan for both**,
-which would have been an accusation against something that had it right — the same error as the
-chapter's, one layer up.
-
-[^11]: ⛔ **THE COUNT IS WRONG BECAUSE AN ENDNOTE CORRECTION DOES NOT PROPAGATE TO THE CHAPTER THAT
-CITES IT.** *"The previous chapter caught the same notation handing back two confident numbers."*
-IV.9's **body** says that. IV.9's **[^12] retracts it**: the Promethean entry *"carries no
-`Dimensional profile:` line at all… so 'scored maximal' has no cell behind it."* Of the two numbers
-IV.9 named, one — archetypes at *moderate* Cognitive-Experiential — is verified verbatim ✅, and one
-does not exist. **So: one number, not two; and with [^10], one instance, not three.** *"Three is where
-it stops being an accident"* is a claim about a count the count does not support.
-★★ **The class is new and it is structural.** This retrofit annotates chapters in place, deliberately
-leaving the body standing and the correction in the note — **and nothing checks a later chapter's
-citation against the endnotes of the chapter it cites.** IV.10 was drafted reading IV.9's body, which
-was accurate when written and is now superseded by matter printed forty lines below it. **A note that
-corrects a claim does not correct the claim's readers.** Filed.
-⚠ **The count entered at planning.** The plan already reads *"This is also the third
-instance of IV.9's filled-table finding, which settles that it…"* — written before IV.9's [^12]
-existed, and therefore true of what IV.9 then claimed. **The plan is now carrying a settled
-conclusion drawn from a retracted premise**, and it will keep handing it forward to every chapter
-drafted from it. Same mechanism as the note above, one layer upstream, and the reason a sweep has to
-reach what the chapters were drafted from and not only the prose.
-
-[^12]: **The notation has a zero, and it prints one.** *"The notation cannot express `this may be
-nobody`"* is false as stated: the Intimate Decomposers line reads `PS□□□□□ IO□□□□□` — an all-empty
-five-bar physical-spatial field, written out rather than omitted.
-⚠ **The narrower claim is true and is the one worth keeping.** An empty PS bar records *not physical*
-— grief is not a thing in a forest — which is a statement about **mode**, not about **existence**. The
-notation has a zero for presence and none for *there may be no entity here*, and those are different
-absences.
-★ The correction makes the card refusal **stronger**, not weaker: the inherited material's bar apparatus *can*
-decline on an axis, and the atlas's card apparatus still cannot decline on the occupant. The defect is
-the atlas's specifically, not a general property of graded notations — which is a sharper finding than
-the one the chapter printed.
-
-[^13]: **Saola: 1992 find, 1993 description — and the clause about nobody looking undercuts the
-paragraph it sits in.** Identified **May 1992** from horns and a skull in a hunter's house, during a
-joint survey by Vietnam's Ministry of Forestry and WWF in **Vu Quang Nature Reserve, Hà Tĩnh
-province**; described as *Pseudoryx nghetinhensis* in **Dung, Giao, Chinh, Tuoc et al., "A new species
-of living bovid from Vietnam," *Nature* (1993)** — the first new large mammal in more than half a
-century ✅. Adult mass runs ~80-100 kg, so *"about a hundred kilograms"* takes the top of the range.
-⚠ Two repairs. *"In 1992 a survey team… described from it the saola"* compresses find and description
-into one year; the description is 1993. And **"in terrain where nobody had been looking" is wrong in
-the way that costs the chapter most** — it was found by a survey team that was looking, on a survey
-mounted to look, which is precisely the positive control the paragraph exists to establish. The true
-version is better: *the method finds things when it is pointed somewhere it has not been pointed
-before.*
-
-[^14]: **Tapanuli orangutan: every element checks, and none needs repair.** Nater, Mattle-Greminger,
-Nurcahyo, Nowak, *et al.*, **"Morphometric, Behavioral, and Genomic Evidence for a New Orangutan
-Species," *Current Biology* 27(22):3487-3498 (2017).** Cranio-mandibular and dental characters of the
-Batang Toru specimen compared against **33 adult males**, together with population-genomic analysis;
-**fewer than 800 individuals** survive. *"A new great ape, in the twenty-first century… and the
-description held"* ✅.
-
-[^15]: ⛔ **"PUBLISHED IN 2019" IS FALSE, AND IT IS FALSE IN THE CHAPTER'S CENTREPIECE.** The Loch Ness
-eDNA results were **announced at a press conference at Drumnadrochit on 5 September 2019** and carried
-in a University of Otago news release. **There is no peer-reviewed publication of the census** — no
-journal, no volume, no DOI, in any source reachable from here; and the public record of the expedition
-describes it as a demonstration of eDNA methodology to the public rather than a study that yielded a
-published paper.
-★★ **This is the chapter's own evidence-grade discipline failing on the chapter's own best example.**
-Four hundred words earlier it grades the missing tier's three evidence classes and says of the last
-that it *"sounds like the strongest of the three and is the weakest."* Then it awards a press
-conference the word **published** and builds on it the sentence the section turns on — *"not a
-debunking, a measurement."* **A measurement announced and never written up is not the grade the
-chapter gave it.**
-⚠ **And the figures move with the grade.** Sample count is reported as **250** (Otago) and **259**
-(secondary reporting, which adds that several **nearby lochs were sampled as controls**) — so *"two
-hundred and fifty water samples from Loch Ness"* takes the low figure and attributes every sample to
-the loch. Depth to ~200 m ✅. **"All thirteen fish species recorded there" is not attested**: the
-contemporaneous accounts give **eleven** — eel, pike, stickleback, lamprey, minnow, char, perch,
-roach, plus salmon, brown trout and sea trout as visitors.
-★ **The finding is not that the example is bad. The example is good.** It is that **the section
-arguing a null needs a positive control and stated limits never ran its own grading step on the null
-it chose**, and the repair is one clause — *announced in 2019, never peer-reviewed, weight it
-accordingly* — which makes the paragraph honest without making it weaker, because the species
-detection and the class-level exclusions are exactly as informative either way.
-
-[^16]: **The negative results and the eel are attested, in the lead author's own words.** *"There is
-no shark DNA in Loch Ness… There is also no catfish DNA… We can't find any evidence of sturgeon
-either"*, and *"There is a very significant amount of eel DNA… eel DNA found at pretty much every
-location sampled."* ✅ The chapter's *"no reptile DNA of any kind"* holds, and its reading of the eel
-as *"the hypothesis the data failed to refute, which is a weaker status than the one it is usually
-given"* is a sharper statement of the result than most of the reporting managed — and it is the
-chapter's, not a source's.
-⚠ Subject to [^15]: none of this has been through peer review, so every figure above is a quoted
-spokesman, not a checked table.
-
-
-*On the grade of the sources above.* **This chapter set out to show that the census cannot see a vacancy, and
-the retrofit found that the chapter cannot see its own quotations.** Three of its four indictments of
-the inherited material do not survive contact with it: the first sentence is altered ([^5]), the
-second does not exist ([^6]), and the sasquatch bar-profile is neither a sasquatch nor a bar ([^10]).
-⛔ **And the direction is once again the thing to keep.** Every one of the three alterations made the
-chapter's case *weaker*, not stronger — the real quoted sentence is a tighter circle than the printed
-one, and the atlas's card defect is a sharper finding than the general claim about graded notations
-that replaced it ([^12]). **There is no motive anywhere in this pass**, which is the fourth chapter
-running to produce that result and the point at which it stops being worth remarking that the errors
-are not self-serving and starts being worth asking what *does* produce them. On this evidence: writing
-about material with the material closed. Nothing subtler than that.
-★★ **The two findings that outlive the chapter are structural, not textual.** [^9]: the chapter wrote
-down the precise condition under which it would be guilty, declared it unmet, and met it in the next
-paragraph — a chapter that names its own falsifier reliably names it well and reliably does not run
-it. [^11]: IV.10 cites a claim that IV.9's *own endnote* had already withdrawn, because this retrofit
-corrects chapters in place and **nothing checks a later chapter's citations against the notes of the
-chapter it cites.** The retrofit is now generating stale references at the rate it repairs claims, and
-that debt is invisible to every gauge in the tree.
-✅ **One check passed and is recorded as such** ([^3]): the refusal-with-a-trigger held, and V.9 was
-not merely scheduled but written. It is the only note in this pass that reports a success, and its
-scarcity is a fact about the apparatus rather than about the book.
+[^7]: Gemmell: "There is no shark DNA in Loch Ness… There is also no catfish
+DNA… We can't find any evidence of sturgeon either"; "There is a very significant amount of eel DNA…
+eel DNA found at pretty much every location sampled." Quoted at one remove [[OWED: the report these
+words are taken from]].
