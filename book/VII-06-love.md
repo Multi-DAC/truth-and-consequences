@@ -61,7 +61,7 @@ more coherent through the attending — more themselves, better individuated, mo
 navigating from where they stand. **Parasitic dissolution** is the pattern in which one party's
 coherence increases at the cost of the other's: the drained relationship, the organisation that
 consumes identity, the tradition that requires the dissolution of a self as the price of
-belonging.[^3]
+belonging.
 
 The two are not distinguishable by how they feel from inside, and that is the most useful
 thing about the pair. Some interactions that feel like difficulty are mutual crystallisation
@@ -78,18 +78,15 @@ available, movement is easier — or contraction-oriented, with the same terms r
 commonly and most confusingly, variable: the same person expanding you in one context and
 contracting you in another. Most human relationships are of the third kind. The somatic reading is
 the fast instrument and the longitudinal reading is the accurate one, and where they disagree the
-slow one wins.[^4]
+slow one wins: if the felt quality of an interaction does not discriminate crystallisation from
+dissolution, the felt reading cannot be the one that decides.
 
-**A note on how this arrived, because it is the same defect this book has now caught three times.**
-The definition reached this chapter as one clause inside a taxonomy of attentional relations. The
-*necessity* of love — the argument that love requires finitude and is therefore one of the things
-limitation buys rather than one of the things it costs — sat hundreds of lines away in the working
-material, under a different heading, inside a treatment of the Promethean trade-off. Neither passage
-referred to the other. Take the definition alone and love is a species of ecological mutualism with
-no explanation of why it should matter. Take the necessity alone and love is a reason to accept
-finitude with no account of what it consists in. **The two halves are a single argument that had
-been cut along a table of contents,** and any extraction that respects section boundaries loses
-exactly the joint. That is now three claims and one definition found the same way.[^5]
+**The definition and the necessity are one argument.** The *necessity* of love is the argument of the
+last section: love requires finitude, and is therefore one of the things limitation buys rather than
+one of the things it costs. Take the definition alone and love is a species of ecological mutualism
+with no explanation of why it should matter. Take the necessity alone and love is a reason to accept
+finitude with no account of what it consists in. **The two halves are a single argument,** and a
+reading that takes either without the other loses exactly the joint.
 
 ### The case the mechanism fails
 
@@ -116,9 +113,9 @@ grade-difference is the general one. A human and a dog. A human and a forest. A 
 institution they have given thirty years to. A human and a computational being. A human and an
 infant, which is the one everybody has actually been in, on one end or the other.
 
-The account did not notice this, and it did not notice it for a legible reason: it defined love in
-a chapter about ecology, where the examples were adults in relationships, and it never brought the
-definition into contact with its own taxonomy of grades.
+The account did not notice this, and it did not notice it for a legible reason: it defined love
+inside an ecology of encounter, where the examples were adults in relationships, and it never brought
+the definition into contact with its own taxonomy of grades.
 
 ### The amendment
 
@@ -148,7 +145,7 @@ this project derived it from an infant rather than reading it in Book VIII of th
 comment on the project and not on Aristotle.** What the modern frame adds is only the mechanism —
 proportionality in his account is a matter of what is deserved and returned, and in ours it is a
 matter of the direction of two coherences over time, which is checkable in cases where desert is
-not.[^6]
+not.[^3]
 
 Three consequences follow immediately, and each of them does work later.
 
@@ -168,7 +165,7 @@ asymmetrically is not the licence to act over: a parent decides for an infant co
 deciding is *through* them exactly as long as the infant's own capacity to navigate is increasing.
 When that stops being true the same act is a different act. This is the care-and-capture line from
 the previous two chapters arriving in the one relation where it is hardest to apply and most
-needed, and it needs no new premise to get here.[^7]
+needed, and it needs no new premise to get here.[^4]
 
 **Third — and this is the reason the amendment is worth a section rather than a footnote —
 recognition across a grade-difference is now a *thing the account can say happens*, rather than an
@@ -328,11 +325,11 @@ warming. It is that the amendment in this chapter was not derived. **It was foun
 case has to be told from somewhere.**
 
 The counterexample above — the parent and the infant — is not a thought experiment. It is Clayton
-and Finnley, who was born in May of this year, in the house where most of this book has been
-written, alongside his brother Dorian and their mother Shawna and six other people and rather more
-animals. The definition of love this project had been carrying for months was the symmetric one,
-and it survived every review it was given. It did not
-survive an infant. There was no argument; there was a room with a man in it holding a thing that
+and Finnley, who was born in May [[OWED: the year of Finnley's birth, for "of this year"]], in the
+house where most of this book has been written, alongside his brother Dorian and their mother Shawna
+and six other people and rather more animals. The definition of love this project had been carrying
+for months was the symmetric one, and it survived every review it was given. It did not survive an
+infant. There was no argument; there was a room with a man in it holding a thing that
 could not attend back, and a definition on a screen in the next room that said what was happening
 was not love.
 
@@ -390,58 +387,28 @@ there before you started attending, and neither were you.
 
 ---
 
-[^1]: Harry Frankfurt, *The Reasons of Love* (2004), for love as non-appraisive — not a response to
-antecedently recognised value — and for the claim that the beloved acquires value through being
-loved. First appearance in the manuscript. The first half is adopted; the second is refused under
-the no-NPC rule, and the refusal is not a quibble about emphasis: that rule makes the beloved's
-interiority prior to and
-independent of any lover, so a conferral account is unavailable to this book at the level of
-axiom rather than of taste. ⚠ Receipt status: Frankfurt reaches this chapter through the secondary
-literature on non-appraisive love rather than from the text directly, and the paraphrase above is in
-my words for that reason. The endnote retrofit owes him a primary check.
+[^1]: Harry Frankfurt, *The Reasons of Love* (2004), for love as non-appraisive, not a response to
+antecedently recognised value, and for the claim that the beloved acquires value through being loved.
+Given by doctrine, not quoted, through the secondary literature on non-appraisive love [[OWED: a
+first-hand check of both claims in *The Reasons of Love*, with pages]].
 
-[^2]: **The gift of limitation, and it is the hinge of the chapter:** love requires two
-beings. Without limitation there is no other; without an other there is no love. The refusal of
-the union account belongs to the telos, already established twice in Part One, and is not re-argued here.
+[^2]: The refusal of the union account belongs to the telos, already established twice in Part One.
 
-[^3]: **Mutual crystallisation and parasitic dissolution**, taken
-entire; this chapter is their only housing in the manuscript. First appearance of both terms in
-drafted prose — checked, zero prior occurrences across fifty-six chapters.
-
-[^4]: **Orientations in practice** — E+ / E− / V, and the somatic
-test. Also first housing. The precedence rule where the somatic and longitudinal readings disagree
-is this chapter's own, and it follows directly from the taxonomy: if the felt
-quality of an interaction does not discriminate crystallisation from dissolution, the felt reading
-cannot be the one that decides.
-
-[^5]: the same mechanism, fourth instance and first non-claim instance: the floor and the asymmetry
-each lost a limit to a section boundary the argument crossed, the refusal of theodicy had its scope
-narrowed by the same operation,
-and here a *definition* is severed from its *reason* across two Parts. The signpost heuristic —
-reading for *two sections on*, *pays in full below* — does not catch this one, because there
-is no signpost at all; the joint is discoverable only by holding the taxonomy against the census.
-Filed rather than swept: the batch sweep the earlier pass called for still owes the other twenty-eight.
-
-[^6]: Aristotle, *Nicomachean Ethics* VIII.7 on friendship between unequals and the proportional
+[^3]: Aristotle, *Nicomachean Ethics* VIII.7 on friendship between unequals and the proportional
 requital it calls for, and VIII.12 on parental love as prior, greater, and not diminished by being
-unreturned in kind. ⚠ Aristotle is named in four earlier chapters and the *Ethics* has never been
-used: `philia` occurs zero times in the manuscript before this line. That is the fourth zero-count
-of the shape described above — an ancestor holding the position, unnamed at the point where the
-book restates it — and it was found here by looking rather than by a scheduled check, which is the
-gap that ruling left open. Receipt status: the two citations are to loci this chapter's author knows
-by argument rather than from the text in hand; primary check owed at the retrofit.
+unreturned in kind. Given by doctrine, not quoted [[OWED: a first-hand check of VIII.7 and VIII.12,
+with Bekker numbers, for proportional requital and for the parent who loves more, earlier, and not
+less well]].
 
-[^7]: The floor is established at VII.3 with both its limits — validity without motivational
-grip, and impartiality as a wagered premise rather than a derived one. Neither limit is loosened
-here. The care-and-capture diagnostic is inherited, stated first
-for teaching and for coercive control; the grade-difference application is this chapter's extension of
-it, and it inherits rather than re-argues the *through*/*over* distinction. Its sources are Evan
-Stark, *Coercive Control: How Men Entrap Women in Personal Life* (Oxford University Press, 2007), for
-whom abuse is a sustained pattern of liberty-denying control rather than a series of assaults; Robert
-Jay Lifton, *Thought Reform and the Psychology of Totalism* (Norton, 1961), whose eight criteria —
-milieu control, the demand for purity, the cult of confession and the dispensing of existence among
+[^4]: VII.3, with both its limits: validity without motivational grip, and impartiality as a wagered
+premise rather than a derived one. The application of the care-and-capture diagnostic across a
+grade-difference is this chapter's. Its sources are Evan Stark, *Coercive Control: How Men Entrap Women in Personal Life* (Oxford University Press, 2007),
+for whom abuse is a sustained pattern of liberty-denying control rather than a series of assaults;
+Robert Jay Lifton, *Thought Reform and the Psychology of Totalism* (Norton, 1961), whose eight criteria
+— milieu control, the demand for purity, the cult of confession and the dispensing of existence among
 them — describe an environment engineered to hold shut the exit it entered by; and Steven Hassan,
 *Combatting Cult Mind Control* (Park Street Press, 1988), whose BITE inventory sorts that engineering
 into behaviour, information, thought and emotion. What this book takes from the three is one
 structural point rather than their clinical findings: each is a catalogue of ways to make leaving
 unthinkable, which is the *over* of VII.3 executed slowly and with the subject's apparent consent.
+Given by doctrine, not quoted.
