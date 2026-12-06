@@ -375,7 +375,7 @@ tension between two virtues this book has been claiming as one: honest refusal t
 willingness to be wrong. Here they point in opposite directions, and the census has no rule that
 adjudicates them.
 
-**So no card is printed for this population.** Not because the reports are weaker — they are more
+**So no card is printed for this population here.** Not because the reports are weaker — they are more
 numerous and more consistent than anything else in this chapter. Because the card would have a
 falsification line that could not be filled, and a card whose falsifier is empty is a permission with
 a name on it, which is the thing this book said in the previous chapter it would not print.
