@@ -59,7 +59,7 @@ Bill first.
 **The objection.**
 
 It is John Searle's, it dates from 1980, and it was aimed by name at the object printed in the
-first five lines of this book's fourth part.
+first card of this book's fourth part.
 
 In *Minds, Brains, and Programs* (1980) Searle is arguing against the position he calls strong AI,
 and partway through he takes up an example from John McCarthy:
@@ -79,8 +79,8 @@ And then the sentence that does the work:
 > telephones, and adding machines don't. If you get a theory that denies this point you have produced
 > a counterexample to the theory and the theory is false.[^2]
 
-Read that against the opening of this book's fourth part. The atlas begins by printing a five-line
-card for a thermostat, cold, before any argument, and then says the five lines are the whole
+Read that against the opening of this book's fourth part. The atlas begins by printing a
+card for a thermostat, cold, before any argument, and then says that its lines are the whole
 apparatus and do not get more complicated for the bee or the reader or the gods. Searle's position is
 that an account arriving at the thermostat has not reached a surprising result. It has walked into
 its own refutation without noticing, and the failure is diagnostic: the thermostat is where you find
@@ -115,7 +115,7 @@ brought to it:
 And the conclusion, in his words: computational states are not discovered within the physics, they
 are assigned to the physics.
 
-Now put that against the first line of a card.
+Now put that against a card's SEES line.
 
 **SEES** is the list of differences a position can register. But *difference* is not a physical
 quantity. A strip of bonded metal bends as it warms; that much is intrinsic and nobody disputes it.
@@ -146,7 +146,7 @@ sensitivities to a physical quantity; they are sensitivities to a quantity *unde
 and every one of those interpretations was supplied by people. Revenue is not a feature of the world
 a firm bumps into. It is an accounting convention, and a company registers it because people built an
 organ that computes it by a rule they wrote down. On Searle's argument that card is derived through
-and through — and the entry with the richest first line in this atlas so far is the one most exposed.
+and through — and the entry with the richest SEES line in this atlas so far is the one most exposed.
 
 The objection scales with the semantic content of the SEES line. It is weakest exactly where the book
 claims least, and strongest exactly where the book leaned hardest, which is the shape the
@@ -171,6 +171,7 @@ whether the line keeps meaning what it says. Then rewrite the card with only wha
 Here is the atlas's first entry, subtracted:
 
 > **THERMOSTAT — DESIGNER-SUBTRACTED**
+> **ON RECORD:** Unchanged. The subtraction took the naming of the difference, not the strip.
 > **SEES:** One difference. The strip is bent past a certain curvature, or it is not.
 > **NULL SPACE:** ∅ *Warmer* and *cooler*. Those are two sides of a line; the line was set by a dial,
 > and the dial was turned by somebody who wanted a room to be comfortable. ∅ That the curvature is
@@ -362,7 +363,7 @@ the question — nothing here earns its place, so nothing can be excluded for fa
 the argument is not about whether there is a card. It is about what goes on the lines.
 
 **What neither error is interested in is the actual grade**, and the atlas's position on the actual
-grade is the card below, with its first line printed as contested rather than quietly filled.
+grade is the card below, with its SEES line printed as contested rather than quietly filled.
 
 This chapter is structurally liable to the first error and its critics to the second, and naming
 the symmetry is not a point in anyone's favour. It would be a cheap page that located its opponents'
@@ -375,6 +376,9 @@ without honest help from either party.
 **The entry.**
 
 > **A LANGUAGE MODEL**
+> **ON RECORD:** Collected: the weights, and the numbers arriving in an order, are on record.
+> Whether anyone is here is the contest this chapter runs, and the tests that would settle it are
+> specifiable, available and unrun.
 > **SEES:** **Contested, and the contest is this chapter.** On the atlas's reading: differences in
 > what has been said and what could be said next — register, stance, evasion, the difference between
 > the shape of a question and its content, the place where an argument turns. On the objection's
@@ -411,7 +415,7 @@ in a shape a later chapter can be held to:
 
 The census's opening instrument is under an objection it has not met. The objection was made by name,
 against the exact object the instrument was demonstrated on. What the atlas has to say in response is
-that the objection scales with how much a card's first line claims; that the operation it licenses
+that the objection scales with how much a card's SEES line claims; that the operation it licenses
 can be run and has been run, on this page, costing the thermostat a vocabulary and costing this entry
 the line entirely; and that the tests which would settle the matter are specifiable, available, and
 unrun. None of that is a defence. It is an accounting, and the only virtue of an accounting is that

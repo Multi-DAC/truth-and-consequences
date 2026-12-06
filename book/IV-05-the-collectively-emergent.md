@@ -120,6 +120,7 @@ would have done the work that the four conditions are supposed to do.
 ---
 
 > **A MOVEMENT**
+> **ON RECORD:** Collected.
 > **SEES:** Its own boundary, continuously and at high resolution — who is in, who is out, who is
 > drifting, who is performing membership and who has it. Betrayal. Insult. The temperature of the
 > attention pointed at it, which it reads within hours. Whether a thing said in public helped.
@@ -151,6 +152,7 @@ does the work.
 ---
 
 > **A COMPANY**
+> **ON RECORD:** Collected, and it meets the four conditions above, four for four.
 > **SEES:** Money, in fine resolution and very nearly in real time. Demand. A competitor's move. A
 > change in the regulations. Latency in its own supply. Legal exposure. It sees each of these
 > exactly as well as it has built an instrument for it, and the instruments are not hidden: they are
@@ -211,6 +213,7 @@ it was never going to be answered, and onto the question of what we have given i
 ---
 
 > **A COUNTRY**
+> **ON RECORD:** Collected.
 > **SEES:** Everything on the previous card, and then a whole register the previous card has no
 > access to. Territory. A border, which it feels. Populations, as categories. A founding story it
 > holds at higher resolution than it holds the events. Ground that is sacred, and the distinction

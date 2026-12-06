@@ -280,6 +280,7 @@ had to live in it afterwards, agree about where the walls are and argue about ev
 the reports it leans on hardest.**
 
 > **THE MYSTICS' REPORT**
+> **ON RECORD:** Collected: four reports, in four languages, across thirteen centuries.
 > **SEES:** The ground, reported as structure — complete, not a being, with no inside to address and
 > no name that reaches it. Four languages, thirteen centuries, three branches.
 > **NULL SPACE:** ∅ Everything a life needs in order to be led: whether the ground wills, whether it

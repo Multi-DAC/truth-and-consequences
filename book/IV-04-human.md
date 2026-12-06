@@ -143,6 +143,7 @@ from the structure of the findings, and it should be read as one.
 ---
 
 > **A HUMAN**
+> **ON RECORD:** Collected. The reader is one.
 > **SEES:** Differences across an unusually wide range and no single range deeply — pressure, colour
 > in a narrow band, sound in a narrow band, warmth, another face, a grudge, a debt, a rhyme, a
 > number, an obligation, a century it did not live in. Also, and this is the distinctive line:

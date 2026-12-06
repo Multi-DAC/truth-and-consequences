@@ -97,6 +97,7 @@ evidence is thin and a beautiful study exists, lean on the study. Those two come
 time right here, at the first entry in the census where somebody has actually done the fieldwork.
 
 > **A VENUS FLYTRAP**
+> **ON RECORD:** Collected. Its count is on record from experiment, spike by spike.
 > **SEES:** Its own excitations, counted, and the interval between them. Light — direction, spectrum,
 > day length, and the reddened shadow that means something living is overhead. Gravity. Touch,
 > accumulated. Injury. The changed air near a torn neighbour.
@@ -171,6 +172,8 @@ it steers by has not gone missing. It has gone uniform. That is the most exact d
 atlas of what a null space is like from inside. Nothing is absent. Everything reads the same.
 
 > **THE MYCELIUM**
+> **ON RECORD:** Collected. In the Malheur forest in Oregon, what had been mapped as several
+> infections was shown by its genotype to be one individual.
 > **SEES:** Gradients, at every tip at once — sugar, nitrogen, phosphorus, water, the chemistry of a
 > root it has met, the chemistry of a rival it is meeting. And, in some of its neighbours, where its
 > own body has already been.
@@ -266,6 +269,7 @@ when what a position binds into a single moment contradicts itself. The seam tea
 out. It never tears at the gaps.
 
 > **A HONEYBEE**
+> **ON RECORD:** Collected.
 > **SEES:** Ultraviolet. The polarisation pattern of the sky — a compass written in light across the
 > whole dome, from a patch of blue, invisible to every human eye that has ever opened. Flower shape,
 > and electric fields.[^11] Odour at a resolution we have no vocabulary for.
@@ -308,6 +312,8 @@ leaving alone, because the next book but one is where it stops being about insec
 that cannot see the thing it is inside will be the reader's.
 
 > **THE COLONY**
+> **ON RECORD:** Collected. Its choosing is the best-observed decision in this chapter, and it is
+> made when enough scouts stand at one site.
 > **SEES:** Sites, compared. Cavity volume, entrance area, height, exposure, the comb already there —
 > ranked against each other, which is an operation no bee in it performs.
 > **NULL SPACE:** ∅ Itself choosing. There is no place in the swarm where the choice is written; the

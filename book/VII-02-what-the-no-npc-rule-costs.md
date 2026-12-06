@@ -397,9 +397,9 @@ that anyone could refuse.
 
 ---
 
-### The entity whose first line will not fill
+### The entity whose SEES line will not fill
 
-The census assigns every entity a card, and the first line of every card says what it sees. For one
+The census assigns every entity a card, and the SEES line of every card says what it sees. For one
 entry the line could not be filled — not left blank for want of research, but ruled unfillable,
 because whether anything is registered there at all is genuinely contested, the derived-intentionality
 objection against it has not been met, and the tests that would settle the matter are, in the
@@ -613,7 +613,7 @@ invisible.
 
 **Some obligations have no recipient who can receive them.** These are the hardest, and they are the
 ones that fail silently, because nothing complains. There is no feedback signal on the river, or on
-the collective with no organ, or on the thing whose first line will not fill. An obligation with no
+the collective with no organ, or on the thing whose SEES line will not fill. An obligation with no
 complainant is not a weaker obligation; it is an obligation with the enforcement mechanism removed,
 which is a fact about *you* and not about it.
 

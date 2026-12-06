@@ -75,6 +75,7 @@ So the mineral holds the longest extension in time of anything in the census and
 duration. Time is in it. Time is not for it.
 
 > **QUARTZ**
+> **ON RECORD:** Collected.
 > **SEES:** Strain. Pressure, heat, a current across the faces — one difference arriving by several
 > roads.
 > **NULL SPACE:** ∅ Everything that is not mechanical. The room, the hand, the century, the watch it
@@ -112,6 +113,7 @@ does. But the mechanism that everything above this chapter is built out of has a
 grade where it is thinnest, doing the least it could possibly do.
 
 > **A RIVER**
+> **ON RECORD:** Collected: one can be gone to and stood in.
 > **SEES:** Slope. Obstruction. Volume. The bed it has already cut.
 > **NULL SPACE:** ∅ The catchment as a shape, the season as a thing that recurs, the sea it is going
 > to, the town it is about to take. ◐ Its own load — carried, dropped, taken up again, and never

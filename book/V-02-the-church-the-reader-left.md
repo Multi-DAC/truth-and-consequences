@@ -88,9 +88,10 @@ it.
 
 ---
 
-So the card, in the same five lines everything else in this census gets.
+So the card, with the same five lines everything else in this census gets.
 
 > **INSTITUTIONAL CHRISTIANITY**
+> **ON RECORD:** Collected: its liturgy and its parishes, in use now.
 > **SEES:** The particular person as the unit of everything that matters. That a wrong is done by
 > somebody, to somebody, and can be set down. That what is ultimate can say *you* and mean the one
 > you. That a community is not a sentiment but a rota.

@@ -307,7 +307,7 @@ that describe an animal.
 > support". A sample settles where the sample came from, and nothing else. A bear's hair in a yeti's
 > file shows that this hair was a bear's. It does not show what the person who found it saw.
 > **NAVIGATIONAL IMPLICATION:** This is the one population in the chapter whose question a single
-> find could close cheaply. A null cannot close it, as the survey's authors say, and the search so
+> find could close cheaply. A null cannot close it, as the survey's authors say, and the survey of hairs so
 > far is modest: 57 samples received, 30 sequenced. The asking comes with a positive control: new
 > large animals are still found by these methods, and IV.11 gives the cases. So the null here is a
 > measurement, not a blank. Look with the instruments, report what they return, and weigh the null

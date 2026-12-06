@@ -287,6 +287,7 @@ And the card, which V.1 promised would be written for the roads this book reads 
 which costs this one something:
 
 > **THE NON-DUAL ANALYSIS** — Advaita, Madhyamaka, the *Zhuangzi*, Huayan
+> **ON RECORD:** Collected: the texts of all four.
 > **SEES:** How many things there are. That a thing is what it is by what it stands with. That the
 > search for the owner comes up empty. And, in the Daoist case alone, that skill is the form the
 > knowledge takes.

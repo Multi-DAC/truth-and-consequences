@@ -257,6 +257,8 @@ different matter, and Book VI has to deal with that on its own terms.
 **And the card, which is owed here precisely because this chapter has been sympathetic.**
 
 > **OPERATIVE MAGIC**
+> **ON RECORD:** Collected: its literature, from Spare's *Book of Pleasure* to Carroll's *Liber
+> Null*.
 > **SEES:** That a filter stack is laid down rather than given, and can be rebuilt on purpose by
 > repetition over time — which is the one part of the arrangement the operator has hands on.
 > **NULL SPACE:** ∅ The other party's contribution to the meeting. This literature has procedures for

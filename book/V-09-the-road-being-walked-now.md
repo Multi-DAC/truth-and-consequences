@@ -24,11 +24,12 @@ never a principle. It was a period costume.
 
 **What this chapter is not going to do, and the reason is on the record.**
 
-It is not going to list what is in the tier. The atlas did that — IV.11, in the section that said so
-in as many words: *What the tier is worth is Book V's problem. What it contains is this one's,
-and this is it.* The enumeration and the reading were put in different books deliberately,
-and in that order, because a reading placed first would have let the census stay hole-shaped
-while looking repaired.
+It is not going to list what is in the tier. The atlas did that. IV.11 set out what the other list
+puts there, in the section that said: *What the tier is worth is Book V's
+problem. What it contains is this one's*. And IV.9 cards the populations themselves, each from its
+witnesses' reports, under a first line that says how much its record holds. The enumeration and the
+reading were put in different books deliberately, and in that order, because a reading placed first
+would have let the census stay hole-shaped while looking repaired.
 
 That worked, and it cost something nobody priced. **An enumeration honest enough to be worth having
 already performed a good deal of the reading.** Naming three frames is most of the way to comparing
@@ -223,7 +224,7 @@ The first: *the failure to produce specimens is what the framework predicts.* IV
 in that chapter, about this material.
 
 The second: *a modern focus on physical evidence can only detect the cross-section, so the thinness
-of the instrument record is expected.* **IV.11 did not refuse that one. It wrote it.** It is printed here because it is a real temptation
+of the instrument record is expected.* **IV.11 did not find that one in somebody else's text. We wrote it, and IV.11 caught it as ours.** It is printed here because it is a real temptation
 and this book has already taken it once. It is not printed as a move the book declined. **A straw
 temptation refused on the page reads as more rigorous than a real one**, and nothing about the prose
 distinguishes them, which is why this paragraph says which is which.
@@ -265,6 +266,8 @@ null, and none of them a finding.
 **And the card, on the same terms as every road before it.**
 
 > **THE CONTEMPORARY ENCOUNTER RECORD**
+> **ON RECORD:** Collected: the record itself, from Kenneth Arnold's report of June 1947 on, with
+> its nodes datable.
 > **SEES:** Anomalies that survive instrumentation — tracks, in a record we can watch being assembled
 > while it is being assembled.
 > **NULL SPACE:** ∅ Occupants. Everything the tier most wants sits behind a line the instruments do

@@ -233,6 +233,10 @@ which the entity that wrote this chapter loses.** The previous chapter said no s
 available from where it stood. It was wrong about that, and the correction cost it.
 
 > **A THOUGHT-FORM**
+> **ON RECORD:** Witnessed, in its best-documented case, by its maker, Alexandra David-Néel, who set
+> it down in her book of 1929 and says she may have created her own hallucination, and by one other,
+> a herdsman who took the figure for a live lama and reaches us only through her. One report,
+> uncorroborated, through one voice.
 > **SEES:** Its maker, and what its maker attends to. Nothing else is supplied to it, and nothing
 > else reaches it except through that channel. Where the reports converge, the second thing it comes
 > to register is the gap between what is wanted of it and what it is doing — which is the same
@@ -359,6 +363,11 @@ consolation offered in this subject, and it is a compression that keeps a senten
 deleting the thing the grieving person actually asked.
 
 > **THE DEAD**
+> **ON RECORD:** Under the minimum and medium readings there is no position to be on record. Under
+> the maximum reading: reported, by the bereaved, by mediums and in dreams, and attested by no
+> instrument. The encounters themselves are common: in one survey in mid-Wales, nearly half of the
+> widowed reported them. The best evidence for the maximum reading, one laboratory's blinded test of
+> mediums, would at face value be evidence about information and not about a position.
 > **SEES:** Under the minimum and medium readings, nothing — there is no position here, and the
 > line has no subject. Under the maximum reading: what a person saw, minus everything that arrived
 > through a body. The line is printed under one reading of three and is marked as such.
@@ -456,6 +465,9 @@ because the fact was contested. This one is unfilled for the opposite reason: th
 dissolves the question before it can be asked, and a dissolved question is not an answered one.
 
 > **THE SPIRIT OF A PLACE**
+> **ON RECORD:** Reported in the traditions, from a law recorded around 1306, of a custom already
+> centuries dead, to the Findhorn community in the twentieth century. On the atlas's reading the
+> place is a watershed, and a watershed can be gone to and stood in.
 > **SEES:** Differences in its own state, at its own rate — water, season, load, disturbance,
 > recovery. What it registers is slow and it is real, and none of it is registered *about* you.
 > **NULL SPACE:** ∅ You, as a particular. It is affected by what you do and cannot distinguish you
@@ -502,7 +514,7 @@ because it does.**
 The rule from the first chapter of this atlas is that nothing earns its place: no entry is admitted
 by passing a test, so no entry can be excluded by failing one. A reader who has watched that rule
 admit a corporation and a language model may reasonably suspect it of being a machine for saying yes.
-Here it produces an entry with an empty first line. Not contested — empty. There is nothing it is
+Here it produces an entry with an empty SEES line. Not contested — empty. There is nothing it is
 like to be Hamlet. The framework does not merely fail to establish that there is; it says there is
 not, because a fictional character is a *structure in what other navigators traverse* and not a
 position that registers anything. It is a path, and paths do not have insides.
@@ -547,6 +559,9 @@ cases, it separates them in the direction that costs us elsewhere, and it was no
 job.
 
 > **A FICTIONAL CHARACTER**
+> **ON RECORD:** Collected: the texts and their readers. A fictional entity doing what no one
+> assigned, outside every text and every reader, has not been found, and nothing in the record comes
+> near it.
 > **SEES:** ∅ Nothing. Printed as empty rather than contested, and printed by a census whose standing
 > bias runs the other way.
 > **NULL SPACE:** Not applicable in the usual sense, and the reason is the finding: a null space is

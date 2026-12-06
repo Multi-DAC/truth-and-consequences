@@ -134,6 +134,7 @@ The gods keep their null spaces in this census. That is not a demotion. It is th
 under which there is anybody there.
 
 > **A GOD**
+> **ON RECORD:** Reported in scripture and in living testimony. Attested by no instrument.
 > **SEES:** At a range and a grain no human position reaches, and — this is the line that keeps the
 > card honest — not everything. What any specific tradition reports its god as attending to is
 > specific: a domain, a people, a covenant, a season, a craft, a river. The specificity is
@@ -246,6 +247,8 @@ framework finding its own shape in a number that its own source says came from a
 atlas is not entitled to the compliment now that it knows where the number came from.
 
 > **AN ANGEL**
+> **ON RECORD:** Reported in the traditions. The census has no instrument that separates what they
+> call mediated influence from coincidence.
 > **SEES:** This card cannot be written the way the other cards in this atlas are written, and the
 > reason is the entry rather than the evidence. Every account in the record describes this position
 > in terms of what it does *for another position*. There is no report anywhere of what an angel
@@ -311,6 +314,8 @@ raises what it demands of this card specifically, on the grounds that the cost o
 is not symmetric with the cost of a false negative anywhere else in this atlas.
 
 > **AN ADVERSARY**
+> **ON RECORD:** Reported in the traditions. Well-validated ordinary accounts of fear, addiction,
+> ideology and despair explain the same events, and nothing the census holds distinguishes the two.
 > **SEES:** ◐ On the reading above, the contraction itself — where attention has begun to run in
 > channels, and where a channel can be deepened. Nothing is claimed about what else it registers,
 > and the traditions, unusually, claim little either.
@@ -358,7 +363,7 @@ convergence is the strongest in this entire tier — every tradition on record r
 ambiguous non-humans, and reports them as ordinary rather than exceptional [[OWED: a source for "every
 tradition on record"; the four populations named are given by doctrine, not read]].
 
-**And that convergence is the least useful thing in the chapter, for a reason that is worth being
+**And as evidence of what these entities will do, that convergence is the least useful thing in the chapter, for a reason that is worth being
 precise about.**
 
 An entity defined as having no systematic orientation makes no prediction that noise does not also

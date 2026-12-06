@@ -52,6 +52,7 @@ definition, and it takes the five lines.
 So, one card, before any of the roads is walked:
 
 > **NEOPLATONISM**
+> **ON RECORD:** Collected: its texts, from Plotinus on.
 > **SEES:** Degrees of unity. That a thing is more fully itself the less divided it is, and that
 > everything whatever can be arranged by how far it stands from what is not divided at all.
 > **NULL SPACE:** ∅ Anything whose worth is in its particularity — this person, this hour, this

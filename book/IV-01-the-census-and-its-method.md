@@ -5,6 +5,7 @@
 Here is an entry. Read it before anything is said about what it is.
 
 > **THERMOSTAT**
+> **ON RECORD:** Collected.
 > **SEES:** One difference. Warmer than, cooler than, and the line between.
 > **NULL SPACE:** ∅ Everything that is not that difference — the room, the weather, the
 > people, the hour, its own switching. ◐ Rate of change, badly.
@@ -14,7 +15,7 @@ Here is an entry. Read it before anything is said about what it is.
 > **NAVIGATIONAL IMPLICATION:** Nothing it registers can be about the room. If you want the
 > room, you are the instrument, and it is not.
 
-Five lines. That is the whole apparatus of the census, and it does not get more complicated for
+Five lines about the position, and one above them about the record. That is the whole apparatus of the census, and it does not get more complicated for
 anything else in it — not for the bee, not for the corporation, not for the reader, not for
 the gods.
 
@@ -34,6 +35,22 @@ doing can be named, which means it can be checked and sometimes stepped around. 
 A policy has a mechanism, and the sixth line is where the policy is written down.
 
 Take the lines one at a time, because each of them is doing something the others cannot.
+
+**ON RECORD** comes first, and it is the one line that is not about the position. It says what the
+record holds on whether the position is there at all. [[OWED: ancestor for ON RECORD]] It uses four
+ordinary grades. *Collected*: the thing itself is held, or anyone who doubts it can go to it and
+look. *Witnessed*: someone who saw it gave an account, and the line says, as far as the record
+allows, how many saw it, how soon it was set down, whether the witnesses were recorded apart, and
+through how many voices it reaches us. *Reported*: accounts of it are on record, and the card does
+not rest on any one witness's own account. *Searched for and not found*: someone looked, with the
+methods that find such a thing, and found nothing. Where an instrument has recorded it, or failed
+to, the line says so, and a card whose record stands at different grades in different parts carries
+more than one grade and says which part stands where. The rest of the card is held at the grade this
+line gives. Under a line that says *reported*, the five lines after it describe the position as
+reported. They do not describe it faintly, and they do not need to, because the doubt has a line of
+its own. The thermostat's line, at the head of its card above, is one word: *Collected.* Without the
+line the census would have no way to write down that there may be nobody here, and IV.11 gives the
+argument.
 
 **SEES** is not perception and it is not opinion. It is the list of differences a position can
 register at all. The thermostat sees one. A photodiode sees one. You see a great many, and you have

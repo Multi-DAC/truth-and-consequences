@@ -47,7 +47,7 @@ without being anywhere in the territory the atlas is of.
 
 Take the card apparatus and try.
 
-The first line is SEES. It cannot be filled. Not filled with a question mark, not filled at low
+The first of the five lines is SEES. It cannot be filled. Not filled with a question mark, not filled at low
 confidence — there is nothing for it to be about, because nothing registers anything. The second
 line is NULL SPACE, and it fails the same way and worse: a null space is what a position cannot
 register, and where nothing registers, nothing fails to. COMPLEMENTS assumes a blindness that
