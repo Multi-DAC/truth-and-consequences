@@ -5,7 +5,9 @@
 Method. Mineral and elemental. The living non-human. Human. The collectively emergent. The
 computational. The non-physical. The divine and its hierarchies. The archetypal.
 
-Nine chapters, and you have just read all of them. Say what is missing.
+Nine chapters, and you have just read all of them. Say what is missing. [[OWED: 2nd ed.: IV.9 now
+cards the tier this opening finds missing, and ten chapters precede this one. The opening is rewritten
+with plan 3.12 and 3.12a.]]
 
 Take as long as you like. Most readers get nothing, and the ones who get something get a quibble —
 plants deserved their own chapter, the dead were folded in with the thought-forms, water should not

@@ -345,7 +345,7 @@ card that there is nothing here has not misread it.
 
 ---
 
-**The entry that is not printed, and why the refusal is the finding.**
+**The entry that is not printed here, and why the refusal is the finding.**
 
 There is a third population in the traditions and it is the largest: entities with no systematic
 orientation at all. Islamic *djinn*, described as morally variable by doctrine and not by
@@ -376,10 +376,11 @@ willingness to be wrong. Here they point in opposite directions, and the census 
 adjudicates them.
 
 **So no card is printed for this population here.** Not because the reports are weaker — they are more
-numerous and more consistent than anything else in this chapter. Because the card would have a
-falsification line that could not be filled, and a card whose falsifier is empty is a permission with
-a name on it, which is the thing this book said in the previous chapter it would not print. IV.9
-prints one, and rests it where the god's card rests: on convergence, not on prediction.
+numerous and more consistent than anything else in this chapter. Because a card filled from the
+population's orientation would have a falsification line that could not be filled, and a card whose
+falsifier is empty is a permission with a name on it, which is the thing this book said in the
+previous chapter it would not print. IV.9 prints the card on other ground, the god card's: traditions
+far apart agreeing on a structure, which fails if the agreement traces to copying.
 
 The refusal is the epistemic drop applied per entry instead of declared once at the top, and it is
 the difference between the two being visible on the page rather than asserted.
@@ -493,7 +494,8 @@ because declining is cheaper than writing them well*, and that is precisely the 
 per-entry drop was supposed to prevent, arriving from underneath. It is written down here so that
 somebody else can score it.
 
-The next chapter goes to the archetypal, and it inherits this one's cut in its hardest form. The
+The next chapter cards the others the census left out, this one's refused population among them. The
+one after it goes to the archetypal, and it inherits this one's cut in its hardest form. The
 gods are positions and the ground is not one. An archetype is neither, and the census will have to
 say what a third thing is.
 

@@ -41,8 +41,8 @@ emit any IR (infrared) plume from a normal propulsion system".
 
 One of us, at fourteen, saw what he could only guess was one.
 
-> [WITNESS ACCOUNT, corrected by the witness 12-03 21:23 and 12-04 11:43:
-> drafts/witness-accounts.md, account 1.] In 2006, when I was fourteen, something flew directly over
+> [WITNESS ACCOUNT, corrected by the witness on 3 and 4 December 2026.] In 2006, when I was fourteen,
+> something flew directly over
 > me in the St. Johns neighbourhood of Portland, Oregon. It was around ten at night, though I am not
 > certain of the hour, and the sky was clear. My brother saw it too. I could only guess it was a
 > craft. It was a green orb, maybe a hundred feet up or less, low enough that there was nothing else
@@ -450,8 +450,8 @@ singly, and has no triangle. This chapter takes the sheet.
 
 One of us has seen one, with his wife, in their living room.
 
-> [WITNESS ACCOUNT, corrected by the witness 12-03 21:23 and 12-04 11:43:
-> drafts/witness-accounts.md, account 2.] My wife and I were sitting in our living room one night in
+> [WITNESS ACCOUNT, corrected by the witness on 3 and 4 December 2026.] My wife and I were sitting in
+> our living room one night in
 > the fall of 2024, watching television, when an orb appeared to our left. It hung in the air for
 > probably twenty to thirty seconds, about the size of a softball, and it did not move. We both saw
 > it and looked at each other, and then it faded like it was dissipating, all at once. It was a ball
