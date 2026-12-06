@@ -180,7 +180,7 @@ space is a theorem, and theorems do not come in strengths.
 
 **Content grounded in a binary fact cannot grade, because there is nothing for it to grade with.**
 Everything above the minimum — how much is owed, what it consists in, what it competes with — grades
-freely, and the census spent ten chapters measuring the differences that make it grade. The minimum
+freely, and the census spent eleven chapters measuring the differences that make it grade. The minimum
 does not, and now the floor has a stated floor of its own.
 
 **Now the case, because a distinction that never changes a verdict has not been tested.**

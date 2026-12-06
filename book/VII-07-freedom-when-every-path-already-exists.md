@@ -513,7 +513,7 @@ addiction case; then the grade]].
 moral weight there and at VII.4.
 
 [^6]: Theorem 5, the Promethean Configuration: to be someone is to not be everything else, and to see
-something is to not see everything else. IV.9 and VII.6. The emanation parallel, Plotinus and
+something is to not see everything else. IV.10 and VII.6. The emanation parallel, Plotinus and
 Tzimtzum: Book V (V.1, V.3, V.6, V.9, V.10).
 
 [^7]: The refused summit, and the argument against aiming at the dissolution limit: VIII.1.

@@ -271,7 +271,7 @@ def selftest():
 # That is exactly why the `our source` family below is UNSCOPED — it is the form
 # that needs no judgment about which chapter it is standing in.
 # [[feedback_denylist_encodes_the_corpus_as_it_was]]
-APPARATUS = ("C-01", "C-02", "IV-09", "IV-10", "VII-06", "VII-07", "VII-08",
+APPARATUS = ("C-01", "C-02", "IV-10", "IV-11", "VII-06", "VII-07", "VII-08",
              "VIII-01", "VIII-02", "VIII-03", "VIII-04", "VIII-05", "VIII-06", "VIII-07")
 
 # Gated book-wide: `our source`, `our own source`, `our source's`. There is no

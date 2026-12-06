@@ -106,7 +106,7 @@ That is a reductio, and it is worth being precise about which way it cuts. It do
 parents do not love infants. It shows that a definition built on the symmetric case has smuggled
 symmetry in as a requirement when what the argument actually needed was something weaker. And the
 same failure runs through every case in this book's own census where two beings stand at different
-grades of the focusing. **Book IV spent ten chapters establishing that the grades are continuous
+grades of the focusing. **Book IV spent eleven chapters establishing that the grades are continuous
 and that there is no gate.** Having done that, the account cannot then define its central relation
 in a way that only works between peers, because on its own census peers are the special case and
 grade-difference is the general one. A human and a dog. A human and a forest. A human and the

@@ -427,7 +427,7 @@ property of the apparatus, discovered by using it until it failed.
 
 **What is owed, and what this hands to the last thing in the book.**
 
-Book IV closes here, ten chapters and a census, and it closes owing more than it did at the start,
+Book IV closes here, eleven chapters and a census, and it closes owing more than it did at the start,
 which is the correct direction for a count to move.
 
 It owes an entry it did not write, taken up in Book V, with the reason for the omission named as a live

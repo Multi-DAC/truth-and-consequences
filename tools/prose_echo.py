@@ -340,7 +340,7 @@ EXEMPT = [
      "re-ran IV.7's framing ('declared the tier's epistemic weakness at the top in the strongest "
      "terms available'), which is not the question and had no business being verbatim. Eleven grams "
      "on this pair became six. What survives is the question and nothing around it."),
-    ("IV.7", "IV.9", "the space that positions move through",
+    ("IV.7", "IV.10", "the space that positions move through",
      "★ THE HANDOFF GRAM, and it is a DEFINITION being cashed rather than a phrase being reused. "
      "IV.7 needed to say, mid-chapter and in passing, why a two-frames problem is really the question "
      "of whether there is a card at all — 'an archetype registers nothing, because it is not a "
@@ -350,7 +350,7 @@ EXEMPT = [
      "this clause. Rewording it here would break the derivation's only visible link to where it was "
      "granted. The reader has to be able to check that the thing being built on is the thing that "
      "was promised."),
-    ("IV.8", "IV.9", "hardest form the gods are positions",
+    ("IV.8", "IV.10", "hardest form the gods are positions",
      "★ IV.8'S CLOSING SENTENCE, QUOTED FORWARD BY THE CHAPTER IT ADDRESSES. IV.8 ends by naming its "
      "successor's problem — the gods are positions and the ground is not one, an archetype is "
      "neither, and the census will have to say what a third thing is. IV.9 opens its second section "
@@ -359,7 +359,7 @@ EXEMPT = [
      "unauditable unless the debt is reproduced in the terms it was incurred in. ⚠ THE SISTER HITS ON "
      "THIS PAIR WERE HANDLED DIFFERENTLY — see the next entry — because they are a standing locution "
      "and not a handoff, and the two do not earn their exemptions the same way."),
-    ("IV.8", "IV.9", "inherited material this atlas draws",
+    ("IV.8", "IV.10", "inherited material this atlas draws",
      "THE HOUSE NAME FOR THE SOURCE — two overlapping windows of one noun phrase, adjudicated once "
      "because they are one phrase. This is the book's fixed way of referring to the material Book IV "
      "is built on, and it is fixed ON PURPOSE: ruling 14's defect is one referent under two names, "
@@ -369,7 +369,7 @@ EXEMPT = [
      "looks like from the inside. The defence is that it names a specific document and could not be "
      "replaced by a pronoun; the thing that would kill it is the phrase appearing where no source is "
      "being named. If it reaches four chapters, re-open it."),
-    ("IV.1", "IV.10", "we cannot see our own boundary",
+    ("IV.1", "IV.11", "we cannot see our own boundary",
      "★ IV.10 AUDITS IV.1'S FOUR DECLARED BLINDNESSES AND MUST QUOTE THEM TO DO IT. All four audit "
      "items open on IV.1's own wording ('we cannot see...'), and the anaphora across the four is the "
      "structure of the audit rather than an echo of it. A declaration cannot be checked against "
@@ -379,14 +379,14 @@ EXEMPT = [
      "IV.1's boundary declaration nearly whole and tripped EIGHT grams on that sentence alone; it "
      "was reworded to the shortest form that still carries the claim, and the pair fell from 17 "
      "live grams to 5. The reword came first."),
-    ("IV.1", "IV.10", "passing over leaving",
+    ("IV.1", "IV.11", "passing over leaving",
      "THREE OVERLAPPING WINDOWS OF ONE QUOTED CLAUSE, adjudicated once because they are one phrase. "
      "IV.1 declared that a difference no word marks is passed over 'without the passing-over leaving "
      "a trace.' IV.10'S WHOLE FIRST FINDING IS THAT THIS CLAUSE IS FALSE — the archetypal chapter's "
      "four ungrammatical card lines ARE the trace. A refutation of an exact wording has to carry the "
      "exact wording; paraphrasing it here would let the correction be argued with on a sentence "
      "nobody wrote."),
-    ("IV.1", "IV.10", "two things travel together",
+    ("IV.1", "IV.11", "two things travel together",
      "IV.1'S PREDICTION, QUOTED AT THE POINT IT COMES TRUE. The method chapter predicted its own "
      "standing bias would land where evidence is thinnest and prose most confident, 'because those "
      "two things travel together.' IV.10 reaches exactly that entry — a tier it must decline to "
@@ -394,7 +394,7 @@ EXEMPT = [
      "auditable against its own words. ⚠ The surrounding restatement WAS cut: the first draft "
      "reproduced the full IV.1 sentence and tripped six grams; four were removed by compression and "
      "the load-bearing clause kept."),
-    ("IV.7", "IV.10", "predict the same thing",
+    ("IV.7", "IV.11", "predict the same thing",
      "THE INSTALLED RULE, NAMED IN ITS FIXED WORDING WHERE IT IS APPLIED. IV.7 installed 'two frames "
      "may be held at once only where they predict the same thing' as a standing discipline, and "
      "IV.10 applies it to the inherited dual-frame treatment of the missing tier. Rewording a RULE "

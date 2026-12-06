@@ -47,7 +47,7 @@
 - *Combatting Cult Mind Control* (Park Street Press, 1988) — VII.6
 - *Communion: A True Story* (February 1987) — V.9
 - *Computers, Communications, and the Public Interest* (Baltimore: Johns Hopkins Press, 1971) — VI.5
-- *Concerning the Archetypes, with Special Reference to the Anima Concept* (1936) — IV.9
+- *Concerning the Archetypes, with Special Reference to the Anima Concept* (1936) — IV.10
 - *Consciousness and Cognition* (2006) — IV.4
 - *Counterfactuals* (Oxford: Blackwell, 1973) — II.1
 - *Das Prinzip Verantwortung* (1979) — VII.2
@@ -107,7 +107,7 @@
 - *Proceedings of the Aristotelian Society* (1954–55) — III.8
 - *Proceedings of the National Academy of Sciences* (2007) — VI.1
 - *Prometheus Rising* (Phoenix: Falcon Press, 1983) — II.5
-- *Psychological Aspects of the Mother Archetype* (1938 Eranos lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich 1954) — IV.9
+- *Psychological Aspects of the Mother Archetype* (1938 Eranos lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich 1954) — IV.10
 - *Psychology and Alchemy* (CW 12, 1944) — V.7
 - *Psychonomic Bulletin & Review* (1998) — IV.4
 - *Quantum Psychology: How Brain Software Programs You & Your World* (Phoenix: New Falcon, 1990) — VI.7
@@ -160,7 +160,7 @@
 - *The Origin of Consciousness in the Breakdown of the Bicameral Mind* (Boston: Houghton Mifflin, 1976) — VI.2
 - *The Outer Limits* (10 February 1964) — V.9
 - *The Philosophy of Rhetoric* (London: Oxford University Press, 1936) — III.8
-- *The Politics of Myth* (1999) — IV.9
+- *The Politics of Myth* (1999) — IV.10
 - *The Possibility of Altruism* (Princeton University Press, 1970) — VII.3
 - *The Reasons of Love* (2004) — VII.6, VII.7
 - *The Rediscovery of the Mind* (MIT Press, 1992) — IV.6

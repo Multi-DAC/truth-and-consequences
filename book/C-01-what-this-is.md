@@ -111,7 +111,7 @@ under contradiction; they were built under assent — ours — and then written 
 makes them clearer without making them truer. **Length is not evidence.** A reader who suspects
 Book IV of being a well-lit rebuild rather than a fresh look is entitled to that suspicion, and this
 volume gives them exactly one way to settle it: the way it asks for everywhere else. **Read the
-census and refuse any entry that does not earn its place on the page in front of you.** `IV.10` is
+census and refuse any entry that does not earn its place on the page in front of you.** `IV.11` is
 where the book turns that instrument on its own census and reports the entries it finds thin — which
 is a worse position for a sceptic than an outside check would be, and it is the honest one.
 

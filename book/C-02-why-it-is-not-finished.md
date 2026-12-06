@@ -220,7 +220,7 @@ the bill than the one actually written.
 
 [^2]: The 18-of-43 figure is measured, not recalled: every card from `VI.4` to the end of the
 volume that carries the field — sixteen in the second form, two in the third. The 25 earlier cards
-are clean and `IV.9`'s two carry no complement field at all, which is a different problem and is
+are clean and `IV.10`'s two carry no complement field at all, which is a different problem and is
 recorded separately. 25 + 18 = 43 fields, in 45 cards. ⚠ **This note carried a different
 denominator from the sentence above it — *44* against *43* — and the mismatch was not a typing
 slip: each number had a working count behind it.** One counted cards, the other counted the fields

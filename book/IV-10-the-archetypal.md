@@ -374,7 +374,7 @@ access across a boundary. It is a fact about whether the cosmology has a throne 
 be unauthorised by, and the two clean cases are both from traditions that have one.
 
 **The grade, stated because the finding rests on it:** the five are held at the strength of the
-standard accounts of their traditions [[OWED: first-hand check of the five, IV.9 note 6; then "checked
+standard accounts of their traditions [[OWED: first-hand check of the five, IV.10 note 6; then "checked
 against their primary texts"]]; the widening cases are held at the strength of standard tellings and no
 further, and the atlas has not gone to the ethnographic record for Raven or Māui. If that record shows a
 sovereign and a sentence, the last two paragraphs fall.

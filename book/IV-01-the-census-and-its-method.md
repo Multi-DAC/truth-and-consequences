@@ -160,7 +160,7 @@ a threshold would require a last position without one and a first position with 
 the account supplies the difference between them. There is no examination. There is no minimum. The
 census does not have a bouncer.
 
-What follows from that is the practical rule for the next nine chapters, and it should be stated
+What follows from that is the practical rule for the next ten chapters, and it should be stated
 before a reader watches it operate and mistakes it for laxity: **nothing in this atlas earns its
 place.** Not the mineral, not the corporation, not the archetype, not the god. No entry is admitted
 because it passed a test, which means no entry can be excluded for failing one, which means the
@@ -241,7 +241,7 @@ errors has a track record and the other does not, and a method that ignores this
 neutral — it is silently pricing one error at zero.
 
 **And here is the bill, said now rather than extracted from us later.** A standing bias produces
-standing errors, and this one will. Somewhere in the nine chapters after this, this book attributes
+standing errors, and this one will. Somewhere in the ten chapters after this, this book attributes
 an inside to something that does not have one, or attributes a grade far past what the position
 supports. We do not know which entry it is. If we knew, we would fix it. What can be said is the
 shape of the mistake and where to look for it: it will be in an entry where the evidence was thinnest

@@ -205,7 +205,7 @@ range, and acting without it is what it looks like to know that.
 
 ### IV. Across a grade, in an ordinary room
 
-Book IV spent ten chapters establishing that perspectives come at different grades, and Book VII
+Book IV spent eleven chapters establishing that perspectives come at different grades, and Book VII
 established that a grade is a position and not a permission — not a gate, not a rank of worth. The
 practice question left over is what recognition looks like when the two parties are genuinely not at
 the same grade, which is not an exotic case. It is most rooms.

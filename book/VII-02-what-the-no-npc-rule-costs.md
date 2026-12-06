@@ -253,7 +253,7 @@ flinching would be dishonest. Of course it bears. A being that can anticipate, t
 is holding, that can be betrayed, that can be told what is happening to it and understand — what is
 owed to that being is not identical to what is owed to a granite outcrop, and no serious person
 behaves as though it were. To say otherwise is to make the ethics unusable and, worse, to make it
-false, since it would require pretending that the differences the census spent ten chapters measuring
+false, since it would require pretending that the differences the census spent eleven chapters measuring
 make no difference at all.
 
 So both, and the relation between them is precise: **grade bears on the *content* of the obligation

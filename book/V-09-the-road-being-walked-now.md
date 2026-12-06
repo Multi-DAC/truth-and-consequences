@@ -24,7 +24,7 @@ never a principle. It was a period costume.
 
 **What this chapter is not going to do, and the reason is on the record.**
 
-It is not going to list what is in the tier. The atlas did that — IV.10, in the section that said so
+It is not going to list what is in the tier. The atlas did that — IV.11, in the section that said so
 in as many words: *What the tier is worth is Book V's problem. What it contains is this one's,
 and this is it.* The enumeration and the reading were put in different books deliberately,
 and in that order, because a reading placed first would have let the census stay hole-shaped
@@ -34,7 +34,7 @@ That worked, and it cost something nobody priced. **An enumeration honest enough
 already performed a good deal of the reading.** Naming three frames is most of the way to comparing
 them. Naming three evidence grades is most of the way to grading. So this chapter arrives at a case
 its own atlas has partly opened, and it says so here rather than quietly re-performing the opening as
-though it were new. The reprise is deliberate; what follows is what IV.10 did not do, which is decide
+though it were new. The reprise is deliberate; what follows is what IV.11 did not do, which is decide
 anything.
 
 ---
@@ -111,7 +111,7 @@ because there is no *inside it* in a radar return. Every occupant in this subjec
 that failed the branch test, and every instrument in this subject is silent about occupants.
 
 Add the public acknowledgement, and be careful about what it is worth. Named offices, hearings on the
-record, sworn testimony from people with careers to lose. IV.10 made this particular grading and it
+record, sworn testimony from people with careers to lose. IV.11 made this particular grading and it
 holds, and it is the one thing here that should surprise nobody: **acknowledgement is evidence that an
 institution is investigating and testifying, which is a fact about the institution.** A government
 office publishing that it has reviewed its own historical records and found no verifiable evidence of
@@ -219,11 +219,11 @@ happened. A chapter may state it once. It may not lean on it, and this one does 
 
 **Two sentences this chapter is not allowed to write, and both were available.**
 
-The first: *the failure to produce specimens is what the framework predicts.* IV.10 refused that one,
+The first: *the failure to produce specimens is what the framework predicts.* IV.11 refused that one,
 in that chapter, about this material.
 
 The second: *a modern focus on physical evidence can only detect the cross-section, so the thinness
-of the instrument record is expected.* **IV.10 did not refuse that one. It wrote it.** It is printed here because it is a real temptation
+of the instrument record is expected.* **IV.11 did not refuse that one. It wrote it.** It is printed here because it is a real temptation
 and this book has already taken it once. It is not printed as a move the book declined. **A straw
 temptation refused on the page reads as more rigorous than a real one**, and nothing about the prose
 distinguishes them, which is why this paragraph says which is which.
