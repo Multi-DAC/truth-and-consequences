@@ -378,7 +378,8 @@ adjudicates them.
 **So no card is printed for this population here.** Not because the reports are weaker — they are more
 numerous and more consistent than anything else in this chapter. Because the card would have a
 falsification line that could not be filled, and a card whose falsifier is empty is a permission with
-a name on it, which is the thing this book said in the previous chapter it would not print.
+a name on it, which is the thing this book said in the previous chapter it would not print. IV.9
+prints one, and rests it where the god's card rests: on convergence, not on prediction.
 
 The refusal is the epistemic drop applied per entry instead of declared once at the top, and it is
 the difference between the two being visible on the page rather than asserted.
