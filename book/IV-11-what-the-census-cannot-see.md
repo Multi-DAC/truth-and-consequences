@@ -1,6 +1,6 @@
 # BOOK IV — THE ATLAS
 
-## IV.10 — WHAT THE CENSUS CANNOT SEE
+## IV.11 — WHAT THE CENSUS CANNOT SEE
 
 Method. Mineral and elemental. The living non-human. Human. The collectively emergent. The
 computational. The non-physical. The divine and its hierarchies. The archetypal.

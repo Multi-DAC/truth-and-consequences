@@ -1,6 +1,6 @@
 # BOOK IV — THE ATLAS
 
-## IV.9 — THE ARCHETYPAL
+## IV.10 — THE ARCHETYPAL
 
 Here is a story you have read.
 
