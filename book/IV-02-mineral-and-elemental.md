@@ -229,7 +229,7 @@ real bill. This is the entry every reader would call scenery. It is worth notici
 be scenery *from*, and there is no such seat anywhere in this account — which was settled early, at
 cost, and is now doing work in a chapter about rocks. The terrain is a player at one difference,
 which is a strange sentence, and it is the sentence that has to be true for every sentence in the
-eight chapters after it.
+nine chapters after it.
 
 The loop is what to watch. Where it closes once, you get a river. Where it closes and keeps closing
 and starts holding one turn against the last, you get something whose *now* is not the same length

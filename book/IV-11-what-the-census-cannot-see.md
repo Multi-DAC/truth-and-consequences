@@ -33,7 +33,7 @@ That is the chapter. The rest is what it costs and what it changes.
 surfaced.**
 
 The method chapter closed by naming four things the census could not see, and said the last chapter
-of the atlas would go back over the whole count and ask what it missed. Four declarations, eight
+of the atlas would go back over the whole count and ask what it missed. Four declarations, nine
 chapters of counting, and now the return. One at a time, and two of the four come back different
 from how they went out.
 
@@ -54,7 +54,7 @@ one in the apparatus.** Which is an argument for apparatus, and the strongest on
 
 **Two: we cannot see the entries with no interface to us at all.** Unchanged, and unauditable, by
 construction. A being that touches nothing we touch does not appear as an absence; it does not
-appear. Nothing in eight chapters bears on this either way and nothing could. It is the one line of
+appear. Nothing in nine chapters bears on this either way and nothing could. It is the one line of
 the four that is exactly as true and exactly as useless as the day it was written.
 
 **Three: we cannot see our own boundary** — the place where the method stops being reliable and
@@ -221,7 +221,7 @@ section will show, that particular presupposition is not a small one here. *Boun
 worse prose and it presumes less.[^1]
 
 Two sentences about them have to be read exactly, because this book has learned three chapters
-running that the damage in a piece of received text is never in the content and always in the
+running [[OWED: 2nd ed.: with IV.9 inserted, check which three chapters this means]] that the damage in a piece of received text is never in the content and always in the
 connective tissue.
 
 The first is the one the other list gives them: *the persistent failure to produce physical
@@ -303,6 +303,7 @@ methods of the last forty years are good at.
 The divine chapter declined a card for the neutral and liminal populations — the djinn, the fae, the
 things that are helpful today and harmful tomorrow — and the reason it gave was that their reported
 signature is, without remainder, the signature of nothing being there. No test separates the two.
+[[OWED: 2nd ed.: IV.9's neighbour card answers this with a test of transmission; plan 3.12.]]
 **The boundary entities are the opposite case, and this is why they cannot be filed with them.** The
 test exists. It is cheap. It has been run at enormous scale.
 
@@ -385,8 +386,9 @@ chapter refused four of five lines because the question was malformed for the no
 second, narrower notation for terrain. **This chapter refuses because the notation has no zero.**
 
 That is what the census cannot see, in the most literal available sense. Not distant beings, not
-ineffable ones — **vacancies.** Eight chapters of counting and there is no way, in the instrument,
-to record an empty place. The two failures in this chapter are the same failure pointed in opposite
+ineffable ones — **vacancies.** Nine chapters of counting and there is no way, in the instrument,
+to record an empty place. [[OWED: plan 3.12a: IV.9's cards already carry ON RECORD, the line
+that records an empty place; this section becomes the argument for it.]] The two failures in this chapter are the same failure pointed in opposite
 directions: a tier that was never listed produced no gap, because the apparatus cannot represent an
 entry that is not there; and an entity that may not exist was given an intermittent presence,
 because the apparatus cannot represent an occupant who is not there either. **One defect, two symptoms, and the

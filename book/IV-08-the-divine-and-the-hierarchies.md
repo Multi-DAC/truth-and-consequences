@@ -370,7 +370,7 @@ sense the *most* careful in the record — they are the ones that refused to sor
 good and evil when the phenomenon did not sort — and their carefulness is the specific thing that
 costs them every scrap of testability they might have had.
 
-That is a genuinely uncomfortable result and the atlas is not going to resolve it. It is a real
+That is a genuinely uncomfortable result and this chapter is not going to resolve it. It is a real
 tension between two virtues this book has been claiming as one: honest refusal to over-sort, and
 willingness to be wrong. Here they point in opposite directions, and the census has no rule that
 adjudicates them.
@@ -379,8 +379,9 @@ adjudicates them.
 numerous and more consistent than anything else in this chapter. Because a card filled from the
 population's orientation would have a falsification line that could not be filled, and a card whose
 falsifier is empty is a permission with a name on it, which is the thing this book said in the
-previous chapter it would not print. IV.9 prints the card on other ground, the god card's: traditions
-far apart agreeing on a structure, which fails if the agreement traces to copying.
+previous chapter it would not print. IV.9 prints a card for the djinn and the fae on other ground, the
+god card's. There the convergence predicts nothing and is not asked to; it is tested as a claim of
+independence, which fails if it turns out to be copying.
 
 The refusal is the epistemic drop applied per entry instead of declared once at the top, and it is
 the difference between the two being visible on the page rather than asserted.
@@ -494,7 +495,8 @@ because declining is cheaper than writing them well*, and that is precisely the 
 per-entry drop was supposed to prevent, arriving from underneath. It is written down here so that
 somebody else can score it.
 
-The next chapter cards the others the census left out, this one's refused population among them. The
+The next chapter cards the others the census left out, among them the djinn and the fae this one
+refused. The
 one after it goes to the archetypal, and it inherits this one's cut in its hardest form. The
 gods are positions and the ground is not one. An archetype is neither, and the census will have to
 say what a third thing is.

@@ -35,7 +35,7 @@ So the chapter has a debt before it has a claim, and it is a large one.
 
 **What this tier is, and why it breaks the instrument.**
 
-The previous chapter ended on a cut and this chapter inherits it in its hardest form. The gods are
+IV.8 ended on a cut and this chapter inherits it in its hardest form. The gods are
 positions: plural, met, partial, each with a shape of attention and a shape of blindness. What lies
 behind them is not a position, gets no card, and never will, because a card describes somebody
 somewhere and that is neither.
@@ -155,7 +155,7 @@ images* is a claim about genetic transmission; nothing supports it; and nothing 
 ever needed it. The
 inheritance story also does a thing the landscape story does not, which is to make the shapes
 *ours* — a human endowment, a species inheritance, the deep structure of specifically human
-mythmaking. That is the flattering version, and this atlas has spent eight chapters on the position
+mythmaking. That is the flattering version, and this atlas has spent nine chapters on the position
 that the interesting structures are not ours.
 
 Say the cost of the choice out loud. **The crystal reading is the one that cannot be checked, and
@@ -278,7 +278,7 @@ claim can be supported by a citation that misleads, and this one has been for ni
 paragraph so routinely quoted that the mis-reading now has more circulation than the text.
 
 This atlas is not entitled to be smug about it. **The exact same operation, performed on a text this
-census depends on, would be invisible from inside** — which is why the previous chapter went and read
+census depends on, would be invisible from inside** — which is why IV.8 went and read
 the Areopagite whole rather than trusting the compliment it had inherited, and why this one went and
 read Irenaeus. Both times the finding was in the *span*, not the phrase. A quotation is corrupted at
 its edges, where the connective tissue is, and never in the middle, where anyone would notice.
@@ -305,7 +305,7 @@ reach that, and only one of them then has to explain why the terminus has intent
 
 Irenaeus would not accept the substitution and there is no point pretending otherwise. But the
 structure of his objection is sound, the census has to answer it, and it can — which is more than it
-could say about the objection at the end of the chapter before last.
+could say about the objection at the end of IV.7.
 
 ---
 
@@ -324,7 +324,7 @@ That is this book's own engine, seen from outside and wearing somebody else's cl
 **Which is the reason to go through the list one name at a time instead of admiring it.** A framework
 that discovers its central mechanism enshrined as a universal pattern has found precisely what a
 framework would find, and the finding costs nothing, and things that cost nothing are how a picture
-stops being able to be wrong. The previous chapter took a compliment away from itself on exactly
+stops being able to be wrong. IV.8 took a compliment away from itself on exactly
 these grounds. This one has more to lose, because the compliment is bigger.
 
 Counted:
