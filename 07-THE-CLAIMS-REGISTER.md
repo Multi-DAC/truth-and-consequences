@@ -141,7 +141,7 @@ catastrophe. A single sentence in V.6 can hand the whole book to Trap 1 while so
 **Establishes:** I.6 b3 (the naming) · II.1 · II.8 · **III.1 (the *developer* denial, named)** ·
 **III.2 (the *player* denial, named — the fifth and last of the five, and the only one cut against
 a friend)**
-**Depends:** III.3 · III.8 · IV.8 · V.1–V.10 · VI.7
+**Depends:** III.3 · III.9 · IV.8 · V.1–V.10 · VI.7
 **Trap:** each of the five smuggles a different error, and they are not interchangeable —
 **server** (a substrate beneath the render), **developer** (outside, prior, intentional — three
 falsehoods in one noun), **engine** (a process in time), **map** (a representation-*of*),
@@ -287,7 +287,7 @@ then says in the next line: **"That is an identity, not a comparison."** The who
 rests on it — an identity owes no account of *how far the likeness runs and where it gives out*, and
 a comparison does. **That status was asserted in the prose and was nowhere in this register**, which
 means every later book reaching for the game frame had no way to know that this one join is
-exempt from III.8's metaphor discipline. Now it is here.
+exempt from III.9's metaphor discipline. Now it is here.
 ⚠ **What the identity is between, stated narrowly on purpose, because the wide reading is false.**
 It is **not** *reality is a procedurally generated game*. It is: **two descriptions, one event** —
 *the Ground being the case somewhere in particular*, spoken in the grammar of the whole from
@@ -780,7 +780,7 @@ a rank.** Section I's ordering is a reading order; this is a lookup table.*
 **Establishes:** I.1 (substance sense, mythic, unnamed — *shipped before this claim existed*) ·
 I.4 b1 (inside sense = C7) · **II.1 (both senses, defined, and the neutral discharged there)** ·
 II.4 (the C6 × C7 collision's ruled home)
-**Depends:** C1 · C6 · C7 · C8 · C9 · II.1 · II.4 · III.8 · IV.6 · VIII.6
+**Depends:** C1 · C6 · C7 · C8 · C9 · II.1 · II.4 · III.9 · IV.6 · VIII.6
 **Trap — and it is the expensive one: reading the substance sense as idealism.** *"Made of
 awareness"* hands the reader Mind-as-stuff and takes the mental side of a question `05` §7 makes
 II.1 hold open. If the Ground is made of mind, II.1's *neither-mind-nor-matter* is a disclaimer

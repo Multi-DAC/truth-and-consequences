@@ -19,7 +19,7 @@ instruction, a piece of information about a person who was not in the room.
 
 Three times this book has denied the picture that word carries, and once it drew a line with it. I.3
 said that what lies outside your focus is present at full strength and *"none of it anywhere you
-could travel to and fetch it back from."* III.8 refused the word *save* from the game vocabulary
+could travel to and fetch it back from."* III.9 refused the word *save* from the game vocabulary
 because a save needs a copy and a place to put it, and here **nothing is stored and nothing is
 fetched.** V.6 re-shipped I.3's sentence two chapters ago in Kabbalah's own idiom. And
 V.1, opening this book, drew its one line in a sentence built so it could not be missed:
@@ -40,7 +40,7 @@ front of you** — not because the material is embarrassing, but because it is t
 the book to do it, and because a book that only ever grades other people's claims has not
 demonstrated anything about itself.
 
-III.8 already ran a test of this kind, on the game metaphor, and stated the reason: *"A limit you
+III.9 already ran a test of this kind, on the game metaphor, and stated the reason: *"A limit you
 state is a limit you have measured. A limit somebody finds for you is a limit you did not know you
 had."* That was a test of a **frame** — what the metaphor could not carry. This is a test of
 **evidence** — what a body of reports can and cannot buy. They are different operations and the

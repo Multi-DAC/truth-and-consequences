@@ -184,7 +184,7 @@ because it passed a test, which means no entry can be excluded for failing one, 
 arguments this book will have with its opponents are never about admission. They are about *what
 kind* — about the shape of a card, never about whether there is a card.
 
-In the game register the same rule reads shorter, and it is the sentence Book III spent eight
+In the game register the same rule reads shorter, and it is the sentence Book III spent nine
 chapters earning: **there are no NPCs, so there is no gate at the door of the census, because a gate
 is what you build when some of the figures on the screen are furniture.** That frame is a lens with
 a known list of distortions and it does not prove anything here. It makes the rule inhabitable. The

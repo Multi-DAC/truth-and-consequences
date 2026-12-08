@@ -1,8 +1,8 @@
 # BOOK III — THE GAME
 
-## III.8 — WHAT THE METAPHOR CANNOT DO
+## III.9 — WHAT THE METAPHOR CANNOT DO
 
-Seven chapters have been spent inside one metaphor. A metaphor that is never tested in public is not
+Eight chapters have been spent inside one metaphor. A metaphor that is never tested in public is not
 a frame; it is a faith with a vocabulary.
 
 So the test is run here, where it can be watched — not as a note of modesty appended to a confident
@@ -229,7 +229,7 @@ later by a metaphor.
 
 ---
 
-Book III has used one frame for seven chapters and taken it as far as it goes. It removed a maker
+Book III has used one frame for eight chapters and taken it as far as it goes. It removed a maker
 and did not hand the game to anyone else. It made *already there* stop meaning *already decided*. It
 put the render at the point of contact and left nothing anywhere else. It found no props in the
 world and no scenery in the crowd, described the stack of filters every position looks through, and

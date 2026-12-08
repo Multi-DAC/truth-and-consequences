@@ -1043,7 +1043,10 @@ file under woo. ★ **James Carse — 0**, *Finite and Infinite Games* (1986): t
 to win, **the infinite game to continue the play.** That is ruling 3a-ter's telos with a name and a
 forty-year-old citation on it → and it is why this chapter's answer is not a consolation prize.
 
-### III.8 — WHAT THE METAPHOR CANNOT DO ✅ DRAFTED — 3,350 words
+### III.8 — WHY THE RULES HOLD ✅ DRAFTED — second edition
+Added in the second edition, between III.7 and the first edition's III.8, which is now III.9. The chapter was planned outside this scaffold and has no beats here. **Dated entries in these planning files that say III.8 mean the first edition's chapter, WHAT THE METAPHOR CANNOT DO.**
+
+### III.9 — WHAT THE METAPHOR CANNOT DO ✅ DRAFTED — 3,350 words
 **Thesis:** the load test, run in public.
 **Beats:** the unruled game-words named and refused — save, respawn, level, quest, sandbox — each with
 the claim it would smuggle · **why a metaphor that runs ahead of the argument starts doing the thinking**
@@ -1054,7 +1057,7 @@ built for it. *(00, style contract.)*
 stated in public: **the test does not apply to claims barred from the game in the first place —
 those whose subject is irreversible loss borne at a position** (VII.1, VII.5) — *amended from
 "irreversible harm to a particular person" by ruling 104; the old wording asserted a harm to the
-decedent that C17 denies.* Otherwise III.8
+decedent that C17 denies.* Otherwise III.9
 promises a clarity test that VII will visibly fail, and a reader who notices stops trusting the
 test. **This chapter's unruled-words list already fenced the vocabulary** (*save, respawn, level,
 quest, sandbox*); ruling 17 generalises the fence **from words to subjects**, which is what

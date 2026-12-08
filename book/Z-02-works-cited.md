@@ -30,6 +30,8 @@
 - *Angst* (1927) — VII.5
 - *Animal Behaviour* (2013) — IV.3
 - *Answer to Job* (1952) — II.8
+- *Astronomy & Astrophysics* (2022) — III.8
+- *Astronomy & Astrophysics* (2026) — III.8
 - *Autopoiesis and Cognition: The Realization of the Living* (Dordrecht: Reidel, 1980) — III.5
 - *Basic Color Terms: Their Universality and Evolution* (Berkeley: University of California Press, 1969) — VI.1
 - *Behavioral and Brain Sciences* (1980) — IV.6
@@ -56,6 +58,7 @@
 - *Elite* (Acornsoft, 1984) — II.2
 - *Ethics* (1677) — II.6
 - *Every Thing Must Go: Metaphysics Naturalised* (Oxford: Oxford University Press, 2007) — II.8
+- *Fact, Fiction, and Forecast* (Cambridge, MA: Harvard University Press, 1955) — III.8
 - *Far Journeys* (1985) — V.8
 - *Fellow Creatures: Our Obligations to the Other Animals* (Oxford, 2018) — VII.2
 - *Finite and Infinite Games: A Vision of Life as Play and Possibility* (New York: Free Press, 1986) — III.7
@@ -64,12 +67,13 @@
 - *Greek, Roman and Byzantine Studies* (1968) — VI.4
 - *Grooming, Gossip and the Evolution of Language* (Faber, 1996) — IV.5
 - *Groundwork of the Metaphysics of Morals* (1785) — VII.2
-- *Homo Ludens* (Haarlem: Tjeenk Willink, 1938) — III.8
+- *Homo Ludens* (Haarlem: Tjeenk Willink, 1938) — III.9
 - *Honeybee Democracy* (Princeton University Press, 2010) — IV.3
 - *Ideologie und Utopie* (Bonn: Friedrich Cohen, 1929) — VI.8
 - *Ideology and Utopia: An Introduction to the Sociology of Knowledge* (London: Kegan Paul, Trench, Trubner; New York: Harcourt, Brace, 1936) — VI.8
 - *Imagined Communities: Reflections on the Origin and Spread of Nationalism* (London: Verso, 1983) — IV.5
 - *Infant Behavior and Development* (1984) — II.5
+- *Information and Control* (1964) — III.8
 - *Inquiry* (1973) — VII.2
 - *International Journal of Theoretical Physics* (1996) — II.7
 - *Journal of Experimental Psychology: General* (2000) — VI.1
@@ -82,7 +86,8 @@
 - *Le Règne de la quantité* (1945) — V.11
 - *Liber Null* (1978) — V.7
 - *Mathematische Grundlagen der Quantenmechanik* (Berlin: Springer, 1932) — II.7
-- *Models and Metaphors: Studies in Language and Philosophy* (Ithaca: Cornell University Press, 1962) — III.8
+- *Models and Metaphors: Studies in Language and Philosophy* (Ithaca: Cornell University Press, 1962) — III.9
+- *Monthly Notices of the Royal Astronomical Society* (2017) — III.8
 - *Mortal Questions* (Cambridge, 1979) — VII.1
 - *Music and Trance* (French 1980; Chicago 1985) — V.8
 - *Mysterium Magnum* (1623) — II.1
@@ -93,23 +98,25 @@
 - *New England Journal of Medicine* (19 November 1987) — IV.1
 - *Noûs* (1970) — VII.1
 - *On Some Hegelisms* (Mind, April 1882) — V.10
-- *On the Plurality of Worlds* (Oxford: Blackwell, 1986) — II.1
+- *On the Plurality of Worlds* (Oxford: Blackwell, 1986) — II.1, III.8
 - *Personality and Social Psychology Bulletin* (2002) — VI.8
 - *Philosophic Foundations of Quantum Mechanics* (Berkeley: University of California Press, 1944) — VI.7
 - *Philosophical Investigations into the Essence of Human Freedom* (1809) — II.1
 - *Philosophical Perspectives in Artificial Intelligence* (Atlantic Highlands, N.J.: Humanities Press, 1979) — IV.6
 - *Philosophical Review* (2006) — VII.3
+- *Physical Review Letters* (2021) — III.8
 - *PLoS Biology* (2011) — IV.3
 - *PNAS* (2012) — IV.3
 - *Poetic Diction: A Study in Meaning* (London: Faber & Gwyer, 1928) — VI.3
 - *Preface to Plato* (Cambridge, Mass.: Belknap Press, 1963) — VI.4
 - *Principia philosophiae* (Amsterdam, 1644) — II.6
-- *Proceedings of the Aristotelian Society* (1954–55) — III.8
+- *Proceedings of the Aristotelian Society* (1954–55) — III.9
 - *Proceedings of the National Academy of Sciences* (2007) — VI.1
 - *Prometheus Rising* (Phoenix: Falcon Press, 1983) — II.5
 - *Psychological Aspects of the Mother Archetype* (1938 Eranos lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich 1954) — IV.10
 - *Psychology and Alchemy* (CW 12, 1944) — V.7
 - *Psychonomic Bulletin & Review* (1998) — IV.4
+- *Quantum* (2020) — III.8
 - *Quantum Psychology: How Brain Software Programs You & Your World* (Phoenix: New Falcon, 1990) — VI.7
 - *Reasons and Persons* (1984) — VII.9
 - *Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans* (LSE Consulting for Defra, published 19 November 2021) — IV.1
@@ -154,12 +161,13 @@
 - *The Invasion from Mars: A Study in the Psychology of Panic* (Princeton: Princeton University Press, 1940) — VI.5
 - *The Life of the Mind* (Harcourt, 1978) — VII.4
 - *The Master and His Emissary: The Divided Brain and the Making of the Western World* (New Haven: Yale University Press, 2009) — VI.4
+- *The Monist* (1982) — III.8
 - *The Nature of the Book: Print and Knowledge in the Making* (Chicago: University of Chicago Press, 1998) — VI.4
 - *The New Inquisition* (14 December 1993) — VI.7
 - *The New Inquisition: Irrational Rationalism and the Citadel of Science* (Phoenix: Falcon Press, 1986) — VI.7
 - *The Origin of Consciousness in the Breakdown of the Bicameral Mind* (Boston: Houghton Mifflin, 1976) — VI.2
 - *The Outer Limits* (10 February 1964) — V.9
-- *The Philosophy of Rhetoric* (London: Oxford University Press, 1936) — III.8
+- *The Philosophy of Rhetoric* (London: Oxford University Press, 1936) — III.9
 - *The Politics of Myth* (1999) — IV.10
 - *The Possibility of Altruism* (Princeton University Press, 1970) — VII.3
 - *The Reasons of Love* (2004) — VII.6, VII.7

@@ -92,10 +92,24 @@ controller. There is nobody outside.
 **seed** — co-constitution's mechanic: the seed is not solely yours and the world is not solely
 given.
 
-**the bounded space** — Huizinga's *magic circle*, refused as a term and credited at III.8. Ours has
+**description weight** — *defined III.8.* A weighting of the plenum's continuations. Every description that
+produces a continuation counts toward its weight, and counts for less the longer it is. Ancestor: Solomonoff
+(1964). **Forbids:** a count of worlds, or a proportion taken along some order of them. It is chosen, not
+derived: the descriptions need a language, and nothing makes one language salient. It is one of the book's
+unargued claims, beside coherence (II.6) and VII.3's wagered premise.
+
+**basin** — *defined III.8.* A region of the plenum, covering many continuations, where descriptions built on
+one short rule, far shorter than any of the continuations, carry most of their description weight. A region of
+the plenum, not of space, and told by its edges: what its rule makes costly to say. Its law, in III.8's sense
+and not IV.1's complement law, is that rule seen from inside. Ancestor: Müller's persistent regularity. The word
+is from the landscape, not VII.9's attractor, and a basin is not one more position in the census. **Forbids:** an
+edge that is a gate. A basin's edges are where description weight falls off, and what lies past them is in the
+plenum still.
+
+**the bounded space** — Huizinga's *magic circle*, refused as a term and credited at III.9. Ours has
 no edge, no *beforehand*, and nobody to mark it off.
 
-**Refused, each with its reason, at III.8:** *quest* (smuggles a maker) · *save* and *sandbox*
+**Refused, each with its reason, at III.9:** *quest* (smuggles a maker) · *save* and *sandbox*
 (smuggle an elsewhere) · *level* (smuggles a gate — *a grade is not a level*) · *respawn* (barred
 outright; it presupposes an interval past cessation that no argument here has made) · *simulation*
 for our world · *NPC* except in the sentence that denies it · *the map*, which imports
