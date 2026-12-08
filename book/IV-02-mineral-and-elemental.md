@@ -18,8 +18,8 @@ That has to be said before anything else, or the rest of this chapter reads as g
 Sensitivity — how fine a difference a position can register — is not the axis the atlas is arranged
 along. Quartz has more of it, along its one axis, than you have along any of yours. What quartz does
 not have is a second place. Nowhere the flexing arrives. Nothing that holds it beside anything else.
-No comparison, no *and then*, no *again*. The counting in the watch is done by a chip; the crystal is
-not counting. The crystal is doing one thing, exactly, and there is nothing on the other side of it.
+No comparison, no *and then*. The counting in the watch is done by a chip; the crystal is not
+counting. The crystal is doing one thing, exactly, and there is nothing on the other side of it.
 
 ---
 
@@ -105,12 +105,14 @@ go. Something has come back around.
 That is a loop, and the loop is the finding of this chapter.
 
 Inside the bottom grade the thing that varies is not how much is registered. It is **whether
-anything comes back.** The crystal's strain goes nowhere; it is spent in the instant it happens, and
-the next one starts from the same place. The river's cut does not go nowhere. It arrives at the
-river's own next moment as a constraint — the same difference twice, at two times, the second one
-shaped by the first. Nothing here holds anything in mind, and no one should be tempted to say it
-does. But the mechanism that everything above this chapter is built out of has appeared, at the
-grade where it is thinnest, doing the least it could possibly do.
+anything comes back, and what it does when it arrives.** The crystal's strain comes back as itself.
+Struck, a cut crystal loses only a small part of its strain on each flex and rings on for thousands
+more, at the rate its cut sets;[^4] for a moment its last strain is its next, and then it is still,
+and nothing of the ring is left to start the next one differently. The river's cut does not fade. It
+arrives at the river's own next moment as a constraint — the same difference twice, at two times,
+the second one shaped by the first. Nothing here holds anything in mind, and no one should be
+tempted to say it does. But the mechanism that everything above this chapter is built out of has
+appeared, at the grade where it is thinnest, doing the least it could possibly do.
 
 > **A RIVER**
 > **ON RECORD:** Collected: one can be gone to and stood in.
@@ -187,8 +189,8 @@ along, mass is not either, and nothing has ever registered one more difference f
 The card
 for a mountain is the card for the rock in it, repeated, and repetition is not accumulation. Whatever
 is true of a range is true grain by grain, and if you want a being at the scale of a landscape you
-will have to find something other than size to make it out of — which is a later chapter's problem
-and it is a real one.
+will have to find something other than size to make it out of — which is IV.5's problem and it is a
+real one.
 
 Which is where the old animist testimony arrives, and it has to be handled carefully, because we are
 about to agree with it.
@@ -248,3 +250,10 @@ check is the best marine chronometers]]
 concentration record 650,000–800,000 years before present," *Nature* 453 (2008): 379–82: the EPICA Dome C
 core (EDC99), the record read from air occluded in the bubbles of its lowest ~200 m. Given by doctrine,
 not quoted.
+
+[^4]: A. Castellanos-Gomez, N. Agraït and G. Rubio-Bollinger, "Dynamics of quartz tuning fork force
+sensors used in scanning probe microscopy," *Nanotechnology* 20 (2009): 215502: "the extremely high
+quality factor Q of TFs", p. 2; for a commercial tuning fork at room temperature in vacuum, "The Q
+factor is about 55500", Fig. 5. At that Q the ring falls to about a third of its size only after
+some seventeen thousand flexes, about half a second at 32,768 a second; that figure is this book's
+arithmetic, not the paper's. Read in the original (the authors' final draft, arXiv:1003.2607).

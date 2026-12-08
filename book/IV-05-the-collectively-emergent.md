@@ -38,11 +38,28 @@ entry for that something.
 
 Not *like* a being. Not *usefully modelled as* one. Not a legal fiction that behaves as if. A
 company is an entity of this census, at a grade, with an inside — and the reason to say so plainly
-is that the test it has to pass was set four chapters ago, in public, before anything collective
-was in view, and it passes on the same terms as a body does.
+is that the test it has to pass was set in public, before anything collective was in view, and it
+passes on the same terms as a body does.
 
-Book II gave four conditions, and said that a thing meeting all four coheres and keeps cohering.
-Run them.
+Book II gave four conditions, and said that a thing meeting all four coheres and keeps cohering. The
+first of them, Separation as the census reads it, is the census's one test for unity, and this is
+where the census states it: **a whole is one more position when it holds something about itself at a
+level of its own, and it cannot do that unless something comes back.** It is not a gate. Whether
+there is an inside at all is settled by reaction, on a continuum with no threshold, and IV.2 refused
+a gate at the mineral; this test leaves that refusal standing. It counts positions. It does not
+admit or exclude anyone, because the composite has no inside as a composite, while nothing composing
+it lacks one. Call your coffee mug and the planet Jupiter one whole: it holds nothing at a level of
+its own, so there is no further position there, and the mug and the planet keep every inside they
+had.
+
+The entries before this one already answer to it. The cut crystal keeps its card by its ring:
+struck, its last strain comes back as its next, at a rate set by the cut of the whole piece. Quartz
+that does not ring, a vein in a hillside, keeps a record and nothing comes back to it, so its card
+is its lattice's, as the mountain's is its rock's. The river keeps its card by the bed it holds, and
+the thermostat by one bit.
+
+The other three conditions are not further tests. They say how well a whole that has passed coheres,
+which is its grade. Run them.
 
 **Separation.** The levels have to be genuinely distinct, with something real held at each boundary.
 A desk is not a team, a team is not a division, a division is not the whole; each holds information
@@ -78,20 +95,25 @@ wear out, it stops being performed, and when it stops there is no body left. Not
 Four for four, on conditions written for a body, applied without amendment.
 
 **Now the negatives, because a test that admits everything has tested nothing.** A traffic jam fails
-at the first condition and therefore at all of them. It has one level. There are cars, and there is
-no place where the jam holds anything about itself; the shockwave that travels backwards up a
-motorway is real, and it is not a perception, because nothing receives it. Nobody is being informed
-by the jam of anything. The same disqualifies a queue, a crowd leaving a stadium, a fashion, and a
-mob — the last of which is genuinely dangerous and genuinely not a being, which is worth saying
-because *dangerous* and *someone is there* have been confused throughout the history of this
-subject.
+the test, and there is nothing for the other three to grade. It has one level. There are cars, and
+there is no place where the jam holds anything about itself; the shockwave that travels backwards up
+a motorway is real, and it is not a perception, because nothing receives it. Nobody is being
+informed by the jam of anything. The same disqualifies a queue, a crowd leaving a stadium, a
+fashion, and a mob — the last of which is genuinely dangerous and genuinely not a being, which is
+worth saying because *dangerous* and *someone is there* have been confused throughout the history of
+this subject.
 
-One case is genuinely hard and it would be dishonest to pretend otherwise. A market has measurement
-in extraordinary abundance — a price is exactly an event that carries information no participant
-possesses — and it has something like separation, and it is certainly maintained. Whether it has
-agreement across its levels, or whether it is a very large instrument that nothing is holding, is
-not settled here and is not settled anywhere the author has looked. It is put on the record as an
-open case rather than resolved in the direction that would be convenient.
+One case is hard, and the test settles it. A market with an order book has measurement in
+extraordinary abundance — a price is exactly an event that carries information no participant
+possesses — and it is certainly maintained. What settles it is whether anything holds it, and
+something does: the order book, the orders standing at each price, kept by the exchange for everyone
+trading in it, and held by none of them [[OWED: Gould, Porter, Williams, McDonald, Fenn and Howison,
+"Limit Order Books" (arXiv 1012.0349), pp. 1-4, read first-hand: the book as the set of active
+orders, and a trade taking out the orders it matches]]. Every trade takes orders out of the book,
+and the orders it leaves standing are the prices the next order meets. So a market with an order
+book holds something about itself at a level of its own, and it is one more position, by the same
+test that keeps the jam out. Whether it has agreement across its levels is not settled here, and
+that is now a question about its grade, not about whether it is there.
 
 ---
 

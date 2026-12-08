@@ -151,14 +151,14 @@ dynamics, and not VII.9's attractor: nothing here is drawn anywhere, and descrip
 **Forbids:** an edge that is a gate. A basin's edges are where description weight falls off, and what lies past them
 is in the plenum still.
 
-Is a basin a being? In the census's terms, that asks whether it is one more position over and above the positions inside it. For a whole made of positions, IV.5 runs II.6's four conditions, and the first is Separation: "The levels have to be genuinely distinct, with something real held at each boundary." IV.3 adds where a position is: "wherever the loops close."[^11]
+Is a basin a being? In the census's terms, that asks whether it is one more position over and above the positions inside it. IV.5 gives the census's one test for that: "a whole is one more position when it holds something about itself at a level of its own, and it cannot do that unless something comes back."[^11]
 
 On its law alone, the basin fails. Nothing that happens inside it changes its rule, and the weight over the
 plenum does not move. There is an apparent loop: the law holds for an hour, every history inside grows, and the next lawful hour weighs more. But that is weight conditioned on a history, held by the perspectives inside, and
 conditioning is not a cause. The loop closes in them, not in the basin.
 
 The next move is to meet it as this universe, and that does not work either. The universe is not the basin. The
-basin is a run of continuations; this universe is one physical whole inside each of them, and whatever loop it closes changes nothing about the basin's rule. Nor does the universe clearly pass on its own account. General relativity couples matter and geometry, and the coupling does close loops: matter gathers into wells that steer what falls in next, as IV.2's river cuts a bed and the bed then tells the river where to go. But those loops close in galaxies and clusters, each in its own place, not at a level that belongs to the universe as one whole. And IV.5's measurement, for a company, is what arrives from outside; a universe has no outside for anything to arrive from. Whether the universe is one more position over its parts is left open here, as IV.5 leaves the market.
+basin is a run of continuations; this universe is one physical whole inside each of them, and whatever loop it closes changes nothing about the basin's rule. Nor does the universe clearly pass on its own account. General relativity couples matter and geometry, and the coupling does close loops: matter gathers into wells that steer what falls in next, as IV.2's river cuts a bed and the bed then tells the river where to go. But those loops close in galaxies and clusters, each in its own place, not at a level that belongs to the universe as one whole. Whether the universe is one more position over its parts is left open here.
 
 So, on IV.5's test, **the basin is not one more position.** Its law is a shape of weights that answers nothing, which puts it below IV.2's quartz, whose crystal at least answers strain; and, like IV.5's traffic jam, it has no place where it holds anything about itself. What would change that is a held thing at the basin's own level that comes back: a dynamics of law, laws that change by being followed. Its signature would be constants drifting over cosmic time, though a drift could also come from a field moving under a deeper law that does not change, and physics has not confirmed any drift.[^12] Until one is made good, a basin is terrain that other positions move through, what IV.10 calls a contour and not a card, and the census gets a question at the size of the universe.
 
@@ -268,7 +268,7 @@ weights rests on the Kraft inequality (§2).
 
 [^10]: Müller, §4.1, after the theorem and its first example.
 
-[^11]: IV.5, where II.6's four conditions are run on a company and the traffic jam fails the first; IV.3, on where a position is.
+[^11]: IV.5, where the census's test for unity is stated, II.6's four conditions are run on a company, and the traffic jam fails the test.
 
 [^12]: The fine-structure constant α is the one most searched. Over cosmic time, in quasar absorption: Michael T. Murphy et al., "Fundamental physics with ESPRESSO: Precise limit on variations in the
 fine-structure constant towards the bright quasar HE 0515−4414," *Astronomy & Astrophysics* 658, A123 (2022):

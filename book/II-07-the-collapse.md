@@ -131,9 +131,11 @@ not also do.
 
 And his version failed, on the record, by his own hand. In a 1982 lecture he said his earlier view
 should be criticised as solipsism. In 1984 he wrote that he had been argued out of it by Dieter
-Zeh's 1970 work on decoherence — the demonstration that a system with several live outcomes stops
-having them by leaking into its surroundings, continuously, everywhere, with nobody watching and
-nothing aware anywhere near it.[^5]
+Zeh's 1970 work on decoherence — the demonstration that a system's several live outcomes, once they
+leak into its surroundings, stop having any effect on one another, continuously, everywhere, with
+nobody watching and nothing aware anywhere near it.[^5] [[OWED: Wigner's own reason for giving up
+the view, which the record gives as a macroscopic body that "can not be an isolated system" and a
+modified equation, read first-hand; "argued out of it by" Zeh may be wrong of him]]
 
 **That is the whole shape of the objection this chapter exists to kill.** *It's all just quantum* is
 not too speculative. It is too old. The one distinguished physicist who ever held the position was
@@ -177,19 +179,33 @@ hold them about, and what happens when it meets an electron is not somebody's be
 up to date. **Relative is not subjective.** More weight rests on that distinction than on any other
 line in the book, and it is the one a hostile reader will insist has not been made.
 
-Two pieces of honesty are owed here, and they cost nothing. First, decoherence does not close the
-measurement problem; it explains why nobody ever sees the smear, and there is live, serious
-disagreement about whether it explains why exactly one outcome is the one that happened. Everett's
-answer, since 1957, is that none did — every branch is actual, nothing ever settles, and a single
-outcome is what being inside one branch is like.[^8] That is coherent, and it cannot be taken here,
-because *the possible becoming actual for somebody* is the entire engine of this account and
-Everett's world contains no such event anywhere. The argument is open; this is the side of it this
-book stands on. Second, and more important: none of the above is evidence for anything claimed here.
-The claim of this chapter is that the settling of the open is one structure wherever it happens, and
-the subatomic case is its most studied instance rather than its source. That is a claim, offered as
-one. If it were withdrawn tomorrow, everything else in this book would stand exactly where it is,
-because none of it was ever resting there. Anyone who needs the physics to be true for their
-metaphysics to work has already told you their metaphysics does not work.
+Two pieces of honesty are owed here. First, decoherence does not close the measurement problem; it
+explains why nobody ever sees the smear, and there is live, serious disagreement about whether it
+explains why exactly one outcome is the one that happened. Everett's answer, since 1957, is that no
+single outcome did: every branch is as actual as every other, and of the passage from possible to
+actual he wrote that "there is no such transition."[^8] That is this chapter's first half: the
+possible does not become actual. It is not a world in which nothing settles. He put that charge to
+himself, "It seems as if nothing can ever be settled by such a measurement," and answered it: "with
+each succeeding observation (or interaction), the observer state 'branches' into a number of
+different states," and in each branch the one who looked has one result and finds the same one on
+looking again. That is near what this chapter said at its start, that matters are open *for*
+perspectives, and that they close; and II.1's Ground has every arrangement standing as Everett has
+every branch. So the dispute is narrower than it looks. There are two differences, and only the
+first is a dispute. The first is extension. Everett's branches are the parts of one state of the
+world, moved by one law; what is actual on his account is what that state contains, and a way things
+could go that the law never produces is in no branch. The Ground is every arrangement that is not
+impossible, whether or not any law produces it. On that this book takes its side, and the argument
+is open. The second is grade, and it is the cut already made with Rovelli: Everett too relativises
+the state, and asks of what it is relative to only that it keep a record; this account relativises
+the settling, to a perspective at a grade, and carries the three obligations. VII.7 needs both when
+it keeps real the afternoon you did not choose.
+
+Second, and more important: none of the above is evidence for anything claimed here. The claim of
+this chapter is that the settling of the open is one structure wherever it happens, and the
+subatomic case is its most studied instance rather than its source. That is a claim, offered as one.
+If it were withdrawn tomorrow, everything else in this book would stand exactly where it is, because
+none of it was ever resting there. Anyone who needs the physics to be true for their metaphysics to
+work has already told you their metaphysics does not work.
 
 ---
 
@@ -290,4 +306,6 @@ Application to the Locality of Quantum Mechanics," *American Journal of Physics*
 749–754. Given by doctrine, not quoted.
 
 [^8]: Hugh Everett III, "'Relative State' Formulation of Quantum Mechanics," *Reviews of Modern Physics*
-29, no. 3 (1957), 454–462. Given by doctrine, not quoted.
+29, no. 3 (1957), 454–462: one wave equation as the complete theory, p. 455; "nothing can ever be
+settled," p. 457; the branching observer state and the note added in proof, "there is no such
+transition," p. 459. Read in the original.

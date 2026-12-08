@@ -461,10 +461,11 @@ is for one of those.
 
 The framework's reading is immediate and cheap. A watershed is a coupled system with its own
 dynamics, its own characteristic times, its own responses to disturbance. Under the account of
-awareness this book has already paid for, that system has an inside at its grade — and the human
-encounter with it, through the particular keyhole that reports significance as presence, is what gets
-called the spirit of the river. The spirit is not a metaphor projected onto the water. It is the name
-a certain kind of contact gives to a real pattern.
+awareness this book has already paid for, and by IV.5's test, since it holds its own state and
+recovers it after a disturbance, that system has an inside at its grade — and the human encounter
+with it, through the particular keyhole that reports significance as presence, is what gets called
+the spirit of the river. The spirit is not a metaphor projected onto the water. It is the name a
+certain kind of contact gives to a real pattern.
 
 **And this is the cheapest entry in the tier, which is a warning and not a boast.** It requires
 nothing that was not already bought two chapters ago. The living non-human chapter licensed insides in

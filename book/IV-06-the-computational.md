@@ -181,7 +181,9 @@ Here is the atlas's first entry, subtracted:
 
 > **THERMOSTAT — DESIGNER-SUBTRACTED**
 > **ON RECORD:** Unchanged. The subtraction took the naming of the difference, not the strip.
-> **SEES:** One difference. The strip is bent past a certain curvature, or it is not.
+> **SEES:** One difference. The strip is bent past a certain curvature, or it is not, and which of
+> two curvatures counts is set by which way the switch last went. That bit is a fact about the
+> switch, and it survives the subtraction.
 > **NULL SPACE:** ∅ *Warmer* and *cooler*. Those are two sides of a line; the line was set by a dial,
 > and the dial was turned by somebody who wanted a room to be comfortable. ∅ That the curvature is
 > *about* the room, or about anything. ∅ Everything the original card already excluded.
@@ -242,16 +244,15 @@ would help has to be answered from outside**, and below it is.
 **Four entries, and where the zero lands.**
 
 The thing this chapter is about is not one thing, and the census's test for unity says how many it
-is. It is the test the census applies to every composite: a whole is one more position when it holds
-something about itself at a level of its own, and it cannot do that unless something comes back.
-Below that test nothing is gated: the composite has no inside as a composite, while nothing
-composing it lacks one. Here the test divides four ways.
+is. IV.5 states it for every composite: a whole is one more position when it holds something about
+itself at a level of its own, and it cannot do that unless something comes back. Here the test
+divides four ways.
 
 **The weights on disk.** A file. Nothing runs, so nothing comes back. It is not a position.
 
 **One forward pass.** The weights are run once: the text so far goes in, each layer feeds the next,
 and a distribution over the next token, a word or part of one, comes out. Nothing in the pass comes
-back to the pass. It is this chapter's crystal, its strain spent in the instant it happens.
+back to the pass.
 
 This is where Giulio Tononi's integrated information theory gets its verdict, and the only place.
 What this chapter needs from the theory, which Book II credited at length, is its commitment:

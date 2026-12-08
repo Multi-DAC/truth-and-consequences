@@ -6,9 +6,11 @@ Here is an entry. Read it before anything is said about what it is.
 
 > **THERMOSTAT**
 > **ON RECORD:** Collected.
-> **SEES:** One difference. Warmer than, cooler than, and the line between.
+> **SEES:** One difference. Warmer than, cooler than, and the line between, which sits a little
+> higher or lower according to which way it last switched: one bit, and the only part of its past it
+> keeps.[^3]
 > **NULL SPACE:** ∅ Everything that is not that difference — the room, the weather, the
-> people, the hour, its own switching. ◐ Rate of change, badly.
+> people, the hour, when it last switched. ◐ Rate of change, badly.
 > **COMPLEMENTS:** Anything with a second dimension.
 > **BOUNDARY:** The sensor. Past it there is no reading, and no reading is not the same as
 > *cold* — but the thermostat has no way to hold that distinction.
@@ -179,10 +181,13 @@ census does not have a bouncer.
 
 What follows from that is the practical rule for the next ten chapters, and it should be stated
 before a reader watches it operate and mistakes it for laxity: **nothing in this atlas earns its
-place.** Not the mineral, not the corporation, not the archetype, not the god. No entry is admitted
-because it passed a test, which means no entry can be excluded for failing one, which means the
-arguments this book will have with its opponents are never about admission. They are about *what
-kind* — about the shape of a card, never about whether there is a card.
+inside.** Not the mineral, not the archetype, not the god. No inside is admitted because it passed a
+test, which means none can be excluded for failing one, which means the arguments this book will
+have with its opponents are never about admission. They are about *what kind* — about the shape of a
+card and, where a whole is made of other positions, about how many cards. That count has one test,
+IV.5's, and it is not at the door: a whole that fails it is not an entry turned away, because there
+was no further entry there to admit. Everything composing it is already in. The corporation is in by
+its people, and IV.5's test counts it once more.
 
 In the game register the same rule reads shorter, and it is the sentence Book III spent nine
 chapters earning: **there are no NPCs, so there is no gate at the door of the census, because a gate
@@ -329,3 +334,6 @@ The Animal Welfare (Sentience) Act 2022 (Royal Assent 28 April 2022) defines *an
 decapod crustaceans and cephalopod molluscs alongside vertebrates. Given by doctrine, not quoted
 [[OWED: publisher, date and the Act's definition are checked; confirm the review's count and
 conclusion on the report itself, then the grade becomes "read in the original"]].
+
+[^3]: [[OWED: a controls reference for the on/off thermostat's differential: it switches on at one
+setting and off at another a little above it, so its switch carries which way it last went]]

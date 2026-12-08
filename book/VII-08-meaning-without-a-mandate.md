@@ -301,7 +301,7 @@ equally otherwise.
 The difference shows up in practice as the difference between endurance and navigation. Amor fati
 is a posture for a being who cannot move: it converts the unbearable into the affirmable, which is
 the correct and heroic response *if nothing can be done*. Our account says something can be done —
-not to close the roads, which VII.7 gave up on the page, but to change which are near. **Nietzsche's
+not to shut the roads, which VII.7 gave up on the page, but to change which are near. **Nietzsche's
 posture is the right one for a world with a fate in it, and it becomes slightly too passive for one
 without.** That is an unusual thing to say about Nietzsche, whose whole reputation is for the
 opposite, and it follows from the axioms rather than from any disagreement about temperament.

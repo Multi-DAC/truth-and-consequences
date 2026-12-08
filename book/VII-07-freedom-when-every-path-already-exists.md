@@ -42,10 +42,10 @@ of a **branch point**, and it is measured by the availability of an alternative.
 
 This book cannot enter that argument, and the reason is not tact. It is that the furniture is gone.
 Plenitude does not remove the alternatives; it makes every one of them fully actual, permanently,
-without exception. There is no node at which one road is open and the others shut, because there is
-no operation that shuts a road. The libertarian's alternative is available — all of them are, always,
-which is more availability than the libertarian ever asked for and is not the same as what he
-wanted. The determinist's closure never happens — nothing closes, and nothing needed to.
+without exception. There is no node at which one road is held and the others shut, because there is
+no operation that shuts a road. The libertarian's alternative is available — all of them are,
+always, which is more availability than the libertarian ever asked for and is not the same as what
+he wanted. The determinist's closure never happens — no road shuts, and none needed to.
 
 So the classical question does not get answered here. It gets **starved**. There is nothing for it to
 be about.
@@ -120,7 +120,7 @@ What determines which region? The whole apparatus of Book VI — the filter stac
 is trained on, what the body is doing, what the language permits, what the surrounding streams
 render as available. And what moves the contact? **Attention, sustained, over time.** That is the
 entire machinery, and its poverty is the point. There is one lever. It is not a lever you pull at
-the node; it is a lever you are always already holding, and its effect is not to open a road but to
+the node; it is a lever you are always already holding, and its effect is not to add a road but to
 change which roads are near.
 
 This is why the framework's account of choosing cannot be located at an instant, and why every
@@ -295,13 +295,13 @@ notably *not* the therapist doing crisis work, who is at a node. And the most or
 **anybody who has known you for fifteen years**, who can date the change to a period and would
 find the question *which moment* faintly beside the point. All reachable, several of them free.
 **What no complement supplies is the metaphysical case** — the configuration in which no alternative
-is ever closed has no witness at all, because a witness is a position and the claim is about the
+is ever shut has no witness at all, because a witness is a position and the claim is about the
 whole. That half of the null space stays uncovered, and the card says so rather than letting the
 first half stand in for both.
 
 **Null space:** what it structurally cannot render. A configuration in which no alternative is ever
-closed. It has no reading for that case — not a low reading, *no* reading — because its entire
-output is a comparison between what happened and what was available instead, and where everything is
+shut. It has no reading for that case — not a low reading, *no* reading — because its entire output
+is a comparison between what happened and what was available instead, and where everything is
 available the comparison has no contrast to report. It also cannot see the six months before the
 decision, which is where this chapter has located the actual work; a node instrument samples at the
 node, and the interval between nodes is not a place it looks.
@@ -359,24 +359,35 @@ that we have the thing, but that we are not pretending.
 
 Look closely at what people actually want when they want free will, because it is not usually what
 they say they want. The stated want is the ability to have done otherwise. The felt want, underneath
-it, is the dignity of having **closed something** — of having stood at the fork and, by an act that
-was yours, made one road not happen. The weight of a decision, as it is experienced, is the weight
-of the roads you are killing.
+it, is the dignity of having **shut a road** — of having stood at the fork and, by an act that was
+yours, made one road not happen. The weight of a decision, as it is experienced, is the weight of
+the roads you are killing.
 
 You are not killing them. Every road you did not take is fully actual. The version of this afternoon
 in which you did the other thing is not a hypothetical, not a possible world, not a counterfactual —
-it is there, with the same standing as the one you are in, and there is someone on it. Your choice
-did not save you from anything and did not prevent anything. It **located** you.
+it is there, as much the case as the one you are in, and there is someone on it. Your choice did not
+save you from anything and did not prevent anything. It **located** you.
 
 Do not let that soften into a nicer word. The reader who has felt the weight of a real decision —
 the one made at three in the morning, the one that cost something, the one whose alternative still
 occasionally presents itself unbidden — is entitled to be told plainly that the account he is
-reading says the alternative is real, is happening, and was not closed by what he did. **The
-consolation available here is not that the alternative is unreal. It is that it was never closeable
-by anyone, on any metaphysics, because closing requires selecting and selecting requires a position
+reading says the alternative is real, is happening, and was not shut by what he did. **The
+consolation available here is not that the alternative is unreal. It is that nobody could ever shut
+it, on any metaphysics, because shutting requires selecting and selecting requires a position
 outside the whole to select from, and no such position exists to be had by God or by you.** The
 dignity was not taken from you. It was never in anyone's possession. That is a genuine consolation
 and it is a smaller one than the loss, and a reader who finds it insufficient has read correctly.
+
+A reader who has come from II.7 will know this picture. Every road actual, and someone on the one
+you did not take: that is near Everett's account, which II.7 would not take whole, and it is not
+his, for the two differences II.7 named. On his account the other afternoon is there only if the one
+law that moves the world split it off from yours. Here nothing had to split; the other afternoon is
+in the whole for the reason III.3 gave for everything in it, that nothing about it is impossible.
+So, by the second difference II.7 named, the other afternoon is not settled for you. Yours has come
+out one way where you are, which is what II.7 means when it says that matters close. The other has
+come out the other way, for the one on it, and nothing you did shut it. The difference between your
+afternoon and the other one is not that one of them is real. It is where each has come out, and for
+whom.
 
 **The third loss, which is the least noticed: you do not get to be the reason.**
 
@@ -433,17 +444,17 @@ those; a reader who rejects the no-stuff claim should read this second point as 
 was not in before.** The previous chapter ended by putting this in public and it is the answer to
 the subtraction loss — not a cancellation of it, a different column.
 
-You do not close roads. But attention is structuring, and it is structuring at the far end as well
-as the near one. A being who is durably attended to is more individuated than one who is not; that
-was the whole argument about the parent and the infant, and it was an argument about coherence
-rather than about sentiment. Extend it past the nursery and it is the same mechanism everywhere the
-book has looked: the student under a good teacher, the craft under a serious practitioner, the
-language under speakers who care about it, the forest under a people who have lived in it for
-forty generations. Nothing was created from nothing and nothing was subtracted. Something is in a
+You do not shut roads. But attention is structuring, and it is structuring at the far end as well as
+the near one. A being who is durably attended to is more individuated than one who is not; that was
+the whole argument about the parent and the infant, and it was an argument about coherence rather
+than about sentiment. Extend it past the nursery and it is the same mechanism everywhere the book
+has looked: the student under a good teacher, the craft under a serious practitioner, the language
+under speakers who care about it, the forest under a people who have lived in it for forty
+generations. Nothing was created from nothing and nothing was subtracted. Something is in a
 configuration it was not in, because of the sustained direction of a particular stream's attention,
 and it will stay in that configuration after the stream is gone.
 
-**That is what authorship is here, and it is the whole of it: not the closing of alternatives but
+**That is what authorship is here, and it is the whole of it: not the shutting of alternatives but
 the structuring of what you attend to.** It requires no metaphysical gap, no uncaused cause, no
 position outside the whole. It requires only that attention has effects, which is the one thing
 about this account nobody has ever had trouble believing.
@@ -474,9 +485,9 @@ real, it is reachable, and it is not the goal.[^7]
 So the shape of the thing, complete:
 
 At one end, the node, where the classical debate looks for freedom and where this account says there
-is nothing to find, because nothing is ever closed. At the other end, dissolution, where freedom
-would be total and there would be nobody left to have it. Between them, the only place freedom can
-live: **a limited stream, at a position, holding a direction, over time.**
+is nothing to find, because no road is ever shut. At the other end, dissolution, where freedom would
+be total and there would be nobody left to have it. Between them, the only place freedom can live:
+**a limited stream, at a position, holding a direction, over time.**
 
 That is less than what was wanted at the node and it is more than what the objection left standing,
 and this book is not going to tell you the difference does not matter. Something was lost. It was

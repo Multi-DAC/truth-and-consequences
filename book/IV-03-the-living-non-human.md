@@ -23,13 +23,13 @@ And the count leaks. The mechanism is a concentration that steps up with each ex
 between them; fall below the line and it is back to nothing and the sequence starts over. Thirty
 seconds is not a rule the plant is obeying. Thirty seconds is how long its arithmetic survives.[^2]
 
-Which makes this the first thing in the census that has a memory rather than a record — and the
-difference is not size, and it is not fidelity. **What makes a record a memory is that it can be
+Which makes this the first living thing in the census that has a memory rather than a record — and
+the difference is not size, and it is not fidelity. **What makes a record a memory is that it can be
 lost.** Stone keeps its past perfectly and keeps it for nobody; nothing about the keeping is
 addressed to a next moment. The trap's count is worse by every measure available — shorter, cruder,
 wrong about slugs — and it is *held*, by the thing that is going to use it, against the moment it is
-for. A loop that closes, and then closes again, with one turn kept against the last. Here it is, in a
-plant, running on chemistry, with nothing in it any anatomist would call a nerve.
+for. A loop that closes, and then closes again, with one turn kept against the last. Here it is, in
+a plant, running on chemistry, with nothing in it any anatomist would call a nerve.
 
 ---
 
@@ -148,14 +148,15 @@ includes the fungus.
 Which forces the question this grade raises and the last one could not: how many insides is that?
 
 The framework's answer is the one the question was not expecting. **It does not have to be one.** A
-position is wherever the loops close, and in a mycelium they close at several sizes at the same time
-— at the growing tip, at the advancing front, across the network. Print a card at each size at which
-they close. Neither card is the true one and neither summarises the other, and there is no fact of
-the matter waiting underneath to settle which is the real organism, because *organism* was our word
-for the size that mattered to us. **Individuation is not something the census discovers about a
-being. It is a statement about which loop is being asked after.** This is the point at which the
-atlas stops being a list of things and becomes a list of closures, and it is worth flagging as this
-chapter's own reach, because a later book will make a reader pay for it.
+position can only be where a loop closes, and in a mycelium they close at several sizes at the same
+time — at the growing tip, at the advancing front, across the network. Print a card at each size at
+which they close and the whole holds something about itself there, which is IV.5's test. Neither
+card is the true one and neither summarises the other, and there is no fact of the matter waiting
+underneath to settle which is the real organism, because *organism* was our word for the size that
+mattered to us. **Individuation is not something the census discovers about a being. It is a
+statement about which loop is being asked after.** This is the point at which the atlas stops being
+a list of things and becomes a list of closures, and it is worth flagging as this chapter's own
+reach, because a later book will make a reader pay for it.
 
 And one neighbour worth printing alongside, on condition of first saying what it is not.
 *Physarum polycephalum* is a slime mould. It is not a fungus, not a plant and not an animal, and it

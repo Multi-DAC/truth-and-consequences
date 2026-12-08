@@ -495,15 +495,15 @@ are real" (written testimony, p.1).
 > team that watched the valley in the winter of 1984, and two people who saw one in their living
 > room and described the same thing.
 > **BOUNDARY:** For the second question, the census's rule for composites (IV.5) applies, and it
-> gives a definite test. A light is a physical composite. It is one more position if it holds state
-> about itself at a level of its own, with the loop closed. A light that only responds is reacting,
-> as every composite does, and reaction is not what the rule asks for. Physics has a candidate for
-> more. Simulated dust grains in a plasma form "self-confined" spheres when the starting conditions
-> are symmetric, and helices otherwise; the helices' bifurcations "can serve as possible memory
-> marks". Their authors conclude that such structures are "candidates for inorganic living matter
-> that may exist in space provided certain conditions allow them to evolve naturally" (Tsytovich et
-> al. 2007, pp.1, 5–6, 8). Their setting is dust clouds in space. The step from there to a light in
-> a valley, or a living room, is ours.
+> gives a definite test. A light is a physical composite. It is one more position if it holds
+> something about itself at a level of its own, and it cannot do that unless something comes back. A
+> light that only responds is reacting, as every composite does, and reaction is not what the rule
+> asks for. Physics has a candidate for more. Simulated dust grains in a plasma form "self-confined"
+> spheres when the starting conditions are symmetric, and helices otherwise; the helices'
+> bifurcations "can serve as possible memory marks". Their authors conclude that such structures are
+> "candidates for inorganic living matter that may exist in space provided certain conditions allow
+> them to evolve naturally" (Tsytovich et al. 2007, pp.1, 5–6, 8). Their setting is dust clouds in
+> space. The step from there to a light in a valley, or a living room, is ours.
 > **NAVIGATIONAL IMPLICATION:** Do not assume it is answering you, and do not assume it cannot. The
 > instrument that would tell the difference exists and has been used once. Use it again. Point the
 > probe at the light in a pattern the light cannot predict, keep the observer blind to the pattern,
@@ -514,7 +514,7 @@ are real" (written testimony, p.1).
 > tells an answer from the night's own dew, and the blind pattern asks the same of a light.
 > Following the pattern would be a position holding state, the light's own or that of anyone
 > appearing as it; answering only the probe's presence would be a composite reacting. Until that is
-> done, whether a light is one more position stays an open case, as IV.5 leaves the market open.
+> done, whether a light is one more position stays an open case.
 
 **What would make this card wrong:** in one direction, a response that tracks the probe's pattern,
 repeated blind by a second team; or a light whose behaviour after an interruption depends on its

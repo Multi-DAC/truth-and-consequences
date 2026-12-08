@@ -566,8 +566,7 @@ no threshold, no gate, and no elect. VII.2 prints it verbatim in its section on 
 is no line to draw*.
 
 [^3]: Whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**. The thermostat case
-is Book IV's, in the chapter on the living non-human and again in the one on what the census cannot
-see.
+is Book IV's, on the card that opens it and again in the chapter on the computational.
 
 [^4]: The focusing can be care. Direction is innocent; the signature of the contractive
 terminal is the conjunction *coercive-and-locked*, not the contraction alone. VII.4 is where the

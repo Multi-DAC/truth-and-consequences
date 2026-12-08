@@ -57,11 +57,12 @@ thing's going is, which varies independently of whether its levels agree. It is 
 measurable. **This book does not name it** — said rather than fixed, because the vocabulary is
 closed and a term first admitted in back matter is a term admitted without a chapter.
 
-**the Collapse** — *defined II.7.* The resolution of an open matter into one way it went. **Forbids:**
-that the quantum case is the source. The subatomic instance is an instance; ours is the general case.
-The term **superposition** is banned and the book's word is **open** — *a matter is open when more
-than one way it could go is still live* — because an analogy has to be made of something the reader
-already has, and *superposition* transfers authority rather than meaning.
+**the Collapse** — *defined II.7.* The resolution of an open matter into one way it went, for a
+perspective and at its grade. **Forbids:** that the quantum case is the source. The subatomic
+instance is an instance; ours is the general case. The term **superposition** is banned and the
+book's word is **open** — *a matter is open when more than one way it could go is still live* —
+because an analogy has to be made of something the reader already has, and *superposition* transfers
+authority rather than meaning.
 
 **the Return** — *defined II.8.* Recognition, from inside, of what was always the case. **Forbids:**
 escape, repair, arrival, and merger — all four. The opponent here has a name, Gnosticism, and the cut
@@ -124,6 +125,12 @@ representation-*of* and collides with Korzybski where Book VI needs him.
 can absorb whatever the first rejects, which is how an apparatus stops being falsifiable while
 looking more rigorous; the protection is that a contour is *narrower* than a card and keeps the
 falsifier.
+
+**one more position** — *defined IV.5.* A whole is one more position when it holds something about
+itself at a level of its own, and it cannot do that unless something comes back. **Forbids:**
+reading it as a gate. Whether there is an inside is settled by reaction, with no threshold; this
+test counts positions, and the composite has no inside as a composite, while nothing composing it
+lacks one.
 
 **thought-form** — fixed in English by Besant and Leadbeater with their book of 1901, used in place
 of *tulpa*. **Refused as terms, each credited once:** *tulpa* (no civilian life, and it entered English through a

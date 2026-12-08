@@ -6,7 +6,7 @@ Four chapters ago the hardest question in this book was named, dated, and left s
 there* is not *already decided* — that was settled by an argument about subtraction. To be decided
 is to have been selected; selection removes; there is nothing outside the whole to do the removing
 with. Fatalism, in every version anyone has actually feared, needs one path held and the rest shut.
-Plenitude has them all open.
+Plenitude has them all.
 
 That answer is sound, it was worth making, and the reader who accepted it noticed within a page that
 it does not reach far enough.
@@ -211,7 +211,7 @@ first term you supply that the whole was waiting on. If what you wanted was to b
 of this chapter recovers it.
 
 **Subtraction goes, and this one is the real loss.** When you choose, you want the roads not taken
-to close. That is most of what makes a choice feel weighty: the sense that you have spent something
+to shut. That is most of what makes a choice feel weighty: the sense that you have spent something
 irreversible, that the world is smaller and more definite for your having acted. It is not smaller.
 The others are exactly as there as they were. The dignity you were reaching for was the dignity of
 having *removed* something from what exists, and this metaphysics does not permit anyone to remove
