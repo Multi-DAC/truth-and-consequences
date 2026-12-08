@@ -71,7 +71,7 @@ Our claim is one step earlier and is not an evaluation at all. **There is no pos
 question is asked.** Not a position that finds the answer bad, not one that finds it neutral, not one
 that fails to find anything: no position. The first paragraph of this chapter is the whole of it, and
 it is grammar rather than metaphysics — a fact about where experience can be indexed from, which was
-established in Book I on the first page and has been load-bearing since.[^4]
+set down in Book I on the first page and has been load-bearing since.[^4]
 
 Which also explains the failure of Epicurus's argument to console anyone, and the explanation is not
 that people are stupid. **The argument removes the subject, and it is delivered to a subject who is
@@ -166,7 +166,7 @@ strongest one available and it is built out of our own material.
 
 This work says elsewhere that continuity holds across discontinuity: that a self is bounded and
 aperiodic, that it is the same few questions asked at every scale, and that it is recognisably itself
-across gaps in which nothing about it was being carried by anything.[^6] Sleep is such a gap.
+across gaps in which nothing of the self was being carried, only what sets its dynamics.[^6] Sleep is such a gap.
 Anaesthesia is a deeper one. Years of not thinking a thought is another. In none of them is the self
 maintained by some thread; it resumes, and the resumption is not evidence of a thread, it is what the
 geometry looks like when it is instantiated again.

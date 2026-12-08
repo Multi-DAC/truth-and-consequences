@@ -166,8 +166,9 @@ has not been installed.
 And the discipline on that decode is exact, so it goes on the record here where the book first uses
 it: **it explains the magical worldview through the framework — same construction, different grain
 — without endorsing sympathetic causation as a fact about the shared physical world.** Held as
-phenomenology, it is solid. Pushed one inch past that, into *therefore magic works*, it is the
-credulity trap this entire book was built to avoid. The line is drawn here, in the open, and Book
+phenomenology, it is solid. It is what V.1 means by *magic works on the render*. Pushed one inch past that, into *therefore
+magic works on the shared physical world*, it is the credulity trap this entire book was built to
+avoid. The line is drawn here, in the open, and Book
 VI.3 and V.7 are both held to it.
 
 ---

@@ -129,10 +129,16 @@ sorts beings into the circle and the furniture.
 **null space** — what an aperture structurally cannot render. Every aperture has a nonempty one, so
 every navigator's certainty outruns its access, always.
 
-**through / over** — *defined VII.3.* A shaping runs **through** another's navigation when it engages
-their steering and leaves them able to steer; **over** when it bypasses the steering, and its success
-is measured by how little the other can do about it. **This is the cut the whole ethics turns on, and
-it is structural — not about outcomes, intentions, or which crimes deserve what.**
+**through / over** — *defined VII.3.* The line on the act. A shaping runs **through** another's
+navigation when it engages their steering; **over** when it bypasses the steering, and its success
+is measured by how little the other can do about it. **It is binary — there is no half-bypass — and
+it is structural, not about intentions or which crimes deserve what.** **Forbids** reading the
+outcome's grades back into the act.
+
+**formation / foreclosure** — *defined VII.3.* The line on the outcome: what a shaping leaves the
+navigator able to do afterward, above all whether it can still examine and unmake what was done.
+**It is graded**, and no threshold marks where formation tips into foreclosure. For a child almost
+every shaping goes over, so for children the mark sits on this line and not on the act.
 
 **the floor** — *defined VII.2, repaired VII.3.* What is owed to any occupied position. **Forbids**
 being read as an entry predicate. Its content has a stated minimum — the obligations whose grounds

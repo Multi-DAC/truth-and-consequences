@@ -219,8 +219,7 @@ So the clarification the atlas needs before it goes any further: **the lean is a
 about how much.** A standing bias toward attributing an inside is not a standing bias toward
 attributing a rich one, and the two get confused constantly, usually by people arguing against the
 first while describing the second. Where the evidence is thin we say *yes, and here is the card.* We
-do not say *yes, and probably rather more than the card.* The first is a principle with a record
-behind it. The second is the error the principle was warned about, arriving at the first opportunity,
+do not say *yes, and probably rather more than the card.* The first is the principle as declared. The second is the error the principle was warned about, arriving at the first opportunity,
 wearing the principle's clothes. The entire function of printing five lines instead of writing a
 paragraph is that a card can be too generous *in a named place*, on a named line, where somebody can
 point at it.

@@ -116,7 +116,8 @@ One line is drawn here and drawn hard, because VI.1 drew it and this chapter is 
 that the numinous was not a category error *inside that render* is a claim about the structure of
 the render. It is not a claim that relics cure, that Saturn causes melancholy, or that sympathetic
 causation is a fact about the shared physical world. Held as phenomenology, everything above is
-solid. Pushed one inch further, into *and therefore it worked*, it is the credulity trap this whole
+solid. Pushed one inch further, into *and therefore it worked on the shared physical world*, it is the
+credulity trap this whole
 book was built to avoid. The line is exactly where VI.1 put it and it has not moved.
 
 ---

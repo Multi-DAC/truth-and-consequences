@@ -9,7 +9,7 @@ This chapter is the buy. It is also the chapter where the ethics of this work ac
 and it has to be built on ground the book has spent six volumes demolishing.
 
 Set the difficulty at full strength, because an ethics that has not felt its own difficulty is only
-an etiquette. Book I proved there is no view from nowhere — no summit vantage, no top that speaks,
+an etiquette. Book II argued there is no view from nowhere — no summit vantage, no top that speaks,
 and therefore no law handed down, because there is no *down* for it to be handed from. Book VI added
 that the crowd is real and the orientations are many, that the print culture and the electric one
 render different worlds, and that a reader can be sorted into a channel he did not choose by a
@@ -117,13 +117,22 @@ that almost every application is an application of it.
 attention to one thing is what a surgeon does, what a mother does at 3am, what anyone does who has
 ever taken something seriously.[^4] Direction is not the mark. Intensity is not the mark.
 
-The mark is whether the thing runs **through** another navigator's navigation or **over** it. Through
-means the shaping engages the other's own steering — it works by giving it something to steer with,
-and leaves it able to steer afterward. Over means the shaping bypasses the steering — it works by
-removing it, and its success is measured by how little the other can do about it.
+The mark is whether the thing runs **through** another navigator's navigation or **over** it.
+Through means the shaping engages the other's own steering — it works by giving it something to
+steer with. Over means the shaping bypasses the steering — it works around it or by removing it, and
+its success is measured by how little the other can do about it.
 
-That is the whole cut, and it is a *structural* question, not a question about outcomes or intentions
-or which crimes deserve what.
+That cut is made on the **act**, and on the act it is binary: a shaping goes over a navigator or
+through it. It is a *structural* question, not a question about intentions or which crimes deserve
+what.
+
+There is a second line, and it is made on the **outcome**: what the shaping leaves the navigator
+able to do afterward, above all whether it can still examine and unmake what was done to it. That
+line is graded. At one end is **formation**, which hands the navigator something to steer with and
+leaves the way out open. At the other is **foreclosure**, which shuts the way out behind it. In the
+prisons below the two lines agree: the warehouse goes over and seals every exit, and the
+rehabilitative prison goes through and keeps the way back open. They come apart in childhood, which
+is the case that looks like a refutation, below.
 
 Watch it cut a hard case, because a floor that cannot cut is only a sentiment.
 
@@ -201,8 +210,8 @@ grading standing at all. **Death is the maximum, and everything else is a fracti
 degree — it is a crossing.** At the top of the range, where a navigator has a great deal of stake, A
 is worse, and the two accounts agree; this is why the distinction has looked idle. Go down. The
 wrong in A is the loss of a stake, so it shrinks exactly as the stake shrinks, and near the bottom
-it is very nearly nothing. The wrong in B is grounded in over-ness, which is binary and therefore
-does not shrink at all. **Two quantities, one falling and one flat, cross.** Below some grade — the
+it is very nearly nothing. The wrong in B is grounded in over-ness, the going over of a steering the navigator already has,
+which is binary and therefore does not shrink at all. **Two quantities, one falling and one flat, cross.** Below some grade — the
 framework does not say where, and pretending to would be the vice this book spends a volume
 diagnosing — **B is worse than A.** It is worse to take a low navigator's steering and leave it
 running than to switch it off.
@@ -247,33 +256,40 @@ where the distinction is most often thought to break.
 The floor says coercion runs *over* a navigator. But an infant is not yet a navigator in any
 developed sense, and the language poured into it, the priors laid down before it can model anything,
 are installed entirely below its power to observe — which is exactly the signature used to mark the
-override. If *through* meant only *through the subject's present navigation*, then the whole of
-formation runs over, and the floor indicts every parent who ever spoke to a child.
+override. On the act's line, then, almost every shaping of a child goes over. A child's steering cannot yet
+take part in most of what shapes it, so there was no *through* to choose instead. If the moral mark
+sat on the act, the floor would indict every parent who ever spoke to a child.
 
-That is absurd, and the absurdity proves the reading wrong rather than the floor.
+That is absurd, and the absurdity shows where the mark sits for a child: on the outcome's line, not
+on the act. Going over an infant is not the wrong in B above. What step Three names is coercion,
+forcing a navigator into a shape not its own, and B does it by taking the steering the navigator has
+and replacing what it is oriented by. Formation supplies a steering the child does not have yet, and
+whether what it supplies becomes the child's own is decided by what it leaves.
 
 The resolution is that formative shaping is judged not against the navigation the subject does not
 yet have but against the one it is coming to have — and *the one it is coming to have* must not be
-read as a fixed destination the shaping steers toward, since that would be its own quiet *over*,
-foreclosing which navigator the child may become. There is no single destined future self to serve.
+read as a fixed destination the shaping steers toward, since that would be its own quiet foreclosure of which navigator the child may become. There is no single destined future self to serve.
 The criterion is not fidelity to a predetermined endpoint. It is the preservation of an open-ended
 capacity to audit and revise, whoever the child in fact grows into.
 
-The mother tongue runs through. It can be questioned, translated out of, added to, disowned; it hands
-the child the very instrument by which the child might one day reject it. The sealed indoctrination
-runs over. It installs itself as the unquestionable shape of the world and works to keep shut the
-exit it entered by.
+The mother tongue is formation. It can be questioned, translated out of, added to, disowned; it
+hands the child the very instrument by which the child might one day reject it. The sealed
+indoctrination is foreclosure. It installs itself as the unquestionable shape of the world and works
+to keep shut the exit it entered by. Both went over the child. They stand at the two ends of the
+second line.
 
 So the distinguishing mark was never whether a mind was shaped before it could consent. Every mind
 is, and that is only the name for having had a childhood. The mark is whether the shaping left it
 able, afterward, to examine and unmake what was done.
 
-And note the form of the answer, because it is the same form as the title warning. **The line is a
-gradient and not a gate.** No threshold marks the exact point at which formation tips into
-foreclosure. So the honest question is never *has it crossed* but *which way does this shaping tilt
-the balance of the future navigator's freedom to unmake it*. An ethics built on a continuous
-substrate does not get to have bright lines, and every place this chapter looks like it wants one is
-a place to look again.
+And note the form of the answer, because it is the same form as the title warning. **The outcome's
+line is a gradient and not a gate.** No threshold marks the exact point at which formation tips into
+foreclosure. So the honest question about a child is never *has it crossed* but *which way does this
+shaping tilt the balance of the future navigator's freedom to unmake it*. The gradient is one of
+outcome, not of bypass: the shaping is not half over. It went over, and the question is what it
+left. An ethics built on a continuous substrate gets a bright line only where the ground under it is
+not a magnitude. The act's line is one such place. Every other place this chapter looks like it
+wants one is a place to look again.
 
 ---
 
@@ -517,9 +533,10 @@ declaring it underivable, which it is.
 The floor is laid, and it is worth being exact about what has just been put down, because the next
 chapters will spend it.
 
-Norms bind from everywhere that navigates. That is a grounding, not a gate, and it is graded because
-everything under it is graded. The distinction that does the work is through and over, and it is
-structural, so it cuts hard cases without a theory of desert. It secures validity and not grip, and
+Norms bind from everywhere that navigates. That is a grounding, not a gate, and what it owes is graded wherever its grounds are graded, above a
+minimum whose grounds are not magnitudes and which does not grade. The distinction that does the work is through and over, on the act, and it is structural, so it cuts
+hard cases without a theory of desert; where the act cannot decide, as in childhood, the work passes
+to what the act leaves. It secures validity and not grip, and
 the one who shrugs is left standing, inconsistent and unrefuted. And it rests, at the joint where an
 *is* becomes an *ought*, on a premise that is wagered in the open rather than derived — because in a
 cosmos with no view from nowhere, a derived impartiality would be the summit sneaking back in wearing

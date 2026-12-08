@@ -134,12 +134,11 @@ single study carrying a chapter's spine, which is the configuration this book di
 
 ---
 
-### Selection, not persuasion — and the measurement that separates them
+### Selection, not persuasion — and the measurement that would separate them
 
 This book has claimed since Book II that renders differ by what they *contain*, not by what their
-inhabitants have been talked into. That distinction has been an assertion. In this chapter it
-becomes something closer to a measurement, and the evidence for it comes from the same experiment —
-specifically, from what did *not* move.
+inhabitants have been talked into. That distinction has been an assertion. This chapter can say which measurement would settle it, and the way there runs through the same
+experiment — specifically, through what did *not* move.
 
 Alongside the attitude shifts, Gauthier and colleagues report "precisely estimated null effects of
 the algorithm on partisanship and affective polarization, whether the algorithm was switched on or
@@ -149,20 +148,28 @@ failure to detect.
 So: policy priorities moved. Assessments of specific current events moved. Partisan
 self-identification did not. Feeling toward the other side did not.
 
-That is a very strange result under a persuasion model. If a machine is talking people into
-conservatism, the thing that should move first and hardest is the tribal marker — what team you say
-you are on, and how much you dislike the other one. Those are the most responsive quantities in all
-of political psychology. They sat still while *what people thought was important* and *what people
-took to be the case about particular events* moved.
+That looks like a strange result under a persuasion model, but only if persuasion moves the tribal
+marker first and hardest — what team you say you are on, and how much you dislike the other one —
+and nothing in the experiment, or in this chapter, shows that it does. Until that is shown, the null
+is consistent with both models, and a result consistent with both is evidence for neither.
 
-Under a selection model this is exactly right, and it is nearly the definition. Nobody argued
+Under a selection model it is also what should happen, and the model says why. Nobody argued
 anybody into anything. What changed was the contents of the world — which items existed, how often,
 with what weight. Salience is not an opinion. It is a property of a render: the difference between
 a fact you have met forty times this month and a fact you have never met is not a difference of
 belief, and no amount of open-mindedness converts one into the other. You cannot weigh what was not
 delivered.
 
-Identity did not move because identity was not the object being edited. The **inventory** was.
+That is the chapter's claim: identity was not the object being edited, and the **inventory** was.
+The measurement that would show it is the quantity on which the two models disagree, which is what a
+person makes of an item they have met. Persuasion changes that. Selection changes which items
+arrive, how often and with what weight, and changes what a person makes of an item only through what
+else they have met. So give both arms the same item, with what each has met about it held equal, and
+ask what they make of it. If the algorithmic arm reads it differently, its users were argued into
+something. If both arms read it alike, and the arms differ only in what each was shown, the
+inventory was edited and nobody was talked into anything. Until that measurement is made, selection
+is this chapter's claim and this is its test [[OWED: a measurement of the response to one fixed item
+across feed conditions, from Gauthier and colleagues if their data hold it, or from another study]].
 
 ---
 

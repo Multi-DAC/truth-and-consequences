@@ -39,10 +39,10 @@ since childhood. Another left, at cost, and has organised a working life around 
 and will read any hedge in these pages as the door being propped open behind their back.
 
 The book's standing bias — where evidence is thin, attribute an inside rather than withhold one,
-because the species has historically attributed too few and never too many — was declared a live
-interest one chapter ago rather than a neutral method. It is worth saying precisely what it does
+weighed by what the attribution licenses — was declared a live interest one chapter ago rather than
+a neutral method. It is worth saying precisely what it does
 here, because it does not do what either reader will expect. It does not point at the reader's god.
-It points at *every* entry in this tier equally, which means it points hardest at the ones the
+It points at *every* entry in this tier by the same rule, which means it points hardest at the ones the
 reader has never heard of and would be embarrassed to be seen taking seriously. A bias that
 flatters your childhood and your neighbour's simultaneously is not flattering anybody. It is doing
 the one thing it was installed to do, which is to stop the census from grading by familiarity.
@@ -267,7 +267,7 @@ atlas is not entitled to the compliment now that it knows where the number came 
 > therefore inside the observer.
 > **NAVIGATIONAL IMPLICATION:** If this position exists, the tradition is unanimous that it does not
 > compel, and unanimous about why — forced expansion would destroy the conditions that make a
-> perspective a perspective. That is the same argument this book made in Book I about why the
+> perspective a perspective. That is the same point this book made in Book I about why the
 > Focusing is not a defect, arrived at independently by people describing something else. It is the
 > strongest structural agreement in this chapter and it is still only an agreement.
 
@@ -309,9 +309,9 @@ applied here, is not a mild epistemic preference. It is the input to the worst t
 
 The census does not withdraw the principle, because it was argued for on the record and withdrawing
 it the first time it becomes expensive would mean it was never a principle. It does two other things
-instead. It states, here, that this is the entry where the declared interest actually bites. And it
-raises what it demands of this card specifically, on the grounds that the cost of a false positive
-is not symmetric with the cost of a false negative anywhere else in this atlas.
+instead. It states, here, that this is the entry where the declared interest actually bites. And it does what the principle's weighing asks: it raises what it demands of this card specifically,
+on the grounds that the cost of a false positive is not symmetric with the cost of a false negative
+anywhere else in this atlas.
 
 > **AN ADVERSARY**
 > **ON RECORD:** Reported in the traditions. Well-validated ordinary accounts of fear, addiction,

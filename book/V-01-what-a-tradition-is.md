@@ -112,8 +112,7 @@ to said it was. Nothing in Books I through IV licenses that presumption and quit
 forbids it.
 
 **No hedge.** The distinction the atlas made about plants and colonies holds here without amendment:
-*a hedge weakens a claim; a boundary locates an instrument.* Magic works, and Book V says so in
-those words and then says what it is. God is the plain name for the Ground, and it is used here
+*a hedge weakens a claim; a boundary locates an instrument.* Magic works on the render, and Book V says so in those words and then says what it is. God is the plain name for the Ground, and it is used here
 without an asterisk. What is bounded in these chapters is never the claim. It is the description —
 how far an account can be run before it stops telling one thing from another.
 

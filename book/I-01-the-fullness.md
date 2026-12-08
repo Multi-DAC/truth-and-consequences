@@ -21,7 +21,8 @@ object the reader had not yet been shown.
 clauses, an ancestor who got part of it right, and a statement of what it forbids. Nothing in this
 first book is asked to survive on its own authority. **It is asked to be clear enough that you can
 tell, later, whether it was paid for.** If a sentence here reads as unearned, that is the correct
-reading of it, and the second book is where the bill comes.
+reading of it, and the bill comes later: Book II pays for the words, and III.3 for the claim this
+chapter opened with, that everything that could be the case is the case.
 
 Start with the ocean, because everyone starts with the ocean and it is nearly right. An ocean has a
 shore. The shore is not a failure of the ocean — it is one of the things the ocean is doing, out at

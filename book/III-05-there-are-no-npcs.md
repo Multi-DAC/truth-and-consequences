@@ -93,15 +93,15 @@ stake in doing so. The warrant for the entire account is what a living thing is.
 That is a floor. It is a principled one, which is what makes it serious — not a squeamishness about
 where to stop but a positive story about why the stopping place is there. And the story is good.
 Something that maintains itself against dissolution has an interest, and an interest gives a
-direction, and a direction is why one arrangement counts as better for it than another. Nothing
-without a metabolism has that.
+direction, and a direction is why one arrangement counts as better for it than another. Nothing without a metabolism has that in this form.
 
 Grant every word of it. It still does not reach the conclusion, and the reason is that the floor is
 doing two jobs while earning only one.
 
 It earns **a world with an interest in it**. A milieu that offers and threatens, where things can go
-well or badly for somebody, where there is such a thing as failing — all of that requires exactly
-what they say it requires, and this book takes it whole. It does not earn **contact**. What was
+well or badly for somebody, where there is such a thing as failing — all of that requires exactly what they say it requires, in the form a living thing has it, and this
+book takes it whole. Other positions have a stake in other forms; II.6 gave every position one at
+its grade. It does not earn **contact**. What was
 established in the last chapter is that a render is what a meeting is: a seed, a procedure, and no
 world in either of them until the two come to something. A metabolism is one extraordinarily rich
 way of being a seed. It is not what having a seed *is*, and the argument that it is has not been

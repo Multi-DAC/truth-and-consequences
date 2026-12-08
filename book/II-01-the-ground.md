@@ -36,13 +36,14 @@ have been otherwise* is not a report filed from some other place. It is a remark
 here, and what they can be shuffled into. A truth about what could be needs something to make it
 true. It does not need a warehouse.[^2]
 
-Take that whole too, because it is right, and because the route Book I took to this clause is what it
-destroys. That route ran through storage: a possibility that is merely possible has to be *kept*
+Take that whole too, because it is right, and because it destroys one route to this clause, the
+route through storage. This book's own route is III.3's, and it does not pass through storage. The
+storage route runs: a possibility that is merely possible has to be *kept*
 somewhere, every somewhere is a room, a room has an outside, and there is no outside. Against
 Armstrong the showing has no target. The room was never his. He agrees there is nowhere to keep them
 and says so first.
 
-So the disagreement is somewhere else, and finding where is worth more than the win just lost.
+So the disagreement is somewhere else, and finding where is worth more than that route's win would have been.
 
 Both sides want the same thing — not storage, but a maker. What makes it true that things could have
 gone otherwise? Armstrong's answer is the inventory and what it can be shuffled into, and that

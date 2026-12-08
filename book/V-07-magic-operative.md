@@ -131,12 +131,14 @@ here and not to a softer target.
 
 ---
 
-**The criterion, which the book already has, and which was built for this.**
+**The mark, which the book already has, and which was built for this.**
 
 IV.7 needed a way to tell a real encounter from a produced one, and refused phenomenology as the
-instrument — no appeal to vividness, to duration, or to how convinced the practitioner became. What
-it settled on was behavioural, and unrelated traditions had settled on it first: **the thing does
-something you did not want.** Difficulty of dissolution measures how far the thing has gone.
+instrument — no appeal to vividness, to duration, or to how convinced the practitioner became.
+Unrelated traditions had already settled on a behavioural mark: **the thing does something you did
+not want**, and difficulty of dissolution measures how far it has gone. IV.7 found that the first
+half of the mark, the disobedience, cannot show that anybody has arrived. What it can show is that
+something besides the maker's wish is at work, and for an operator that is this chapter's question.
 
 Run it here.
 
@@ -219,7 +221,8 @@ This book says filters are editable. Of everything in these eight books it is th
 carry off with one word missing, and the reader who does it will not be a hostile one. The missing
 word is *filter*.
 
-So, in the plainest available form. **The edit is to the filter. The filter is not the world.**
+So, in the plainest available form. **Magic works on the render. The edit is to the filter. The
+filter is not the world.**
 
 Everything in this chapter that survives its own deflation survives as a change in the operator: a
 filter stack rebuilt on purpose, by procedures that work because repetition over time is
@@ -319,5 +322,5 @@ Something was on the other side of it that did not do as it was told.
     doctrine, not quoted.
 
 [^8]: The eight-circuit model is Timothy Leary's: *Neurologic* (1973) and *Exo-Psychology* (1977). Robert
-    Anton Wilson is its populariser, not its author; *Prometheus Rising* (1983). Given by doctrine, not
+    Anton Wilson adapted it, extended it and set it in a new context, in *Prometheus Rising* (1983). Given by doctrine, not
     quoted.

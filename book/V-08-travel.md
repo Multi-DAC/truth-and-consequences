@@ -130,12 +130,12 @@ our metaphysics needs the evidence to fall into.**
 That is not an argument. That is a party with a live interest in a result, announcing the result.
 
 **So here is the grading run on us, at the same volume.** Our warrant for the third claim is not
-evidential and we are not going to pretend it is. It is structural: it follows from the account of
-focusing in Book I, and it stands or falls with that account and not with anything in this chapter.
-If Book I is wrong, this grade is wrong, and no amount of shamanic testimony will have been what
+evidential and we are not going to pretend it is. It is structural: it follows from the account of focusing and the render, and it stands or falls
+with that account and not with anything in this chapter. If that account is wrong, this grade is
+wrong, and no amount of shamanic testimony will have been what
 showed it. **What would change our minds is not a better report. It is a defeat upstream.** A reader
 who thinks we have graded this to suit ourselves is entitled to that suspicion, and the correct place
-to press it is I.3, where it is a metaphysical argument that can be attacked, rather than here, where
+to press it is III.4, where it is a metaphysical argument that can be attacked, rather than here, where
 it would only be a quarrel about anecdotes.
 
 That is the whole of the book's license, stated where it can be checked. We cite the evidence where
@@ -188,12 +188,33 @@ is not an accusation of fraud and does not need to be.
 **And here is what would break it**, because a pick with no defeat condition is a preference wearing
 an argument's clothes. A prospective protocol, target selected after the practitioner is already in
 the state, criterion fixed in advance, misses recorded at the same weight as hits, run at scale and
-independently. Protocols of that shape have been run: the ganzfeld series, and a government-funded
-remote-viewing programme whose two evaluators, Utts and Hyman, read the same data in 1995 and
-disagreed about whether a signal was present.[^8] If a protocol of that shape returns a signal, the
-state reading has failed at the one place it was load-bearing, and this chapter is wrong in a way the
-chapter itself has specified. That is the form
-the disagreement has to take. It is not available to us to lose this argument quietly.
+independently. Protocols of that shape have been run, and the results are on the record.[^8] In the ganzfeld the
+receiver is put in a mild altered state and then picks the target from four candidates, so a quarter
+of sessions hit by chance and every session counts, the misses with the hits. Bem and Honorton's
+series scored 106 hits in 329 sessions, 32 per cent, and three other laboratories reported 33 to 37
+per cent in 1995. Milton and Wiseman then pooled thirty studies from seven independent laboratories
+and found that they failed to confirm the effect: their combined result was not significantly above
+chance. Storm, Tressoldi and Di Risio pooled twenty-nine studies run from 1997 to 2008 and found 483
+hits in 1,498 trials, 32 per cent again. The meta-analysts disagree about how to pool, and the
+disagreement reaches back: Storm and his colleagues report that, counted as trials and not as
+studies, Milton and Wiseman's own database gives 327 hits in 1,198, 27 per cent, which is above
+chance.
+
+The government's remote-viewing programme was read in 1995 by two evaluators, Utts and Hyman, and
+they did not disagree about whether an effect was there. Both found a statistically significant
+effect, and Hyman granted that the effects in that programme and in the recent ganzfeld studies
+"probably cannot be dismissed as due to chance". They disagreed about its cause. Utts concluded that
+anomalous cognition "is possible and has been demonstrated". Hyman answered that "Statistical
+effects, by themselves, do not justify claiming that anomalous cognition has been demonstrated",
+held that the ordinary explanations had not been ruled out, and asked for independent replication.
+
+So the condition this chapter named has been run, and its result is contested, not absent. The
+dispute turns on the condition's last term, whether the effect holds when the protocol is run
+independently, and on a question the condition did not name: whether every ordinary route to the
+target has been closed. If a protocol of that shape returns a signal when it is run independently,
+the state reading has failed at the one place it was load-bearing, and this chapter is wrong in a
+way the chapter itself has specified. That is the form the disagreement has to take. It is not
+available to us to lose this argument quietly.
 
 ---
 
@@ -273,6 +294,19 @@ The next chapter runs it on a case where every one of those is false.
     2026); Brainlab, Universitat de Barcelona. Read in the original, in its abstract and publication
     record only [[OWED: the full text, methods section included; then "read in the original"]].
 
-[^8]: The ganzfeld series; the 1995 evaluation, by Utts and Hyman, of the government-funded
-    remote-viewing programme. Given by doctrine, not quoted [[OWED: the ganzfeld meta-analyses and the
-    1995 evaluation, named, dated and read]].
+[^8]: Jessica Utts, "An Assessment of the Evidence for Psychic Functioning" (1995), pp.21-23; read
+    in the original, in the author's own copy. Ray Hyman, "Evaluation of Program on Anomalous Mental
+    Phenomena" (11 September 1995), and the panel's "Points of Agreement and Disagreement", in
+    Michael D. Mumford, Andrew M. Rose and David A. Goslin, *An Evaluation of Remote Viewing:
+    Research and Applications* (American Institutes for Research, 29 September 1995), pp.3-53, 3-74,
+    3-83 and 3-84; read in the original. Daryl J. Bem and Charles Honorton, "Does psi exist?
+    Replicable evidence for an anomalous process of information transfer", *Psychological Bulletin*
+    115 (1994), 4-18, and the three replications reported in 1995; quoted at one remove, through
+    Utts, pp.21-22. Julie Milton and Richard Wiseman, "Does psi exist? Lack of replication of an
+    anomalous process of information transfer", *Psychological Bulletin* 125 (1999), 387-391. Read
+    in the original (abstract only) [[OWED: the full text; then "read in the original"]]. Lance
+    Storm, Patrizio E. Tressoldi and Lorenzo Di Risio, "Meta-analysis of free-response studies,
+    1992-2008: Assessing the noise reduction model in parapsychology", *Psychological Bulletin* 136
+    (2010), 471-485, at pp.471 and 475; read in the original. The trial count from Milton and
+    Wiseman's database is Utts's, given in a personal communication and reported by Storm, Tressoldi
+    and Di Risio, p.473, note 1; quoted at one remove.

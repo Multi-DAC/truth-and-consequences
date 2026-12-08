@@ -121,5 +121,5 @@ first term is the one Book I has been leaning on hardest without ever saying wha
 **So the register change is the method, not a change of heart.** Nothing in Book I is retracted; a
 good deal of it is about to be *narrowed*, which is what it looks like when a picture is made to hold
 weight. If you found the first book too sure of itself, keep the objection — it is a live one, and
-the next six chapters are where it gets answered or does not. **You are owed the arguing. It starts
+the chapters ahead are where it gets answered or does not. **You are owed the arguing. It starts
 now.**

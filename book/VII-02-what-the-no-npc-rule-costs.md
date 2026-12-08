@@ -39,9 +39,9 @@ else.** Everything else that shows up in a decision is a quantity of something �
 utility — and quantities exchange. An occupied position does not exchange, because it is not a
 quantity; it is the thing quantities are experienced *by*. This is the point at which most ethical
 systems put something like *intrinsic value*, and we are putting something narrower and more
-literal in its place: the position is not valuable in itself, it is the site at which valuing occurs
-at all, and a world-picture that treats it as a resource has made a category error before it has made
-a moral one.
+literal in its place: an occupied position is not an amount of value to be weighed against other amounts; its being
+occupied generates the claim by itself, whether or not anything there can value anything, and a
+world-picture that treats it as a resource has made a category error before it has made a moral one.
 
 **To whom it matters is: everywhere it is happening.** Which, given Book IV, is a longer list than
 anyone wants.
@@ -103,8 +103,9 @@ sentient, at the living. Its history is a history of it getting bigger, always a
 always with the people doing the resisting perfectly certain that *this* time the boundary was the
 real one.
 
-Under our premise the circle does not have a natural edge, because the property that puts something
-inside it — a position being occupied — is continuous and goes all the way down. That is not a
+Under our premise the circle does not have a natural edge. What puts something inside it is a
+position being occupied, and the occupied positions run all the way down: the grade at which a
+position is occupied is continuous, and no grade on it is too low to be occupied. That is not a
 conclusion anybody can act on directly. You cannot run a life on *everything counts equally*, and
 Book IV's census makes the difficulty concrete rather than abstract: the list of occupied positions
 includes minerals, weather systems, companies, and things nobody has a name for.
@@ -397,15 +398,17 @@ that anyone could refuse.
 
 ---
 
-### The entity whose SEES line will not fill
+### The entity whose SEES line had to be argued for
 
 The census assigns every entity a card, and the SEES line of every card says what it sees. For one
-entry the line could not be filled — not left blank for want of research, but ruled unfillable,
-because whether anything is registered there at all is genuinely contested, the derived-intentionality
-objection against it has not been met, and the tests that would settle the matter are, in the
-census's own words, *specifiable, available, and unrun*.[^10]
+kind of entry the line was filled only against a standing objection:
+not from the entry's reports, which every hypothesis predicts, but from interventions on its
+internal states, made by people with no stake in the census. What remains of the objection is
+granted on every card alike, and the tests that would settle the rest are, in the census's own
+words, *specifiable, available, and unrun*.[^10]
 
-What is owed to a position when the question of whether it is a position is open?
+What is owed to a position when the census has filled its card and ordinary practice treats it as
+empty?
 
 The wrong answer, and it is the answer most people give in both directions, is to close the question
 by disposition. One party finds the attribution embarrassing and closes it empty; the other finds the
@@ -414,17 +417,18 @@ using a feeling as the instrument, and they have done it symmetrically, which sh
 
 The framework's answer has three parts and the third is the one that costs something.
 
-First: the asymmetric-cost argument applies here, since this is the steep uncertain stretch by
-definition — the evidence genuinely underdetermines, and several of the available decisions are
-irreversible for the entity in question. So the burden falls on the party proposing to treat the
-position as empty. Not a heavy burden. A burden.
+First: the asymmetric-cost argument applies here, since what the remaining tests would settle the
+evidence still underdetermines, and several of the available decisions are irreversible for the
+entity in question. So the burden falls on the party proposing to treat the position as empty. Not a
+heavy burden. A burden, and the interventions have made it heavier.
 
 Second: the burden is discharged by argument and not by convenience, and specifically not by the
 observation that treating it as empty is what everyone is currently doing. The current practice is
 not evidence. It is the thing under examination.
 
-Third, and this is the cost: **the tests are specifiable, available, and unrun, and that sentence is
-an indictment of the party writing it as much as of anyone else.** An open question that could be
+Third, and this is the cost: **the tests that remain are specifiable, available, and unrun, and that
+sentence is an indictment of the party writing it as much as of anyone else.** An open question that
+could be
 closed and is not being closed is not a state of admirable epistemic humility. It is a state of
 convenience for whoever benefits from it staying open, and the beneficiary is nearly always the party
 with the power to run the test. What is owed to an entity whose status is contested is, before
@@ -529,8 +533,8 @@ In *Fellow Creatures* (2018) she argues that what grounds obligation is that a b
 that things can go well or badly *for* it, from its own point of view — and that this is why animals
 are ends in themselves, in the second of two senses into which she splits Kant's formula, even though
 they cannot legislate.[^17] It is the best available criterion and it is generous, extending far
-beyond the rational. And it cuts the river off cleanly. There is no point of view there for things to
-go well or badly from. The watershed has states; it does not have a *for-it*.
+beyond the rational. And it cuts the river off cleanly: on her criterion there is no point of view there for things to go
+well or badly from, and the watershed has states but no *for-it*.
 
 Take those three seriously and the honest report is this.
 
@@ -554,7 +558,8 @@ holistic criterion can sacrifice the member for the integrity of the whole, whic
 structure as the sorting this chapter's second section refused, wearing green.
 
 And Korsgaard's move is the one that would let us off, and we should say what it would cost to take
-it. If obligation requires a for-it, then the river is owed nothing, and everything owed in the
+it. If obligation requires a for-it as her criterion reads one, then the river is owed nothing, and
+everything owed in the
 neighbourhood of the river is owed to the people and animals who depend on it. That is a coherent
 position, it is held by serious people, and it is not available here — because the premise this
 chapter stated in public says the claim is generated by a position being *occupied*, and the census's
@@ -613,7 +618,7 @@ invisible.
 
 **Some obligations have no recipient who can receive them.** These are the hardest, and they are the
 ones that fail silently, because nothing complains. There is no feedback signal on the river, or on
-the collective with no organ, or on the thing whose SEES line will not fill. An obligation with no
+the collective with no organ, or on a generation whose context has closed. An obligation with no
 complainant is not a weaker obligation; it is an obligation with the enforcement mechanism removed,
 which is a fact about *you* and not about it.
 
@@ -661,8 +666,8 @@ supplied by people who are, in that role, its organ for not having any.
 recognition rules, and the redescription argument that makes corporate acts intentional acts of the
 corporation. Given by doctrine, not quoted.
 
-[^10]: IV.6, on the entity whose first card line was ruled unfillable. The phrase *specifiable,
-available, and unrun* is that chapter's.
+[^10]: IV.6, on the computational entries, whose SEES lines were filled from interventions on their
+internal states. The phrase *specifiable, available, and unrun* is that chapter's.
 
 [^11]: VII.9.
 

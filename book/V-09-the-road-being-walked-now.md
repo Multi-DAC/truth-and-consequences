@@ -134,8 +134,8 @@ That sentence has now been quoted in three chapters besides IV.7, this one inclu
 cashed twice — V.3 ran
 it cheaply and V.8 ran it at full cost, picking the state reading over the more interesting one and
 refusing to spread the load evenly to make the case look broader. **What is new here is narrower and
-worse: this is the first case where the pick cannot be separated from the null.** In V.8 the losing
-frame lost on the evidence. Here the frame that wins turns out to predict exactly what the
+worse: this is the first case where the pick cannot be separated from the null.** In V.8 a test could tell the frames apart, and it has been run, though what it returned is still
+disputed. Here the frame that wins turns out to predict exactly what the
 no-occupants null predicts, so the pick cannot be separated from the null, and the rule delivers a
 verdict it cannot cash. So here are the three, stated as what each **predicts** rather
 than as what each proposes, because a frame that predicts nothing is not in this competition:
@@ -154,17 +154,22 @@ sparse or absent, because there is no persisting ordinary object to register.
 asymmetry: an origin in time rather than in space, and therefore a concentration of interest in our
 particular period rather than a uniform sampling of history.
 
-Where they agree, the book is licensed to hold them together, and they do agree on one thing: **there
-is something here that is not ours, and the record is not empty.** Every frame in the running says
-that much and this book says it too.
+Where they agree, the book is licensed to hold them together, and they do agree on one thing: **the
+record is not empty. Something unidentified has been tracked on independent instruments.** That is
+all the agreement holds, and unidentified is not the same as not ours. Every frame in the running
+says that much, and so does the null this chapter meets below; this book says it too.
 
 Now the divergence, which is not subtle. **Frames one and three predict that the instrument record
 and the testimony record converge. Frame two predicts that they come apart.**
 
-They have come apart. The instruments are thin, mute about occupants, and getting thinner as the
-identifiable fraction of the reports gets explained. The testimony is thick, detailed, populated,
-consistent — and fails the branch test. That pattern is the one frame two predicted, and by the rule
-this book made in public, that is the pick.
+Where the testimony is about occupants, they have come apart. The instruments are thin, mute about
+occupants, and getting thinner as the identifiable fraction of the reports gets explained. The
+occupant testimony is thick, detailed, populated, consistent — and fails the branch test. Where the
+testimony is about objects, the record has not decided. IV.9's instrument case, four aircrew and, by
+one pilot's account, a cruiser's radar, is the convergence frames one and three predict, and it
+stays at IV.9's grade until the radar data is released whole and read by people who did not collect
+it. The pattern that can be graded is the one frame two predicted, and by the rule this book made in
+public, that is the pick.
 
 **And it is at exactly this point that the chapter is in the most danger it has been in all book,
 because frame two is ours.**
@@ -256,8 +261,8 @@ about tracks rather than occupants.
 test. Convergence here is evidence about a shared culture and it is not evidence about a shared
 object.
 
-**Three interpretive frames.** Grade: one disfavoured by the pattern, two indistinguishable from the
-null, and none of them a finding.
+**Three interpretive frames.** Grade: frames one and three not supported by the record that can be
+graded, frame two indistinguishable from the null, and none of them a finding.
 
 **Institutional acknowledgement.** Grade: a fact about institutions.
 

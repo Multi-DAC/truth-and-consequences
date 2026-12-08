@@ -75,7 +75,7 @@ chapter exists.**
 
 **The middle clause of that law is weaker than it sounds, and it is marked here rather than left
 for the reader to find in Book VIII.** *Every null space is covered by some other position* is an
-existence claim, and its warrant is the one Book I already paid for: if everything that could be the
+existence claim, and its warrant is the one III.3 paid for: if everything that could be the
 case is the case, then some arrangement resolves what this one cannot. **That is enough to defeat
 ranking, which is the job the line was installed to do. It is not enough to fill the fifth line.**
 NAVIGATIONAL IMPLICATION asks where to *go*. A complement that exists somewhere in the plenum and
@@ -92,7 +92,7 @@ that the difference is visible on the first page of the atlas: it is the weak fo
 after it is the strong one — with a single exception, which is this same card again. At `IV.6` the
 thermostat returns with its designer subtracted, and its complement line there reads *Unchanged*,
 because what covers a gap does not depend on who named the gap. The weak form is carried at both
-sites deliberately, and they are the only two. **Of the forty-three cards that carry this field
+sites deliberately, and they are the only two. **Of the forty-six cards that carry this field
 across the whole volume, two decline to name a complement you could reach, and both of them are the
 thermostat.** The rest answer with somebody or something you could go to, or say on their own face
 why they cannot — which is the next thing that has to be admitted.
@@ -229,15 +229,15 @@ stupid. It is going to tell you it was *short*, and then show you the length.
 Here is the standing bias of this book, declared once, at the front, where a reader can weigh it
 instead of discovering it in chapter seven and feeling handled:
 
-> Where the evidence is thin, we attribute an inside rather than withhold one — because
-> historically we have attributed too few insides, never too many.
+> Where the evidence is thin, we attribute an inside rather than withhold one, and we weigh each
+> attribution by what it licenses.
 
-Not because generosity is a virtue in cartography. Because of the record.
+Not because generosity is a virtue in cartography. Because of what each error costs, and who pays
+it.
 
-The history of this question is a history of the line moving in exactly one direction. Every
-argument about who is in the census has ended with the census being longer, and the party who said
-*surely not those* has lost every round it has ever fought. Not most. Every one. It lost over other
-peoples. It lost over infants — and that one is worth stopping on, because it is not medieval. Into
+The line around who has an inside, and around what that inside can suffer, has been drawn too tight
+many times, and each time the cost fell on the ones left outside it. The party who said *surely not
+those* lost over other peoples. It lost over infants — and that one is worth stopping on, because it is not medieval. Into
 the nineteen-eighties, in modern hospitals, newborns had surgery performed on them with little or no
 anaesthesia, on a rationale that was not cruelty and was not indifference.[^1] It was a *judgement about
 the inside*: that the nervous system was too immature, that what looked like agony was reflex, that
@@ -251,11 +251,13 @@ moved to cephalopods and crustaceans and the line has moved with it.[^2] In ever
 evidence was thin at the time. In every one of these cases the thinness was read as a reason to
 withhold. And in every one of these cases the withholding was the error.
 
-So the asymmetry is not an article of faith. It is an induction over a run of results with no
-counterexamples in it: **there is no episode in the record of a false attribution being discovered
-and repaired.** There are many of the reverse. When the evidence is thin, one of the two available
-errors has a track record and the other does not, and a method that ignores this is not being
-neutral — it is silently pricing one error at zero.
+The other error has a history too, and it is not always cheap: IV.8 meets it at its worst, in the
+entry for an adversary. **So the lean is not an inference from history. It is a decision about which
+error to risk, made in the open, and weighed by what the attribution licenses.** Where all an
+attribution licenses is a card and some care, the lean holds: the error it risks costs little, and
+the error it avoids is the one that fell, in every case above, on the party left out. Where an
+attribution would license harm to someone, the evidence it needs rises with the harm. A method that
+withholds by default is not neutral either. It has priced one error at zero.
 
 **And here is the bill, said now rather than extracted from us later.** A standing bias produces
 standing errors, and this one will. Somewhere in the ten chapters after this, this book attributes

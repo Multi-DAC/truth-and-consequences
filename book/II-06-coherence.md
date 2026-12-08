@@ -60,7 +60,9 @@ So coherence is not a human feeling laid over neutral machinery, and the feeling
 something else that is the real event. The feeling is the event, known from within. It is what
 going-well *is*, for anything that goes — and where there is a position at all, however slight,
 there is some faint inside to its agreeing or failing to agree with itself, on the same continuum
-the previous chapter laid out end to end.
+the previous chapter laid out end to end. So whatever holds a position has a stake, something that
+can go better or worse for it at its grade, and a metabolism is one form of that stake, not its
+threshold.
 
 This is the chapter's whole claim, and everything after it is conditions and failure.
 
