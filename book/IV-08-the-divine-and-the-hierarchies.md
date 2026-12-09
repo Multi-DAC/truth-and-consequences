@@ -28,8 +28,8 @@ position taking the census. Hold both.
 
 **What the drop costs here, and why it is not the same drop as last time.**
 
-The previous chapter moved the floor under this tier and gave the reason at length. The move
-stands; the reason is not run twice.
+The previous chapter moved the standard of evidence for this tier and gave the reason at length. The
+move stands; the reason is not run twice.
 
 What is new is the direction of the reader's investment. A thought-form is exotic to nearly
 everybody; almost no one arrives with a commitment. That is not the situation now. **This is the
@@ -91,8 +91,6 @@ perspective. It is not the deepest inside. It is what insides are made of, and i
 null space for the same reason it does not have a location: those are properties of things that are
 somewhere, and it is not one of the things.
 
-This is where the fourth question of the chapter answers itself.
-
 ---
 
 **The ground behind the gods, and why the plural does not embarrass the singular.**
@@ -141,15 +139,15 @@ under which there is anybody there.
 > universal. There is no tradition in the record whose god is reported as equally interested in
 > everything, and the ones that assert it in doctrine narrate it otherwise on every page.
 > **NULL SPACE:** ◐ Unfilled by us and *not* unfillable in principle — which is the difference
-> between this line and the two lines the previous chapter declined. The traditions report the
+> between this line and what the previous chapter declined. The traditions report the
 > shape: the god who does not intervene here, does not answer that, is silent on this. The census
 > cannot adjudicate between the reports and does not have to in order to record that they all have
 > one. ∅ Whatever is over the far side of the cut above, which is not this entity's blindness but
 > the fact that it, too, is on this side.
 > **COMPLEMENTS:** Every position in this atlas, and the relation runs in the direction that
 > surprises people. A being with immense range is complemented by beings with none: the mineral's
-> hundred-thousand-year present, the bee's afternoon, the person's one death. Nothing about breadth
-> supplies what a narrow position has by being narrow.
+> hundred-thousand-year extension, the bee's afternoon, the person's one death. Nothing about
+> breadth supplies what a narrow position has by being narrow.
 > **BOUNDARY:** Where the reports stop converging. Traditions with no contact converge remarkably
 > on structure — a creating orientation, a sustaining one, a dissolving one, in that arrangement,
 > across continents. They diverge immediately and totally on biography, name, demand and history.
@@ -233,7 +231,7 @@ the text observes rather than inherits, and it is the thing that appears everywh
 That split gives a test, and the test has an answer.
 
 **Which component replicates in traditions that never read this text?** The gradient does, and it
-does so redundantly: graded intermediaries appear in Islamic, Jewish, Hindu, Zoroastrian and Buddhist
+does so redundantly: graded intermediaries appear in Hindu, Zoroastrian and Buddhist
 cosmology, and in indigenous cosmologies with no route to any of them, and wherever it appears the
 grading runs the same direction — broader access correlating with less direct intervention, narrower access with more
 contact. The enumeration does not replicate. Nine orders in three triads appears where Dionysius was
@@ -281,7 +279,8 @@ which is what applying the drop entry by entry looks like instead of announcing 
 
 ---
 
-**The adversarial reading, and the one place in this book where the standing bias is dangerous.**
+**The adversarial reading, and the place in this book where the standing bias costs most when it is
+wrong.**
 
 The same traditions that report benevolent intermediaries report adversarial ones, and the
 framework's reading of them is unforced and follows directly from everything already said: an

@@ -69,7 +69,7 @@ recognised was being here.
 
 The pictures that end in dissolving, in merging, in the drop going back to the sea and being done
 being a drop: those name a destination, and the destination they name is the one condition in which
-nothing whatever is the case. Being any way at all is being some way from somewhere. Remove the
+nothing is the case for anyone. Being any way to anyone is being some way from somewhere. Remove the
 somewhere and there is nobody left for anything to be like anything for. Nothing is achieved there.
 Nothing is even happening there. It is not the summit of the climb. It is the still — which was never
 elsewhere, and was never a goal, because a goal is something an inside has.
@@ -115,8 +115,8 @@ admitting the price.
 definition of its own, in clauses, with somebody named who got part of it right and a plain statement
 of what the definition **forbids** — because a definition that forbids nothing is a mood. *Ground.
 Focusing and Render. Perspective. Grade. Tunnel.* Six terms in five chapters, in that order, and
-then three more chapters doing what the definitions make possible rather than adding to them. The
-first term is the one Book I has been leaning on hardest without ever saying what it is.
+then three more chapters, which add Coherence, the Collapse and the Return. The first term is the
+one Book I has been leaning on hardest without ever saying what it is.
 
 **So the register change is the method, not a change of heart.** Nothing in Book I is retracted; a
 good deal of it is about to be *narrowed*, which is what it looks like when a picture is made to hold

@@ -145,7 +145,7 @@ is a more honest position than most of what followed it.
 It still needs one thing that is not available: a place where the perspectives add up. They do not
 add up, because a sum of perspectives is not a perspective. Put two places together and you do not
 get a larger place, you get an abstraction that is nobody's and is had from nowhere, and there is no
-nowhere. The Ground is not the total of the renders. It is what each of them is a render *of* — and
+nowhere. The Ground is not the total of the renders. It is what is had at each of them — and
 it is already complete, and it is not waiting for the count to come in.
 
 That is the second time in two chapters that the same error has been taken off a good thinker, and it
@@ -186,8 +186,7 @@ because some things arrive at it and others cannot; the arriving and the not-arr
 specification, not two, and there is no version of the first without the second. Take the blindness
 away and you have not improved a perspective. You have removed one. What is left — everything
 registering at once, from nowhere in particular, with nothing outside it to be blind to — is the
-Ground, complete, with no vantage anywhere in it. That is not an achievement to work toward. It is
-what there was before there was anywhere to be.
+Ground, complete, at no vantage. That is not an achievement to work toward.
 
 So the null space is not the price of being someone. It is the shape of being someone. What you
 cannot see is not a subtraction from who you are; it is part of the specification, exactly as much

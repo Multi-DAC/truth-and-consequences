@@ -45,7 +45,7 @@ you can usually tell by watching it for a second.
 **That picture is right about the population and wrong about the infrastructure, and the split has
 to be made openly, because a metaphor that keeps the wrong half is worse than no metaphor at all.**
 
-The infrastructure went early. It was taken at the ground, before the word *game* had been used, and
+The infrastructure went early. It was taken at the ground, and
 taken again by name when the maker was named — a thing elsewhere, hosting, switchable, with somebody
 in the room who could reach over. It is spent, it is not being argued a third time, and the only
 reason it comes up here is that removing it does something to the population that has not yet been
@@ -84,7 +84,7 @@ The reader's version — *so my kettle is a person* — is coming, and it gets a
 somebody who heard it in 1584. The version that has to be dealt with first is the one made by people
 who agree with almost everything here, and made well.
 
-The last chapter ended with them. Varela, Thompson and Rosch took the two-sidedness that Gibson
+The last chapter met them. Varela, Thompson and Rosch took the two-sidedness that Gibson
 could not pay for and paid for it — no pregiven world, no pregiven mind, both coming up together —
 and then put the whole operation inside biology. World-bringing is done by organisms: autonomous,
 self-producing, self-maintaining systems that keep themselves in existence and have something at
@@ -171,8 +171,8 @@ distinction exactly where it has to be drawn:
 have been compatible since the sixteenth century, and the appearance that they are not is produced
 entirely by a word doing two jobs — the word that names *having an inside at all* and the word that
 names *having an inside furnished like mine*. Bruno had two words and used them carefully. This book
-has a scale and a rule about it: a grade is a position and not a permission, said once in the naming
-while nothing was at stake, so that it would be standing here.
+has a scale and a rule about it: a grade is a description and not a permission, said once in the
+naming while nothing was at stake, so that it would be standing here.
 
 And this is where Bruno and this book part, because the parting is at the same word.
 
@@ -187,9 +187,9 @@ and that difference is not a nuance — it is the difference between a hierarchy
 can be ranked and therefore harvested, and a description of positions, which cannot.
 
 He also, in the passage, hands forward a problem this book does not solve here. *The table as table
-is not animated* — the composite has no inside as a composite, while nothing composing it lacks one.
-What that means for tables, forests, colonies, institutions and machines is the atlas, and the
-atlas is a book of its own.
+is not animated* — a composite that holds nothing at a level of its own has no inside as a
+composite, while nothing composing it lacks one. What that means for tables, forests, colonies,
+institutions and machines is the atlas, and the atlas is a book of its own.
 
 ---
 
@@ -211,7 +211,7 @@ sentence that comes a few lines later says which fact:
 
 > The Self is the knower (or experiencer), and the knower is the Self.[^5]
 
-The parenthesis is the translator's, and it is our word.
+The parenthesis is the translator's.
 
 Earlier in the same book, the text deals with the objection that this chapter has to deal with: that
 some things visibly do not react, and that their stillness is evidence. The passage is about
@@ -367,7 +367,7 @@ the living, and that there is no wall anywhere along the way with the lit rooms 
 There is no scenery. There never was any. The middle distance is full.
 
 And what it is like from inside one of those rooms — why two of them, standing in the same street,
-are standing in two different streets, and why both are right — is the next chapter.
+are standing in two different streets, and why neither of them is the error — is the next chapter.
 
 ---
 

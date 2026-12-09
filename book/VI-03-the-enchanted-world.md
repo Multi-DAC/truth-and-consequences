@@ -195,10 +195,11 @@ Now the honest sentence, and it is uncomfortable in a way worth recording rather
 
 **This book got to its central claim without him.** The framework laid down in Books I through III
 — that what appears is rendered at the point of contact between a perceiver and a ground, that the
-render is jointly caused and is not the ground, that different apertures yield different worlds and
-that all of them are real — is Barfield's argument. It was reached here independently, six decades
-later, by a route that never went through him. And the instrument he used to reach it was the same
-instrument VI.1 and VI.2 run on: **he counted what words used to mean.**
+render is jointly caused and is not the ground, that different perspectives yield different worlds
+and that all of them are real — is Barfield's argument, with his *representation* taken out: the
+render is not a picture of anything. The framework was reached here independently, nearly seven
+decades later, by a route that never went through him. And the instrument he used to reach it was
+the same instrument VI.1 and VI.2 run on: **he counted what words used to mean.**
 
 That convergence is evidence of something and it is worth being exact about what. It is not
 confirmation. Two accounts arriving at one structure from different directions raise the prior that
@@ -242,8 +243,9 @@ sovereignty of individual conscience, by the right to be wrong in private, is do
 wall. It is one of the great achievements. It is also a purchase and not a discovery, and those are
 different things.
 
-*Buffered* is used at III.4 in an unrelated sense — a render delivered slightly ahead of the present,
-as a video buffer runs ahead of playback. Taylor's *buffered self* has nothing to do with that.
+*Buffered* is used at III.4 in an unrelated sense — the refused streaming picture's feed, delivered
+slightly ahead of the present, as a video buffer runs ahead of playback. Taylor's *buffered self*
+has nothing to do with that.
 
 Which lets the chapter's title claim be stated flatly.
 
@@ -301,11 +303,10 @@ about somebody else's render is an accusation, and a card about your own is an i
 > belonging to the object and that is the single feature most in need of explaining.
 > **COMPLEMENTS:** Every tradition in Book V, which trained people to receive rather than to
 > assign. Ethnography, which keeps returning from participatory cultures with reports it can only
-> file as belief. The aesthetic tradition from Kant forward, which is largely a four-century
-> [[OWED: the span from Kant's aesthetics to now, in centuries]] attempt to give the buffered self a
-> legal way to say *the beauty is in the thing*. And, quietly,
-> the practice of the render's own operators, who routinely make private exceptions for art, for
-> landscape and for persons — which is a boundary being respected, not a refutation.
+> file as belief. The aesthetic tradition from Kant forward, which is largely an attempt to give the
+> buffered self a legal way to say *the beauty is in the thing*. And, quietly, the practice of the
+> render's own operators, who routinely make private exceptions for art, for landscape and for
+> persons — which is a boundary being respected, not a refutation.
 > **BOUNDARY:** It holds wherever the question is *how does this work*. It fails wherever the
 > question is *what is this for* or *what does this mean*, both of which it does not answer but
 > **converts** — into a question about who is asking, which is a different question with a
@@ -343,8 +344,8 @@ Reform — the disciplining of ordinary life, the campaign to make every person'
 does the heaviest lifting. They are not competing accounts so much as three grips on the same
 object, and the object is next.
 
-The next chapter is about a technology that put a wall around the inside of a person's head and
-then taught them to prefer it there.
+The next chapter is about a technology that made the wall around the inside of a person's head
+standard and cheap, and then taught them to prefer it there.
 
 ---
 

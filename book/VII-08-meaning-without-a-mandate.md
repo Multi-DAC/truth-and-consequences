@@ -28,9 +28,9 @@ does not buy more than it has.
 
 **There is no summit.** Nothing in the arrangement is a destination that, upon arrival, retroactively
 supplies the point. This has been claimed since Book I and defended at V.9 and V.10, and it follows
-from an argument the reader can check: a metaphysics in which being-the-case requires a vantage
-cannot name the elimination of vantage as its goal. The mystic's union is, on our own axioms, the one
-state in which nothing whatsoever is happening.
+from an argument the reader can check: a metaphysics in which being-the-case for anyone requires a
+vantage cannot name the elimination of vantage as its goal. The mystic's union is, on our own
+axioms, the one state in which nothing whatsoever is happening.
 
 **There is no author.** There is no intender behind the arrangement who meant it. Not a hostile
 absence — a structural one: intending requires a position, positions are what the focusing produces,
@@ -44,24 +44,24 @@ recorded.
 Now the awkward part, and it should be said before the argument rather than after it: **a framework
 standing on much of this book's ground can supply all three of those, and this one refuses them.**
 
-Take a framework of that kind. Its culminating section puts the telos as *to overcome the very
-limitations that define its individuality and return to a state of integrated unity with its
-ground.* That is a summit, and it is the summit this book has refused since Book I, stated under a
-heading reading *Reintegration*. Four subsections later it reverses itself — *the culmination is not
-a terminal state of static reintegration* — and says explicitly that it is refining the traditional
-teleological account. It is. It leaves the earlier statement standing anyway, thesis sentence and
-heading both, which is how a framework ends up holding two positions and citing whichever one the
-local paragraph needs.
+Suppose a framework of that kind. Suppose its culminating section puts the telos as *to overcome
+the very limitations that define its individuality and return to a state of integrated unity with
+its ground.* That is a summit, and it is the summit this book has refused since Book I. Suppose it
+is stated under a heading reading *Reintegration*, and that four subsections later the framework
+reverses itself — *the culmination is not a terminal state of static reintegration* — and says
+explicitly that it is refining the traditional teleological account. It is. Suppose it leaves the
+earlier statement standing anyway, thesis sentence and heading both. That is how a framework ends
+up holding two positions and citing whichever one the local paragraph needs.
 
-**This costs us something worth paying, and the currency is not correctness but originality.** Our
-refusal of the summit is right, and it is not the only road to that conclusion: the same framework's
-reversal arrives there by a different and weaker route — the impulse toward differentiation is as
-eternal as the impulse toward unity, so the oscillation never terminates. That is an argument from
-the perpetuity of a drive. Ours is an argument from what being-the-case requires. Ours is stronger,
-and it should be described as stronger rather than as solitary.
+Our refusal of the summit is right, and it is not the only road to that conclusion: such a
+framework's reversal would arrive there by a different and weaker route — the impulse toward
+differentiation is as eternal as the impulse toward unity, so the oscillation never terminates.
+That is an argument from
+the perpetuity of a drive. Ours is an argument from what being-the-case for anyone requires. Ours is
+stronger, and it should be described as stronger rather than as solitary.
 
-And then the third subtraction, which the same framework does not merely fail to make but actively
-reverses. The same culminating paragraph reads:
+And then the third subtraction, which such a framework does not merely fail to make but actively
+reverses. Suppose the same culminating paragraph reads:
 
 > Every finite experience, no matter how painful or contracted, possesses ultimate meaning and
 > value. It contributes a unique and irreplaceable quality to the cosmic totality, imbuing all of
@@ -69,15 +69,15 @@ reverses. The same culminating paragraph reads:
 
 That is an assignment. *Inalienable purpose* is a mandate in the strict sense — a point that holds
 whether or not anybody occupies a position from which it holds, issued to all of existence by
-nothing in particular. The scope rule forbids it and the forbidding is not a technicality: there is no intender,
-so there is nobody to have imbued anything.
+nothing in particular. The second subtraction forbids it and the forbidding is not a technicality:
+there is no intender, so there is nobody to have imbued anything.
 
-Two chapters ago this same passage was quoted in full and refused on a different charge. VII.5 took
-it apart as a **theodicy** — a justification of suffering assembled out of true steps, which is
+Three chapters ago the same passage was written out in full and refused on a different charge. VII.5
+took it apart as a **theodicy** — a justification of suffering assembled out of true steps, which is
 more dangerous than one assembled out of false ones, and which our framework is better equipped to
 build than a theist is to build the classical kind.[^1] That argument is not repeated here. **What
-is new is that the same six sentences carry a second and separable defect**, and it is worth pausing
-on the fact that they carry two. A culminating paragraph is where a framework tries to do
+is new is that the same four sentences carry a second and separable defect**, and it is worth
+pausing on the fact that they carry two. A culminating paragraph is where a framework tries to do
 consolation and purpose and closure at once, in the register of a coda, where nobody screens
 sentences because everybody is being moved. It is where the unpaid bills come due together. Ours has
 now been to that paragraph twice and taken something different out of it each time.
@@ -118,7 +118,7 @@ tired.
 The tradition that told the reader to invent it is the existentialist one, and it is a great
 tradition that has been right about several things this book depends on. It was right that existence
 is not preceded by an essence, right that bad faith is the appeal to a nature one does not have, and
-right — as the framework of section I concedes, in a passage that is better than the one it
+right — as the framework supposed in section I concedes, in a passage that is better than the one it
 contradicts — that *the boundaries are generative. They create the conditions for experience,
 meaning, and value. Asserting individual existence is not delusion.*[^2]
 
@@ -126,7 +126,7 @@ So where is the fault? Not in the freedom. In the solitude.
 
 **Draw the census card for that tradition, and it names the fault first in its list.** The card
 covers the existential philosophy of suffering — Kierkegaard, Heidegger, Frankl, Weil — and the very
-first entry under its null space reads: *communal suffering (existentialism is almost entirely
+first entry under its null space is: *communal suffering (existentialism is almost entirely
 individualist — Kierkegaard's "single individual," Heidegger's Dasein, Sartre's pour-soi, Camus's
 rebel all face their crises alone; Ubuntu, intergenerational trauma, broken reciprocity are
 invisible).*[^3] Frankl's three pathways to meaning — creative work, experiential encounter, and the
@@ -194,29 +194,31 @@ can be got wrong in a way that a well-functioning practice cannot detect from in
 
 That difference is not academic and it produces a divergent prediction, which is the only reason it
 is worth stating. **On the practice-ecology account, a perfectly functioning set of practices around
-an empty arena is indistinguishable from a healthy one and is therefore fine. On ours it is the
-precise definition of a tunnel** — Book VI's whole subject, and the thing VI.8 said the reader is
-currently inside of. We are committed to there being a difference between a community that has
-restored its practices and a community that has restored its practices around nothing, and to that
-difference being real even where no one inside can see it. That commitment costs us something: it
-means our account can be wrong in a way the functional one cannot. That is not a defect. It is the
-same property being claimed for meaning three sections from now, arriving early.
+an empty arena is indistinguishable from a healthy one and is therefore fine. On ours it is a
+failure of fit that a tunnel hides from inside** — Book VI's whole subject, and the thing VI.8 said
+the reader is currently inside of. We are committed to there being a difference between a community
+that has restored its practices and a community that has restored its practices around nothing, and
+to that difference being real even where no one inside can see it. That commitment costs us
+something: it means our account can be wrong in a way the functional one cannot. That is not a
+defect. It is the same property being claimed for meaning three sections from now, arriving early.
 
 ---
 
 ### The census entry
 
-**Whose:** the mandate-or-nothing dichotomy. It belongs jointly to absurdism and to the theism that
-absurdism was reacting against — *"if there is no God, everything is permitted"* and *"there is no
-God, therefore nothing means anything"* are the same instrument producing its two available
+The entry is for the mandate-or-nothing dichotomy. It belongs jointly to absurdism and to the theism
+that absurdism was reacting against — *"if there is no God, everything is permitted"* and *"there is
+no God, therefore nothing means anything"* are the same instrument producing its two available
 readings. It is also the instrument of every secular disenchantment narrative and of the reader at
-three in the morning. **This is the second card in two chapters whose owners are fierce
-opponents**, and it is worth naming as a kind: VII.7's node instrument is shared by libertarian,
-compatibilist and hard determinist. **In a debate that has run for centuries without moving, the
-parties are the people who agree most — they agree about the instrument, which is why they can
-disagree so precisely about the reading.**
+three in the morning. **This is the second card in two chapters whose owners are fierce opponents**,
+and it is worth naming as a kind: VII.7's node instrument is shared by libertarian, compatibilist
+and hard determinist. **In a debate that has run for centuries without moving, the parties are the
+people who agree most — they agree about the instrument, which is why they can disagree so precisely
+about the reading.**
 
-**Renders:** what it renders superbly. The detection of fake mandates, which is a real and
+**On record:** Collected.
+
+**Sees:** what it renders superbly. The detection of fake mandates, which is a real and
 valuable job. It is excellent at catching an authority that has quietly stopped existing while its
 sentences continue to circulate, excellent on inherited obligation, and correct in its central
 historical claim — the mandate *is* gone, its loss *was* a genuine loss, and the people who tell the
@@ -292,11 +294,11 @@ That should intensify the test rather than dissolve it, and it does. But it also
 fati is *loving*, and here we part from him.
 
 Amor fati is love of **necessity** — the *fatum*, that which had to be. Nothing in our account had
-to be. Nothing was selected, nothing is compelled, and no path is privileged over its neighbours by
-anything at all. So the object of Nietzsche's love does not exist here. What exists is not necessity
-but **actuality** — everything, permanently, without ranking — and the appropriate posture toward
-actuality is not the acceptance of what could not be otherwise. It is orientation within what is all
-equally otherwise.
+to be. Nothing was selected, nothing is compelled, and no path is made more actual than its
+neighbours by anything at all. So the object of Nietzsche's love does not exist here. What exists is
+not necessity but **actuality** — everything, permanently, without ranking — and the appropriate
+posture toward actuality is not the acceptance of what could not be otherwise. It is orientation
+within what is all equally otherwise.
 
 The difference shows up in practice as the difference between endurance and navigation. Amor fati
 is a posture for a being who cannot move: it converts the unbearable into the affirmable, which is
@@ -346,7 +348,7 @@ not need to win it to use his sentence.
 
 *(One link upstream sits Ricoeur, whose narrative identity and whose distinction between the self as
 sameness and the self as self-constancy are the apparatus VII.8's answer and VII.9's problem share.
-He belongs to the next chapter and is pointed at rather than spent here.)*[^8]
+He is pointed at here rather than spent.)*[^8]
 
 ---
 
@@ -355,14 +357,12 @@ He belongs to the next chapter and is pointed at rather than spent here.)*[^8]
 Now the positive account, and it comes down to a single property that the reader can check against
 their own history tonight.
 
-The sharpest statement of the position belongs in the census, as the entry on meaning in an
-inventory of what every framework's null space has in common [[OWED: one decision with VII.5 and
-section I of this chapter: this entry is not in Book IV, and the passage is quoted from a text the
-reader cannot see; house it in the census or state it as a constructed example]]:
+Put at its sharpest, as the entry on meaning in an inventory of what every framework's null space
+has in common, the position reads:
 
 > Shannon information theory explicitly excludes meaning. Physics has no concept of purpose.
 > Mathematics has no concept of significance. Every framework treats meaning as either epiphenomenal
-> or as a category error. [Our] navigational framework — conscious attention as constitutive, not
+> or as a category error. A navigational framework — conscious attention as constitutive, not
 > merely observational — is the assertion that **meaning is a real feature of configuration space,
 > not a projection onto it.**
 
@@ -444,18 +444,15 @@ gets asked about the reader.
 
 ---
 
-[^1]: VII.5, where this same passage is quoted in full and refused as a theodicy under the standing
-prohibition, together with the finding that Book V's dissolution of the *God-shaped* theodicy is a
-narrower alibi than it looks and leaves the mechanical kind untouched.
+[^1]: VII.5, where the same passage is written out in full and refused as a theodicy under the
+standing prohibition, together with the finding that Book V's dissolution of the *God-shaped*
+theodicy is a narrower alibi than it looks and leaves the mechanical kind untouched.
 
-[^2]: The resolution of the mystic–existentialist debate, taken as stated [[OWED: one decision with
-VII.5 and the rest of this chapter: the framework's passages are quoted from a text the reader cannot
-see; state them as constructed examples or give them an owner]]. The Fundamental Oscillation
-(Theorem 16) and its *do be do be do* formulation are VIII.7's.
+[^2]: The resolution of the mystic–existentialist debate, as a framework of that kind would put it.
+The oscillation and its *do be do be do* formulation are VIII.7's.
 
 [^3]: Sartre's *pour-soi*, being-for-itself, from *L'Être et le néant* (1943), reaches this chapter
-inside the census card's own sentence, not from a reading of Sartre: quoted at one remove (through
-the census card). Frankl's
+inside the census card's own entry, not from a reading of Sartre. Frankl's
 three pathways to meaning [[OWED: Frankl's work, edition and page for the three pathways]]. Given by
 doctrine, not quoted.
 

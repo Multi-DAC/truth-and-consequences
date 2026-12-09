@@ -5,8 +5,8 @@
 Everything that could be the case is the case. All of it at once, nothing left over, and nowhere for
 the leftovers to go if there were any.
 
-That is the whole claim. Every other page of this book is a consequence of it, and some of those
-consequences are going to cost you things you were fond of.
+That is the whole claim. Every other page of this book rests on it, and some of what rests on it is
+going to cost you things you were fond of.
 
 **And a word about how this first book talks, because it is not how the rest of it talks.** Book I
 asserts. It will hand you six chapters of flat declaration — *this is the case, and this follows* —
@@ -17,12 +17,12 @@ been-consulted voice of the second book would have produced six chapters of qual
 object the reader had not yet been shown.
 
 **So take Book I as a picture, not a proof, and hold it loosely on purpose.** Every word used here —
-*fullness, focusing, grade, tunnel, still* — is defined again in Book II, where it is given four
-clauses, an ancestor who got part of it right, and a statement of what it forbids. Nothing in this
-first book is asked to survive on its own authority. **It is asked to be clear enough that you can
-tell, later, whether it was paid for.** If a sentence here reads as unearned, that is the correct
-reading of it, and the bill comes later: Book II pays for the words, and III.3 for the claim this
-chapter opened with, that everything that could be the case is the case.
+*fullness, focusing, grade, tunnel, still* — is defined again in Book II, in clauses, with an
+ancestor who got part of it right and a statement of what it forbids. Nothing in this first book is
+asked to survive on its own authority. **It is asked to be clear enough that you can tell, later,
+whether it was paid for.** If a sentence here reads as unearned, that is the correct reading of it,
+and the bill comes later: Book II pays for the words, and III.3 for the claim this chapter opened
+with, that everything that could be the case is the case.
 
 Start with the ocean, because everyone starts with the ocean and it is nearly right. An ocean has a
 shore. The shore is not a failure of the ocean — it is one of the things the ocean is doing, out at

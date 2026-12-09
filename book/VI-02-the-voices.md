@@ -19,7 +19,7 @@ Book One. Achilles has been publicly robbed of Briseis and his hand is on his sw
 poem does not say that he thought better of it. It says Athena came, unseen by anyone else, and took
 him by the hair from behind, and he turned and knew her by her terrible eyes, and put the blade
 back.[^2] That is not a figure of speech in the text's own register. There is no interior deliberation
-narrated, because there is no interior available in which to narrate it. **What we would call
+narrated, because the poem has no word for a mind in which to narrate it. **What we would call
 second thoughts, the poem calls a goddess.**
 
 ---
@@ -133,18 +133,18 @@ There is a deeper problem, and it is the one that decides how the claim must be 
 hypothesis is about interiority, and interiority leaves no trace.** All the evidence there will ever
 be is textual, indirect, and compatible with a literary explanation. That does not make Jaynes wrong.
 It makes his claim one that cannot be settled by the accumulation of the kind of evidence it admits —
-which is a specific epistemic condition, and it has a name in this book: it is a claim whose
-mechanism is **open**, permanently, not pending.
+which is a specific epistemic condition, and it has a plain name: it is a claim whose
+mechanism is **undecided**, permanently, not pending.
 
 **And here is the sentence this chapter is really for, because a reader who has followed VI.1 will
 have started to worry.** Nothing in Book VI's argument depends on Jaynes being right. Not the era
 sequence, not the mechanism, not the thesis. **The work he was going to do was already done, four
-pages ago, by a word-count.** The lexicon shows a differently-furnished render and it shows it without
-any hypothesis about hallucination at all. If the bicameral mind is wholly false — if Jaynes made a
-category error out of a genre difference and built four hundred pages on it — the *Iliad* still has
-no word for the mind, decisions still arrive with faces on them, and the sea is still wine-dark.
-**The load-bearing claim and the spectacular claim are not the same claim, and this book's whole
-credibility depends on never letting them merge.**
+pages ago, by a word-count.** The lexicon supports the reading of a differently-furnished render and
+it supports it without any hypothesis about hallucination at all. If the bicameral mind is wholly
+false — if Jaynes made a category error out of a genre difference and built four hundred pages on it
+— the *Iliad* still has no word for the mind, decisions still arrive with faces on them, and the sea
+is still wine-dark. **The load-bearing claim and the spectacular claim are not the same claim, and
+this book's whole credibility depends on never letting them merge.**
 
 ---
 
@@ -174,10 +174,10 @@ evidence stops being able to decide. **Three claims, three footings, three diffe
 The failure that produces both adoption and the tag is the same failure: treating them as one claim
 and then either accepting or rejecting the bundle.
 
-**Two: say where the mechanism is open, in the open, at the moment you use the claim** — not in a
-footnote, not in a caveat paragraph at the end that the reader has already learned to skip. It is
-open here. It will not close. A reader who understands *why* it will not close has been given
-something more useful than a verdict.
+**Two: say where the mechanism is undecided, in the open, at the moment you use the claim** — not in
+a footnote, not in a caveat paragraph at the end that the reader has already learned to skip. It is
+undecided here. It will stay undecided. A reader who understands *why* it will stay undecided has
+been given something more useful than a verdict.
 
 **Three: name what would change it.** For the load-bearing claim: a language with a rich unified-mind
 vocabulary whose speakers nonetheless narrate their decisions as external commands, or the reverse —
@@ -249,9 +249,9 @@ world in which gods spoke became a world in which one thinks and hopes.
 
 That is not obviously a gain, and the chapter will not call it one. It is a change in the filter
 stack, and every change in a filter stack buys sight with blindness. What was bought is the
-interior — the thing this book is written in and for, the thing that made deliberation and doubt and
-private conscience possible. What was sold is harder to name from in here, which is precisely what
-makes it a null space rather than a loss anyone mourned.
+interior — the thing this book is written in and for, the place where deliberation and doubt and
+private conscience are had as one's own. What was sold is harder to name from in here, which is
+precisely what makes it a null space rather than a loss we can mourn.
 
 The next chapter goes to the era where what was sold was still, in one particular corner of the
 world, in stock.

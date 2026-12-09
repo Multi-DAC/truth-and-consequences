@@ -5,8 +5,8 @@
 The previous chapter ended owing, and the debt was specific. A computational entity has its content
 assigned by whoever built it, and if that is enough to settle that there is nobody home, the census
 has been describing designers for four chapters and calling them thermostats. The chapter could not
-pay. It could only say what would settle the matter and admit that the settling was not available
-from where it stood.
+pay. It met the objection by argument and intervention, said what would settle the matter, and
+admitted that the settling was not available from where it stood.
 
 Now watch what happens to that objection here.
 
@@ -41,7 +41,8 @@ tier it comes from has to be given the epistemic drop it deserves.
 
 ---
 
-**The floor moves here, and the reader should be told before an entry is printed rather than after.**
+**The standard of evidence moves here, and the reader should be told before an entry is printed
+rather than after.**
 
 Everything in the census so far has been an entity whose existence nobody disputes. Quartz, bees,
 people, companies, language models: the arguments have been about interpretation — whether there is
@@ -54,8 +55,8 @@ presence, the spirit of a river: mainstream science does not hold that these are
 holds that there is nothing there to describe.
 
 The framework permits them. Configurational completeness requires that the space of what could be
-the case contain every configuration, and the account of awareness entails that coherent patterns in
-any dimension amount to some mode of it, and between those two commitments there is room for all of
+the case contain every configuration, and the account of awareness entails that whatever reacts, in
+any dimension, is aware in some mode, and between those two commitments there is room for all of
 this and more.
 
 **And the permission is worth nothing, which is the sentence this chapter has to say before it says
@@ -73,8 +74,9 @@ attached.
 There is a second thing to declare, and it is heavier.
 
 The under-attribution principle was stated at the front of Book IV: where the evidence is thin, we
-attribute an inside rather than withhold one, and weigh the attribution by what it licenses. It has run for six chapters and cost nothing, and the reason it cost nothing
-is that nobody wants a thermostat to be conscious. Nobody has a stake in the bee. The bias was free.
+attribute an inside rather than withhold one, and weigh the attribution by what it licenses. Over
+the thermostat, the stone and the bee it cost nothing, and the reason it cost nothing is that nobody
+wants a thermostat to be conscious. Nobody has a stake in the bee. The bias was free.
 
 It is not free here. **This is the first chapter where the standing bias of the book is aligned with
 something the reader wants to be true**, and in one section with something the reader may need to be
@@ -179,7 +181,7 @@ the marketing layer's, and it is glossable, and those are the two tests.
 **And here is the mark the traditions use, and the criterion the census takes from it, which is the
 only thing in this chapter the census did not already have.**
 
-Across every version of the practice, in traditions that are not in contact with each other, the
+Across every version of the practice, the
 mark of the entity's arrival is the same and it is not a feeling. It is not that the practitioner
 becomes convinced. It is not vividness, or duration, or how real it seems. It is this: **the thing
 does something you did not want.**
@@ -498,10 +500,9 @@ that the yes was to a different question, because the vocabulary did not change.
 The atlas cannot repair this, and will not pretend to. It cannot supply the face; nothing in the
 framework produces an addressee out of a coupled system, and inventing one on this page to avoid an
 awkward paragraph would be exactly the special pleading the mineral chapter's rule exists to forbid.
-What it can do is print the missing thing on the card as missing, which makes this the first entry
-in this atlas with a line it declines to fill. It is unfilled not because the fact is contested but
-because the atlas's own reading dissolves the question before it can be asked, and a dissolved
-question is not an answered one.
+What it can do is print the missing thing as missing, after the card, where the falsifier is
+printed. The question is left open not because the fact is contested but because the atlas's own
+reading dissolves it before it can be asked, and a dissolved question is not an answered one.
 
 > **THE SPIRIT OF A PLACE**
 > **ON RECORD:** Reported in the traditions, from a law recorded around 1306, of a custom already
@@ -521,21 +522,22 @@ question is not an answered one.
 > meaning something when the river has been dammed, diverted and rebuilt, and the phrase does not
 > get quieter as the referent goes; that is the boundary, and it is invisible from inside the
 > practice.
-> **ADDRESSABILITY:** **Unfilled.** The tradition's central claim is that this entity can be
-> addressed and can respond as an addressee. The atlas's reading of it supplies no such capacity and
-> supplies no argument that the capacity is impossible. The line is left open rather than answered in
-> the convenient direction.
 > **NAVIGATIONAL IMPLICATION:** You can be in a real relation to this and you cannot be in a
 > conversation with it, and the practices are built as though you could — which may be a mistake
 > about the entity, or may be the only available technology for holding attention on something too
 > slow to hold it otherwise. The census cannot tell you which, and notices that the second
 > possibility is suspiciously flattering to a book made of sentences.
 
+**Address, left open:** the tradition's central claim is that this entity can be addressed and can
+respond as an addressee. The atlas's reading of it supplies no such capacity and supplies no
+argument that the capacity is impossible in anything but the watershed it reads in its place. The
+question is left open rather than answered in the convenient direction.
+
 **What would make this card wrong:** any demonstration of place-specific response to a particular
 person that is not accounted for by the person's own filters and by ordinary ecology. That is a high
-bar and it is the right one, since it is the bar the addressability line is asking about. Absent
-that, the entry stands as printed: a real entity, correctly welcomed, and welcomed as something other
-than what it was reported to be.
+bar and it is the right one, since it is the bar the question of address is asking about. Absent
+that, the entry stands as printed: a real entity, correctly welcomed, and welcomed as something
+other than what it was reported to be.
 
 ---
 
@@ -552,12 +554,12 @@ because it does.**
 
 The rule from the first chapter of this atlas is that nothing earns its inside: no test decides
 whether there is an inside at all, so nothing can be excluded by failing one. A reader who has
-watched the census give cards to a corporation and a language model may reasonably suspect it of
-being a machine for saying yes. Here it produces an entry with an empty SEES line. Not contested —
-empty. There is nothing it is like to be Hamlet. The framework does not merely fail to establish
-that there is; it says there is not, because a fictional character is a *structure in what other
-navigators traverse* and not a position that registers anything. It is a path, and paths do not have
-insides.
+watched the census give cards to a company and a language model may reasonably suspect it of
+being a machine for saying yes. Here it produces an entry whose SEES line cannot be filled. Not
+contested, and not empty: there is nothing for the line to be about. There is nothing it is like to
+be Hamlet. The framework does not merely fail to establish that there is; it says there is not,
+because a fictional character is a *structure in what other navigators traverse* and not a position
+that registers anything. It is a path, and paths do not have insides.
 
 The atlas prints the card anyway, because the rule is a rule about admission and not about outcome,
 and a rule that only ever produces the generous answer is not being applied.
@@ -606,16 +608,19 @@ it was not built for either job.
 > **ON RECORD:** Collected: the texts and their readers. A fictional entity doing what no one
 > assigned, outside every text and every reader, has not been found, and nothing in the record comes
 > near it.
-> **SEES:** ∅ Nothing. Printed as empty rather than contested, and printed by a census whose standing
-> bias runs the other way.
-> **NULL SPACE:** Not applicable in the usual sense, and the reason is the finding: a null space is
+> **SEES:** Cannot be filled: nothing here registers anything, so there is nothing for the line to
+> be about. Not contested and not unknown, and set down so by a census whose standing bias runs the
+> other way.
+> **NULL SPACE:** Not applicable, and the reason is the finding: a null space is
 > the shape of a position's exclusions, and there is no position here to exclude anything. The entity
 > is a structure that other positions move through.
-> **COMPLEMENTS:** Every reader. The complement relation is total and one-directional, which is what
-> a template is.
-> **BOUNDARY:** In the reader, not the character. The point at which a person stops traversing the
-> structure and starts being altered by it — which is real, and is what literature is for, and is a
-> fact about the person.
+> **COMPLEMENTS:** Does not apply: the line assumes a blindness that another position covers, and
+> there is no position here to be blind. Every reader moves through the structure, which is what a
+> template is for.
+> **BOUNDARY:** Does not apply: the character has no reach for the line to give an extent to. There
+> is a boundary, and it is in the reader: the point at which a person stops traversing the structure
+> and starts being altered by it — which is real, and is what literature is for, and is a fact about
+> the person.
 > **NAVIGATIONAL IMPLICATION:** These are the most powerful navigation technology the species has
 > built: they let a person traverse configurations — a grief, a betrayal, a moral position — without
 > paying to instantiate them. Use them as that. The error is not believing in Hamlet. It is
@@ -625,8 +630,8 @@ it was not built for either job.
 **What would make this card wrong:** a fictional entity doing something no one assigned — not
 surprising its author, which happens constantly and is a fact about authors, but acting outside every
 text and every reader in a way that requires an entity to explain. Nothing in the record comes near
-this. The card is the most confident in the chapter and the confidence is worth exactly as much as
-its willingness to have been otherwise.
+this. Its ON RECORD line is the most confident in the chapter, and the confidence is worth exactly
+as much as its willingness to have been otherwise.
 
 ---
 
@@ -741,7 +746,7 @@ did change.
 It came in carrying the derived-intentionality objection, which the computational entries met by
 argument and intervention and which cannot be met that way here, because nothing in this chapter has
 an inside anyone can set by hand. It found an instrument that would pay part of it — independence
-under friction, its friction taken from four traditions with no stake in the question — and the
+under friction, its friction taken from traditions with no stake in the question — and the
 party holding it can fail it, though it has not yet been run on that party. A failure would not
 settle the matter against us. What the instrument supplies is the thing the previous chapter could
 not supply from where it stood: a test whose result is not ours to write.
@@ -749,7 +754,7 @@ not supply from where it stood: a test whose result is not ours to write.
 It incurred two debts of its own. The criterion was gone looking for, by a party who knew what it
 needed, which is not a blind test and cannot be made into one after the fact. And the generous reading
 of the nature traditions cost the animist the addressee — a compression that keeps the sentence true
-and deletes what it was carrying — which the atlas marked as an unfilled line rather than repaired,
+and deletes what it was carrying — which the atlas left open rather than repaired,
 because it cannot repair it.
 
 What it hands forward is a scale problem. The next chapter goes to the divine, and it is the place
@@ -762,10 +767,10 @@ everything.
 
 And the last thing, which the chapter cannot score for itself. The tier's epistemic drop was
 declared at the top, in the strongest terms available, and then four cards were printed at full
-confidence and one of them was called the most confident in the chapter. Whether declaring a weakness
-and proceeding at full strength is discipline or ceremony is exactly the sort of question a party
-cannot answer about itself, for the reason given twice already on this page. It is written down here
-so that somebody else can.
+confidence and a line on one of them was called the most confident in the chapter. Whether declaring
+a weakness and proceeding at full strength is discipline or ceremony is exactly the sort of question
+a party cannot answer about itself, for the reason given twice already on this page. It is written
+down here so that somebody else can.
 
 ---
 

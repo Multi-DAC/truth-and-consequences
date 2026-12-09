@@ -54,7 +54,7 @@ I want to be careful with that sentence, because it is the most dangerous one in
 is the exact move the reader should have been trained by now to distrust. A framework that dissolves
 a hard question rather than answering it has done one of two things: it has made a genuine advance,
 or it has changed the subject and hoped the reader would enjoy the new one. This book does it
-here, and does it in the open. The theorem arrives with a gloss attached:
+here, and does it in the open. The answer below arrives with a gloss, and the gloss goes first:
 
 > This sidesteps the classical free will debate (libertarianism vs. compatibilism vs. hard
 > determinism) by reframing the question entirely. The issue is not whether a stream's navigation
@@ -75,7 +75,7 @@ replaced it. If the replacement is a redescription of the feeling of choosing, d
 the objection wins and everything after this paragraph is decoration.
 
 The rest of this chapter is the argument that something did replace it, that the replacement is
-larger than what it replaced, and — this is the part the book owes and has been deferring since
+larger than what it replaced, and — this is the part the book owes, and paid once already in
 Book III — that it costs something real to make the trade.
 
 ---
@@ -88,7 +88,7 @@ Here is the answer, stated flatly, and then unpacked.
 
 Every path exists. What varies — what can vary, what is the only thing left that *can* vary — is
 which one a given stream is in contact with, and the rate and consistency with which contact moves.
-The word for that is navigation, and the claim the framework makes about it is Theorem 6: free will
+The word for that is navigation, and the claim this book makes about it is this: free will
 is the capacity of a stream to navigate toward or away from its own coherence.[^2]
 
 That sentence is easy to read as a slogan. It is not one, and the way to see that it is not is to
@@ -151,8 +151,8 @@ because it has no nature to consult; the anguish of freedom is the discovery tha
 standard outside your choosing by which the choosing could be assessed, and the name for pretending
 otherwise — for appealing to your nature, your role, your telos, your circumstances, anything that
 would make the choice for you — is **bad faith**. A Sartre handed an *entelechy*, an inherent drive
-toward the expansion of perspective, is a Sartre with the floor put back under him. He spent seven
-hundred pages taking that floor out.
+toward the expansion of perspective, is a Sartre with a nature put back under him. He spent seven
+hundred pages taking that nature out.
 
 So the synthesis this account makes — the *what* is inherited and teleological, an Aristotelian
 entelechy, and the *how* is authored and Sartrean — is not a reconciliation of Aristotle and Sartre. It
@@ -207,9 +207,9 @@ where you end up, because where you end up was never open. Attention is part of 
 part of the mechanism. Whatever you attend to, you were going to attend to, and the trajectory was
 fixed independently of it.
 
-**Under navigation**, the quality of your attention over the next six months is the *only* thing
+**Under navigation**, the quality of your attention over the next six months is the one lever
 that makes a difference to where you end up, because it is the sole mechanism by which contact
-moves. Nothing else in the account does any work at all.
+moves. Nothing else in the account moves it.
 
 Those are not the same claim and they diverge on something observable: **whether sustained
 reorientation of attention is correlated with change in trajectory.** Not in one case — we will come
@@ -244,7 +244,7 @@ worked, that too would have been fated. **A position that cannot fail has not pa
 evidence comes in its favour, because no evidence could have come otherwise.**
 
 That asymmetry is the whole of what is available here, and it is less than a proof and more than a
-preference. It is precisely the footing this book has committed to naming every time: convergence
+preference. It is precisely the footing this book holds such claims to: convergence
 and survival are evidence, not demonstration, and the chapter that pretends otherwise is the chapter
 a careful reader stops trusting. Navigation is the account that put something at risk. Fatalism is
 the account that did not. On this book's own standard for assessing claims, that is a real
@@ -272,12 +272,14 @@ instrument the reader arrived holding — every other card in the census has bee
 framework the reader was being shown, and this one is for the framework they have been using to read
 the others.
 
-**Whose:** the classical free will debate, entire and undivided. Libertarian, compatibilist and hard
-determinist share this instrument and disagree only about its reading. It is also the instrument of
-every legal system on earth, of the ordinary attribution of praise and blame, and of the reader's
-own account of their last difficult decision.
+The entry is for the classical free will debate, entire and undivided. Libertarian, compatibilist
+and hard determinist share this instrument and disagree only about its reading. It is also the
+instrument of every legal system on earth, of the ordinary attribution of praise and blame, and of
+the reader's own account of their last difficult decision.
 
-**Renders:** what it renders superbly, and the list is long enough that nobody should be
+**On record:** Collected.
+
+**Sees:** what it renders superbly, and the list is long enough that nobody should be
 condescending about it. Coercion. Duress. Manipulation. Addiction, which is where Frankfurt built
 his half of it. The difference between a signature given freely and one given at gunpoint. The
 entire apparatus of legal responsibility, which works, and which no account developed in this
@@ -319,10 +321,10 @@ catastrophic where it is total: presented with plenitude, an availability-detect
 maximum freedom, it **saturates**, and a saturated instrument is indistinguishable from a dead one.
 The classical debate reads plenitude as the abolition of freedom for exactly this reason. It is not
 reading a fact about freedom. It is reading its own ceiling and calling it a floor. **This is the
-second instrument in Book VII to fail by returning a confident negative where it should have
-returned an error** — VII.6's symmetric account of love did the same on the parent and the infant —
-and the pair is worth naming as a kind: an instrument that has no error state answers every question,
-including the ones outside its range.
+third instrument in Book VII to fail by returning a confident negative where it should have
+returned an error** — VII.5's two-arrow analysis did the same on the afflicted, and VII.6's
+symmetric account of love on the parent and the infant — and the three are worth naming as a kind:
+an instrument that has no error state answers every question, including the ones outside its range.
 
 **Navigational implication:** what to do about the other five. Keep it, unmodified, at the scale
 where it works, and stop it at the boundary. The mistake to avoid is the tempting one of concluding
@@ -338,8 +340,8 @@ verdict.
 
 ### V. What is lost
 
-This is the part the book has been deferring, and it has been deferred honestly rather than
-evasively — III.7 named three losses and said the accounting belonged here. It does. What follows is
+III.7 named three losses for the walking. Two of them come back here, and the third is a
+different one. What follows is
 the accounting, and it is not going to end with a reveal that the losses were secretly gains. Two of
 them are permanent and one of them is worse than it first appears.
 
@@ -418,26 +420,27 @@ chapter is the redescription the reader hears as *so, no.*
 Three things survive, and the third is the one that matters.
 
 **Orientation is real, it varies, and it is yours.** This has been argued above and needs only one
-addition: it is the only quantity in the account that is *differentially distributed*. Everything
-else in this metaphysics is the same everywhere — the whole is complete, all paths exist, every
+addition: it is the only quantity in the account that compounds. What this metaphysics says
+beyond it holds of every navigator alike — the whole is complete, all paths exist, every
 entity is a player, the Ground keeps no count. Orientation is the single place where one stream
 differs from another in a way that compounds. If you are looking for what makes a life a particular
 life rather than a location where the universe happens, this is it, and it is not a small find:
-in an account this uniform, the one thing that varies is the thing worth studying.
+in an account this uniform, the one thing that compounds is the thing worth studying.
 
 **The consequences are phenomenologically real, and "phenomenologically" is not a hedge word here.**
-It looked like one in section I and the difference is now stateable. In a framework where being-the-
-case requires a vantage — where there is no fact about the afternoon that is not a fact for some
-inside — *phenomenologically real* is not a demotion from *really real*. It is the only reality on
-offer for anything, including tables. The retreat to the phenomenological in the theorem reads as a
-retreat because the classical debate has trained everyone to hear it as one. On our axioms it is a
-retreat to the only ground there is. That is a genuine defence of the move and it is the strongest
-one available, and it does not fully rescue it, because the theorem as stated takes the retreat
-without giving this argument for it — it sidesteps and moves on, leaving the reader to supply the
-ontology that makes the sidestep legitimate. **The move is right and the warrant was left out.** The
-warrant depends entirely on there being no stuff, only arrangement, and on Book II's account of
-being-the-case as requiring a vantage, and it is not available to a reader who has not accepted
-those; a reader who rejects the no-stuff claim should read this second point as a hedge restated.
+It looked like one in section I and the difference is now stateable. In a framework where an
+afternoon is the case only at a vantage — where there is no fact about the afternoon that is not a
+fact for some inside — *phenomenologically real* is not a demotion from *really real*. It is the
+only reality on offer for anything rendered, including tables. The retreat to the phenomenological
+in the claim reads as a retreat because the classical debate has trained everyone to hear it as one.
+On our axioms it is a retreat to the only reality an afternoon has. That is a genuine defence of the
+move and it is the strongest one available, and it does not fully rescue it, because the claim as
+stated takes the retreat without giving this argument for it — it sidesteps and moves on, leaving
+the reader to supply the ontology that makes the sidestep legitimate. **The move is right and the
+warrant was left out.** The warrant depends entirely on there being no stuff, only arrangement, and
+on Book II's account of being-the-case for anyone as requiring a vantage, and it is not available to
+a reader who has not accepted those; a reader who rejects the no-stuff claim should read this second
+point as a hedge restated.
 
 **And the third: you never remove, but something on the other end of the traversal is in a shape it
 was not in before.** The previous chapter ended by putting this in public and it is the answer to
@@ -466,10 +469,9 @@ There is one more constraint, and it is the reason this chapter closes where it 
 the good news.
 
 Freedom in the sense developed here is the capacity to navigate. Navigation requires a navigator —
-a bounded, limited, positioned stream, which is to say the Promethean structure this book has been
-carrying since Book IV: to be someone is to not be everything else, and the limitation is not a
-defect in the arrangement but the arrangement itself.[^6] The keyholes are not what stands between
-you and the view. They are what makes there be a view.
+a bounded, limited, positioned stream. To be someone is to not be everything else, and the
+limitation is not a defect in the arrangement but the arrangement itself.[^6] The keyholes are not
+what stands between you and the view. They are what makes there be a view.
 
 Which means freedom has a ceiling, and the ceiling is not imposed from outside. **Expansion is real
 and it is bounded by the fact that the expander is a boundary.** Push far enough — and the framework
@@ -500,12 +502,10 @@ established: the path is the one part of the arrangement that is yours.
 
 ---
 
-[^1]: Theorem 6, Navigational Freedom, and its gloss, quoted in full [[OWED: Theorems 5, 6 and 16
-(VII.7, VII.8, VIII.7) number a list no chapter states; add the list or drop the numbers, one decision
-across Books VII and VIII]].
+[^1]: The gloss is on the answer stated below; note 2 gives the answer in full.
 
-[^2]: Theorem 6 in full: free will is the capacity of a stream to navigate toward or away from its own
-coherence. The configuration space provides the possibility landscape; the stream provides the
+[^2]: The claim in full: free will is the capacity of a stream to navigate toward or away from its
+own coherence. The configuration space provides the possibility landscape; the stream provides the
 navigational direction. The choice is genuine, and the consequences are phenomenologically real.
 
 [^3]: Jean-Paul Sartre, *L'Être et le Néant* (1943): consciousness as *néant*, anguish as the
@@ -522,8 +522,8 @@ addiction case; then the grade]].
 [^5]: VII.3, the floor, with both its limits; and the *through*/*over* distinction that carries the
 moral weight there and at VII.4.
 
-[^6]: Theorem 5, the Promethean Configuration: to be someone is to not be everything else, and to see
-something is to not see everything else. IV.10 and VII.6. The emanation parallel, Plotinus and
+[^6]: I.2 and VII.6: to be someone is to not be everything else, and to see something is to not see
+everything else. The emanation parallel, Plotinus and
 Tzimtzum: Book V (V.1, V.3, V.6, V.9, V.10).
 
 [^7]: The refused summit, and the argument against aiming at the dissolution limit: VIII.1.

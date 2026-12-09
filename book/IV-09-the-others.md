@@ -269,8 +269,8 @@ The boundary entities are the ones seen often and never once collected: Sasquatc
 yeti, the orang pendek. Of all the populations in this chapter they make the plainest claim. The
 claim is an animal: large, bodily, living in known places. That is why their record can be checked,
 since large animals in known places are exactly what modern methods find, and it is why this card's
-first line, alone in the chapter, reports a search. The difference is in what the entry claims, not
-in the standard it is held to.
+first line, alone in the chapter, reports a search for the entity itself. The difference is in what
+the entry claims, not in the standard it is held to.
 
 Not every report of them describes an animal, and the people whose word "Sasquatch" is describe
 more. The word, in the Sts'ailes account, is "an anglicised pronunciation of Sa:sq'ets, a Sts'ailes

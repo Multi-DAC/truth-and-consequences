@@ -36,15 +36,15 @@ about it. On this reading the interesting fact is linguistic, the underlying rea
 and everything the last four books of this work have been building is a long way of saying that
 people describe things differently, which nobody disputed.
 
-That reading is coherent, and this book cannot take it, and the reason is not preference. It is that
-the reading has already been ruled out — not here, and not by argument about Homer, but three books
-ago and mechanically.
+That reading hangs together, and this book cannot take it, and the reason is not preference. It is
+that the reading has already been ruled out — not here, and not by argument about Homer, but three
+books ago and mechanically.
 
 II.2 established that a world is rendered at the point of contact, and that the rendering requires
 two things: something given, and a set of expectations that meets it. II.3 defined a perspective as
 a position from which some differences can be registered and others cannot — and said nothing about
-how large a thing may hold one. III.6 established that the expectations are a *stack* — layered,
-installed, and specific — and that what the stack does not have a filter for does not arrive absent,
+how large a thing may hold one. III.6 established that the expectations are a *stack* — ordered,
+installed, and specific — and II.3 that what a perspective cannot register does not arrive absent,
 it arrives *not at all*, with no gap where it would have been.
 
 An era is II.3's cut made by a civilisation instead of by a person, and left in place for four
@@ -132,13 +132,13 @@ eyes open.
 The most ambitious map of this history was drawn by Jean Gebser, a German-born cultural philosopher
 who spent the middle of the twentieth century arguing that human consciousness has moved through a
 succession of *structures* — not a ladder of getting cleverer, but a sequence of differently
-configured apertures.[^2] What earns him the base of this book rather than a footnote is that he
+configured perspectives.[^2] What earns him the base of this book rather than a footnote is that he
 organised the sequence along a single axis, the *degree of perspectivity*, and that axis is this
 work's own.
 
 Walk it quickly, because the shape is the argument.
 
-The **archaic** structure sits at nearly zero perspectivity — barely an aperture, the stream hardly
+The **archaic** structure sits at nearly zero perspectivity — barely a perspective, hardly
 differentiated from what it is immersed in. The **magical** is the first real narrowing: spaceless,
 timeless, egoless, and governed by the logic every later age would file under superstition — *like
 affects like, the part touches the whole*. The **mythical** adds a dimension and turns polar and
@@ -149,10 +149,10 @@ structure that learned to draw in vanishing-point perspective and to do science,
 we swim in — so completely that its inhabitants take it for sight as such rather than for one
 configuration of sight. Gebser's fifth, the **integral** or aperspectival, is not a nostalgic return
 to magic; it is the whole spectrum held at once and transparently — *diaphanously*, his word — so
-that the earlier structures become apertures one can use rather than prisons one is kept in.
+that the earlier structures become resources one can draw on rather than prisons one is kept in.
 
 That last one is the census discipline of Book IV restated as a stage of history: the mind that can
-hold many keyholes and be captured by none. It is also the most suspicious item on the list, for a
+hold many keyholes. It is also the most suspicious item on the list, for a
 reason worth naming now rather than letting a reader find it: it is the stage Gebser was writing
 from, and every scheme of historical stages ever proposed has placed its author at the summit. Hold
 it loosely. Nothing in this book depends on the integral structure being real. What the book depends
@@ -160,20 +160,21 @@ on is the first four being *different*, and that is a far cheaper claim.
 
 Gebser gives one thing here that nothing else does, and it is the hinge. Read through the
 render-at-contact mechanism, the magical structure's logic stops being an error to correct and
-becomes a phenomenology to decode. An aperture at low perspectivity and high participation has not
+becomes a phenomenology to decode. A perspective at low perspectivity and high participation has not
 yet installed the hard line between self and world that the rational structure takes as given. For
-such an aperture, registration genuinely *is* participation — felt from inside as literal causal
+such a perspective, registration genuinely *is* participation — felt from inside as literal causal
 connection, because at that grain, for that navigator's world, it very nearly is. The magician
 acting on a likeness to act on the thing is not making a mistake about a rational-structure world.
-He is operating a differently-grained aperture in which the boundary that would make it a mistake
-has not been installed.
+He is working from a differently-grained perspective in which the boundary that would make it a
+mistake has not been installed.
 
-And the discipline on that decode is exact, so it is stated here, where the book first uses it: **it
+And the discipline on that decode is exact, so it is stated here, where Book VI first uses it: **it
 explains the magical worldview through the framework — same construction, different grain — without
 endorsing sympathetic causation as a fact about the shared physical world.** Held as phenomenology,
 it is solid. It is what V.1 means by *magic works on the render*. Pushed one inch past that, into
 *therefore magic works on the shared physical world*, it is the credulity trap this entire book was
-built to avoid. The line is drawn here, in the open, and Book VI.3 and V.7 are both held to it.
+built to avoid. It is the line V.7 drew, stated here in the open, and Book VI.3 is held to it as V.7
+is.
 
 ---
 
@@ -259,11 +260,11 @@ the beginning of its inventory rather than the end.
 
 Seven chapters follow. The voices that spoke to people and then stopped. The world that had the
 numinous in it as a plain feature rather than as a belief. The silent reader, and the private
-interior that came with him. Broadcast, and the first filter stack installed at scale. The
+interior that came with him. Broadcast, and the decades when the number of stacks collapsed. The
 algorithmic render, which is the genuinely new thing, because it edits itself against you. Then a
 discipline for holding all of this without holding nothing, and its price.
 
-And at the end, the tunnel you are in, which is the only one you can check.
+And at the end, the tunnel you are in, which is the only one you can get checked.
 
 We begin where the record is loudest and the mechanism most contested: with a claim that people once
 heard their own thoughts as voices from outside, obeyed them, and built the first cities under

@@ -33,8 +33,9 @@ generalized agnosticism, not agnosticism about God alone but agnosticism about e
 Credit at full strength, on three counts, and each one is something this book needs.
 
 He saw that the target was not belief. A model is not a proposition you hold at a distance and
-revise when argued with; it is the thing the arguing happens inside. That is II.2's render in
-different vocabulary, and he had it two decades before this book's authors were literate.
+revise when argued with; it is the thing the arguing happens inside. That is II.5's tunnel, under
+a word II.5 cut from his sentence, and he had it two decades before this book's authors were
+literate.
 
 He saw that a model is invisible in proportion to how well it works. The models you can list are
 not the ones doing the damage. The ones doing the damage arrive as *the way things are*, and the
@@ -117,15 +118,14 @@ claim about structure — that a disjunction can hold at a position where neithe
 which is a statement about what is the case, not about how confident anyone should feel.
 
 This book takes the correction and declines the borrowing entirely, and it says so under the rule
-that governs this move. **The rule is invoked here explicitly**, for the fourth time in this book and
-the first time in Book VI that it is written down rather than merely performed: a conclusion may be
-adopted while its proposed mechanism is refused, provided the refusal is stated. VI.2 declined
-Jaynes's neurology and kept his observation. VI.3 refused Barfield's convergence as confirmation
-and kept his phenomenon. VI.4 declined McGilchrist's hemispheres and kept his two-worlds
-conclusion. Here the pattern runs on a friendly source rather than a rival: **the discipline of
-holding models loosely does not need quantum mechanics and is not improved by it.** It stands on
-its own as an epistemic practice, and the physics was decoration — expensive decoration, since it
-imported an attribution that does not survive checking.
+that governs this move. **The rule is invoked here explicitly**, as VI.4 and VI.5 invoked it: a
+conclusion may be adopted while its proposed mechanism is refused, provided the refusal is stated.
+VI.2 declined Jaynes's neurology and kept his observation. VI.3 refused Barfield's convergence as
+confirmation and kept his phenomenon. VI.4 declined McGilchrist's hemispheres and kept his
+two-worlds conclusion. Here the pattern runs on a friendly source rather than a rival: **the
+discipline of holding models loosely does not need quantum mechanics and is not improved by it.** It
+stands on its own as an epistemic practice, and the physics was decoration — expensive decoration,
+since it imported an attribution that does not survive checking.
 
 That is the diagnostic, and it generalises well beyond this one phrase. **When a practice needs
 borrowed authority, look at what the borrowing is doing.** In the real version of model
@@ -161,8 +161,8 @@ emotive behaviour therapy in the 1950s partly out of general semantics, adopted 
 some of its main books in it, and said flatly that REBT "has favored E-Prime more than any other
 form of psychotherapy."[^8] Ellis also recorded that the constraint interferes with readability. The clinical case is the strongest case, and it is easy to feel from
 inside. *I am depressed* installs a permanent identity. *I have felt depressed since March* has a
-start date, an observer and an implied end. The first is a report about what you are; the second is
-a report about what has been happening, which is the only kind of report there could have been.
+start date, a perspective and an implied end. The first is a report about what you are; the second
+is a report about what has been happening, which is the only kind of report there could have been.
 
 That is real. Anyone who has done it on their own sentences knows it is real. And it is the last
 uncomplicated thing this chapter has to say about it.
@@ -223,7 +223,7 @@ contestable, and the sentence is now marginally worse English. Run it the other 
 that deserves catching: *he is a liar* becomes *he lies habitually*, which is the same
 identification with a frequency claim bolted on and a defence pre-emptively removed. Where the ban
 does work, look at what did the work. *I am depressed* improves not because *am* left but because
-its replacement smuggled in a date and a first-person observer. **Korzybski already had a name for
+its replacement smuggled in a date and a perspective. **Korzybski already had a name for
 that operation — dating and indexing — and it requires banning nothing.**
 
 The honest verdict, stated as a footing rather than a verdict: E-Prime buys a small, real,
@@ -401,7 +401,7 @@ advance what would defeat it, gone and looked, and either paid or been vindicate
 experimental sciences at their best, and their pre-registration machinery exists precisely because
 the settled and its counterfeit are hard to tell apart from inside. A tradesman, whose work is
 inspected by gravity. Anyone who has been wrong at cost and can describe the bill. **This complement
-is the cheapest to reach of any in the atlas — every reader knows such a person — and the filter's
+is as cheap to reach as any in the atlas — every reader knows such a person — and the filter's
 particular strength is that it makes consulting them feel unnecessary**, since under uniform doubt
 the person who paid and the person who postured arrive at the same rank. The line to ask for is not
 *what do you believe*; it is *what would have shown you were wrong, and what did it cost when you
@@ -428,7 +428,7 @@ VI.3: you cannot find the error by looking harder, because looking performs the 
 you cannot recover what was lost by reading more, because reading performs the exclusion. VI.5: you
 cannot discover the exclusions by attending harder, because attention is the resource being
 allocated. VI.6: you cannot exit by switching it off, because the mechanism has already written
-itself into a substrate that no longer needs it.
+itself into a structure that no longer needs it.
 
 **VI.7: you cannot get out by holding nothing.**
 
@@ -448,7 +448,7 @@ was ever going to get you out of it, plus the belief that you had already escape
 Which leaves exactly one thing to do, and it is uncomfortable in the way this whole book has been
 promising to become. If the model has to be named, then the honest place to start is the one you
 are standing in right now — the render you have been reading this book from, which has been running
-the entire time, and which this book has spent fifty chapters editing without asking your
+the entire time, and which this book has spent more than fifty chapters editing without asking your
 permission.
 
 That is the next chapter, and it is about you.

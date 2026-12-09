@@ -124,10 +124,10 @@ The second cost is in the next four sentences of the same children's story, and 
 *when the game has gone on long enough, all of us will wake up, stop pretending, and remember that we
 are all one single Self.*[^5] The many are a phase. The plot resolves by their ending.
 
-**That is refused too, and not on taste.** A picture in which being the case at all requires a vantage
-cannot then name the abolition of vantage as the point of the story. Whatever the ending is, it is not
-the one where there stops being anyone for it to be an ending *for*. Book V is where that is opened;
-here it is only guarded, because it springs early and by Book V it is unfixable.
+**That is refused too, and not on taste.** A picture in which being the case for anyone requires a
+vantage cannot then name the abolition of vantage as the point of the story. Whatever the ending is,
+it is not the one where there stops being anyone for it to be an ending *for*. Book V is where that
+is opened; here it is only guarded, because it springs early and by Book V it is unfixable.
 
 ---
 
@@ -148,8 +148,8 @@ anything to cross.
 
 **The theology that takes God out of the game is the one in which the other players are real.**
 
-That is an ontological claim here and nothing more. What it obliges — and it obliges a great deal —
-is III.5's, and it is cashed in Book VII.
+That is an ontological claim here and nothing more. What it obliges waits on a further premise,
+which III.5 says is owed and Book VII states.
 
 ---
 

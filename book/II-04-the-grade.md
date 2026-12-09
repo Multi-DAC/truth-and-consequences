@@ -28,7 +28,7 @@ of years are put between the two halves of the sentence. It forbids the word *em
 job, where inert stuff is granted an inside once enough of it is stacked up cleverly. It forbids the
 one convenience every other position keeps in reserve — the exemption, the case that is only
 mechanism, the thing that may be handled without remainder because there is nobody home. And it
-forbids a floor, which is the whole of this chapter's second half.
+forbids a zero, which this chapter's second half takes up.
 
 Against that, look at what the refusal costs. Any account that keeps awareness as a *second* fact —
 the reacting, and then a further thing that some of the reacting is accompanied by — owes a location
@@ -114,18 +114,19 @@ which system is *the* system is an operation that decides who is there, and the 
 the formalism rather than by anything the candidate does or undergoes.
 
 They did not draw the lines out of nerve, and the reason they drew them is a real cost rather than
-an embarrassment. Without a border, wholes made of conscious parts are conscious in their own right,
-and the sentence at the far end of that road is that a country has an inside. The theory declines to
-say it. We say it — in Book IV, in those words, without the hedge — and that is not courage on our
-part but arithmetic, because the definition four paragraphs up does not leave the option open. The
-difference between us is not that they were cautious and we are bold. **It is that they had a bill
-to pay, and paid it with a border, and we pay it.**
+an embarrassment. Without a border, a whole made of conscious parts is conscious in its own right
+whenever it holds something about itself at a level of its own, and the sentence at the far end of
+that road is that a country has an inside. The theory declines to say it. We say it — in Book IV, in
+those words, without the hedge — and that is not courage on our part but arithmetic, because the
+definition this chapter opened with, together with Book IV's test for when a whole is one more
+position, does not leave the option open. The difference between us is not that they were cautious
+and we are bold. **It is that they had a bill to pay, and paid it with a border, and we pay it.**
 
 ---
 
 Which brings this to the thing the whole naming has been arranged to make sayable.
 
-**A grade is a position, not a permission.**
+**A grade is a description, not a permission.**
 
 Two kinds of fact are in play and the sentence is about the seam between them. A grade is a
 description: this much is the case here, that much there, and the difference between them is

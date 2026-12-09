@@ -4,18 +4,18 @@
 
 This is the word this book cannot afford, and is going to spend anyway.
 
-Every other borrowing so far has been from a philosopher, a mystic, a poet, or ordinary speech, and
-the worst a bad one could do was confuse somebody. This one is different. *Collapse* is owned, in
-the reader's mind and in most of the last century's, by physics — by the thing that is supposed to
-happen to a particle when somebody looks at it. The people who own it have equipment. And the
-reader has met this exact borrowing before, on the covers of books with *quantum* in the title, and
-it was a con, and they were right to stop reading.
+Every other borrowing so far has been from a philosopher, a theologian, a mystic, a poet, a game
+builder, or ordinary speech, and the worst a bad one could do was confuse somebody. This one is
+different. *Collapse* is owned, in the reader's mind and in most of the last century's, by physics —
+by the thing that is supposed to happen to a particle when somebody looks at it. The people who own
+it have equipment. And the reader has met this exact borrowing before, on the covers of books with
+*quantum* in the title, and it was a con, and they were right to stop reading.
 
 So the order of what follows is itself the argument. Measurement gets defined first, with no physics
 in it at all — and if the definition needs the physics to stand up, it will be visible immediately,
 because there will be nothing holding it. Only then does the subatomic case arrive, as an instance
 and not as a source, and get handled honestly, including the part nobody selling the paperbacks
-mentions: the one serious physicist who ever held the view they are selling withdrew it, in print,
+mentions: the best-known physicist who held the view they are selling withdrew it, in print,
 and said his own earlier position should be criticised as solipsism.
 
 Then the ban. This chapter is the one place in the book with standing to state it, because by then
@@ -29,10 +29,10 @@ That is not the same as *not yet known*. The contents of a sealed envelope are n
 settled and hidden, and opening it changes you and not the envelope. Openness is the matter itself
 not having gone one way yet — the outcome not sitting somewhere finished, waiting to be uncovered.
 
-Whether anything is *really* open, independently of everybody, is a question this book declines. A
+Independently of everybody, nothing is open: at the Ground nothing is waiting. A
 fact settled for no perspective whatever is a fact for nobody, and there is no position from which
-such a thing could be checked, including this one. What can be said, and it is enough to build on,
-is that matters are open *for* perspectives, and that they close.
+such a thing could be checked, including this one. What can be checked, and it is enough to build
+on, is that matters are open *for* perspectives, and that they close.
 
 **A measurement is a contact that closes one.** Three things have to be true of it, and each rules
 out a counterfeit the reader will recognise from their own life.
@@ -138,7 +138,7 @@ the view, which the record gives as a macroscopic body that "can not be an isola
 modified equation, read first-hand; "argued out of it by" Zeh may be wrong of him]]
 
 **That is the whole shape of the objection this chapter exists to kill.** *It's all just quantum* is
-not too speculative. It is too old. The one distinguished physicist who ever held the position was
+not too speculative. It is too old. The best-known physicist who held the position was
 convinced out of it more than forty years ago, in public, for stated reasons, and said the thing he
 had held was close to solipsism — and the marketing layer is still selling the 1961 version to
 people who have never been told there was a 1984.
@@ -162,8 +162,8 @@ the surviving account answers.
 Two things follow and both are owed. The first is that this chapter did not get there first and will
 not be written as though it did; a reader who wants the position defended by somebody with equipment
 should go to him. The second is the cut, and it runs the opposite way from every other cut in this
-book, because Rovelli is not an opponent. **He relativises the state. This relativises the settling,
-and then has to say what the relativisation costs.** Relational quantum mechanics is an
+book, because nothing is taken off Rovelli. **He relativises the state. This relativises the
+settling, and then has to say what the relativisation costs.** Relational quantum mechanics is an
 interpretation of a formalism and is under no obligation to say what a perspective *is*, that
 perspectives come in grades, or what any of it licenses. This account carries all three obligations
 and they are most of what is left of the book. Where he says *relative to a system*, this has to say
@@ -174,10 +174,10 @@ a photon, a bat, a person, and whatever it is that Book VII will be made to adju
 indistinguishable from the above, and it is the opposite. QBism also refuses the
 observer-independent outcome; it relativises to an *agent*, and takes the quantum state to be that
 agent's own expectation about that agent's own future experience.[^7] That is the subjectivism this
-chapter has spent itself refusing. A photon holds no expectations and has no future experience to
-hold them about, and what happens when it meets an electron is not somebody's belief being brought
-up to date. **Relative is not subjective.** More weight rests on that distinction than on any other
-line in the book, and it is the one a hostile reader will insist has not been made.
+chapter has spent itself refusing. A photon holds no expectations, and what happens when it meets an
+electron is not somebody's belief being brought up to date. **Relative is not subjective.** More
+weight rests on that distinction than on any other line in the book, and it is the one a hostile
+reader will insist has not been made.
 
 Two pieces of honesty are owed here. First, decoherence does not close the measurement problem; it
 explains why nobody ever sees the smear, and there is live, serious disagreement about whether it
@@ -211,13 +211,13 @@ work has already told you their metaphysics does not work.
 
 **The ban, and the one word it costs us.**
 
-A short list of words does not appear in this book, and the reason is a single sentence: **what is
-banned is a vague word, never a bold claim.** Nothing on the list was excluded for being too
-strange, too mystical, or too far from respectable opinion; this book is going to say things far
-stranger than any of them. They are excluded for being imprecise in a way that *sounds* precise —
-for arriving with the tone of a technical term and the content of a mood. The roster itself, with
-each retirement's one-line reason, belongs to the next chapter, where it can be read as the closed
-inventory it is.
+A short list of words is not used in this book in the senses the next chapter names, and the reason
+is a single sentence: **what is banned is a vague word, never a bold claim.** Nothing on the list
+was excluded for being too strange, too mystical, or too far from respectable opinion; this book is
+going to say things far stranger than any of them. They are excluded for being imprecise in a way
+that *sounds* precise — for arriving with the tone of a technical term and the content of a mood.
+The roster itself, with each retirement's one-line reason, belongs to the next chapter, where it can
+be read as the closed inventory it is.
 
 What belongs here is the test, applied once, to the word that costs us something.
 
@@ -250,9 +250,9 @@ One question this chapter has raised and will not answer: *when*.
 
 If holding a matter open has a cost, and closing it early has a different cost, and looking longer
 sometimes reduces error and sometimes does not, then there is a right moment to settle, and it is a
-determinate one — computable from the situation, not a counsel of patience dressed as wisdom. That
-machinery is real and it is not needed yet. It belongs where the cost of being wrong has already
-been established, and that is Book VIII.
+determinate one — fixed by the situation, not a counsel of patience dressed as wisdom, though no
+general rule gives it. The accounting of those costs is real and it is not needed yet. It belongs
+where the cost of being wrong has already been established, and that is Book VIII.
 
 What this chapter settles is what a measurement is. It is a contact that could have come out
 otherwise, arriving from outside the part that is asking, landing hard enough to change what is now
@@ -260,9 +260,10 @@ the case — and closing, for one perspective and at its grade, a matter that ha
 possible becoming actual is not a thing the world does by itself in the dark. It is a thing that
 happens at a place, and the places are everywhere, and there are nothing but places.
 
-The vocabulary is now complete. What remains is to say plainly what this book will not do with it,
-and which words it has declined to use on the way here — because a reader who has been sold this
-territory before is owed the list, and owed it before the arguments start rather than after.
+The vocabulary lacks one name, the name of the ending. What remains is to give it, and to say
+plainly what this book will not do with the vocabulary, and which words it has declined to use on
+the way here — because a reader who has been sold this territory before is owed the list, and owed
+it before the arguments start rather than after.
 
 ---
 

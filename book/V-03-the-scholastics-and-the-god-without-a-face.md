@@ -121,7 +121,7 @@ the altitude where the difference would have shown.
 So it does not get asserted. It gets audited, and the audit has a rule that this book has already
 committed to.
 
-**Two descriptions may be held as one object only where they predict the same thing, and where they
+**Two frames may be held at once precisely where they predict the same thing, and where they
 diverge you must pick, and the divergence is where all the work is.** That rule was stated in the
 atlas and it was not stated for this chapter's convenience; it was stated about a case where holding
 both was tempting. It applies here without amendment. Everything the theologians deny of their God,
@@ -225,7 +225,7 @@ for a moment and say what is lost.** What is lost is the answer to *why be good*
 fact about the structure of reality rather than as a fact about creatures. The scholastics have that
 answer. It is a real answer, it is coherent, and it follows from their ground. It does not follow
 from this one, and there is a volume at the end of this account that will have to earn its ethics
-somewhere else, from inside, without help from the floor.
+somewhere else, from inside, without help from the Ground.
 
 **The second is what the ground does, and it is sharper.**
 
@@ -238,7 +238,7 @@ standing with a small hole in it.
 The Focusing is not an act. It is the Ground being the case somewhere in particular. It is not a
 move, nothing is played, and there is no moment before it at which it had not yet happened and no
 alternative under which it does not. **There is no could-have-been-otherwise anywhere in it, because
-a could-have-been-otherwise requires a chooser with a position and an unrealised option, and both of
+a could-have-been-otherwise requires a position and an unrealised option, and both of
 those are things this account has already ruled out of the Ground on other grounds entirely.**
 
 So put the two lists side by side at the one place they touch:
@@ -254,7 +254,7 @@ thing, and no amount of respectful framing makes them compatible. The rule says 
 free-creation account needs a chooser, and a chooser is a position with an inside, and the same
 tradition that asserts the free creation also asserts — in the same books, sometimes on the same
 page — that this object has no position and no inside and is not a member of any class. **The
-scholastics' own first three claims are what make their fourth one unavailable.** Aquinas saw the
+scholastics' own first three claims are what make their free creation unavailable.** Aquinas saw the
 difficulty and worked on it for a lifetime, and the machinery he built for it is the most impressive
 thing in the corpus. On the page where he says that the divine will is the divine essence, he also
 says that God's willing of things other than himself is not absolutely necessary, and he makes room
@@ -304,8 +304,8 @@ finds them already occupied. **That is not agreement in the sense the roll-call 
 better than agreement, because it came with two places where the lists disagree and a statement of
 which one this book abandons.**
 
-They were not almost saying this. They were saying it, about what it is, and something else about
-what it does, and the difference is where the next eight centuries of work is.
+They were not almost saying this. They were saying it in three denials, and something else in two
+places, and the difference is where the next eight centuries of work is.
 
 ---
 

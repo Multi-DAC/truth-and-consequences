@@ -166,8 +166,8 @@ a thing in motion, and a thing that has stopped moving between its modes has no 
 in agreement: the permanently open person's levels are not in disagreement so much as unengaged, and
 the permanently closed person's are in agreement about a channel that has become the only one they can
 see. **The rhythm is the competence, and neither of its phases is.** That is the whole of what this
-chapter has to say about the principle; the last chapter of this book is where it is stated properly,
-and it is the last thing the book says for that reason.
+chapter has to say about the principle; the last chapter of Book VIII is where it is stated
+properly, and it is the last thing Book VIII says for that reason.
 
 What can be answered is the narrower question, and it is the only one a practice can address: **for
 this matter, today, is contact available?** If yes, the matter is open and holding it is paying for
@@ -177,14 +177,16 @@ something. If no, it is closed and the holding is paying for nothing.
 
 ### The census entry
 
-**Whose:** the need-for-closure scale — the psychometric instrument built to measure a person's
-standing preference for a settled answer over an unsettled one. Its two facets are the two failure
-modes named above almost exactly: **seizing**, the tendency to take the first available answer, and
-**freezing**, the tendency to hold an answer against later information.[^2] Not a folk category; a
-measured, replicated, decades-old instrument, and the only one anybody has built for the question
-*which failure is mine*.
+The entry is for the need-for-closure scale — the psychometric instrument built to measure a
+person's standing preference for a settled answer over an unsettled one. Its two facets are the two
+failure modes named above almost exactly: **seizing**, the tendency to take the first available
+answer, and **freezing**, the tendency to hold an answer against later information.[^2] Not a folk
+category; a measured, replicated, decades-old instrument, and the only one anybody has built for the
+question *which failure is mine*.
 
-**Renders:** what it renders, and it renders it well. **A disposition, across situations, relative
+**On record:** Collected.
+
+**Sees:** what it renders, and it renders it well. **A disposition, across situations, relative
 to other people.** It can tell you that you sit high on the dial and it can tell you that the person
 you keep arguing with sits low, which is very often the entire content of the argument. For the
 question *which of the two failure modes is mine*, it is genuinely informative, and self-knowledge on
@@ -226,14 +228,14 @@ critique in the late 1990s, and the card does not need the unidimensional readin
 needs is that the instrument is a trait measure, which no party to that dispute contests. The
 exclusion follows from the trait/state distinction alone, and would hold if every psychometric
 question about the scale were resolved in its favour. **This is the seventh distinct failure mode in
-seven consecutive chapters, and the first that fails on resolution rather than on coverage or on aim.** The instrument is accurate. It is accurate about a
-different-sized object than the one in front of you, and nothing about using it announces the change
-of scale.
+seven consecutive chapters, and the first that fails on resolution.** The instrument is accurate. It
+is accurate about a different-sized object than the one in front of you, and nothing about using it
+announces the change of scale.
 
 **Navigational implication:** run it once, on yourself, for the thing it is for — **finding out which
-failure is yours.** That is its whole job, and this is the only instrument that does it. Then
-put it away and never let it into a specific decision, because there it will function as
-sophisticated permission. **And check the reading against a person who has watched you decide
+failure is yours.** That is its whole job, and this is the only instrument anybody has built that
+does it. Then put it away and never let it into a specific decision, because there it will function
+as sophisticated permission. **And check the reading against a person who has watched you decide
 things**, which is the cheaper instrument and the better one: the two failure modes are conspicuous
 from outside and invisible from inside, which is the one asymmetry in this chapter that anybody can
 exploit for free.

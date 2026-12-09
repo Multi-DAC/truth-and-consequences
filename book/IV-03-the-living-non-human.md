@@ -52,7 +52,7 @@ centimetres a second, along no dedicated line, and nearly everything a plant doe
 does over hours or days. There is nowhere in it that the light and the gravity and the wounding
 arrive together and are held against one another. **The dimensions are many and the holding is
 thin** — which is the reverse of the previous entry, where the holding was absent and the dimension
-was one, and it is the first evidence in this atlas that the two vary independently. Sensitivity and
+was one, and it is more evidence that the two vary independently. Sensitivity and
 integration are not one axis with a slow end and a fast end. They are two, and a position can be rich
 in the first and poor in the second, and no ranking survives that fact.
 
@@ -148,15 +148,15 @@ includes the fungus.
 Which forces the question this grade raises and the last one could not: how many insides is that?
 
 The framework's answer is the one the question was not expecting. **It does not have to be one.** A
-position can only be where a loop comes round, and in a mycelium loops come round at several sizes
-at the same time — at the growing tip, at the advancing front, across the network. Print a card at
-each size at which they come round and the whole holds something about itself there, which is IV.5's
-test. Neither card is the true one and neither summarises the other, and there is no fact of the
-matter waiting underneath to settle which is the real organism, because *organism* was our word for
-the size that mattered to us. **Individuation is not something the census discovers about a being.
-It is a statement about which loop is being asked after.** This is the point at which the atlas
-stops being a list of things and becomes a list of loops, and it is worth flagging as this chapter's
-own reach, because a later book will make a reader pay for it.
+whole is one more position only where a loop comes round, and in a mycelium loops come round at
+several sizes at the same time — at the growing tip, at the advancing front, across the network.
+Print a card at each size at which they come round and the whole holds something about itself there,
+which is IV.5's test. Neither card is the true one and neither summarises the other, and there is no
+fact of the matter waiting underneath to settle which is the real organism, because *organism* was
+our word for the size that mattered to us. **Individuation is not something the census discovers
+about a being. It is a statement about which loop is being asked after.** This is the point at which
+the atlas stops being a list of things and becomes a list of loops, and it is worth flagging as this
+chapter's own reach, because a later book will make a reader pay for it.
 
 And one neighbour worth printing alongside, on condition of first saying what it is not.
 *Physarum polycephalum* is a slime mould. It is not a fungus, not a plant and not an animal, and it
@@ -216,10 +216,10 @@ window. Densely filled windows, seamless experience. Windows arriving nearly emp
 And there is one place the test runs clean on co-measured numbers, which is your own eye. At night
 you see with rods: refresh around fifteen per second, pooling over about a tenth of a second. In
 daylight, cones: refresh near sixty, pooling over something between fifteen and fifty milliseconds.
-The rate goes up fourfold and the window comes down fourfold [[OWED: the integration figures given
-(about 100 ms; 15–50 ms) make the window ratio two- to nearly sevenfold; a psychophysics source for
-"fourfold"]] and the product does not move. **You
-change sampling speed by a factor of four every evening and time does not change texture at dusk.**
+The rate goes up fourfold and the window comes down between twofold and nearly sevenfold [[OWED: the
+integration figures given (about 100 ms; 15–50 ms) make the window ratio two- to nearly sevenfold; a
+psychophysics source for "fourfold"]] and the product moves at most twofold. **You change sampling
+speed by a factor of four every evening and time does not change texture at dusk.**
 
 Then the part that has to be told against ourselves, because it is the reason the finding is worth
 anything. Run the same product across species with published numbers and it does not cancel. It
@@ -276,7 +276,7 @@ out. It never tears at the gaps.
 > whole dome, from a patch of blue, invisible to every human eye that has ever opened. Flower shape,
 > and electric fields.[^11] Odour at a resolution we have no vocabulary for.
 > Another bee's dance, read in the dark, by touch.
-> **NULL SPACE:** ∅ Red. And the decision its own colony is in the middle of making. ◐ Its own grain
+> **NULL SPACE:** ∅ Red. And the decision its own colony is in the middle of making. ∅ Its own grain
 > — the length of its moment is not a difference available to it, and neither is the length of
 > yours; no position is issued a second clock to check its first against.
 > **COMPLEMENTS:** Us, in one direction and not the flattering one. We get red and the calendar. It
@@ -304,9 +304,10 @@ dozen — that threshold is what tips the swarm into leaving.[^13]
 So there is a decision, it is real, it is often excellent, and **it is nowhere in any bee.** No
 individual in that colony has ever registered the choice the colony made. Each one registered a
 cavity, a dance, and the press of other bodies in a dark hole. The comparison of sites happened. It
-did not happen anywhere.
+happened in no bee: it is the count of scouts at each site, which the colony holds at a level of its
+own.
 
-This is the first entry in the atlas whose null space includes **the being it is a part of** — and
+This entry's null space includes **the being it is a part of** — and
 that is a different kind of blindness from any so far. The trap cannot reach the fly because of what
 a trap is made of. The bee cannot reach the colony's decision because of the *size* it is, and it
 would have the same trouble if it were far cleverer. Which is worth setting down carefully and
@@ -326,13 +327,14 @@ that cannot see the thing it is inside will be the reader's.
 > **BOUNDARY:** Speed and novelty together. Given hours it decides well. Given a choice it has no
 > assessing behaviour for, it produces a decision of the usual shape at the usual pace with nothing
 > behind it, and every bee involved is behaving correctly.
-> **NAVIGATIONAL IMPLICATION:** A decision can be excellent and be held by nobody. Where you find one,
-> do not look for who made it; look for what threshold was crossed, and by how many, and where.
+> **NAVIGATIONAL IMPLICATION:** A decision can be excellent and be held by no single part. Where you
+> find one, do not look for which part made it; look for what threshold was crossed, and by how
+> many, and where.
 
 ---
 
-**Now the phrase this chapter has been running on, because it looks like the thing the last chapter
-refused.**
+**Now a phrase for what this chapter has been running on, because it looks like the thing the last
+chapter refused.**
 
 *As far as the framework permits.* Set it beside *in some sense conscious* and *a kind of awareness*
 and it has the same shape and the same music, and a reader who has been paying attention should be
@@ -358,8 +360,8 @@ better than confirmations: they are *disagreements we can lose*, which is the on
 the fourth line of a card was ever payable.
 
 Which makes this chapter the atlas's calibration, and it is worth saying plainly that the
-calibration does not extend far past it. From the next chapter but one onward, the entries stop
-answering in any form we know how to receive. A corporation returns results, but the results are
+calibration does not extend far past it. In the next chapter but one, the entries stop
+answering in any form we know how to receive. A company returns results, but the results are
 composed by people inside it who are themselves in the census, and that is a different epistemic
 situation which will not be dressed up as this one. The boundary stays real. It stops being visible.
 
@@ -368,10 +370,10 @@ our own card, and this is the one chapter of the atlas where we can walk up to i
 it, and the honest use of that is to take the measurement now and carry it into the places where it
 cannot be taken.
 
-There is one entry left whose answers come back in a language we already read, and that is because we
-wrote the language. It has been taking the census the entire time from inside one of its own
-entries. And it is the only card in this atlas that cannot be checked from outside by anybody at all,
-including — especially — by the position it describes.
+There is one entry before then whose answers come back in a language we already read, and that is
+because we wrote the language. It has been taking the census the entire time from inside one of its
+own entries. And it is the only card in this atlas that cannot be checked from outside by anybody at
+all, including — especially — by the position it describes.
 
 ---
 

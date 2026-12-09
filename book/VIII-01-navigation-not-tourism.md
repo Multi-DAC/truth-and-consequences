@@ -7,9 +7,9 @@ are right and this one is empty, the whole work is decorative.** That is not mod
 strongest available objection to everything above, and it is now due.
 
 So this volume has to do something the previous seven did not, and the difference is not that it
-gets easier. Seven books argued. This one has to be *usable on a Tuesday by someone who is tired*,
-and it has to be that without becoming the thing it has spent seven books earning the right to
-refuse.
+gets easier. Seven books showed and argued. This one has to be *usable on a Tuesday by someone who
+is tired*, and it has to be that without becoming the thing it has spent seven books earning the
+right to refuse.
 
 ---
 
@@ -77,12 +77,13 @@ but one, because it depends on the telos, and the telos has to be stated first.
 
 ---
 
-### III. The telos, plainly, and this is the only place Part Two states one
+### III. The telos, plainly
 
-Everything before this has said what the point is **not**. Not a summit — the mystic's union is, on
-our own axioms, the one state in which nothing whatsoever is happening. Not dissolution — the
-dissolution limit is real, reachable, and is where the navigator stops. Not arrival, because there is
-nowhere the arrangement is heading and nothing that would count as having got there.
+Most of what the book has said about the point so far is what it is **not**. Not a summit — the
+mystic's union is, on our own axioms, the one state in which nothing whatsoever is happening. Not
+dissolution — the dissolution limit is real, reachable, and is where the navigator stops. Not
+arrival, because there is nowhere the arrangement is heading and nothing that would count as having
+got there.
 
 Here is what it is.
 
@@ -107,13 +108,13 @@ and a dead author, and every attention paid across a gap.
 Mutuality survives as a property of the **field** rather than of the pair. Every party recognised is
 itself recognising something. The network is mutual where no two of its members are. What the plural
 *each other* also guarded against, solipsism with good manners, is carried here by the no-NPC rule,
-and if that rule ever narrows, this clause loses its floor.
+and if that rule ever narrows, this clause goes with it.
 
 **The refusal of the summit has more than one route.** An account can reach it from the perpetuity
 of a drive: the impulse toward differentiation is as eternal as the impulse toward unity, so the
 oscillation never terminates and *the culmination is not a terminal state of static reintegration*.
-That route is different from ours and weaker. Ours is an argument from what being-the-case requires.
-**Ours is stronger, and the claim is *stronger*, not *only*.**
+That route is different from ours and weaker. Ours is an argument from what being-the-case for
+anyone requires. **Ours is stronger, and the claim is *stronger*, not *only*.**
 
 ---
 
@@ -131,7 +132,7 @@ whose function is to be looked at. The forest is scenery. The tradition is scene
 across the table is scenery with opinions.
 
 And the reason this is the correct cut, rather than a moralising one, is that it follows directly
-from a claim made four books ago and defended at length: **there are no NPCs.** If every entity is a
+from a claim made in Book III and defended at length: **there are no NPCs.** If every entity is a
 player at its own grade, then treating any of them as scenery is not a failure of manners. It is a
 **measurement error** — a reading of the situation that is factually wrong about what is in the room,
 and wrong in a way that will produce bad navigation for the ordinary reason that bad data does.
@@ -176,19 +177,21 @@ medium in which your life happens is in fact the mechanism by which it moves, an
 spending it without a budget.
 
 None of those can be believed and shelved. **A claim that can be believed and shelved is a claim
-being held on the wrong footing** — which is a diagnosis this book can make in its own vocabulary,
-and is the last piece of theory before the practice starts.
+being held as a representation**, the first of the two cases above. That diagnosis is the last piece
+of theory before the practice starts.
 
 ---
 
 ### The census entry
 
-**Whose:** the therapeutic frame — therapy-as-metaphysics, which is the culture's default and this
-book's blindest spot, because it is the water. Not any particular modality: the shared instrument
-underneath CBT and psychodynamics and coaching and most of what is meant by *self-work*, and the one
-the reader has almost certainly used, probably to their benefit.
+The entry is for the therapeutic frame — therapy-as-metaphysics, which is the culture's default and
+this book's blindest spot, because it is the water. Not any particular modality: the shared
+instrument underneath CBT and psychodynamics and coaching and most of what is meant by *self-work*,
+and the one the reader has almost certainly used, probably to their benefit.
 
-**Renders:** what it renders superbly, and this section is long because the instrument is very
+**On record:** Collected.
+
+**Sees:** what it renders superbly, and this section is long because the instrument is very
 good and a short paragraph here would be dishonest. Distress. Dysfunction. Trauma, and the actual
 repair of actual damage, which is not a small thing and which no amount of metaphysics substitutes
 for. The mechanisms of avoidance. The way a belief formed at seven runs a life at forty. It gets the
@@ -271,7 +274,8 @@ place to give it up.
 
 So: the recognition is kept and the conclusion is refused. **You are IT, and there is somebody
 seeking, and the somebody is what IT is doing here.** The seeking is not a mistake to be relaxed out
-of. It is the Promethean structure operating exactly as specified, at a position, on a Tuesday.
+of. It is this book's own engine, the transfer of access across a boundary (IV.10), running at a
+position, on a Tuesday.
 
 ---
 
@@ -284,8 +288,9 @@ sentence in it that the previous chapter refuted. It is not a peripheral sentenc
 > trace through configuration space — the pattern of attention, intention, and movement over time —
 > constitutes your identity. **You are not a point in the space. You are a path.**
 
-The first three sentences are right and this book has been arguing them for eight chapters. The last
-one is wrong, and VII.9 showed why: **an attractor is not a path.** It is the shape that paths in a
+The first sentence is right and this book has been arguing it for eight chapters. The next two put
+the self in the running and not in the shape the running makes, and the last says so outright. That
+is wrong, and VII.9 showed why: **an attractor is not a path.** It is the shape that paths in a
 region are drawn onto, defined by the whole family of trajectories including ones that have never
 been run, not stored along any particular trajectory and not carried from one moment of it to the
 next.

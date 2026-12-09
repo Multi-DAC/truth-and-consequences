@@ -97,12 +97,15 @@ the card.
 
 ### The census entry
 
-**Whose:** introspection — the direct examination of your own mind by that mind. Not any school of it:
-the shared operation underneath contemplative self-inquiry, therapeutic reflection, journalling,
-examen, and the ordinary act of asking yourself what you think. It is the reader's first move and it
-is very nearly the only instrument the culture recognises as legitimate for this domain.
+The entry is for introspection — the direct examination of your own mind by that mind. Not any
+school of it: the shared operation underneath contemplative self-inquiry, therapeutic reflection,
+journalling, examen, and the ordinary act of asking yourself what you think. It is the reader's
+first move and it is very nearly the only instrument the culture recognises as legitimate for this
+domain.
 
-**Renders:** what it renders, and it renders it better than anything else there is. **The contents
+**On record:** Collected.
+
+**Sees:** what it renders, and it renders it better than anything else there is. **The contents
 of the render, live and at high resolution.** What you are feeling, right now, with a precision no
 external observer can match. What you want. What you are attending to and what it is like. Whether
 you have understood something. The distinction between a felt certainty and an argued one. It is the
@@ -115,13 +118,13 @@ both of them, which is why the field had better name them rather than leave them
 it and still return an answer that mind did not want — because the entry was made before the outcome
 was known and the wanting had nothing to attach to yet. It is not another position; it is *this*
 position, from a date the render cannot revise, and that is enough to make it an outside witness in
-the only sense the law requires. **And another person**, who has the ordinary and undramatic property
-of seeing the parts of you that never arrived in your own survey — including the ones you would
-notice instantly in them. Both are reachable: one costs a notebook and a year, the other costs a
-conversation most people are willing to have if asked seriously. **Neither can be replaced by more
-introspection, and the failure of the substitution is silent** — introspection will happily produce
-a confident account of what it missed, in the same voice it uses for what it has, which is the
-mechanism below and the reason this line is not optional.
+time; the other position the law requires is the second witness. **And another person**, who has the
+ordinary and undramatic property of seeing the parts of you that never arrived in your own survey —
+including the ones you would notice instantly in them. Both are reachable: one costs a notebook and
+a year, the other costs a conversation most people are willing to have if asked seriously. **Neither
+can be replaced by more introspection, and the failure of the substitution is silent** —
+introspection will happily produce a confident account of what it missed, in the same voice it uses
+for what it has, which is the mechanism below and the reason this line is not optional.
 
 **Null space:** what it structurally cannot render. **Anything that never reached the render at all.**
 It surveys what is present to consciousness — that is not a limitation of technique, it is what the
@@ -150,8 +153,8 @@ carrier instrument **presupposes a mechanism and reads its absence as the phenom
 VIII.1's therapeutic instrument has **the wrong objective function**. This one has **the sample frame
 identical to the object of measurement** — it is not out of range, not mis-aimed, and not optimising
 the wrong thing; it is drawing its sample from inside the very region whose completeness is the
-question. That is the hardest of the five to catch, because every other failure mode can in principle
-be caught by the instrument that has it, and this one cannot: the check would be run on the sample.
+question. That failure cannot be caught by the instrument that has it:
+the check would be run on the sample.
 
 **Navigational implication:** what to do about it. Keep it, aimed at the present tense, where it is
 the only instrument that exists and where the whole practice runs on it. **Stop asking it *why*, and
@@ -168,8 +171,8 @@ instrument is sincere. It is sampling from the wrong frame and reporting fluentl
 The theorem has been established and this chapter does not re-establish it. One paragraph, for the
 reader who arrives here directly.
 
-You are a perspective, which is a restriction; the restriction is what makes you a somebody rather
-than a distribution over everybody; and the restriction is not a screen placed in front of an
+You are a perspective, which is a restriction; it is what makes you a somebody rather
+than a distribution over everybody; and it is not a screen placed in front of an
 otherwise complete view, it is the *shape of the aperture through which there is any view at all*.
 What lies outside it does not arrive faintly. It does not arrive as a gap in the picture, an edge, or
 a darkness. **It does not arrive.** The picture is complete-looking from inside for the same reason
@@ -205,8 +208,8 @@ they are called symptoms, and it is also why they are easy to file and hard to u
 
 ### IV. What you can do instead — and where the standard method breaks
 
-There are three methods for illuminating the null space. Two of them have already been spent
-in this book and the third does not work as stated.
+There are three methods for illuminating the null space. One of them has already been spent
+in this book, one belongs to the next chapter, and the third does not work as stated.
 
 **Method 1 — complementary perspectives.** Get a being whose restriction differs from yours to tell
 you what it sees. This is correct, it is the strongest of the three, and **Book VI already delivered
@@ -353,7 +356,7 @@ the wrong operation from the first day.
 card — the instrument you have been reading since Book IV — reports a null space and then names what
 fills it, card after card, on the strength of a residual. That is the Vulcan step performed as a
 matter of format. The answer is older than this chapter and sits in the line most readers skim.
-`IV.1`: *"Every entry has a null space; every null space is covered by some other position; no
+`IV.1`: *"Every position has a null space; every null space is covered by some other position; no
 position covers its own."* **That is the Neptune test written as a law**, and it is precise about
 where the licence comes from: not from the hole, which cannot certify anything about itself, but from
 a **named outside position that can see into it.** Which is the job COMPLEMENTS was built for. A card
@@ -411,7 +414,7 @@ produce confident causal accounts uncorrelated with the manipulations that actua
 choice, in the same voice as accurate reports about the contents of experience. Given by doctrine,
 not quoted.
 
-[^3]: The Observational Null Space Theorem, established in Book II and applied throughout Book IV.
+[^3]: The null-space theorem, established in Book II and applied throughout Book IV.
 
 [^4]: Le Verrier's Neptune prediction was published in August 1846 and Galle's confirmation from
 Berlin came on 23 September, within a degree of the computed position. The Mercury perihelion paper

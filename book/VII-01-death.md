@@ -4,13 +4,13 @@ You will not experience your death. Not as consolation — as grammar: every exp
 you are having, so there is no final one that arrives knowing it is final, and no experience of
 afterward against which the difference could be noticed. That keeps nobody here. It moves the event.
 Your death is not something that happens to you; it is something that happens to everyone else, and
-they are the ones who have to be in the room afterward. The Ground continues, and the Ground
-continuing is not you continuing: it cannot be addressed, and nothing in it is having your
+they are the ones who have to be in the room afterward. The Ground is undiminished, and the Ground
+is not you continuing: it cannot be addressed, and nothing in it is having your
 experience. What comes after is not one thing waiting to be named. Many states are realizable; a
 plenum with a single sequel in it would not be a plenum, and naming yours is the one move its
 structure forbids. The not-knowing is about which, not about whether — and what is realizable is
-realizable the way the Ground continues: plural, actual, and not addressed to you. What you feel when
-someone is gone is not a mistake about metaphysics. A place where a world was happening is not
+realizable the way the Ground is the case: plural, actual, and not addressed to you. What you feel
+when someone is gone is not a mistake about metaphysics. A place where a world was happening is not
 happening, and the people who were standing in it are still standing.
 
 ---

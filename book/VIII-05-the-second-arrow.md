@@ -76,7 +76,7 @@ that has been argued rather than assumed for seven volumes. What this buys is sm
 takes the question *why can I not get on top of this* off the table, and that question is the engine
 of most of the shame in the room. You are not failing to see something visible.
 
-**Read the indirect signals.** You are not one perspective; you are composite, and the parts have
+**Read the indirect signals.** You are a perspective, and a composite one, and the parts have
 different restrictions, which means they have **different exclusions**. Your body knows things your
 deliberation does not — not mystically, structurally: it is a sub-perspective with its own geometry
 and it is sampling a region your thinking excludes. The practical form is unglamorous. What is your
@@ -170,14 +170,16 @@ most common damage this particular tradition does.
 
 ### The census entry
 
-**Whose:** the clinical pain scale — *rate your pain from nought to ten* — and the family of
+The entry is for the clinical pain scale — *rate your pain from nought to ten* — and the family of
 instruments built on the same principle: the visual analogue line, the row of faces, the number
 written on a chart at the end of a bed. It is the single most administered measurement of suffering
 in the world, it is administered to almost everyone eventually, and it is picked up here because
-VII.5's card named it in passing and did not open it: the two-arrow instrument's boundary,
-it said, *is not the top of a scale that begins with a stubbed toe.*
+VII.5's card named it in passing and did not open it: the two-arrow instrument's boundary, it said,
+*is not the top of a scale that begins with a stubbed toe.*
 
-**Renders:** what it renders, and it renders it better than any alternative anybody has built.
+**On record:** Collected.
+
+**Sees:** what it renders, and it renders it better than any alternative anybody has built.
 **Intensity, communicably, across people who share no vocabulary and possibly no language.** It gets
 a number out of a frightened person in ninety seconds. It permits comparison of the same person on
 Tuesday and Thursday, which is what actually drives treatment. It is cheap, portable, requires no
@@ -215,7 +217,7 @@ incommunicable — that is the condition the scale was invented to defeat. Every
 buys a unit of transmissibility. **A scale that preserved the structure would preserve the problem it
 was built to solve.** The eighth mode the census keeps separate, and the first in which the
 exclusion is not a defect at all but the operating principle: of the previous seven, three fail at
-seeing — by saturation, by the wrong number of values, by a presupposed mechanism — and the other
+coverage — by saturation, by the wrong number of values, by a presupposed mechanism — and the other
 four fail at aim, at frame, at the loop, and at resolution. This one **succeeds**, and the success is
 the deletion. There is no improved version, and a practitioner who reaches for one has misunderstood
 what the number was for.
@@ -239,7 +241,7 @@ who will notice the routing.
 
 Affliction — the thing Weil separated from ordinary suffering — is not the top of the scale.[^2] It is
 a different phenomenon, requiring the simultaneous presence of pain, anguish, and social degradation,
-and it does not hurt the self so much as unmake it. The instrument in the previous chapter of Book VII
+and it does not hurt the self so much as unmake it. VII.5's instrument
 returns nothing here, and worse, returns the same nothing it returns for mastery.
 
 So what does this chapter say to someone in it?
@@ -267,7 +269,7 @@ with technique. Affliction is defined in part by social degradation — the dest
 *done by the removal of other people*. Which means the only thing that reliably touches it is not
 something the afflicted person does. It is somebody staying. **That is not an instruction to the
 sufferer. It is the chapter's instruction to everybody else**, and it is the reason this chapter
-cannot end with a technique the reader performs alone. The rest of Book VIII is practices you can run
+cannot end with a technique the reader performs alone. Much of Book VIII is practices you can run
 by yourself on a Tuesday. This one has a floor under it that you cannot install from inside, and the
 honest form of the chapter is to say so and to address the people who can.
 

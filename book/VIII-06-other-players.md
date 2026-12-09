@@ -1,10 +1,10 @@
 ## VIII.6 — OTHER PLAYERS
 
 This is not one practice among seven. Book VIII's opening chapter said the telos has two halves —
-traversal, and recognition among travellers — and the second half is this chapter and nothing else.
-Everything before it has been things you can do alone in a room. This is the one that cannot be done
-alone, and it is the one the whole architecture has been clearing space for, because **the moment the
-divine player is removed, the other players become real.** There is nobody above them to be the
+traversal, and recognition among travellers — and the second half is this chapter's whole subject.
+Most of what came before it could be done alone in a room. This cannot be done
+alone, and it is the one the whole architecture has been clearing space for, because **the moment
+the divine player is removed, the other players become real.** There is nobody above them to be the
 audience the encounter is really for. There is only what is in front of you.
 
 And the practice is harder than it sounds, for a reason worth stating at the top: **the two ways it
@@ -67,12 +67,12 @@ his most quotable, and **is where the practice dies.**[^1]
 
 It dies for a precise reason. The doctrine is about what the two of you have **in common**, and
 recognition is entirely about what you do **not**. The other person's reality is not that they are
-made of the same stuff. It is that they are a *particular* restriction on it — this render, this
-history, this set of things they cannot see and this set of things they can that you cannot. **The
-common substance is the least interesting true thing about them, and reaching for it is how you avoid
-the expensive part.** Once the person in front of you has become a mask over something you already
-understand, there is nothing left to find out, and the conversation you are having is with your own
-cosmology.
+made of what you are made of. It is that they are a *particular* restriction on it — this render,
+this history, this set of things they cannot see and this set of things they can that you cannot.
+**What you are both made of is the least interesting true thing about them, and reaching for it is
+how you avoid the expensive part.** Once the person in front of you has become a mask over something
+you already understand, there is nothing left to find out, and the conversation you are having is
+with your own cosmology.
 
 The tell is that it makes the encounter easier. Recognition is effortful because the other inside is
 genuinely opaque and you have to keep finding out. The mask reading dissolves the opacity at a
@@ -90,23 +90,23 @@ a way of not being in the room.**
 To be exact about the scope, because Watts is owed better than a caricature and is credited
 elsewhere in this book: *you are IT* is kept. The claim that there is no separate self standing
 outside the whole is ours. What is refused is the inference from *there is one Ground* to *there is
-one player*, and that inference is the mask reading. **A shared substance does not make two
-perspectives one perspective.** Book I's formulation was the guard and was built to be one: the Ground
-is what insides are made of, and it was carefully not said to have them.
+one player*, and that inference is the mask reading. **One Ground does not make two
+perspectives one perspective.** Book I's formulation was the guard and was built to be one: the
+Ground is what insides are made of, and it was carefully not said to have them.
 
 ---
 
-### III. Through, not over
+### III. Across, not above
 
 The alternative is not a warmer version of the same move. It is a structural one, and this book has
 been building it since Book II.
 
 You cannot get outside your own restriction to meet someone from a neutral place. There is no such
 place; that was Book II's whole argument and it does not get suspended for ethics. So encounter does
-not happen *over* the difference — from some shared vantage above two particulars — and every
+not happen *above* the difference — from some shared vantage above two particulars — and every
 practice that promises it is promising an exit this book does not have.
 
-It happens **through**. You stay where you are, they stay where they are, and what passes between you
+It happens **across**. You stay where you are, they stay where they are, and what passes between you
 passes across the difference rather than in spite of it. What you get is not their view. It is
 **contact with the fact that there is one**, plus whatever partial and distorted image of it survives
 the crossing, which is more than nothing and is nowhere near the whole thing.
@@ -135,12 +135,14 @@ for that to have been a sensible thing to say.
 
 ### The census entry
 
-**Whose:** empathy — feeling into another person's state by producing an instance of it, or something
-like it, in yourself. The culture's primary instrument for this entire domain, the one word almost
-everyone would give if asked how you know another person, and a capacity treated for a generation as
-the thing there is not enough of.
+The entry is for empathy — feeling into another person's state by producing an instance of it, or
+something like it, in yourself. The culture's primary instrument for this entire domain, the one
+word almost everyone would give if asked how you know another person, and a capacity treated for a
+generation as the thing there is not enough of.
 
-**Renders:** what it renders, superbly, and what nothing else does. **The felt reality of another
+**On record:** Collected.
+
+**Sees:** what it renders, superbly, and what nothing else does. **The felt reality of another
 inside, at close range, one at a time.** It converts a proposition — *that person is suffering* —
 into something with the force of a sensation, and that conversion is what actually moves people to
 act. It is fast, it requires no reasoning, it works on strangers, and it is very probably the
@@ -206,9 +208,9 @@ range, and acting without it is what it looks like to know that.
 ### IV. Across a grade, in an ordinary room
 
 Book IV spent eleven chapters establishing that perspectives come at different grades, and Book VII
-established that a grade is a position and not a permission — not a gate, not a rank of worth. The
-practice question left over is what recognition looks like when the two parties are genuinely not at
-the same grade, which is not an exotic case. It is most rooms.
+held to the rule that a grade is a description and not a permission — not a gate, not a rank of
+worth. The practice question left over is what recognition looks like when the two parties are
+genuinely not at the same grade, which is not an exotic case. It is most rooms.
 
 The child. The person with advanced dementia. The dog. The colleague in a discipline whose
 vocabulary you do not have. The very old person whose render has drawn in to a few dimensions held
@@ -220,7 +222,7 @@ still fully the person they were and the gaps are a surface, the dog understands
 false, and it fails the person by requiring them to be someone they are not in order to be
 recognised.
 
-**Ranking** says the difference is in worth: less grade, less standing, less claim. It is what the
+**Ranking** says the difference is in worth: less grade, less worth. It is what the
 book has spent a volume refusing and it does not need re-refuting here.
 
 The practice between them is unglamorous. **Recognition is of the perspective that is actually there,
@@ -347,13 +349,13 @@ the telos which cannot be done in a room alone. That recognition is not agreemen
 assignment of worth — it is taking another inside as an inside — and that what it costs is attention,
 which is finite, so the pattern of your spending is closer to your character than your beliefs are.
 That the two warm failures are the same failure: **the mask puts a doctrine in the seat, empathy puts
-a model in it**, and in both cases something of yours is where the person was. That the crossing goes
-through the difference rather than over it, which is a smaller promise that survives disagreement and
-converts into an instruction. That a grade-difference is met at the grade that is there, without
-levelling and without ranking. And that you are already inside collectives that installed most of
-what you take to be yours, that they can suffer and can turn predatory, that the difference between
-the monastery and the prison is direction rather than design, and that the noticing which keeps a
-collective honest is paid for by individuals and is owed.
+a model in it**, and in both cases something of yours is where the person was. That encounter
+happens across the difference rather than above it, which is a smaller promise that survives
+disagreement and converts into an instruction. That a grade-difference is met at the grade that is
+there, without levelling and without ranking. And that you are already inside collectives that
+installed most of what you take to be yours, that they can suffer and can turn predatory, that the
+difference between the monastery and the prison is direction rather than design, and that the
+noticing which keeps a collective honest is paid for by individuals and is owed.
 
 **The rest of this book is one chapter, and it is about the rhythm all of this happens in.**
 

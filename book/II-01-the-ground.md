@@ -153,7 +153,7 @@ He did not invent the phrase either. It reaches him through Schelling,[^6] and b
 Jakob Böhme, a shoemaker in Görlitz who began writing in 1612. The town council forbade him to write
 again. He stopped for about seven years, and then wrote again, and in the late works the word is the
 *Ungrund* — the unground, the groundless, prior to all distinction and prior to God-as-a-person.[^7]
-His word is the precise one, it has been missing from this vocabulary, and it is here now.
+His word is the precise one, and it is credited here rather than taken.
 
 And the plain name for the whole of it is **God**.
 
@@ -257,10 +257,11 @@ from.
 
 ---
 
-That is the term, and it takes one name. Not two. A second name for one thing does not give a reader
-range; it gives them two things and the private suspicion that they have failed to tell them apart.
-The names this book has retired are listed openly at the end of this Book, each with the argument that
-retired it, so that nobody restores one later as a harmless improvement.
+That is the term, and it takes one name. The one exception is *God*, argued above: the name the
+reader already owns, re-pointed rather than added. No other second name is kept. A second name for
+one thing does not give a reader range; it gives them two things and the private suspicion that they
+have failed to tell them apart. The names this book has retired are each retired openly, with the
+argument against it, so that nobody restores one later as a harmless improvement.
 
 And the Ground does nothing. That belongs here, at the definition, rather than four books downstream,
 because everything from this point on is activity — focusing, rendering, playing, walking, the whole

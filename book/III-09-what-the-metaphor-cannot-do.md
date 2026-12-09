@@ -24,7 +24,7 @@ without being asked, and that this book does not use.
 running can be started from it. Two things are required: a copy, and a place to put it. Neither
 exists here. Nothing is stored, nothing is fetched, and the whole of what is the case where you are
 is made at the meeting and nowhere else. To speak of a save is to reintroduce the elsewhere by the
-side door, three chapters after the front one was closed.
+side door, after the front one was closed.
 
 **Quest.** A quest is assigned. It has a giver, an objective and a reason you in particular were
 picked, and the moment the word is used the reader is holding all three. That is the maker coming
@@ -48,7 +48,7 @@ takes an exception.
 
 **Now the pattern, which is the actual finding and is not visible from any one item on the list.**
 
-These are not five temptations of five different kinds. **Each of them smuggles back exactly one
+These are not five temptations of five different kinds. **Each of them smuggles back at least one
 thing this book has already spent a chapter removing** — *quest* the maker, *save* and *sandbox* the
 elsewhere, *level* the gate, *respawn* an interval on the other side of cessation that no argument
 here has established. Every word on the list is a refused claim, returning in the frame's own

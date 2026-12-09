@@ -60,7 +60,7 @@ So coherence is not a human feeling laid over neutral machinery, and the feeling
 something else that is the real event. The feeling is the event, known from within. It is what
 going-well *is*, for anything that goes — and where there is a position at all, however slight,
 there is some faint inside to its agreeing or failing to agree with itself, on the same continuum
-the previous chapter laid out end to end. So whatever holds a position has a stake, something that
+II.4 laid out end to end. So whatever holds a position has a stake, something that
 can go better or worse for it at its grade, and a metabolism is one form of that stake, not its
 threshold.
 
@@ -153,7 +153,8 @@ outperforms at the cell's level and is catastrophic at the body's. There is noth
 that sentence — no appeal to the tumour being secretly incoherent, no borrowed word doing moral work.
 There are two measurements, taken at two levels, which the account requires to agree, and which here
 do not. This is why the demand was never for coherence as such but for coherence *across* levels,
-and why a part's coherence maximised against its whole is not a small evil but the paradigm of one.
+and why a part's coherence maximised against its whole is not a small failure but the paradigm of
+one.
 
 Two failure surfaces, then — whether a system's channels inform, and whether its levels agree. Their
 existence is the entire difference between a principle and a definition. Coherence is not another

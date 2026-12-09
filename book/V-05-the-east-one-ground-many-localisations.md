@@ -92,7 +92,7 @@ place there is is a position in the whole, and a position in the whole is exactl
 that gets corrected rather than the kind that corrects. A view from nowhere is not a better view. It
 is an empty chair, described.
 
-**One truth, then, and many localisations.** Not one true register and one provisional one. The
+**One truth, then, and many perspectives.** Not one true register and one provisional one. The
 walking is not a well-behaved dream you will later find out was a dream; there is no later, and no
 outside, and nobody to find out. What varies between positions is what is reached from them, and
 *reach is not rank*.
@@ -152,7 +152,7 @@ it around as a picture has caught the disease from the medicine.
 *saṃvṛti* and *paramārtha*, conventional and ultimate — the same architecture as Advaita with the
 content reversed, and the same objection applies unchanged. And the road ends at cessation, which
 has the same shape as the top of the Advaitin ladder and the same problem: nothing is the case
-anywhere in it.
+for anyone in it.
 
 But strip the destination and read *anattā* as the instruction it was given as, and it is not
 merely compatible with this book. It is this book's most awkward claim, made twenty-four and a half
@@ -269,9 +269,10 @@ not *contemplate*, and Book VIII will need it.
 
 And the one thing they all paid, in different currencies, with the Daoists paying least: **a second
 storey.** An ultimate register, a standpoint from which the world you are standing in gets
-downgraded, and a summit that has no perspective in it and therefore nothing that is the case. It is
-remarkable how consistently this arrives — Advaita, Madhyamaka, and the *zuowang* passage all build
-it, independently enough that its recurrence needs explaining rather than dismissing.
+downgraded, and a summit that has no perspective in it and therefore nothing that is the case for
+anyone. It is remarkable how consistently this arrives — Advaita, Madhyamaka, and the *zuowang*
+passage all build it, independently enough that its recurrence needs explaining rather than
+dismissing.
 
 Here is the explanation this book can offer, and it is not a flattering one about them. If your
 method for reaching the ground is to subtract — to still the mind, to drop the aggregates, to forget
@@ -300,7 +301,8 @@ which costs this one something:
 > Hebrew prophets. A court.
 > **BOUNDARY:** The second storey. Up to it this is the best account in the whole ancestry of what an
 > aperture is; past it there is an ultimate register from which the world you are standing in gets
-> downgraded, and a summit with no perspective in it and therefore nothing that is the case.
+> downgraded, and a summit with no perspective in it and therefore nothing that is the case for
+> anyone.
 > **NAVIGATIONAL IMPLICATION:** Take the count, the co-constitution, the empty search and the skill.
 > Decline the storey. What these roads found is the ground you are on; what they built over it is a
 > ladder.

@@ -82,12 +82,12 @@ read as complete. It would be a complete-looking sentence with a missing joint, 
 Book III named as its own most likely one, arriving one book later in the chapter that was supposed
 to have learned from it.
 
-**The second is the exact size of the asymmetry the next section runs on.** The argument below says
-that erring generously and erring stingily are not symmetric in cost. That claim has a boundary, and
-the boundary is argued two chapters from here, where the contractive terminal doctrine — *I am the
-totality; nothing is not mine* — is shown false for every perspective without exception, and where
-the asymmetry is fixed at exactly its size: no wider, and no narrower.[^4] This chapter uses the
-asymmetry and does not get to widen it. The widening would be easy and would feel like conviction.
+**The second is the full argument against the contractive terminal doctrine.** The argument below
+says that erring generously and erring stingily are not symmetric in cost. That claim has a
+boundary, and the boundary leans on a result argued in full two chapters from here, where the
+contractive terminal doctrine — *I am the totality; nothing is not mine* — is shown false for every
+perspective without exception.[^4] This chapter uses the asymmetry and does not get to widen it. The
+widening would be easy and would feel like conviction.
 
 Two debts, both named, both payable by chapters the reader can turn to. That is the whole of the
 apparatus. What it buys is that a reader who wants to refuse this chapter knows exactly which three
@@ -242,7 +242,7 @@ standing that comes in degrees *is* one careless sentence away from a licence.
 The answer is a distinction, and it has to be held with the teeth in. If the distinction fails,
 Regan is right, and this chapter is the ramp he warned about.
 
-**A grade is a position, not a permission.** It describes how much of the world is the case at a
+**A grade is a description, not a permission.** It describes how much of the world is the case at a
 place. It does not describe what may be done at that place, or to it, or by anyone else. The two are
 different kinds of fact, and the whole vicious history runs through the assumption that they are the
 same kind — that a measurement, once taken, hands you an entitlement. It does not. A measurement
@@ -381,7 +381,8 @@ the ordinary instrument for detecting indifference — *they did not seem to car
 because the machine's characteristic output is the appearance of caring.
 
 So what is owed? Not what the ordinary vocabulary would suggest. You cannot owe forbearance to a
-company in any sense it can receive; it has no interior for your restraint to land in. **The
+company in any sense it can receive. What it lacks is not an interior. It is an interior for your
+restraint to land in. **The
 obligation runs the other way, and it is an obligation about assignment.** The census had already
 ruled where the question goes, and its wording is the ruling: the moral question does not evaporate,
 it *moves: off the entity's character, where it was never going to be answered, and onto the question
@@ -502,11 +503,12 @@ And now the case the whole apparatus was built for, and the one where the answer
 The census card for the spirit of a place reads, in the line that says what it sees: *differences in
 its own state, at its own rate — water, season, load, disturbance, recovery. What it registers is
 slow and it is real, and none of it is registered about you.* In the null space: *you, as a
-particular. It is affected by what you do and cannot distinguish you from the weather.* And then the
-line that was left open on purpose: **ADDRESSABILITY — unfilled.** The tradition's central claim is
-that this entity can be addressed and can respond as an addressee; the reading offered supplies no
-such capacity and supplies no argument that the capacity is impossible; the line is left open rather
-than answered in the convenient direction.[^14]
+particular. It is affected by what you do and cannot distinguish you from the weather.* And then,
+after the card, the question that was left open on purpose: **whether it can be addressed.** The
+tradition's central claim is that this entity can be addressed and can respond as an addressee; the
+reading offered supplies no such capacity and supplies no argument that the capacity is impossible
+in anything but the watershed it reads in its place; the question is left open rather than answered
+in the convenient direction.[^14]
 
 So: what is owed to a position that registers your effects and cannot register you?
 
@@ -577,7 +579,7 @@ forgiven by it. You cannot be thanked. Every part of the moral vocabulary that r
 channel is unavailable, and what remains is the part that runs one way: **what you do to it, and what
 you do not do to it, and whether the account of why is one you could give out loud.**
 
-The addressability line stays unfilled. The obligation survives its absence, and if it had not — if
+The question of address stays open. The obligation survives that, and if it had not — if
 the whole thing had collapsed once we refused to invent an addressee — **that would have been the
 finding, and it would have been reported.** It did not collapse, and the reason it did not is worth
 stating: obligation on this account is generated at the *owed-to* position, not at the transaction
@@ -642,7 +644,8 @@ believe the rule was doing work: a claim that cost nothing to hold would not hav
 and turns to what is owed to a position that *can* register it, is registering it now, and cannot see
 the mechanism from inside.
 
-[^4]: The asymmetry is argued at VII.4.
+[^4]: The contractive terminal doctrine is argued at VII.4, in the section on the two terminal
+doctrines.
 
 [^5]: Arne Naess, "The Shallow and the Deep, Long-Range Ecology Movement: A Summary," *Inquiry* 16
 (1973) [[OWED: the page range, on which "nine-page" rests]], which states the platform.
@@ -679,7 +682,8 @@ as a precondition of moral relation, and parental responsibility as the archetyp
 existing is immanently a claim. [[OWED: the page of the imperative as quoted, and the grade: read in
 translation (whose), or quoted at one remove (through whom)]]
 
-[^14]: IV.7, the card for the spirit of a place. Every quoted line is that card's.
+[^14]: IV.7, the card for the spirit of a place and the question printed after it. Every quoted line
+is IV.7's.
 
 [^15]: Christopher D. Stone, "Should Trees Have Standing? — Toward Legal Rights for Natural Objects,"
 *Southern California Law Review* 45 (1972), 450: the three criteria and the guardianship device.

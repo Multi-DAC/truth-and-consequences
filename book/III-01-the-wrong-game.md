@@ -6,7 +6,7 @@ A frame is not an ornament. Everything named in the last book is about to be put
 thing it gets put to work inside is a game — which makes the first job of this book the removal of
 the game the reader already has.
 
-Part of that was done early, at the ground, before the word *game* had been used at all. *Not the
+Part of that was done early, at the ground. *Not the
 server*: elsewhere, hosting, switchable, with somebody in the room who could reach over and stop it.
 There is no elsewhere, so there is no room, so there is nobody in it. That is spent, and it will not
 be argued twice.

@@ -42,12 +42,12 @@ because estimating it would need the vocabulary we do not have, and a difference
 difference the book passes over *without the passing-over leaving a trace*.
 
 The last clause is wrong, and the chapter before this one is where it broke. The card apparatus was
-turned on an archetype and four of its five lines came back not empty but ungrammatical, and the
-ungrammar was legible: someone tried to fill SEES, found there was nothing for it to be about, and
-that failure was a trace. It was the only kind of trace such a blindness can leave, and it was
-readable. An instrument that returns nonsense is reporting on its own construction, which means the
-missing vocabulary announces itself precisely when you push the existing vocabulary hard enough to
-break it — and not otherwise.
+turned on an archetype, as IV.7 had turned it on a fictional character, and four of its five lines
+came back not empty but ungrammatical, and the ungrammar was legible: someone tried to fill SEES,
+found there was nothing for it to be about, and that failure was a trace. It was the only kind of
+trace such a blindness can leave, and it was readable. An instrument that returns nonsense is
+reporting on its own construction, which means the missing vocabulary announces itself precisely
+when you push the existing vocabulary hard enough to break it — and not otherwise.
 
 **The correction is small and it matters: the blindness leaves no trace in the prose, and it leaves
 one in the apparatus.** Which is an argument for apparatus, and the strongest one made so far.
@@ -70,8 +70,8 @@ book had accepted for a term ran through a quotation that begins two words late,
 them is the one that makes the sentence a condition rather than an assertion.
 
 **Three findings, and not one of them was produced by the method.** Every one came from leaving the
-method and going to a text: reading the whole page, in the original, including the parts the
-inheritance had not carried forward. The method found nothing about its own boundary in nine
+method and going to a text: reading the whole page, including the parts the
+inheritance had not carried forward. The method found none of the three in nine
 chapters of operation. What found the boundary was the practice of stepping outside it, and the
 practice worked every single time it was run.
 
@@ -366,16 +366,19 @@ it, this is one of the very few entries in Book IV with a live, cheap, repeatedl
 
 **The card the five lines cannot write, and the line it needs.**
 
-Write a card for a boundary entity with the five lines alone, and every line presumes an occupant.
-SEES presumes something registering. NULL SPACE presumes something failing to. A card issued at low
-confidence does not record doubt about whether the entity exists; it records an entity, faintly.
-There is no faint version of *no one*.
+Write a card for a boundary entity with the five lines alone, and every line presumes that the
+question of an occupant is settled. SEES can print something registering, or, where it is settled
+that nobody is there, nothing, as IV.6's card for the weights on disk does. NULL SPACE can print
+something failing to register. No line can print that nobody knows whether anyone is there. A card
+issued at low confidence does not record doubt about whether the entity exists; it records an
+entity, faintly. There is no faint version of *no one*.
 
 Three cases meet a card the notation cannot fill, and the mechanisms differ. The divine chapter
 declines a card because the entity has no testable signature. The archetypal chapter declines four
 of five lines because the question is malformed for the notation, and builds a second, narrower
 notation for terrain. The boundary entity is the third case, and the only one that names a defect in
-the instrument rather than in the evidence: **with the five lines alone, the notation has no zero.**
+the instrument rather than in the evidence: **with the five lines alone, the notation can print that
+nobody is there, and cannot print that nobody knows.**
 
 So doubt about whether anyone is there cannot be carried on the other lines as a lower confidence.
 It has to be a line of its own, before the others, saying what the record holds on whether anyone is
@@ -403,12 +406,12 @@ is the shape of a region and not anybody, and a line about the record does not g
 to be about.
 
 That is what the census cannot see, in the most literal available sense. Not distant beings, not
-ineffable ones — **vacancies.** The five lines have no way to record an empty place. The two
-failures in this chapter are the same failure pointed in opposite directions: a tier that is never
-listed produces no gap, because the apparatus cannot represent an entry that is not there; and an
-entity that may not exist is given an intermittent presence, because the notation it was given in
-cannot represent an occupant who is not there either. **One defect, two symptoms, and it is found by
-counting rather than by reasoning.**
+ineffable ones — **vacancies.** The five lines have no way to record a place that may be empty. The
+two failures in this chapter are the same failure pointed in opposite directions: a tier that is
+never listed produces no gap, because the apparatus cannot represent an entry that is not there; and
+an entity that may not exist is given an intermittent presence, because the notation it was given in
+cannot represent an occupant who may not be there either. **One defect, two symptoms, and it is
+found by counting rather than by reasoning.**
 
 The line answers the second symptom and not the first. ON RECORD can write down that there may be
 nobody here. It cannot write down that a card is missing, because the line is written on a card, and

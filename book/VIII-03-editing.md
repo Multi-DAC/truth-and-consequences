@@ -114,17 +114,19 @@ mentioned less: group focusing is exactly as real as group expansion, and the mo
 panic are the same machine running the other way.
 
 **Class VII — Macroscopic quantum.** Theoretical. Movement that would exploit quantum coherence at the
-scale of a living system. **Evidence: the framework predicts it; nothing here confirms it.**
+scale of a living system. **Evidence: the framework predicts it if II.7's identification holds;
+nothing here confirms it.**
 **Practice: none prescribable.**
 
 That last line is why Class VII is in this chapter rather than quietly dropped from it. A practice
 chapter that silently omits the one class with no practice is doing the tidy thing this book spent
 Book V attacking — trimming the taxonomy to the part that produces instructions and letting the reader
-infer that the taxonomy was always that shape. The framework predicts this class. We cannot confirm it
-or refute it from where we are standing. Both of those sentences are true simultaneously, the second
-one is not a hedge, and the correct move is to name the class, print its empty practice line, and pay
-the cost of looking incomplete. **The honesty is cheaper than the omission**, and the omission would
-have been undetectable, which is precisely what makes it worth refusing.
+infer that the taxonomy was always that shape. The framework predicts this class if II.7's
+identification holds. We cannot confirm it or refute it from where we are standing. Both of those
+sentences are true simultaneously, the second one is not a hedge, and the correct move is to name
+the class, print its empty practice line, and pay the cost of looking incomplete. **The honesty is
+cheaper than the omission**, and the omission would have been undetectable, which is precisely what
+makes it worth refusing.
 
 **Class VIII — Instrument-assisted.** Targeted modulation of the nervous tissue that implements the
 restriction: temporal interference stimulation, transcranial magnetic stimulation, neurofeedback,
@@ -138,7 +140,7 @@ the other seven present.
 ### III. The lever
 
 Of those eight, one runs through all the others, and it is worth isolating before going further:
-**attention is the only lever that reliably moves.** Not the most powerful — Class IV is more
+**attention is the only lever.** It is not the most powerful of the eight — Class IV is more
 powerful and Class VI is more powerful. The most *available*. It is the one you can operate right now,
 without equipment, without a group, without a substance, without a decade.
 
@@ -187,7 +189,7 @@ Book II and has never withdrawn.
 your restriction and everything on the other side of it, and the other side does not consult you. That
 is the whole of co-constitution and it is not a caveat bolted onto editability — it is the older claim
 of the two. Editability says the *filter* is editable. It says nothing about the world, because the filter is not the world.
-Editing the restriction changes **what is accessible to you**. It does not change **what is the case**.
+Editing the filter changes **what is accessible to you**. It does not change **what is the case**.
 
 The slide happens because both operations feel identical from inside. When you change what you can
 perceive, the world changes — that is what it is like to change what you can perceive. There is no
@@ -252,7 +254,7 @@ running the operation that works on the parameter, and the truths were what turn
 the operation opened.
 
 The mechanism fits in one line, and the line is about the difference between
-two of the classes: **psychedelics are a single lever pulling on the entire restriction simultaneously;
+two of the classes: **psychedelics pull on the entire restriction simultaneously;
 instrument-assisted navigation is a set of precision dials, each adjusting a specific parameter.**
 Generalise it and you have the actual taxonomy of edits.
 
@@ -263,7 +265,7 @@ decides what you keep. This is why the traditions put the container around the e
 around the preparation, and why the modern recreational version, which keeps the substance and drops
 the container, gets a strong experience and a weak change.
 
-**Aim operations** — Class I, Class III — do not move the restriction at all. They move where it points.
+**Aim operations** — Class I — do not move the restriction at all. They move where it points.
 Cheap, repeatable, available now, and their effect is bounded by the restriction's actual shape: no
 amount of aiming reaches a dimension the restriction excludes.
 
@@ -274,12 +276,15 @@ not previously exist in any class, and it is worth a card.
 
 ### The census entry
 
-**Whose:** instrument-assisted navigation — direct, targeted modulation of the nervous tissue that
-implements the restriction. Temporal interference stimulation, transcranial magnetic stimulation,
-neurofeedback, brain-computer interfaces. Not the folk category *brain gadget*: the specific claim
-that a restriction with a physical implementation can be adjusted at the implementation.
+The entry is for instrument-assisted navigation — direct, targeted modulation of the nervous tissue
+that implements the restriction. Temporal interference stimulation, transcranial magnetic
+stimulation, neurofeedback, brain-computer interfaces. Not the folk category *brain gadget*: the
+specific claim that a restriction with a physical implementation can be adjusted at the
+implementation.
 
-**Renders:** what it does that nothing else does — **selectivity**. Two kilohertz-frequency currents
+**On record:** Collected.
+
+**Sees:** what it does that nothing else does — **selectivity**. Two kilohertz-frequency currents
 delivered at the scalp produce an interference envelope where they cross, oscillating at the
 difference between them; neurons at the intersection respond and neurons elsewhere do not, which
 permits focal modulation of a structure six to eight centimetres deep with only minimal exposure of
@@ -364,8 +369,7 @@ about that.
 ### VI. Switching, which is the thing you can actually start this week
 
 The previous chapter owed this one a method and deferred it here on purpose. It is the second of
-the three ways of illuminating what you cannot see, and it is the only one in this chapter
-that requires no equipment, no group and no substance.
+the three ways of illuminating what you cannot see, and it requires no equipment and no substance.
 
 **Take up a second tradition far enough to run it. Not far enough to believe it.**
 
@@ -426,9 +430,9 @@ whether the participants believe the account attached to it: the scheduling, the
 and the fact that it precedes rather than responds. Stripped of the vestments, every ceremony any
 human culture has performed reduces to a parameter operation, which is why it works when a resolution
 does not. **A resolution is a content event with a date. A rite is a repetition that reaches the
-restriction.** Which is to say that ritual is tunnel-engineering — the deliberate, scheduled reshaping of
-the restriction itself — carried out for several thousand years by people who had every other name for
-it and were not wrong about what it did.
+filter.** Which is to say that ritual is tunnel-engineering — the deliberate, scheduled reshaping of
+the filter itself — carried out for several thousand years by people who had every other name for it
+and were not wrong about what it did.
 
 Made ordinary, this is unglamorous to the point of anticlimax and it is the practical content of the
 chapter. The same chair. The same hour. The walk before the work and not after it. The sentence you
@@ -465,7 +469,7 @@ keeping the firewall up. Every place where this chapter could have promised more
 promise would have been *editable means obedient*, and the whole of Book VIII is a test of whether the
 preceding seven volumes were describing anything real. A practice chapter that oversells is not merely
 dishonest; it is evidence against the cosmology it came from, because a true account of a restriction
-should produce modest instructions and an untrue one produces magnificent ones.
+should produce modest instructions.
 
 The offer has a cost. **A reader who wanted to be told what to do on Monday will finish Book VIII
 underserved**, and *that follows from the argument* is a true explanation and not a remedy. If the

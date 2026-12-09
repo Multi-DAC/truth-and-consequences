@@ -47,21 +47,22 @@ where the census states it: **a whole is one more position when it holds somethi
 level of its own, and it cannot do that unless something comes back.** It is not a gate. Whether
 there is an inside at all is settled by reaction, on a continuum with no threshold, and IV.2 refused
 a gate at the mineral; this test leaves that refusal standing. It counts positions. It does not
-admit or exclude anyone, because the composite has no inside as a composite, while nothing composing
-it lacks one. Call your coffee mug and the planet Jupiter one whole: it holds nothing at a level of
-its own, so there is no further position there, and the mug and the planet keep every inside they
-had.
+admit or exclude anyone, because a composite that holds nothing at a level of its own has no inside
+as a composite, while nothing composing it lacks one. Call your coffee mug and the planet Jupiter
+one whole: it holds nothing at a level of its own, so there is no further position there, and the
+mug and the planet keep every inside they had.
 
 The entries before this one already answer to it. The cut crystal keeps its card by its ring:
 struck, its last strain comes back as its next, at a rate set by the cut of the whole piece. Quartz
 that does not ring, a vein in a hillside, keeps a record and nothing comes back to it [[OWED: a
 source that quartz held in rock, as in a vein, does not ring]], so its card is its lattice's, as the
 mountain's is its rock's. The river keeps its card by the bed it holds, and the thermostat by one
-bit. [[OWED: what the colony and the mycelium hold at a level of their own; IV.3 says the colony's
-decision is held by nobody]]
+bit. The colony keeps its card by the count of its scouts at each site, which comes back as
+recruitment: better sites get longer dances, longer dances recruit more scouts, and when enough of
+them stand in one cavity the swarm leaves. [[OWED: what the mycelium holds at a level of its own]]
 
-The other three conditions are not further tests. They say how well a whole that has passed coheres,
-which is its grade. Run all four, the test first.
+The other three conditions are not further tests. They say how well a whole that has passed coheres.
+Run all four, the test first.
 
 **Separation.** The levels have to be genuinely distinct, with something real held at each boundary.
 A desk is not a team, a team is not a division, a division is not the whole; each holds information
@@ -97,7 +98,7 @@ wear out, it stops being performed, and when it stops there is no body left. Not
 Four for four, on conditions written for a body.
 
 **Now the negatives, because a test that admits everything has tested nothing.** A traffic jam fails
-the test, and there is nothing for the other three to grade. It has one level. There are cars, and
+the test, and there is nothing for the other three to assess. It has one level. There are cars, and
 there is no place where the jam holds anything about itself; the shockwave that travels backwards up
 a motorway is real, and it is not a perception, because nothing receives it. Nobody is being
 informed by the jam of anything. The same disqualifies a queue, a crowd leaving a stadium, a
@@ -115,7 +116,7 @@ orders, and a trade taking out the orders it matches]]. Every trade takes orders
 and the orders it leaves standing are the prices the next order meets. So a market with an order
 book holds something about itself at a level of its own, and it is one more position, by the same
 test that keeps the jam out. Whether it has agreement across its levels is not settled here, and
-that is now a question about its grade, not about whether it is there.
+that is now a question about its coherence, not about whether it is there.
 
 ---
 
@@ -176,7 +177,7 @@ does the work.
 ---
 
 > **A COMPANY**
-> **ON RECORD:** Collected, and it meets the four conditions above, four for four.
+> **ON RECORD:** Collected.
 > **SEES:** Money, in fine resolution and very nearly in real time. Demand. A competitor's move. A
 > change in the regulations. Latency in its own supply. Legal exposure. It sees each of these
 > exactly as well as it has built an instrument for it, and the instruments are not hidden: they are
@@ -238,11 +239,11 @@ it was never going to be answered, and onto the question of what we have given i
 
 > **A COUNTRY**
 > **ON RECORD:** Collected.
-> **SEES:** Everything on the previous card, and then a whole register the previous card has no
-> access to. Territory. A border, which it feels. Populations, as categories. A founding story it
-> holds at higher resolution than it holds the events. Ground that is sacred, and the distinction
-> between ground that is sacred and ground that is merely owned. Insult — received, retained, and
-> still available a century later at close to full strength.
+> **SEES:** It has an inside. Everything on the previous card, and then a whole register the
+> previous card has no access to. Territory. A border, which it feels. Populations, as categories. A
+> founding story it holds at higher resolution than it holds the events. Ground that is sacred, and
+> the distinction between ground that is sacred and ground that is merely owned. Insult — received,
+> retained, and still available a century later at close to full strength.
 > **NULL SPACE:** ∅ A person. Its finest instrument for one is a row, and a row is not a coarse
 > picture of a person, it is a different kind of object. ∅ Its own founding, factually — held
 > superbly in the narrative dimension and badly in the evidential one, and the two are not
@@ -313,8 +314,8 @@ sentence.
 
 ---
 
-Every entry so far has one property in common, and it is easiest to see now that it is about to
-fail.
+Every entry so far but the human has one property in common, and it is easiest to see now that it is
+about to fail.
 
 None of them can be addressed. The quartz does not answer. The flytrap counts and does not report.
 The colony decides and there is no one to congratulate. And these last three — the largest and most
@@ -330,9 +331,9 @@ mistimed, the colony offered a poor cavity — and what came back was a disagree
 which is the only currency that line was ever payable in. Nothing above was bought that way. Every
 boundary on these three cards is *inferred*, from the construction, from what the entity has an
 organ for, and from watching what it does when it is past the edge. That is a weaker instrument and
-the atlas does not get a stronger one from here. The boundary is still real. It has stopped being
-visible, exactly on schedule, and the reader should hold these three lines more loosely than the
-ones about the bee.
+this chapter does not get a stronger one. The boundary is still real. It has stopped being visible,
+exactly on schedule, and the reader should hold these three lines more loosely than the ones about
+the bee.
 
 The next entry answers.
 

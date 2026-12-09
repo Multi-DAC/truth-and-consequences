@@ -2,7 +2,7 @@
 
 Every instruction in this book so far has been a thing to *do*. Navigate rather than tour. Read your
 own filter stack. Edit. Hold it open. Notice the second arrow and decline to fire it. Recognise the
-other players. Seven chapters of verbs.
+other players. Six chapters of verbs.
 
 This one is not another verb, and it is not a summary of the others. It is the shape they make when
 they are running in a life rather than listed on a page — and the shape is a rhythm. **Doing alternates
@@ -79,10 +79,10 @@ entirely.
 
 Import that word into this book's vocabulary and the fence falls over from the other side. Write
 *radiance and contraction* as the two phases of the fundamental rhythm and the last chapter of this book
-instructs the reader to **oscillate between the good direction and the adversary's.** As a life
-practice. Alternating.
+instructs the reader to **oscillate between the light-bringer's direction and the adversary's.** As
+a life practice. Alternating.
 
-That sentence is not a rhetorical flourish; it is what the words mean here, and they mean it four
+That sentence is not a rhetorical flourish; it is what the words mean here, and they mean it twelve
 chapters after they were defined.
 
 The defect has a name and a history in this account: one word, two referents. It does not need
@@ -110,7 +110,7 @@ hold it steady for a decade.
 Cross them and you get four things, all of which exist, none of which the single-axis version can even
 state:
 
-**Radiant doing.** The obvious good case, and the one every account of this gets right. Work that opens
+**Radiant doing.** The obvious case, and the one every account of this gets right. Work that opens
 the space it operates in — building something people can use, saying the true thing that makes the
 conversation larger, the surgeon's whole attention down on one thing at 3am. Boundary-making in the
 service of the whole.
@@ -129,7 +129,7 @@ stop being maintained, and it is available to someone who has done nothing at al
 **Contractive being.** Not-doing turned into a wall. Withdrawal that is a posture rather than a phase —
 the retreat that is a refusal, the stillness that is a grudge, the serenity that is actually a boundary
 being held against everyone outside it. This is the one the single-axis version cannot see, because on
-one axis *stillness* and *goodness* are the same reading, and here they come apart cleanly.
+one axis all *stillness* reads the same, and here it comes apart cleanly.
 
 **That cross is the last instruction.** Not *do more* and not *rest more*. **Run the rhythm, and check
 the orientation separately** — because the rhythm will not tell you the orientation and the orientation
@@ -143,7 +143,7 @@ right half the time by accident.
 There is a specific reader this chapter owes something to, and it is the reader who has taken Book VII
 seriously.
 
-Seven chapters of ethics, worked without cushioning, with contraction named as the mechanism under
+Nine chapters of ethics, worked without cushioning, with contraction named as the mechanism under
 most of what goes wrong: the fortress, the boundary made final. A reader who has absorbed that has
 learned something correct and has also, almost certainly, learned something that was never said —
 **that turning inward is where the failure starts.** That the inward movement is the one to watch.
@@ -152,7 +152,7 @@ spent a book warning about.
 
 It is not. And the mistake matters more than a vocabulary problem, because the person most likely to
 make it is the person doing the practice best: the one who reads their own states carefully, has learned
-what the fortress feels like from the inside, and now cannot distinguish it from an ordinary exhale.
+what the fortress feels like from the inside, and now cannot distinguish it from an ordinary inhale.
 
 So, unhedged: **the turning back is half the breath.** The evening where nothing gets made. The
 conversation you do not have because you have nothing to say and are not pretending otherwise. The week
@@ -166,25 +166,27 @@ The test is not *am I turning inward*. Book VII ruled on that question in as man
 have to indict every act of devotion ever made."* That ruling was written for the surgeon and the vow
 and the sickbed. It covers the evening where nothing gets made.
 
-What is left to ask is the orientation — **is the individuation being held against the whole, or
-expressed as part of it?** — and that question does not answer itself, which is why Book VII never left
-it to. It gave it a mark, at VII.3, and the mark is neither direction nor intensity: **does the thing
-run *through* another navigator's navigation, or *over* it?**
+What is left to ask is two questions, on two separate axes. One is the orientation: **is the
+individuation being held against the whole, or expressed as part of it?** The other is the mark Book
+VII gave the ethics at VII.3, and the mark is neither direction nor intensity: **does the thing
+run *through* another navigator's navigation, or *over* it?** The answer to the first is not the
+answer to the second.
 
-Put a phase of your own under that and it stops being abstract, because a phase has to run through or
-over somebody to be either. A person resting is not steering anyone. A person withdrawing to punish, to
-be unreachable, to make a point, to keep an account open is steering someone — and steering them by
-removing what they could do about it, which is *over* in a single word. The two look identical from
-outside and often from inside, and they are not structurally the same act.
+Put a phase of your own under the second question and it stops being abstract, because a phase has
+to run through or over somebody to be either. A person resting is not steering anyone. A person
+withdrawing to punish, to be unreachable, to make a point, to keep an account open is steering
+someone — and steering them by removing what they could do about it, which is *over* in a single
+word. The two look identical from outside and often from inside, and they are not structurally the
+same act.
 
 Which brings the difficulty into focus honestly rather than resolving it: **these two are hard to tell
 apart in your own case, and the difficulty is not a failure of self-knowledge.** It is a feature of the
 architecture. Reading your own filter stack was VIII.2's problem and it does not get easier here. What
 helps is not more introspection. What helps is the thing VIII.6 established — the other players — because
-contractive rest has a signature that is almost always visible to somebody else first: it *costs someone*.
-Radiant rest costs nobody. If you cannot tell which one you are in, the question is not *how do I feel*;
-it is *who is currently paying for this* — which is *over* asked in civilian words, and unlike a feeling
-it has an answer you can go and find.
+rest that runs over someone has a signature that is almost always visible to somebody else first: it
+*costs someone*. Rest that runs over nobody costs nobody. If you cannot tell which one you are in,
+the question is not *how do I feel*; it is *who is currently paying for this* — which is *over*
+asked in civilian words, and unlike a feeling it has an answer you can go and find.
 
 That test has a limit, and it is the sharpest one in the chapter: *who is currently paying for this*
 requires that somebody be paying. For a reader who is genuinely alone — no dependents, no colleagues,
@@ -225,13 +227,13 @@ entire time, under whatever was on top of it — and what is usually on top of i
 extended past its own useful length because stopping felt like losing, or a being that has been extended
 past its own because starting felt like exposure. The work is not to install a rhythm. The work is to
 stop holding one phase open past the point where it went dead, which requires being able to feel that it
-went dead, which is the practice the previous seven chapters were. This chapter gives no period, no
+went dead, which is the practice the previous six chapters were. This chapter gives no period, no
 threshold and no schedule: it can say that a phase held past its life goes dead, and it cannot tell
 you when yours did.
 
 ---
 
-### VI. What the whole thing was, in one sentence
+### VI. The claim the whole thing was organised around
 
 There is a claim this account has been organised around from the beginning and has, until now, been
 stated only in its parts. It belongs here, because the oscillation is the form it takes in a life.
@@ -297,8 +299,9 @@ the way a bicycle is upright.**
 
 ### VII. The last instruction
 
-There is no summary coming. Summarising was never available to this account: an account of a live ground
-that could be closed off in a paragraph would be advertising its own falsity.
+There is no summary coming. Summarising was never available to this account: an account of a
+navigation still under way that could be closed off in a paragraph would be advertising its own
+falsity.
 
 What can be given is the instruction, and it is smaller than the architecture behind it, which is how it
 should be.
@@ -312,22 +315,22 @@ territory, not the first's — is very largely the suffering of a phase held ope
 somebody who thought stopping was losing.
 
 And check the orientation, separately, on its own axis: *held against the whole, or expressed as part of
-it?* — and where that will not answer itself, which in your own case is most of the time, use the mark
-the ethics actually turns on and ask whether the thing runs *through* another's navigation or *over* it.
-Ask both of the doing and ask both of the being. Both phases can be either. Neither phase answers for
-the other.
+it?* — and then use the mark
+the ethics actually turns on and ask whether the thing runs *through* another's navigation or *over*
+it. Ask both of the doing and ask both of the being. Both phases can be either. Neither phase
+answers for the other.
 
 That is all of it. The rest of what this book contains is the reason the instruction is not glib —
 because *do, then be, then do* on its own is a fortune cookie, and it stops being one exactly when you
 know what is doing the oscillating, what the boundaries are made of, why there is nobody above the game
 to be doing this for, and what the other players are.
 
-The last image is the right one to end on, read for what it says and no more. It says the music does
+One image is the right one to end on, read for what it says and no more. It says the music does
 not stop. It does not say the music is *for* anything: that would be the wholesale redemption of
 suffering VII.5 refused and the purpose imbued in all of existence VII.8 refused, and the distinction
 between the two readings is the whole subject of VII.8. Read for what it says, the image stands:
 
-> **a symphony that does not end, but plays on, *do be do be do*, forever.**
+**A symphony that does not end, but plays on, *do be do be do*, forever.**
 
 Which is a way of saying the thing this book has been unable to stop saying: **it does not resolve, and
 that is not a defect in it.** A resolved chord is a finished piece. The playing on *is* the music. You

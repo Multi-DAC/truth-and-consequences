@@ -3,7 +3,7 @@
 The last chapter ended by pointing, and the pointing has to be cashed here or this whole book is a
 tour of other people's blindness conducted by a guide who has quietly exempted himself.
 
-Seven chapters have handled renders belonging to somebody else. People who heard their thinking as
+Seven chapters have handled renders. People who heard their thinking as
 voices and obeyed it. People for whom the numinous was a plain feature of the afternoon rather than
 a belief anybody held. The silent reader and the interior that came with him. A continent given one
 clock. A feed that edits itself against you while you use it. In every case the same finding: the
@@ -57,11 +57,11 @@ have any.
 
 ### The problem this chapter cannot get around
 
-Every previous chapter had an advantage this one does not: distance. Jaynes could look at the
-Iliad. Barfield could look at the Latin. The 1930s could be read for its broadcast render by anyone
-standing in the 1990s, and the 1990s can be read now. In every case the instrument was **a record
-made under a different stack** — a text, a liturgy, a court transcript, a diary, a bill of lading.
-Not a cleverer reader. A record.
+The chapters on the voices, the enchanted world and broadcast had an advantage this one does not:
+distance. Jaynes could look at the Iliad. Barfield could look at the Latin. The 1930s could be read
+for its broadcast render by anyone standing in the 1990s, and the 1990s can be read now. In every
+case the instrument was **a record made under a different stack** — a text, a liturgy, a court
+transcript, a diary, a bill of lading. Not a cleverer reader. A record.
 
 You have no such record of yourself, because you are still in the thing that would have made it.
 
@@ -138,7 +138,7 @@ published this in 2002 and named it the **bias blind spot**.[^4] The finding sur
 objection, which is that some people really are less biased than average: it does not survive as an
 average, because the effect is not that some people are modest and some are not. It is that the
 asymmetry runs the same direction for nearly everybody, which is arithmetically impossible as a
-description of the world and perfectly coherent as a description of an instrument.
+description of the world and perfectly consistent as a description of an instrument.
 
 What makes it this chapter's rather than a curiosity is the follow-up, where Pronin and Matthew
 Kugler went after the mechanism and found something with teeth.[^5] When you assess someone else for
@@ -167,7 +167,7 @@ outside the process being checked.
 
 ### What this book has been doing to you
 
-Fifty chapters is a lot of exposure, and none of it was neutral.
+Fifty-two chapters is a lot of exposure, and none of it was neutral.
 
 This book has installed vocabulary, and vocabulary is not decoration. **Render. Tunnel. Null space.
 Grade. The Ground. The point of contact. There are no NPCs.** Each one arrived attached to an
@@ -182,8 +182,8 @@ So: what does this book's stack make hard to see?
 receive as anything but a failure of imagination. Sometimes it is just chemistry. Some questions
 that feel like they are about insides are about ion gradients, and a reader well-trained by this
 book will now find that answer arriving a half-step down — soft, in exactly the sense diagnosed
-above, and by exactly the mechanism, since this book has spent fifty chapters making the countable
-case feel thin.
+above, and by exactly the mechanism, since this book has spent fifty-two chapters making the
+countable case feel thin.
 
 **It makes absence hard to assert.** The whole architecture is built to stop premature emptying —
 the census, the no-NPC rule, the refusal to let *nothing there* be the default answer. The cost is
@@ -262,7 +262,7 @@ question that works, which is not *what are my biases* but: **what does this per
 that they never argue for?**
 
 That question is the one instrument in this chapter, and it is the same one Book VI has used on five
-dead eras. Every one of them was read the same way — not by what it asserted, which is the part it
+eras. Every one of them was read the same way — not by what it asserted, which is the part it
 knew it was asserting, but by **what it never bothered to defend**. A stack's signature is its
 unargued presuppositions, because arguing for something is what you do with a claim you can see. The
 things you cannot see do not get argued. They get *assumed in passing*, in the phrasing of a
@@ -342,8 +342,8 @@ ordering.
 
 **NAVIGATIONAL IMPLICATION:** **the era
 that measures most is the era least able to notice what it does not measure, because it experiences
-its null space as rigour.** Every previous structure in Book VI could be caught by measurement. This
-one cannot be caught that way, because measurement is the structure.
+its null space as rigour.** This one cannot be caught by
+measurement, because measurement is the structure.
 
 ---
 
@@ -356,11 +356,11 @@ tightening the whole way. Put the rungs in one place, since this is where the la
 world; the numinous arrived as a feature. Attention could not have found it once the stack changed,
 and did not lose it by failing to try.
 
-**You cannot read more.** Print did not add information to the medieval mind. It built an interior,
-a private venue where truth is checked by consulting yourself — and more reading deepens that venue
-rather than stepping outside it.
+**You cannot read more.** Print did not add information to the medieval mind. It made the interior
+cheap and standard, a private venue where a page is read in silence — and more reading deepens that
+venue rather than stepping outside it.
 
-**You cannot attend harder.** Broadcast installed simultaneity at scale, and the failure it produces
+**You cannot attend harder.** Broadcast removed stacks, and the failure it produces
 is not inattention. It is attention working perfectly on an inventory somebody else assembled.
 
 **You cannot switch off.** The algorithmic render edits itself against you, learns from your

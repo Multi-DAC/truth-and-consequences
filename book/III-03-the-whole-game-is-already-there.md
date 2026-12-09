@@ -116,7 +116,7 @@ building itself is handed to somebody better. The reflex survives the demotion o
 the maker of the world and he comes back as the maker of the shelves.
 
 Borges is not being careless. He is writing a man, and the man is devout, and the portrait is exact.
-What it is, is the reflex this book named three chapters ago, performed by the most sympathetic
+What it is, is the reflex this book named two chapters ago, performed by the most sympathetic
 witness available: given an inside, the mind reaches for someone outside who put you there, and it
 builds him out of whatever the century has to hand. The furniture is always local. Aeons then,
 compute now — and in a story about a library, shelves.
@@ -193,10 +193,10 @@ missing person.**
 
 To be decided is to have been selected: one taken, the rest refused. That is what the word means,
 and it is why *already decided* always smuggles in a decider. Fatalism, in every version anybody has
-actually feared, says that **one** path holds and the others are shut to you. Plenitude says all of
-them are there. A picture in which every outcome exists is the only picture in which no outcome has
-been picked — because picking is subtraction, and there is nothing standing outside the whole to
-subtract with.
+actually feared, says that **one** path holds and the others are shut to you. Plenitude says every
+state on every one of them is there. A picture in which every outcome exists is the only picture in
+which no outcome has been picked — because picking is subtraction, and there is nothing standing
+outside the whole to subtract with.
 
 The other half of the answer is in Borges's list, and it is the most useful thing in it. The Library
 contains the true story of your death. It also contains thousands and thousands of false catalogues,
@@ -207,7 +207,7 @@ with nothing to tell them apart by, has said nothing to you about your afternoon
 total about the whole and exactly as uninformative about the next hour as it was before you heard of
 it. It is not a schedule. Nothing in it is an appointment.
 
-What it *is* to walk a path that is already there — what choosing amounts to when every branch
+What it *is* to walk where every state is already there — what choosing amounts to when every branch
 exists — is the hardest question in this book, and it is not answered here. It gets its own chapter,
 four along. Settling it in a paragraph is how a book earns a reputation for having settled it badly.
 

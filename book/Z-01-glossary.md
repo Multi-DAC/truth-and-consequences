@@ -4,7 +4,8 @@
 
 This book coins few words and re-defines several ordinary ones, under a rule declared at II.8: **the
 vocabulary is closed.** Nothing new is admitted after Book II except at a chapter that has argued for
-it in public, and no term is permitted two referents.
+it in public, in the form Book II uses, and only with an entry here. No term is permitted two
+referents.
 
 That rule has been asking the reader to hold a set they had never been shown. Here it is.
 
@@ -37,8 +38,8 @@ prehensions are "concrete facts of relatedness" (*Process and Reality*, p. 22); 
 his realm of pure potentials ([[OWED: the page of Category of Existence (v), and p. 44, checked
 against the 1978 printing]]), which the Ground forbids.
 
-**the Focusing** — *defined II.2.* The specification of something diffuse. The Ground is diffuse; a
-Perspective is a specification of it. **Forbids:** that anything is subtracted to make one. A lens
+**the Focusing** — *defined II.2.* The Ground being the case somewhere in particular: not a part of
+it, all of it, from a position. **Forbids:** that anything is subtracted to make one. A lens
 destroys no light.
 
 **the Render** — *defined II.2.* What is generated at the point of contact between a Perspective and
@@ -50,26 +51,28 @@ from it. **Forbids:** the opinion reading. A Perspective is not a take, a prefer
 sensibility; it is patterned, mappable from outside, and has a null space that can be stated. *"That
 is just your perspective"* is the most damaging mishearing available to this book.
 
-**the Grade** — *defined II.4.* A position on a continuum of how much of the Ground a Perspective
-runs through. **Forbids:** that it is a gate, a rank, a caste, or an elect. A grade admits nobody and
+**the Grade** — *defined II.4.* How much is the case at a position: the *resolution* of the render
+there. **Forbids:** that it is a gate, a rank, a caste, or an elect. A grade admits nobody and
 excludes nobody; it describes, and *barely* is a magnitude rather than a verdict.
 
-**the Tunnel** — *defined II.5.* The narrowed, self-confirming region of the render a Perspective
-comes to take for the whole of it. Robert Anton Wilson's *reality tunnel*, named and credited at the
-definition; Korzybski one link upstream. **Forbids:** that anyone is outside one.
+**the Tunnel** — *defined II.5.* A persistent render filter, laid down by repetitions that outlasted
+their occasions, and invisible from inside because it is upstream of what arrives. Robert Anton
+Wilson's *reality tunnel*, named and credited at the definition; Korzybski one link upstream.
+**Forbids:** that anyone is outside one.
 
 **Coherence** — *defined II.6.* The structural agreement of a thing's levels with one another, and
 the felt rightness of going the way one goes — **the claim being that these are one thing met from
 its two sides.** **Forbids:** the demoted sense in which *coherent* is a property of accounts. Here
-it is a property of things. This is the book's largest unargued claim and its own apparatus says
-so. **What the two sides are, more exactly, since they are not the same kind of object:** the
-structural side is a quantity — how closely a thing's levels agree with one another, measured along
-whichever of its dimensions you measure it along — and the felt side is not a second measurement of
-that quantity but the identity claim itself, which is why no amount of measuring will settle it.
-**And a third quantity gets no word in this book at all:** how spread or how concentrated a thing's
-going is, which varies independently of whether its levels agree. It is real and it is measurable.
-**This book does not name it** — said rather than fixed, because the vocabulary is closed and a term
-first admitted in back matter is a term admitted without a chapter.
+it is a property of things. Beyond the one ground II.6 rests the identity on, that at a position
+there is no seam between what is the case and what is had, this is the book's largest unargued claim
+and its own apparatus says so. **What the two sides are, more exactly, since they are not the same
+kind of object:** the structural side is a quantity — how closely a thing's levels agree with one
+another, measured along whichever of its dimensions you measure it along — and the felt side is not
+a second measurement of that quantity but the identity claim itself, which is why no amount of
+measuring will settle it. **And a third quantity gets no word in this book at all:** how spread or
+how concentrated a thing's going is, which varies independently of whether its levels agree. It is
+real and it is measurable. **This book does not name it** — said rather than fixed, because the
+vocabulary is closed and a term first admitted in back matter is a term admitted without a chapter.
 
 **the Collapse** — *defined II.7.* The resolution of an open matter into one way it went, for a
 perspective and at its grade. **Forbids:** that the quantum case is the source. The subatomic
@@ -82,7 +85,8 @@ authority rather than meaning.
 escape, repair, arrival, and merger — all four. The opponent here has a name, Gnosticism, and the cut
 is one clause: *they think something is wrong*, and a deficiency needs a somewhere outside the whole.
 
-**God** — *used throughout, unhedged.* The name of what the plenum is. **Forbids:** a plan, a
+**God** — *used throughout, unhedged; the one exception to one name per thing, argued II.1: the name
+the reader already owns, re-pointed.* The name of what the plenum is. **Forbids:** a plan, a
 preference, an addressee.
 
 ### BOOK I ONLY — retired at the I/II boundary
@@ -125,15 +129,16 @@ are where description weight falls off, and what lies past them is in the plenum
 **the bounded space** — Huizinga's *magic circle*, refused as a term and credited at III.9. Ours has
 no edge, no *beforehand*, and nobody to mark it off.
 
-**Refused, each with its reason, at III.9:** *quest* (smuggles a maker) · *save* and *sandbox*
-(smuggle an elsewhere) · *level* (smuggles a gate — *a grade is not a level*) · *respawn* (barred
-outright; it presupposes an interval past cessation that no argument here has made) · *simulation*
-for our world · *NPC* except in the sentence that denies it · *the map*, which imports
-representation-*of* and collides with Korzybski where Book VI needs him.
+**Refused, each with its reason, the last three at II.8 and III.5 and the rest at III.9:** *quest*
+(smuggles a maker) · *save* and *sandbox* (smuggle an elsewhere) · *level* (smuggles a gate — *a
+grade is not a level*) · *respawn* (barred outright; it presupposes an interval past cessation that
+no argument here has made) · *simulation* for our world · *NPC* except in the sentence that denies
+it · *the map*, which imports representation-*of* and collides with Korzybski where Book VI needs
+him.
 
 ### THE ATLAS REGISTER — Book IV
 
-**card** — the atlas's primary notation: an entry with a stated footing and a falsifier.
+**card** — the atlas's primary notation: an entry with a stated footing.
 
 **footing** — *defined IV.1.* What the evidence holds a claim on, stated with the claim. On a card
 it is the ON RECORD line, which says what the record holds on whether a position is there at all:
@@ -147,14 +152,14 @@ card that is not about the position.
 **contour** — the atlas's second notation, for a shape in the space that positions move through.
 **Printed for terrain and never for a traveller.** The declared hazard is that a second card-type
 can absorb whatever the first rejects, which is how an apparatus stops being falsifiable while
-looking more rigorous; the protection is that a contour is *narrower* than a card and keeps the
+looking more rigorous; the protection is that a contour is *narrower* than a card and carries a
 falsifier.
 
 **one more position** — *defined IV.5.* A whole is one more position when it holds something about
 itself at a level of its own, and it cannot do that unless something comes back. **Forbids:**
 reading it as a gate. Whether there is an inside is settled by reaction, with no threshold; this
-test counts positions, and the composite has no inside as a composite, while nothing composing it
-lacks one.
+test counts positions, and a composite that holds nothing at a level of its own has no inside as a
+composite, while nothing composing it lacks one.
 
 **thought-form** — fixed in English by Besant and Leadbeater with their book of 1901, used in place
 of *tulpa*. **Refused as terms, each credited once:** *tulpa* (no civilian life, and it entered English through a
@@ -166,6 +171,13 @@ ones — *a movement, a company, a country, nature spirits* — and **the plainn
 *company* is the ordinary word everywhere else.
 
 ### THE ETHICS REGISTER — Book VII
+
+**co-constitutivism** — *defined VII.3.* The ethics this book argues for: norms that bind from
+everywhere that navigates, because they concern not what navigation *produces* but what navigation
+*is*. The *co-* is why it has a name of its own: a co-constituted navigator was never self-standing,
+so there is no office for it to step out of. Ancestors: Korsgaard's constitutivism, whose legislator
+is solitary, and *ubuntu*'s person who is a person through other persons. It yields a floor, not a
+code. **Forbids:** moral facts written into the Ground, and consensus as what binds.
 
 **navigate / navigator** — *ruled at VII.3.* **The cut is GROUNDING, not ENTRY:** it says where
 bindingness comes from, not who is admitted to a moral circle. **Forbids** reading it as a test that
@@ -185,7 +197,7 @@ navigator able to do afterward, above all whether it can still examine and unmak
 **It comes in degrees**, and no threshold marks where formation tips into foreclosure. For a child
 almost every shaping goes over, so for children the mark sits on this line and not on the act.
 
-**the floor** — *defined VII.2, repaired VII.3.* What is owed to any occupied position. **Forbids**
+**the floor** — *defined VII.2 and VII.3.* What is owed to any occupied position. **Forbids**
 being read as an entry predicate. Its content has a stated minimum — the obligations whose grounds
 do not admit of degree — and **the minimum is empty where those grounds have no purchase**, which
 VII.3 concedes on the page.
@@ -194,6 +206,13 @@ VII.3 concedes on the page.
 as an expression of the whole, or held against it. They are not directions of a focusing, and not
 phases of the being/doing rhythm. **Forbids** reading contraction as culpable: contraction is
 innocent, and the mark is *over*.
+
+**mutual crystallisation / parasitic dissolution** — *defined VII.6.* Two patterns of interaction
+between beings. In **mutual crystallisation** both parties become more coherent through the
+attending: more themselves, better individuated, more capable of navigating from where they stand.
+In **parasitic dissolution** one party's coherence increases at the cost of the other's. VII.6
+defines love as mutual crystallisation. The test between them is the direction over time.
+**Forbids:** telling them apart by how they feel from inside.
 
 ### THE BAN LIST — pop-spirituality's owned words
 
@@ -205,12 +224,13 @@ the quartz crystal has a frequency, the broadcast band is finite, a study measur
 argument spends energy, a craft is physically manifest, and quantum mechanics is called what it is
 called. What is forbidden is the borrowed sense, and it is forbidden everywhere — including inside a
 quotation, where the quotation must be marked as somebody's claim and answered in this book's own
-vocabulary rather than left standing. **The reason is not squeamishness: these are not the traditions' words.
-They are the words of the marketing layer over the traditions**, and Book V handles Crowley, Dee,
-Kabbalah, tarot and shamanic travel without needing one of them. *`observer`* carries a second and
-harder charge — it imports *passivity*, a watcher of a world that was already there, which is the
-opposite of co-constitution wearing this book's clothes. Where a watcher is meant, say **the
-perspective**; where a participant is meant, say **the player**.
+vocabulary rather than left standing. **The ban is not squeamishness, and it costs nothing: these
+are not the traditions' words. They are the words of the marketing layer over the traditions**, and
+Book V handles Crowley, Dee, Kabbalah, tarot and shamanic travel without needing one of them.
+*`observer`* carries a second and harder charge — it imports *passivity*, a watcher of a world that
+was already there, which is the opposite of co-constitution wearing this book's clothes. Where the
+word would name the position a world is had from, say **the perspective**; where a participant is
+meant, say **the player**.
 
 <!-- self-citation-gate: quoting-the-ban -->
 **Self-citation, in any form — named or anonymous.** No *as we argued elsewhere*, no *in our earlier

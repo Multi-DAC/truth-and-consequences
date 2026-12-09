@@ -84,7 +84,7 @@ table of provincialism, including any it might accidentally imply.
 but because they concern the *structure* of navigation rather than its *content*. Structure is
 visible from every keyhole, because these are facts about keyholes as such.
 
-**Three.** There are a few of them. That the collapse of an open axis loses a degree of freedom — a
+**Three.** There are a few of them. That the freezing of an open axis loses a degree of freedom — a
 strict reduction of the navigable, in any coordinates you like. That there is a kind of destruction
 which takes the relational carriers of identity themselves, an annihilation whose healing-rate is
 zero. That the coercion of another's aperture — forcing a navigator into a shape not its own, *over*
@@ -95,9 +95,10 @@ aperture has a nonempty null space, so every navigator's certainty outruns its a
 there is no above that speaks. Not from consensus, because consensus is a record and not a source.
 From what every navigator has a stake in by being one.
 
-**Five.** So a navigator who denies them is not breaking a rule. It is **mistaken about what it is**.
-And the book has met that mistake already, at the terminus of the contractive path, where an aperture
-claims to be the totality and the theorem about null spaces says it cannot be.
+**Five.** So a navigator who denies them by claiming to be the totality is not breaking a rule. It
+is **mistaken about what it is**. And the book has met that mistake already, at the terminus of the
+contractive path, where an aperture claims to be the totality and the theorem about null spaces says
+it cannot be.
 
 That is the spine, and the fifth step is where the weight sits. The refutation of the adversary and
 the spine of this ethics share a single root — but they are not the same theorem, and the difference
@@ -181,11 +182,11 @@ left out.**
 what it was.** Saying it now.
 
 **The minimum is exactly the set of obligations whose grounds do not admit of degree.** Look back at
-the three structural facts in step Three and notice what kind of facts they are. That a shaping runs
-*over* a navigation rather than *through* it is not a magnitude — a shaping either engages the
+three of the structural facts in step Three and notice what kind of facts they are. That a shaping
+runs *over* a navigation rather than *through* it is not a magnitude — a shaping either engages the
 other's steering or bypasses it, and there is no half-bypass; the cases that look like one are two
-shapings, one of each. That a destruction takes the relational carriers of identity themselves is not
-a magnitude either — the healing rate is zero or it is not. That an aperture has a nonempty null
+shapings, one of each. That a destruction takes the relational carriers of identity themselves is
+not a magnitude either — the healing rate is zero or it is not. That an aperture has a nonempty null
 space is a theorem, and theorems do not come in strengths.
 
 **Content grounded in a binary fact cannot come in degrees, because there is nothing for it to vary
@@ -288,7 +289,7 @@ line is a gradient and not a gate.** No threshold marks the exact point at which
 foreclosure. So the honest question about a child is never *has it crossed* but *which way does this
 shaping tilt the balance of the future navigator's freedom to unmake it*. The gradient is one of
 outcome, not of bypass: the shaping is not half over. It went over, and the question is what it
-left. An ethics built on a continuous substrate gets a bright line only where the ground under it is
+left. An ethics built on a continuum gets a bright line only where the ground under it is
 not a magnitude. The act's line is one such place. Every other place this chapter looks like it
 wants one is a place to look again.
 
@@ -299,7 +300,8 @@ wants one is a place to look again.
 Say what this does and does not buy, because this book has spent its length teaching the reader to
 notice the overclaim, and would deserve everything it got if it stopped now.
 
-It secures the norm's **validity**. It does not secure its **grip**.
+It secures the norm's **validity**, on the premise filed in the open below. It does not secure its
+**grip**.
 
 Press the coercer and his road forks, because there are only two ways to hold what he is holding. He
 can **exempt himself** — bind others to the floor while standing outside it — and an exemption is a
@@ -446,7 +448,7 @@ Stated before any critic states it: **the invariants are few**, and they underde
 everything people actually fight about.
 
 Co-constitutivism will not adjudicate your tax policy. It yields a floor, not a code — no coerced
-apertures, no manufactured collapses, no destruction of the relational carriers, epistemic humility
+apertures, no axes frozen by design, no destruction of the relational carriers, epistemic humility
 as a structural fact — and above the floor lies the magnificent plural weather of the phases, where
 content-relativity reigns and the framework falls silent on principle.
 
@@ -462,7 +464,8 @@ that is not the innocent plurality above the floor. It is a violation *of* the f
 unfamiliar shape: coercion with no single coercer, an over-running distributed across an entire
 arrangement so that no one hand need push for the pushing to be done. That such over-running has no
 perpetrator does not lift it above the floor. It only makes it harder to see, which is precisely why
-the ethics of attention — the next chapter's business, and the one after that — is not decoration.
+the ethics of attention — the business of the chapter after next, and of the one after that — is not
+decoration.
 
 And one honesty this clause owes and cannot yet pay. It turns on **navigable range**, the room a
 stream actually has to move, and the framework does not possess a measure of that range precise
@@ -481,10 +484,12 @@ distributive politics it has not earned.
 
 ### The census entry
 
-**Whose:** the indexical egoist — the opponent this chapter takes most seriously, because he is the
-one the theorem does not touch.
+The entry is for the indexical egoist — the opponent this chapter takes most seriously, because he
+is the one the theorem does not touch.
 
-**Renders:** what it renders superbly. The structure of a life lived from the inside, at full
+**On record:** Collected.
+
+**Sees:** what it renders superbly. The structure of a life lived from the inside, at full
 resolution and without self-deception. He sees that his reasons are *his*, that his access is
 positional, that no summit issues the weighting, and that everyone else is in the identical
 situation. Every one of those is true, and each is a thing this book also says. He is not a fool and
@@ -495,11 +500,11 @@ theorem, not this chapter: **a particular other navigator who asks him, out loud
 weighting** — because the thing he cannot see from inside the index is that sayability is a property
 of indices in general, and the only place that becomes visible is where his account is said to
 somebody who is running the same account and returns the opposite answer. That witness is not
-scarce. Every person he has ever spoken to is one, and this is the cheapest complement in the atlas
-to reach and the only one whose consultation the position itself has a motive to decline. **So the
-failure here is not distance and not admissibility — it is the fourth mode IV.1 registers,
-election.** He can reach it whenever he likes. The card cannot make him ask, and the chapter's whole
-argument is that the asking is the event, not the conclusion.
+scarce. Every person he has ever spoken to is one, and this is as cheap a complement as any in the
+atlas to reach and the only one whose consultation the position itself has a motive to decline. **So
+the failure here is not distance and not admissibility — it is the fourth mode IV.1 registers,
+reachable and declined.** He can reach it whenever he likes. The card cannot make him ask, and the
+chapter's whole argument is that the asking is the event, not the conclusion.
 
 **Null space:** what it structurally cannot render. That the symmetry he grants is *itself* the
 thing that costs him the position. He can see that every other aperture may say what he says. He
@@ -565,8 +570,8 @@ settled into, and a phase can settle into a groove. It can therefore be evidence
 never a source of normative authority over one.
 
 [^2]: I.4 and II.4: the focusing is continuous, everything that reacts is somewhere on it, and there is
-no threshold, no gate, and no elect. VII.2 prints it verbatim in its section on grades, and adds *there
-is no line to draw*.
+no threshold, no gate, and no elect. VII.2 prints it in its own words in its section on grades, and
+adds *there is no line to draw*.
 
 [^3]: Whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**. The thermostat case
 is Book IV's, on the card that opens it and again in the chapter on the computational.

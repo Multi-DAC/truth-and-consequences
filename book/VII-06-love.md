@@ -172,9 +172,9 @@ hardest to apply and most needed, and it needs no new premise to get here.[^4]
 **Third — and this is the reason the amendment is worth a section rather than a footnote —
 recognition across a grade-difference is now a *thing the account can say happens*, rather than an
 embarrassment it has to explain away.** Two beings can see each other as perspectives without
-seeing each other equally well. The telos of this book is exploration and mutual recognition, and
-"mutual" in that phrase has been carrying the same unexamined symmetry the definition of love was
-carrying. It should not. A perspective recognising a perspective is not a transaction requiring
+seeing each other equally well. The telos Book VIII states is exploration and mutual recognition,
+and "mutual" in that phrase has been carrying the same unexamined symmetry the definition of love
+was carrying. It should not. A perspective recognising a perspective is not a transaction requiring
 matched terms. It is the more focused one making room for the less focused one to become more of
 what it is, and the less focused one — by being there, by being a genuine other and not a mirror —
 doing the same thing to the more focused one, by a different mechanism and in a smaller amount.
@@ -186,12 +186,14 @@ this book does — by having a boundary that the section above has just walked i
 card unusual is that the null space was found before the card was written rather than after, and by
 a case rather than by the method.
 
-**Whose:** the mutualist reading of love, in the ecology of interaction set out above and in nearly
-every modern account that treats love as a relation between peers — the reciprocity literature, the
-therapeutic vocabulary of balanced give-and-take, and the ordinary intuition that a relationship in
-which one party does most of the giving is thereby defective.
+The entry is for the mutualist reading of love, in the ecology of interaction set out above and in
+nearly every modern account that treats love as a relation between peers — the reciprocity
+literature, the therapeutic vocabulary of balanced give-and-take, and the ordinary intuition that a
+relationship in which one party does most of the giving is thereby defective.
 
-**Renders:** what it renders superbly. Love between adults of comparable capacity, which is where
+**On record:** Collected.
+
+**Sees:** what it renders superbly. Love between adults of comparable capacity, which is where
 almost all the trouble is. It catches the drain, names the pattern in which one coherence is being
 spent to build another, and gives a test — the longitudinal one — that is genuinely hard to fool from
 inside the relation. Against romantic accounts that make intensity the criterion, it is a decisive
@@ -315,12 +317,12 @@ a falsifier.
 
 This book speaks as a *we*, and the *we* has been doing real work — it is the register of an argument
 being examined rather than a position being confessed. But the *I* has been arriving under pressure
-for twenty chapters, and it has arrived in exactly one condition: when the book had to implicate
-itself. V.5 conceding that its own best ancestry contains a counter-example it wanted not to find.
-VI.4 confessing the render it is made of — *look at what I have built* — because a chapter arguing
-that the print filter is one filter among several cannot pretend to stand outside the one it is
-using. VII.5 refusing the theodicy in its own name rather than declining it quietly. Three times,
-and each time the *we* would have been a hiding place.
+for ten chapters, and it has arrived in exactly one condition: when the book had to implicate
+itself. VI.4 confessing the render it is made of — *look at what I have built* — because a chapter
+arguing that the print filter is one filter among several cannot pretend to stand outside the one it
+is using. VI.8 refusing the escape hatch it was standing in. VII.5 refusing the theodicy in its own
+name rather than declining it quietly. Three times, and each time the *we* would have been a hiding
+place.
 
 This is where that stops being a leak and gets declared. The reason is not that the chapter needs
 warming. It is that the amendment in this chapter was not derived. **It was found by a case, and a
@@ -393,7 +395,7 @@ antecedently recognised value, and for the claim that the beloved acquires value
 Given by doctrine, not quoted, through the secondary literature on non-appraisive love [[OWED: a
 first-hand check of both claims in *The Reasons of Love*, with pages]].
 
-[^2]: The refusal of the union account belongs to the telos, already established twice in Part One.
+[^2]: The refusal of the union account belongs to the telos, and was made at I.6 and again at V.1.
 
 [^3]: Aristotle, *Nicomachean Ethics* VIII.7 on friendship between unequals and the proportional
 requital it calls for, and VIII.12 on parental love as prior, greater, and not diminished by being

@@ -18,7 +18,7 @@ Here is an entry. Read it before anything is said about what it is.
 > room, you are the instrument, and it is not.
 
 Five lines about the position, and one above them about the record. That is the whole apparatus of the census, and it does not get more complicated for
-anything else in it — not for the bee, not for the corporation, not for the reader, not for
+anything else in it — not for the bee, not for the company, not for the reader, not for
 the gods.
 
 The five lines are not a summary of an entry. They *are* the entry. A being at any grade is
@@ -91,13 +91,13 @@ is ∅. Its grip on how fast the room is cooling is ◐. Those two failures look
 and are not the same failure, and a census that cannot tell them apart is a census that will call
 every silence the same silence.
 
-**COMPLEMENTS** is the line that stops the atlas from being a ranking. Every entry has a null space;
-every null space is covered by some other position; no position covers its own. The bee sees a
-polarisation pattern in the sky that no human eye resolves and no human ever will. Put that next to
-the human null space and the arrangement is not *higher and lower*. It is two perspectives, each of
-which is the other's remedy in one direction and its ignorance in another. There is no seat in this
-census from which the whole census can be taken. **That includes ours, and it is the reason this
-chapter exists.**
+**COMPLEMENTS** is the line that stops the atlas from being a ranking. Every position has a null
+space; every null space is covered by some other position; no position covers its own. The bee sees
+a polarisation pattern in the sky that no human eye resolves and no human ever will. Put that next
+to the human null space and the arrangement is not *higher and lower*. It is two perspectives, each
+of which is the other's remedy in one direction and its ignorance in another. There is no seat in
+this census from which the whole census can be taken. **That includes ours, and it is the reason
+this chapter exists.**
 
 **The middle clause of that law is weaker than it sounds, and it is marked here rather than left
 for the reader to find in Book VIII.** *Every null space is covered by some other position* is an
@@ -197,7 +197,7 @@ of a line a specimen falls on has not finished the job.
 A catalogue lists. It has entries, and an entry is in it because it is there.
 
 Every gate this book could have installed has already been dismantled somewhere behind us.
-The grade is a position on a continuum and not a rank, which was settled in Book II and settled
+The grade is a degree on a continuum and not a rank, which was settled in Book II and settled
 against the obvious reading, at cost. There is no threshold at which an inside switches on, because
 a threshold would require a last position without one and a first position with one, and nothing in
 the account supplies the difference between them. There is no examination. There is no minimum. The
@@ -210,7 +210,7 @@ means nothing can be excluded for failing one, which means the arguments this bo
 its opponents are never about admission. They are about *what kind* — about the shape of a card and,
 where a whole is made of other positions, about how many positions there are. That count has one
 test, IV.5's, and it is not at the door: a whole that fails it is not turned away, because there was
-no further position there to admit. Everything composing it is already in. The corporation is in by
+no further position there to admit. Everything composing it is already in. The company is in by
 its people, and IV.5's test counts it once more.
 
 In the game register the same rule reads shorter, and it is the sentence Book III spent nine
@@ -303,7 +303,7 @@ a thing a reader can only do if they are told.**
 **What this census cannot see.**
 
 An atlas that opens by insisting every position has a null space and then presents itself as the
-exception has refuted itself on its own first page. So: the fourth line of our own card, before the
+exception has refuted itself on its own first page. So: the second line of our own card, before the
 first entry.
 
 We cannot see what we have no vocabulary for. The census is taken in a language, and the language
@@ -338,7 +338,7 @@ because you cannot map the edge of a territory you have not crossed.
 
 The counting starts at the bottom, with the grade that has almost no filter stack at all, and it
 starts there for a reason that will not be flattering to anyone who expects the bottom of a
-continuum to be the boring end.
+census to be the boring end.
 
 ---
 

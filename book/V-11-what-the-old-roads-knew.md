@@ -1,6 +1,6 @@
 # BOOK V — THE OLD ROADS
 
-## V.11 — WHAT THE OLD ROADS KNEW THAT WE DO NOT — AND THE ONE THING THEY ALL GOT WRONG
+## V.11 — WHAT THE OLD ROADS KNEW THAT WE DO NOT — AND THE ONE THING THEY GOT WRONG AT THE SUMMIT
 
 Put them in one room and ask a single question, and the first thing that happens is a quarrel.
 
@@ -31,7 +31,7 @@ something specific here, because a book that harmonises its ancestors has not re
 that dismisses them has not either.
 
 So: first the ledger, honestly, including the places where a road is not merely early but *ahead*.
-Then the one error, which is the same error in every case.
+Then the one error, which is the same error on every road that names a summit.
 
 ---
 
@@ -41,15 +41,15 @@ book does not.**
 **One. The scholastics have a discipline for speaking about a ground with no attributes, and we have
 a ban list.**
 
-Book II established that no name reaches it. This book then does what a careful modern project does: it
-rules certain words out of use and prints the ruling. That is a real instrument and it is a crude
-one. The *via negativa* is the same instinct with nine hundred years of craft on it — a stepwise
-practice of saying, unsaying, and then unsaying the unsaying, so that a speaker can keep talking
-about what has no attributes for the length of a book without either falling silent or quietly
-smuggling a face back in. Dionysius has a procedure for it. Cusanus has a procedure for it.[^5] What
-they have is not a longer prohibition; it is a *technique for continuing to speak under the
-prohibition*, which is the harder half and the half we have not built. Every paragraph of Book II
-that strains is a paragraph they would have known how to write.
+Book II established that it cannot be addressed. This book then does what a careful modern project
+does: it rules certain words out of use and prints the ruling. That is a real instrument and it is a
+crude one. The *via negativa* is the same instinct with nine hundred years of craft on it — a
+stepwise practice of saying, unsaying, and then unsaying the unsaying, so that a speaker can keep
+talking about what has no attributes for the length of a book without either falling silent or
+quietly smuggling a face back in. Dionysius has a procedure for it. Cusanus has a procedure for
+it.[^5] What they have is not a longer prohibition; it is a *technique for continuing to speak under
+the prohibition*, which is the harder half and the half we have not built. Every paragraph of Book
+II that strains is a paragraph they would have known how to write.
 
 **Two. The alchemists wrote down their failures, at length.**
 
@@ -152,20 +152,20 @@ the framework, that is a fence, and it is ours.
 
 ---
 
-**Now the one thing every last one of them got wrong. It is the same thing, which is why it is a
-chapter and not a footnote.**
+**Now the one thing every road that names a summit got wrong. It is the same thing, which is why it
+is a chapter and not a footnote.**
 
 **They made the perspective the problem, and the summit its abolition.**
 
-Every road on this roster ends in the same place, under a name of its own, and V.1 set those names
-down one at a time in order to refuse each in the breath that wrote it. They are not repeated here;
-the refusal is not the news. Neither is the argument for it: **V.1 made it in full — vantage is the
-requirement for anything being the case, so the abolition of vantage cannot be the goal without the
-picture eating itself** — and it does not improve by being made twice. Nine chapters of credit
-stand behind it and are the only reason it was worth making.
+Every road on this roster that names a summit ends in the same place, under a name of its own, and
+V.1 set those names down one at a time in order to refuse each in the breath that wrote it. They are
+not repeated here; the refusal is not the news. Neither is the argument for it: **V.1 made it in
+full — nothing is the case for anyone without a vantage, so the abolition of vantage cannot be the
+goal without the picture eating itself** — and it does not improve by being made twice. Nine
+chapters of credit stand behind it and are the only reason it was worth making.
 
 What V.1 could not do, and what this chapter now can, is say **why they all converged on the same
-wrong thing** — because a universal error in otherwise excellent observers is either a miracle or a
+wrong thing** — because a shared error in otherwise excellent observers is either a miracle or a
 mechanism.
 
 It is a mechanism. V.5 found it, V.10 spent it, and this is its third outing, so it is given once,
@@ -179,8 +179,8 @@ the method as well as in its technique. Artefact tracks the direction. Furniture
 The empty summit converges across every branch, is a proposition rather than a feeling, is sincerely
 reported, and is false — and only a three-bin sort has anywhere to put it.
 
-**Which brings two parties into the room who have been in the argument this whole book and have not
-been named in it, and both of them are owed better than that.**
+**Which brings two parties into the room who have been in the argument this whole book, and both of
+them are owed better than they have had.**
 
 The first is the perennialist. Aldous Huxley put the case in 1945 and gave it the name it now
 travels under: one truth, many languages, the differences merely cultural. Frithjof Schuon in 1948
@@ -193,11 +193,10 @@ anthology finding one storey down: the category was built by identifiable people
 their own, and the impression of unanimity that arrives as recognition was in part manufactured
 before anybody now living was born.
 
-V.1 declared the perennialist claim false and named nobody. That was a failure of this book's own
-rule, and correcting it costs nothing except the admission: **their strongest single datum is the
-convergence at the summit, and this chapter has just explained that convergence as an artefact of
-shared method.** The perennialist is not refuted by being called shallow. He is refuted by being
-given the mechanism that produces his evidence.
+V.1 declared the perennialist claim false, and the answer to the people who hold it can now be
+given: **their strongest single datum is the convergence at the summit, and this chapter has just
+explained that convergence as an artefact of shared method.** The perennialist is not refuted by
+being called shallow. He is refuted by being given the mechanism that produces his evidence.
 
 The second party is harder, and the honest thing is to say plainly that he got there first. **Steven
 Katz argued in 1978 that there are no unmediated experiences**[^10] — that a mystic's tradition supplies
@@ -214,26 +213,28 @@ carries the shape of what produced it. His is the older, better-defended, and mo
 And then the cut, which is real and which IV.7's rule on holding two frames requires: two frames may
 be held at once precisely where they predict the same thing, and where they diverge you must pick, and Katz's
 picture and this one do not predict the same thing everywhere. **If mediation were total, it would
-predict divergence at the structure too, and the structure does not diverge.** V.1's four propositions — the
-completeness, the non-thinghood, the unaddressability, and the claim that it has no outside —
-arrive along the **three** branches V.1 defends as independent, from traditions whose doctrines are
-flatly incompatible, and they arrive in the same shape. **Three, not six**, and the smaller number
-is the one the cut has to survive on: V.1's own audit collapsed the Mediterranean line to a single
-witness quoted back five times, and a convergence cannot stand on a footing its own frame chapter
-has already withdrawn. A report constituted by its doctrine should carry that doctrine's
-fingerprints all the way down. These carry them in the furniture, heavily; in the artefact, exactly
-as Katz would predict; and in the structure, not at all.
+predict divergence in every proposition a tradition reports, and some do not diverge.** V.1's four
+propositions — the completeness, the non-thinghood, the unaddressability, and the claim that no name
+reaches it — arrive along the **three** branches V.1 defends as independent, from traditions whose
+doctrines are flatly incompatible, and they arrive in the same shape. **Three, not six**, and the
+smaller number is the one the cut has to survive on: V.1's own audit collapsed the Mediterranean
+line to a single witness quoted back five times, and a convergence cannot stand on a footing its own
+frame chapter has already withdrawn. A report constituted by its doctrine should carry that
+doctrine's fingerprints all the way down. These carry them in the furniture, heavily; in the
+artefact, exactly as Katz would predict; and in the four propositions, not at all.
 
 So the concession is large and the cut is narrow. **Mediation explains the furniture completely and
-the empty summit very well, and it does not explain the structure, and the structure is the only bin
-this book ever claimed as evidence.** Katz owns two of the three bins. He does not own the third,
-and the reason is the one this chapter has been running all along: **incompatible doctrines are
-producing one structure**, and a mechanism that works by supplying the content cannot supply what
-the content contradicts. That much is established, and it is enough [[OWED: whether the cut holds at three branches is the
-question the reduction to three exposes rather than settles (first edition n.27); step 4]]. The stronger version — that
-the structure also stops varying with the *direction* of the method, and not merely with its
-doctrine — is a hypothesis with one case standing under it and is not yet a measurement. The
-smaller claim is the one being made here, and it defeats mediation on its own.
+the empty summit very well, and it does not explain the four propositions, and they are the only
+part of the record this book ever claimed as evidence.** Katz owns two of the three bins. The four
+propositions are not furniture, and the reason is the one this chapter has been running all along:
+**incompatible doctrines are producing the same four propositions**, and a mechanism that works by
+supplying the content cannot supply what the content contradicts. That much is established, and it
+is enough [[OWED: whether the cut holds at three branches is the question the reduction to three
+exposes rather than settles (first edition n.27); step 4]]. The stronger version — that the four
+propositions also stop varying with the *direction* of the method, and not merely with its doctrine,
+which is what the structure bin asks — is a hypothesis with one case standing under it and is not
+yet a measurement. The smaller claim is the one being made here, and it defeats mediation on its
+own.
 
 ---
 
@@ -256,15 +257,15 @@ is *bolted on*. Nothing in the summit produced it.
 And that is the honest measure of the error, because it is not an abstraction that failed. **It is
 an instruction that was followed, for two thousand years, by people who were told the best available
 condition was the one with nobody in it.** This book's answer is at the other end and it is not
-offered as a consolation: the going and the meeting are not what you do until you finish. Book I
-named the telos as exploration and mutual recognition, and both of those require somebody to be
+offered as a consolation: the going and the meeting are not what you do until you finish. Book VIII
+names the telos as exploration and mutual recognition, and both of those require somebody to be
 doing them — which makes the perspective the whole apparatus rather than the obstacle, and there is
 nothing on the far side of it to be reached.
 
 ---
 
-Nine roads, then, a chapter each. Read carefully, credited where they are ahead of us, refused where
-they all agreed, and the agreement itself explained rather than admired.
+The roads, then, a chapter at a time. Read carefully, credited where they are ahead of us, refused
+where the roads that name a summit agreed, and the agreement itself explained rather than admired.
 
 **And every one of those instruments belonged to an era.** The subtractive method is not a failure
 of intelligence; it is what was available to somebody sitting still in a room without a clock, and

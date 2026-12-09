@@ -45,7 +45,7 @@ being with unusual properties. It is not a very old mind. **It is a shape in the
 move through** — and the census now has to say what it does with a thing that belongs in an atlas
 without being anywhere in the territory the atlas is of.
 
-Take the card apparatus and try.
+Take the card apparatus and try, as IV.7 did on the fictional character.
 
 The first of the five lines is SEES. It cannot be filled. Not filled with a question mark, not filled at low
 confidence — there is nothing for it to be about, because nothing registers anything. The second
@@ -88,7 +88,7 @@ folklore version of it.
 **The shape is not a *thing*, and it does not do anything.** A valley exerts no pull. Water in a
 valley is pulled by gravity and shaped by rock; the valley is the name of the arrangement, not a
 participant in it. Every sentence in which an archetype *wants*, *summons*, *seizes* or *chooses* is
-a sentence that has quietly promoted terrain into a traveller — the same promotion the previous
+a sentence that has quietly promoted terrain into a traveller — the same promotion the divine
 chapter found being performed on a god, in the opposite direction, and with the same consequence:
 whatever is promoted stops being the thing that was interesting about it.
 
@@ -158,16 +158,16 @@ inheritance story also does a thing the landscape story does not, which is to ma
 mythmaking. That is the flattering version, and this atlas has spent nine chapters on the position
 that the interesting structures are not ours.
 
-Say the cost of the choice out loud. **The crystal reading is the one that cannot be checked, and
-the germ-plasm reading is the one that could.** Heredity is measurable. Terrain, on this account, is
-not — not by any instrument named in this chapter. The census is declining the falsifiable half of a
-fork and keeping the other half, which is the move it has complained about in others, and what makes
-that defensible is thinner than a failed test. The census can name no study that put the germ-plasm
-reading to a test and found it wanting. What that reading lacks is evidence of any kind: nothing
-supports the inheritance of specific images, and nothing in genetics as it stands offers a mechanism
-for one. It is refused for having nothing behind it, which is the ordinary ground for refusing a
-claim, and not because it was inconvenient. A study that found such an inheritance would reverse the
-refusal.
+Say the cost of the choice out loud. **The crystal reading is the one that cannot be checked now,
+and the germ-plasm reading is the one that could.** Heredity is measurable. Terrain, on this
+account, is not — not by any instrument named in this chapter. The census is declining the checkable
+half of a fork and keeping the other half, which is the move it has complained about in others, and
+what makes that defensible is thinner than a failed test. The census can name no study that put the
+germ-plasm reading to a test and found it wanting. What that reading lacks is evidence of any kind:
+nothing supports the inheritance of specific images, and nothing in genetics as it stands offers a
+mechanism for one. It is refused for having nothing behind it, which is the ordinary ground for
+refusing a claim, and not because it was inconvenient. A study that found such an inheritance would
+reverse the refusal.
 
 ---
 
@@ -281,7 +281,8 @@ This atlas is not entitled to be smug about it. **The exact same operation, perf
 census depends on, would be invisible from inside** — which is why IV.8 went and read
 the Areopagite whole rather than trusting the compliment it had inherited, and why this one went and
 read Irenaeus. Both times the finding was in the *span*, not the phrase. A quotation is corrupted at
-its edges, where the connective tissue is, and never in the middle, where anyone would notice.
+its edges and in its asides, where the connective tissue is, and never in the content, where anyone
+would notice.
 
 **And the last turn, which is the one the chapter actually needed.** Irenaeus's argument is not a
 piece of period polemic that happens to contain a word. **It is the strongest objection to this

@@ -3,9 +3,9 @@
 ## III.6 — THE FILTER STACK
 
 The tunnel was named in the last book, and the naming stopped where a naming stops. *A reality tunnel is a
-persistent render filter* — three words, each of them cleaned of what it dragged in, and not one word
-yet about where a tunnel comes from, what happens when two of them are in the same room, or whether
-anything can be done to either.
+persistent render filter* — three words, each of them cleaned of what it dragged in, and the
+mechanics still owed: where a tunnel comes from, what happens when two of them are in the same room,
+and whether anything can be done to either.
 
 That is this chapter, and it is mechanics rather than terms. Book II said what the words mean; this
 book runs them. Running this one means answering the three questions a reader is entitled to the
@@ -31,7 +31,7 @@ its joints before you had anything to say. The silent certainties of the people 
 in you before you could weigh a sentence. What was acquired at thirty was acquired by somebody the
 first thirty years had already made, and it went in along the grain that was there.
 
-So the order is real and the layers are not, and everything said here about change rests on that
+So the order is real and the sheets are not, and everything said here about change rests on that
 difference. An early stratum is not a lower sheet. It is the thing
 every later one is made partly out of. That is why an edit near the bottom is not a larger version of
 an edit near the top — it is a different operation, performed with an instrument that is downstream of
@@ -103,7 +103,7 @@ installation was demonstrated on a ring of Boolean cells, and it worked there.**
 about who has an inside — and the previous chapter has already settled that, on grounds of its own —
 the *stack* was never the part that required a metabolism.
 
-One sentence of cut, because the cut was made last time and re-making it here would be a second
+One sentence of cut, because the cut was already made and re-making it here would be a second
 performance of a single argument. They put the render at the far end of the history, and a far end is
 a clock. We keep the history and leave the render where it was put two chapters ago: at the point of
 contact, with nothing before it. **The credit is not conditional
@@ -188,10 +188,10 @@ it, and it is establishable — by going and standing somewhere, by asking, by t
 of finding out what a room is like for the person in it. Error does not need a territory. It needs
 somewhere else, and there is nothing but somewhere else.
 
-That is a heavier burden than the one relativism carries, not a lighter one. The doctrine that all
-tunnels are worlds does not excuse anybody from the work of finding out what is in another one. It
-removes the excuse — because there is no master copy to consult instead, and no seat from which the
-matter could be settled without going.
+That is a heavier burden than the one relativism carries, not a lighter one. The doctrine that every
+world is had in a tunnel does not excuse anybody from the work of finding out what is in another
+one. It removes the excuse — because there is no master copy to consult instead, and no seat from
+which the matter could be settled without going.
 
 ---
 

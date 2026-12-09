@@ -165,7 +165,7 @@ the same place. Convergence is not confirmation.
 
 **Say the uncomfortable half out loud: this is the third time in three chapters.** VI.2 took what
 Julian Jaynes's evidence could bear and refused the bicameral mechanism. VI.3 observed that Books
-I–III are Barfield's argument reached independently and declined to treat that as support. VI.4 now
+I–III reach Barfield's conclusion independently and declined to treat that as confirmation. VI.4 now
 takes McGilchrist's conclusion and leaves his neuroanatomy where it lies. A reader entitled to be
 suspicious should be suspicious: **is this book systematically harvesting the conclusions of large
 historical theses while refusing to pay for any of their mechanisms?**
@@ -173,20 +173,17 @@ historical theses while refusing to pay for any of their mechanisms?**
 The honest answer has two parts, and only one of them is comfortable.
 
 The comfortable part: yes, deliberately, and the rule for it was written before Book VI opened.
-**Convergence is evidence and not proof, and this book must say which, every time.**
+**Convergence is evidence and not proof; V.1 said so once, and it holds here.**
 The instrument comes from Book V, and these three chapters are it working. A convergent witness is
 worth something — it is worth a great deal when the witness came by a road you did not take — and it
-is worth less than a proof, and the difference has to be stated at each use rather than allowed to
-blur across a book.
+is worth less than a proof, and a reader who wants the footing of any of these chapters should go
+back to V.1 for it.
 
-The uncomfortable part: **all three chapters performed that move and none of them declared it.** VI.1,
-VI.2 and VI.3 state, between them, that two insides make two real worlds, that the render is made at
-the point of contact, and that filters are editable — and not one of them stops to say it is leaning
-on convergence, while the central beat of each one leans on it. The rule is at its least visible in
-the book where it is carrying the most. This chapter says it out loud. [[OWED: VI.1 and VI.2 to
-declare at the point of use that they lean on convergence; VI.3 already does so for Barfield ("That
-convergence is evidence of something ... It is not confirmation"), so "none of them declared it" is
-to be checked against VI.3; step 4]]
+The uncomfortable part: **the three chapters before this one performed that move at their centre.**
+VI.1, VI.2 and VI.3 state, between them, that two insides make two real worlds, that the render is
+made at the point of contact, and that filter stacks change — and the central beat of each one leans
+on convergence, which is evidence and not proof. The rule is at its least visible in the book where
+it is carrying the most. This chapter says it out loud.
 
 ---
 
@@ -241,11 +238,12 @@ and I am not going to pretend to stand outside it, because —
 **— because this book is made of it, and could not be made of anything else.**
 
 Look at what I have built. Load-bearing claims, each fixed in one form of words. A standing list of
-what is still open, by name, printed at the back. Endnotes with publishers and dates. A structure of
-eight books, each subdivided, each subdivision arriving in an order chosen so that the load-bearing pieces arrive
-before the things that rest on them. Every one of those is a print technology. Every one of them
-exists to make claims *hold still while you check them*. And the book uses them to argue that the
-render which produced them is one render among several, and not the last one.
+what is still unanswered, by name, printed at the back. Endnotes with publishers and dates. A
+structure of eight books, each subdivided, each subdivision arriving in an order chosen so that the
+load-bearing pieces arrive before the things that rest on them. Every one of those is a print
+technology. Every one of them exists to make claims *hold still while you check them*. And the book
+uses them to argue that the render which produced them is one render among several, and not the last
+one.
 
 I do not think that is a contradiction, and I want to be precise about why, because the easy
 dissolution is available and it is cheap.
@@ -334,6 +332,9 @@ what is known. So the exclusion is not a bias that more scholarship could correc
 scholarship performs it faster.** Every additional volume increases the ratio of the transportable
 to the untransportable in the only place the render is looking.
 
+The print render is ours, and the reader's while reading this: installed unevenly from the sixteenth
+century, standard by the nineteenth, invisible by the twentieth.
+
 ---
 
 > **CENSUS CARD — THE PRINT RENDER**
@@ -341,9 +342,6 @@ to the untransportable in the only place the render is looking.
 > **ON RECORD:** Collected: the printed archive, which this render counts as what is known, and this
 > page. The history of its installing is read here from two historians who disagree, Eisenstein and
 > Johns, neither of them quoted here.
->
-> **Whose:** ours, and the reader's while reading this. Installed unevenly from the sixteenth
-> century, standard by the nineteenth, invisible by the twentieth.
 >
 > **SEES:** the detachable claim. Anything that can be lifted out
 > of its encounter, held still, compared against another instance of itself, and checked by a

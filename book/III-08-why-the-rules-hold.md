@@ -124,10 +124,11 @@ The weighting adds a rough rule of its own: any one exception is about as improb
 cuts both ways. A break at a time that is cheap to say, a round number in that language, is the least improbable of the breaks.
 
 *Elite*'s lesson, inverted. Braben and Bell got a shared world by putting one procedure in and refusing every other
-output. The plenum refuses nothing and contains every procedure, and the short ones carry the weight. Lave is Lave
-because the number and the procedure come to nothing else. The floor is the floor because everything else costs more
-to say. **The walls the reader wanted are there. They are slopes, not gates.** *Only the impossible is excluded* stays
-true to the letter.
+output. The plenum refuses nothing and contains every continuation, and the ones with short
+descriptions carry the weight. Lave is Lave because the number and the procedure come to nothing
+else. The floor is the floor because everything else costs more to say. **The walls the reader
+wanted are there. They are slopes, not gates.** *Only the impossible is excluded* stays true to the
+letter.
 
 In the game: no rule stops the next frame from being noise. Almost all the weight is on the frames the rules produce.
 
@@ -205,15 +206,17 @@ weight answers: the short ones. Short in which language? Grue is short in a lang
 The new riddle of induction has become the choice of machine. That is cost one again, from Goodman's side, and Müller
 ties the two together himself.[^15]
 
-**Cost five: no history can count against the weighting.** Every rival weighting that a procedure can compute already holds a share of description weight, so the weighting never loses to a rival by more than that rival costs to say,
-and in a world of breaks it learns the breaks.[^16] That is its strength as a way of learning and its weakness as a
-claim. What a history can count against is this chapter's answer for this world.
+**Cost five: no history can count against the weighting.** Every computable rival weighting already
+holds a share of description weight, so the weighting never loses to a rival by more than that rival
+costs to say, and in a world of breaks it learns the breaks.[^16] That is its strength as a way of
+learning and its weakness as a claim. What a history can count against is this chapter's answer for
+this world.
 
 ---
 
 **Openness stays local.**
 
-II.7 declined to say whether anything is open independently of everybody, and said instead "that matters are open
+II.7 said that nothing is open independently of everybody, and "that matters are open
 *for* perspectives, and that they close."[^17] Description weight does not change that. It is over the plenum, and
 the marmalade evening is in the plenum and weighted, lightly. It is not settled for you. Your next hour is open for
 you and will close, and what the weighting says, by the step owed in cost three, is how the closing tends to go for someone with your history, not which way this one went. The identity answer's partial truth comes back here. The

@@ -66,8 +66,8 @@ Here is where this chapter stops agreeing with the debunking and turns.
 
 Every study above shares a design feature that is rarely treated as a limitation, because it does
 not look like one. **They all switch the algorithm off.** They take people who have lived inside a
-personalized feed for years, remove it, and measure what changes. When nothing changes, the
-inference drawn is that the algorithm was not doing anything.
+personalized feed for years, remove it, in the experiment or in the arithmetic, and measure what
+changes. When nothing changes, the inference drawn is that the algorithm was not doing anything.
 
 The direction has been run the other way, and by researchers this chapter has already cited.[^4]
 It matters enough to state before the turn rather than after it, because the result points the
@@ -97,9 +97,9 @@ the war in Ukraine moved toward pro-Kremlin positions (+0.12 SD), and the combin
 policies-and-current-events index moved +0.12 SD. Engagement rose. These are modest effects in a
 seven-week window on a single platform, and they are effects.
 
-So the algorithm's influence on belief is not zero and is not symmetric. **It runs one way.** You
-can be moved into this render and you cannot be moved out of it by the removal of the thing that
-moved you in.
+So in this experiment the algorithm's influence on belief is not zero and is not symmetric. **It
+runs one way.** You can be moved into this render and you cannot be moved out of it by the removal
+of the thing that moved you in.
 
 And the authors found the mechanism, which is the part that makes this a chapter of this book
 rather than a finding about a website. Users switched into the algorithmic feed started **following
@@ -121,7 +121,7 @@ Meta platforms, even though it altered political content."
 The debunking literature was not measuring whether the filter works. It was measuring **whether
 turning it off restores what was there before.** It does not. That was reported as an absence of
 effect for two and a half years, and it is very close to the opposite: it is the signature of an
-effect that has finished writing itself into a substrate that does not need the writer any more.
+effect that has finished writing itself into a structure that does not need the writer any more.
 
 Two experiments have now switched the algorithm on, and they disagree, and nothing here settles it.
 Two differences are available. Liu and colleagues ran short sessions, and ran them on a platform with
@@ -265,7 +265,7 @@ it stops being a philosophical position and becomes an operational description o
 
 This book files its ethics in Book VII. One piece of it has to arrive now, out of order, and the
 reason is not thematic convenience: **the reader is inside this render while reading this
-sentence**, which is true of no other chapter in Book VI except the print one, and the print one is
+sentence**, as the reader is inside the print one, and the print one is
 demonstrative where this one is urgent.
 
 The ethical question in this era is not *is it wrong to lie to people*. That question is settled,
@@ -284,7 +284,7 @@ apparatus slides off.
 
 Shoshana Zuboff's account supplies the economics, and this chapter takes it for that and not for
 its programme.[^8] Her point that matters here is about the commodity form, and it completes a
-series this book has been running since VI.4. **Print sold space. Broadcast sold time. This era
+series VI.5 began. **Print sold space. Broadcast sold time. This era
 sells prediction** — and the third term is different in kind from the first two, because a seller
 of predicted behaviour has an interest that a seller of space or time does not: predictions improve
 when the world becomes more predictable. The incentive does not stop at forecasting the person.
@@ -293,12 +293,12 @@ particular account of who intended it or what should be done about it.
 
 But it does not answer the ethical question, and neither does anything else currently on offer,
 which is why this chapter names it rather than resolving it. What is owed to a person by the party
-holding the inventory is genuinely open, the frameworks that exist address the wrong act, and the
-arrangement is running at global scale on approximately four billion people [[OWED: a source for the
-number of people under algorithmic feeds]] while the question sits
-unformulated. VII.2 will take up what is owed to positions that cannot register that anything is
-owed to them. This is the inverse and it is nearer: what is owed to a position that *can* register
-it, is registering it right now, and cannot see the mechanism from inside.
+holding the inventory is genuinely unanswered, the frameworks that exist address the wrong act, and
+the arrangement is running at global scale on approximately four billion people [[OWED: a source for
+the number of people under algorithmic feeds]] while the question sits unformulated. VII.2 will take
+up what is owed to positions that cannot register that anything is owed to them. This is the inverse
+and it is nearer: what is owed to a position that *can* register it, is registering it right now,
+and cannot see the mechanism from inside.
 
 ---
 
@@ -331,6 +331,14 @@ An edit that reaches this render has to operate on the accumulated selections ra
 selector — which is slow, deliberate, and unavailable as a settings change. There is no off switch
 for a structure, because the structure was never the switch.
 
+The algorithmic render dates from roughly 2009 and is still running, and it is **the only render in
+this book that can be tested from inside**, because it is live and people can be randomized into and
+out of it. Every prior chapter reached its era through convergence across independent routes,
+because 1200 CE cannot be assigned to a treatment arm. This one has an experiment, and the evidence
+in this chapter is therefore different in kind from VI.3's, VI.4's and VI.5's. The convergence
+warrant is **not** taken here and is not claimed; the argument does not rest on convergence, and
+saying so is the point.
+
 ---
 
 ### Card: THE ALGORITHMIC RENDER
@@ -338,13 +346,6 @@ for a structure, because the structure was never the switch.
 **ON RECORD:** Collected: the feeds, which are live, and experiments that switched users out of them
 and into them at random. What being inside one does to a person's attitudes is not settled: the two
 studies that switched it on disagree.
-
-**Era:** roughly 2009 to now, still running — **the only render in this book that can be tested
-from inside**, because it is live and people can be randomized into and out of it. Every prior
-chapter reached its era through convergence across independent routes, because 1200 CE cannot be
-assigned to a treatment arm. This one has an experiment, and the evidence in this chapter is
-therefore different in kind from VI.3's, VI.4's and VI.5's. The convergence warrant is **not** taken
-here and is not claimed; the argument does not rest on convergence, and saying so is the point.
 
 **SEES:** the inventory fitted to the person; salience as a delivered quantity; the standing
 connection as the real product; relevance experienced as the natural shape of the world.
@@ -366,8 +367,9 @@ accounts, donated-data panels, algorithmic accountability work — reaches it pa
 institutional cost, on a lag, and its findings are public. **And one move is available to the reader
 this afternoon at no cost: put your feed beside another person's and read both.** That recovers the
 *fact* of divergence, which is the thing this render most needs an outsider for, and it does not
-recover the shape. **Two of the three witnesses are out of reach and the cheap one is partial** —
-which is a true report about where the reader is standing and not a defect of the card.
+recover the shape. **One of the three witnesses is out of reach, one arrives late and in part, and
+the cheap one is partial** — which is a true report about where the reader is standing and not a
+defect of the card.
 
 **BOUNDARY:** the point at which what a person needs is something they have never engaged with. The
 render is reliable across the region their own history spans and degrades outside it without saying

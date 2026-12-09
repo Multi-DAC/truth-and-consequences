@@ -85,11 +85,13 @@ invisible from inside by construction. This card is that definition's worst case
 and the reason it is the worst is not that the readings become meaningless past the line. It is that
 they stay meaningful, and invert.
 
-**Whose:** the Buddhist analysis of the two arrows, and everything downstream of it — the Stoic
-dichotomy of control, the cognitive therapies, and very nearly all of the practical advice about pain
-that a person in a difficult year is likely to be handed.
+The entry is for the Buddhist analysis of the two arrows, and everything downstream of it — the
+Stoic dichotomy of control, the cognitive therapies, and very nearly all of the practical advice
+about pain that a person in a difficult year is likely to be handed.
 
-**Renders:** what it renders superbly. The added suffering, isolated and made actionable. Nothing
+**On record:** Collected.
+
+**Sees:** what it renders superbly. The added suffering, isolated and made actionable. Nothing
 else in the human record separates the event from the elaboration this cleanly, and the separation is
 what makes the elaboration workable — you cannot stop doing a thing you have not noticed you are
 doing. It renders the second arrow with a precision that has survived every reformulation and every
@@ -98,7 +100,7 @@ something real. It is also, and this matters for how the rest of this section sh
 about the overwhelming majority of the suffering in an ordinary life.*
 
 **Complement — who sees the affliction:** whoever is in the room, and it has to be somebody else.
-This is the one card in the atlas where the complement is *structurally* prohibited from being the
+On this card the complement is *structurally* prohibited from being the
 subject: the instrument fails exactly where the self that would have reported is gone, so a witness
 who is not that self is not a convenience here, it is the only available channel. The palliative
 nurse. The psychiatric ward. The person who sat with someone through the year and can say what they
@@ -144,9 +146,9 @@ uncertain, it is reversed.
 
 ---
 
-### The floor
+### The line
 
-Simone Weil drew a line that most treatments blur, and this book takes the line as its floor.
+Simone Weil drew a line that most treatments blur, and this book draws it too.
 
 There is suffering — pain, loss, fear, disappointment, the daily friction of being someone — and then
 there is *malheur*, affliction, which is not more of that. Weil's criterion is a conjunction and the
@@ -167,7 +169,7 @@ quality that any navigational act whatsoever requires. Not a second arrow. Not a
 sufferer performed and could in principle stop performing. A crushing, done from outside, of the
 apparatus by which a stopping could be chosen. The focusing is not tightened by it. It is shut.
 
-**So the floor is this, stated once and without qualification: not all suffering discloses, and not
+**So the line is this, stated once and without qualification: not all suffering discloses, and not
 all suffering can be navigated through. Some suffering annihilates the navigator.**[^3] No clause in this
 book overrides that sentence. Not the plenum, not the completeness of configuration space, not the
 oscillation, not the account of meaning that arrives three chapters from now. If any of them appears
@@ -219,10 +221,8 @@ book has needed protecting from at nearly every point where it was going well.
 Now the prohibition, and it has to be stated with a specific target or it will not hold, because the
 temptation it forbids is not an outside temptation. It is this book's own.
 
-Here is the move, in full and in its own words, so that it cannot be softened by paraphrase [[OWED:
-one decision with VII.8: the passage is quoted from a text the reader cannot see (standard 4); state
-it as a constructed example or give it an owner; the phrases *in its own words* above and *the whole
-account* below assume that text]]:
+Here is the move, written out in full as this metaphysics would make it, so that it cannot be
+softened by paraphrase:
 
 > This provides a powerful theodicy: a perfect, undifferentiated unity has no internal narrative, no
 > drama, no growth. The "fall" into perspectival limitation is what creates the necessary conditions
@@ -232,7 +232,7 @@ account* below assume that text]]:
 > purpose.
 
 I am refusing that, and refusing it here rather than quietly declining to say it, because it is not a
-stray sentence. It is a culmination, and it is welded to the most load-bearing image in the whole
+stray sentence. It is a culmination, and it is welded to the most load-bearing image in this book's
 account. That is precisely the position from which a false sentence does the most damage, and the
 reason a reader would accept it is that everything around it is true.
 
@@ -249,7 +249,7 @@ felt. It is not felt. Nothing arrives.
 
 And the second failure, which is the one the classical theodicies at least had the honesty to be
 embarrassed about: *no matter how painful or contracted* is a universal quantifier, and a universal
-quantifier ranges over the cases in the floor above. It says of affliction that it possesses ultimate
+quantifier ranges over the afflicted cases above. It says of affliction that it possesses ultimate
 meaning and value. But affliction is defined by the destruction of the one who would hold a meaning.
 The sentence assigns a possession to a bearer it has already been established there is nothing left of.
 That is not a hard case for the doctrine. It is the doctrine asserting something of an entity that
@@ -387,8 +387,8 @@ what love is for — which is that in the place where it matters most, it is not
 
 [^1]: The two arrows: *Sallatha Sutta*, Saṃyutta Nikāya 36.6. The Stoic parallel (Epictetus,
 *Enchiridion* 5 [[OWED: whether this is the passage for the body's dichotomy of control]]) and the
-cognitive-therapy lineage are named in the census card as downstream; the card claims only descent,
-not identity of doctrine. Given by doctrine, not quoted.
+cognitive-therapy lineage are named as downstream where the census card is introduced, which claims
+only descent, not identity of doctrine. Given by doctrine, not quoted.
 
 [^2]: Simone Weil on *malheur*: *Gravity and Grace* (1947), for "destroys the 'I' from the outside" and
 the mark of slavery; the three-term conjunction (physical pain, psychological anguish, social

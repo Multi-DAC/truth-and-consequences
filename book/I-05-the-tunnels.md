@@ -49,8 +49,9 @@ could as easily have had a different one and got up the same. Nothing here is at
 anything. What is the case at a vantage is not a view of a world. It is a world, and it is the only
 sense the word has ever had.
 
-That is a tunnel. Not something looked through — the whole of what looking has come to be for one
-inside, all the deposits settled and working together, one world out of the one Fullness, entire.
+That is a tunnel's doing. Not something looked through — the whole of what looking has come to be
+for one inside, all the deposits settled and working together, making one world out of the one
+Fullness, entire.
 
 And every last part of it arrived. None of it was native. The joints in the words were cut by
 somebody, the silent certainties were absorbed from people who are mostly dead, the hour began at an

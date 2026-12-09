@@ -56,9 +56,9 @@ serious dispute, and very possibly Valentinus's own hand, which is a strong mino
 Father, so when they know the Father, incompleteness, from that moment on, will cease to exist.*[^2]
 
 **Read that again with our vocabulary in your hand. It is the Return.** Not a distant relative of it
-— the same claim, in the same shape, with the same cure. They are not the opponent who thinks the
-recognition is nonsense. They are the ones who got there first and described it accurately, and
-almost nobody who repeats their picture today knows they are repeating it.
+— the same claim, in the same shape, with knowledge in the same place. They are not the opponent who
+thinks the recognition is nonsense. They are the ones who got there first and described it
+accurately, and almost nobody who repeats their picture today knows they are repeating it.
 
 **The cut is one clause: they think something is wrong.**
 
@@ -76,16 +76,16 @@ by knowledge the knower *purifies itself of diversity with a view towards unity,
 within itself like fire …*[^3] Multiplicity is the impurity; oneness is the cure. **Ours runs the other
 way and has to.** The many are not a contamination to be burned off on the way home — they are what
 there is to be, and the whole of what the walking is for. A destination with no perspective left
-standing in it is not the fullest state available to anything. **It is the one state in which nothing
-whatever is the case.**
+standing in it is not the fullest state available to anything. **It is the one state in which
+nothing is the case for anyone.**
 
 And the consequence that reaches the reader personally: **their recognition dissolves something and
 ours dissolves nothing.** Theirs pays out. It ends a predicament, cancels a debt, gets you home. Ours
 hands you the same room, the same hour, the same obligations, and the same people, and adds no
 instructions. What you get is not a release. It is the fact.
 
-So the two words the definition has to refuse are **escape** and **repair**, and they are refused for
-the same reason: escape needs a wall and repair needs damage, and neither is here.
+So two of the words the definition has to refuse are **escape** and **repair**, and they are refused
+for the same reason: escape needs a wall and repair needs damage, and neither is here.
 
 ---
 
@@ -106,8 +106,10 @@ gone six chapters unnamed. It is named now, and the difference is worth the sent
 **their Fullness is where you go, and ours is what you are standing in.**
 
 The name did not survive Book I. That was not because of this — it was retired because a thing gets
-one name and the Ground already had it — but the retirement was luckier than the reasoning behind it,
-and a book that only records the luck it planned is keeping a dishonest ledger.
+one name and the Ground already had it, and *God* is kept because it is the reader's own word,
+re-pointed, where *the Fullness* was a word Book I had chosen — but the retirement was luckier than
+the reasoning behind it, and a book that only records the luck it planned is keeping a dishonest
+ledger.
 
 ---
 
@@ -120,16 +122,17 @@ list of what we have declined *on purpose* rather than left out by ignorance.
 
 **First, the rule that governs all of it: one name per thing.**
 
-Every term in this book has exactly one name, and where a second word appears for the same thing, it
-is an image, used once, and never a term. This costs the prose something and it is worth it. Three
-names for one thing feels like range to the person writing and reads as three things to the person
-reading — three things they have just failed to distinguish, which they will assume is their fault.
-It is not their fault. It is a writer enjoying a vocabulary at a reader's expense.
+Every term in this book has exactly one name, with one declared exception: *God*, the name the
+reader already owns, re-pointed at the Ground (II.1). Anywhere else a second word appears for the
+same thing, it is an image, used once, and never a term. This costs the prose something and it is
+worth it. Three names for one thing feels like range to the person writing and reads as three things
+to the person reading — three things they have just failed to distinguish, which they will assume is
+their fault. It is not their fault. It is a writer enjoying a vocabulary at a reader's expense.
 
-**substrate** — not used. The reader has met it twice already: as the hardware the simulation runs
-on, and as the neural tissue the mind is supposed to be a process in. Both senses put something
-*underneath* this and make this the surface of it. There is nothing underneath. The Ground is not
-what the world sits on; it is what the world is an arrangement of.
+**substrate** — not used. It appears only when naming somebody else's claim. It has two homes: the
+hardware the simulation runs on, and the neural tissue the mind is supposed to be a process in. Both
+senses put something *underneath* this and make this the surface of it. There is nothing underneath.
+The Ground is not what the world sits on; it is what the world is an arrangement of.
 
 **the map** — not used for the world. It is reserved, on purpose, because it has a job later: a map
 is a model of a thing, held by somebody, and capable of being wrong about it. That distinction is
@@ -158,7 +161,7 @@ the marketing layer does not, and it still has to go. An analogy has to be made 
 already have. A word that is unfamiliar and impressive does not explain a claim to you; it lends the
 claim somebody else's authority, which is a loan of standing dressed as a transfer of meaning.
 
-**The test was stated last chapter; the roster is nothing but its application.**
+**The reason was stated last chapter; the roster is nothing but its application.**
 
 So take the biggest one on it. *Everything is vibration* is groping toward something true, and the
 trouble with it is not that it claims too much. The thing it is reaching for was stated in the first
@@ -192,11 +195,12 @@ experiencing that would go on experiencing with nothing in contact with it.
 
 The vocabulary is now closed.
 
-Nothing after this coins a term. If a book further on needs a word this one has not ruled, it does
-not get invented there — because a word invented in the middle of an argument is a word shaped by
-the argument that needed it, and it will be doing that argument's work forever after, silently, in
-every sentence it appears in. Everything that follows draws on what has been named here and adds
-nothing to it.
+Nothing after this coins a term in passing. If a book further on needs a word this one has not
+ruled, it is not slipped into the argument that needs it — because a word invented in the middle of
+an argument is a word shaped by the argument that needed it, and it will be doing that argument's
+work forever after, silently, in every sentence it appears in. A chapter that needs a new word
+argues for it in the open, in the form Book II uses, and the word gets an entry in the glossary.
+Apart from such words, everything that follows draws on what has been named here.
 
 What follows is what the words are for.
 

@@ -6,7 +6,7 @@ Four chapters ago the hardest question in this book was named, dated, and left s
 there* is not *already decided* — that was settled by an argument about subtraction. To be decided
 is to have been selected; selection removes; there is nothing outside the whole to do the removing
 with. Fatalism, in every version anyone has actually feared, needs one path held and the rest shut.
-Plenitude has them all.
+Plenitude has every state on all of them.
 
 That answer is sound, it was worth making, and the reader who accepted it noticed within a page that
 it does not reach far enough.
@@ -88,9 +88,9 @@ anything.
 
 Which puts the grief in an odd position. **What is being mourned, when someone mourns their freedom
 here, is positionlessness** — being nowhere in particular and therefore unconstrained, able to be at
-any state without the impertinence of already being at one. That is a real condition and something
-really has it. It is the Ground's condition, and the Ground has no afternoon, no stakes, no company,
-and nothing to find out.
+any state without the impertinence of already being at one. Being nowhere in particular is a real
+condition. It is the Ground's condition, and the Ground has no afternoon, no stakes, no company, and
+nothing to find out.
 
 ---
 
@@ -106,7 +106,7 @@ twenty-seven:
 
 *Walker, there is no road; the road is made by walking.* It is the most quotable thing anyone has
 said about this, and it is also, read flat, the denial of everything Book III has established. We
-say the road is already there. All of them are.
+say every state of the road is already there, and of every other road.
 
 **The cut is at the noun and the verb survives it entirely**, and that is not a rescue of a line we
 liked. It is the finding.
@@ -240,15 +240,16 @@ of and it has never once been on its way anywhere, because being on the way requ
 arrived, and it has no position from which to be short of one. Everything that has ever crossed a
 room did it from an inside.
 
-And *inhabitants* is only half of it, because a tenant walks through a place that was finished
-before they got there. That is not the arrangement. What is the case where you are standing comes up
-out of the meeting, and the meeting has your history in it — which means the road under your feet is
-not scenery you are passing through but something occurring between you and what you are on, for
-exactly as long as the crossing lasts. Not that you are its author; the meeting has two sides and one
-of them is not you. But the particularity is not waiting for you either. **We are co-constituents of
-the thing we are inside — the two words are one condition, and the second is what stops the first
-from meaning a lodger.** The traversal is not the small remainder left to us after the large truths
-have taken their share. The traversal is the only place any of this is happening.
+And to call us *inhabitants* is only half of it, because a tenant walks through a place that was
+finished before they got there. That is not the arrangement. What is the case where you are standing
+comes up out of the meeting, and the meeting has your history in it — which means the road under
+your feet is not scenery you are passing through but something occurring between you and what you
+are on, for exactly as long as the crossing lasts. Not that you are its author; the meeting has two
+sides and one of them is not you. But the particularity is not waiting for you either. **We are
+inhabitants and co-constituents of the thing we are inside — the two words are one condition, and
+the second is what stops the first from meaning a lodger.** The traversal is not the small remainder
+left to us after the large truths have taken their share. The traversal is the only place any of
+this is happening.
 
 And the ordinary thing, which is the last thing, and the reason the chapter has a title rather than
 a conclusion.

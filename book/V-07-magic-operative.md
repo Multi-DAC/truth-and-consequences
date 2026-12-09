@@ -49,7 +49,7 @@ than it was in V.1, and this chapter has to work in front of it.
 
 ---
 
-**Ritual, mechanically — and the first thing to say about it is four books old.**
+**Ritual, mechanically — and the first thing to say about it is three books old.**
 
 II.5 gave a list, and III.6 read it as where a filter comes from. *Era, language, ritual, trauma,
 choice.* Ritual was on that list for reasons that had nothing to do with magic. It was there because a rite is a repetition
@@ -123,9 +123,9 @@ different practitioners, and drew the inference: the system is not the active in
 is. So belief gets held instrumentally — installed for the length of an operation, then removed,
 with no requirement that the operator hold it outside the working.
 
-That is editability arriving at full strength: filters are editable, edited deliberately, at will. It is
-also where the slide this book has guarded since Book II gets made most often, and made in one step
-— from *the filter is editable* to *the world obeys the operator* — usually without the writer
+That is editability claimed at full strength: filters are editable, edited deliberately, at will. It
+is also where the slide this book has guarded since Book II gets made most often, and made in one
+step — from *the filter is editable* to *the world obeys the operator* — usually without the writer
 marking the step. The strongest version of the position lives here, which is why the answer is owed
 here and not to a softer target.
 
@@ -224,7 +224,7 @@ word is *filter*.
 So, in the plainest available form. **Magic works on the render. The edit is to the filter. The
 filter is not the world.**
 
-Everything in this chapter that survives its own deflation survives as a change in the operator: a
+Every effect in this chapter that survives its own deflation survives as a change in the operator: a
 filter stack rebuilt on purpose, by procedures that work because repetition over time is
 how filter stacks have always been laid down. What comes back is a different meeting with what is
 there. It is not a different *what is there*. The render was never solely the operator's — it is made

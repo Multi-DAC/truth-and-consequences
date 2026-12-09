@@ -43,8 +43,7 @@ demonstrated anything about itself.
 III.9 already ran a test of this kind, on the game metaphor, and stated the reason: *"A limit you
 state is a limit you have measured. A limit somebody finds for you is a limit you did not know you
 had."* That was a test of a **frame** — what the metaphor could not carry. This is a test of
-**evidence** — what a body of reports can and cannot buy. They are different operations and the
-second is the one that has not been run yet.
+**evidence** — what a body of reports can and cannot buy. They are different operations.
 
 ---
 

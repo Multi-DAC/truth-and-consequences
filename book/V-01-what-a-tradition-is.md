@@ -75,7 +75,7 @@ It has a boundary, and the boundary is where its readings keep coming and stop b
 anything.
 
 **Nothing about that card is a downgrade.** It is the identical treatment given to the standard
-model, to a corporation, to a bee, and to this book. A framework that could not be carded would not
+model, to a company, to a bee, and to this book. A framework that could not be carded would not
 be being respected; it would be being exempted, and exemption is the softest available form of not
 taking something seriously.
 
@@ -92,14 +92,14 @@ Three chapters carry no card, and the reasons belong on the page rather than in 
 suspicion. V.3 reads further into the tradition V.2 has already carded. V.4's subject is not a road
 at all but an instrument the reader arrived carrying. V.11 is the whole roster arguing rather than a
 member of it. Two more are declined on their own merits, and they are the places to press hardest:
-**V.6**, because what survives of Luria is Vital's redaction, so the thing available to be carded
-would be the redaction and not the man; and **V.8**, because the travel material is a body of
+**V.6**, because what survives of Luria is mostly Vital's redaction, so the thing available to be
+carded would be the redaction and not the man; and **V.8**, because the travel material is a body of
 practice held in common by places that never met, which is a method rather than a position and would
 need a different card than this one.
 
 ---
 
-**The method, said once, in four parts, and then not repeated for eleven chapters.**
+**The method, said once, in four parts, and then not repeated for ten chapters.**
 
 **No condescension.** These are not people groping toward what we now know. They are cartographers
 who reached this ground with the instruments of their era, and in several places the instruments
@@ -223,8 +223,8 @@ It does not explain the propositions.
 this is a structural claim about what kind of thing it is, not a report of how large it felt.*
 *It cannot be addressed, because addressing needs an inside and it has none.* *Every name for it
 names something else.* Those are not descriptions of an experience. They are inferences drawn
-afterward, in the cold, by people arguing with their own colleagues, in six languages, three of
-them out of contact — and they arrive at the same shape of argument, including the same
+afterward, in the cold, by people arguing with their own colleagues, in many languages, along three
+independent branches — and they arrive at the same shape of argument, including the same
 self-corrections, including the discovery in each branch that the doctrine ruins the practice of
 petitionary prayer and the same reluctant handling of that consequence.
 
@@ -247,7 +247,7 @@ The other grounds are Books I through IV, and the arrangement matters more than 
 the character of experience and the structure of perspective, and it stands where it stood if every
 tradition in this book had said the opposite, or had never existed. Book V could be cut from this
 volume tomorrow and Books I to IV would lose corroboration and not a single premise. That is what
-*evidence, not proof* means when it is operational rather than decorative. This is the last time it
+*evidence, not proof* means when it is operational rather than decorative. This is where it
 is said. Nothing in the ten chapters ahead is going to trail an apology, and a reader who wants to
 know the footing of a claim in Book VII should come back to this paragraph rather than expect it
 re-hedged in the sentence.
@@ -261,8 +261,8 @@ the furniture is not incidental to the people who own it. Whether the ground has
 knows you, whether there are intermediaries and how many, whether the world is an emanation or a
 making or an appearance, whether the dead persist and in what — the roads disagree, sharply, and
 they cannot all be right. A book that harmonises its ancestors has not read them. The last chapter
-of this book names one thing they all got wrong, which is possible only because they are being
-treated as making claims rather than as expressing a shared sensibility.
+of this book names one thing that every road naming a summit got wrong, which is possible only
+because they are being treated as making claims rather than as expressing a shared sensibility.
 
 **And this book does not count itself.** Our agreement with the roster is not a fourth datum
 supporting the roster. It is the position doing the reading, and a reading cannot corroborate what
@@ -282,15 +282,16 @@ one of those names is set down here in order to be refused, in the same breath t
 We take the ontology. We refuse the destination. Not as a preference, and not because it is
 frightening.
 
-**Dissolution has no perspective, and a perspective is the only place anything is ever the case.**
+**Dissolution has no perspective, and a perspective is the only place anything is ever the case for
+anyone.**
 
-That is the entire argument and it has been guarded twice already — once in Book I, once when the
-game frame proposed its own version of the ending. Being any way at all is being some way from
+That is the entire argument and it has been guarded already — in Book I, at II.8, and when the
+game frame proposed its own version of the ending. Being any way to anyone is being some way from
 somewhere. Remove the somewhere and there is no one left for anything to be like anything for.
 Whatever else is true, the summit named at the end of these roads is not an achievement and not an
-arrival; it is the one condition in which nothing whatever obtains. A metaphysics that makes
-vantage the requirement for anything being the case cannot then name the end of vantage as the
-goal without eating itself.
+arrival; it is the one condition in which nothing obtains for anyone. A metaphysics in which nothing
+is the case for anyone without a vantage cannot then name the end of vantage as the goal without
+eating itself.
 
 Some of the roads corrected themselves on this and they deserve the credit. Sufism's *fanāʾ* is
 followed by *baqāʾ*, subsistence, the one who comes back. The Zen ox-herding pictures end with a
@@ -339,8 +340,9 @@ The first road is the one most of the people reading this were on.
 
 [^5]: Plotinus taught at Rome c. 245–270; Proclus died in 485; the Corpus Dionysiacum is late fifth
     or early sixth century. The Latin translations are Hilduin of Saint-Denis's, c. 832, and
-    Eriugena's, c. 860–2, which is the one that carried and the one Aquinas and Eckhart are
-    downstream of. Given by doctrine, not quoted.
+    Eriugena's, c. 860–2, which is the one that carried until John Sarrazin's displaced it in
+    the thirteenth century; Sarrazin's is the one Aquinas comments on. Given by doctrine, not
+    quoted.
 
 [^6]: *The Theology of Aristotle* was produced in al-Kindi's circle. Its preface is addressed to Ahmad
     ibn al-Mu'tasim, son of the caliph who reigned 833–842, and reads: *"The first chapter of the

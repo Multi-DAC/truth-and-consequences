@@ -283,7 +283,7 @@ assessed, frame two indistinguishable from the null, and none of them a finding.
 > presents as independent agreement and is one branch with datable nodes, so the property that would
 > make it evidence is the exact property it lacks.
 > **COMPLEMENTS:** Any record old enough that its transmission has forgotten its own coinages — the
-> next chapter's four reports across thirteen centuries, which earn three branches by being too old
+> next chapter's four reports across two thousand years, which earn two branches by being too old
 > to be watched.
 > **BOUNDARY:** Where a fact about institutions is read as a fact about the sky. Acknowledgement is
 > data about acknowledgers, and the crossing is hard to feel because both arrive in the same week.

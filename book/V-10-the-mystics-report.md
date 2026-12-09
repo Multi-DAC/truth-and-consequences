@@ -2,7 +2,7 @@
 
 ## V.10 — THE MYSTICS' REPORT
 
-Four reports, from four languages, across thirteen centuries. Read them before anything is said
+Four reports, from four languages, across some two thousand years. Read them before anything is said
 about them.
 
 *That art Thou*, say the Upanishads, and the Vedantists add: not a part, not a mode of That, but
@@ -89,8 +89,7 @@ number.
 
 The previous chapter, near its end, said the mystics got three branches because their transmission
 was old enough to be traced, and that we get one because ours is new enough to be watched; and it
-said in the next breath that this was no reason to be pleased with ourselves. It still missed
-something, and it is worth correcting on the page rather than quietly.
+said in the next breath that this was no reason to be pleased with ourselves.
 
 There is a transmission in the mystical record that is not old. It is about three hundred years old
 in its first form and a hundred and twenty in the form that matters, and it runs through the
@@ -124,27 +123,25 @@ last century, been standing on the second.
 
 ---
 
-**The Christian report, given the standing the Vedantic has had since V.5.**
+**The Christian report, read on the terms V.5 gave the Vedantic.**
 
-Here is an asymmetry in this book's own handling, and it is easier to name than to have avoided.
+This book credited the two traditions in different places and for different kinds of thing.
 
 The East was read as a set of observers. V.5 credited it with four things it saw before anyone in
 Europe did — that the count is the question, that a thing is what it is by what it stands with, that
 the search for the owner comes up empty, that skill is the form the knowledge takes. Those are
 epistemic credits. They say: these people were looking, and they saw something, and it is there.
 
-Christianity was read as an institution. V.2 credited it with three things it *provided* — personal
+V.2 read Christianity as an institution and credited it with three things it *provided* — personal
 address, moral seriousness, a community that survives a death — and then audited what it cost and
-what walked out of the building. Every one of those is a credit for what the tradition *did for
-people*. Not one of them is a credit for what it *saw*.
+what walked out of the building. Every one of those three is a credit for what the tradition *did
+for people*. Not one of the three is a credit for what it *saw*.
 
-That is a scalpel held sharp for one roster and dull for another, which is the exact defect V.4
-named, running the other direction. V.4's was a materialist flinch that cut the mystics and spared
-the physicists. Turned inward, the same flinch
-survives as an embarrassment about Christendom that the East is not asked to bear — the East gets to
-be a philosophy, the Church gets to be a parish. **The Rhineland mystics are not a parish. They are a
-report**, and they belong on the page with the Upanishads on the same terms, which are the terms of
-somebody who went and looked.
+The credit for seeing the ground was given elsewhere. After its audit V.2 turned to the tradition's
+own best minds, who arrived at the impersonal ground from inside the house, and V.3 found the
+scholastics at a ground with no face, by argument. **The Rhineland mystics are a report**, and they
+belong on the page with the Upanishads on the same terms, which are the terms of somebody who went
+and looked.
 
 Suso supplies the experience. Nicholas of Cusa supplies the inference, which is the harder half.
 Writing in 1440, eight years before he was made a cardinal of the Roman church, he set out the
@@ -157,9 +154,8 @@ attached.[^9]
 
 **And it is inside branch one.** Cusanus read Eckhart and Dionysius; the descent is documented and it
 is short. Naming him here adds a report and does not add a witness, and the two must not be confused
-in the reader's favour. That is what the parity costs, and it is worth the price: **the standing is
-about how a report is read, not about how many reports there are.** Correcting a bias in the reading
-is free of the count and this book owed it.
+in the reader's favour. That is what the parity costs, and it is worth the price: **a report's
+standing is about how it is read, not about how many reports there are.**
 
 ---
 
@@ -191,13 +187,13 @@ argued that the constant in religious experience is neither unity nor any propos
 encounter — the *mysterium tremendum et fascinans*, a wholly other that terrifies and draws in the
 same motion. He is right about the reports. Read the Rhineland or the Psalms or a Vedic hymn and the
 dread and the attraction are both there, everywhere, and James's ineffability does not capture them.
-**And on this book's account that invariant is furniture.** Terror and fascination are what a
-perspective feels toward a *someone* — they require an inside at the far end, an addressee, a will
-that could turn. The one proposition the roads reach in the cold is that the ground has no inside.
-Otto has located, precisely and across every tradition, what people feel when they meet the ground
-*through* the intermediaries their tradition gave them, and mistaken the reliability of that feeling
-for evidence about what was met. It is the most universal piece of furniture in the record. It is
-still furniture.[^11]
+**And on this book's account that invariant is a feeling about the furniture.** Terror and
+fascination are what a perspective feels toward a *someone* — they require an inside at the far end,
+an addressee, a will that could turn. The one proposition the roads reach in the cold is that the
+ground has no inside. Otto has located, precisely and across every tradition, what people feel when
+they meet the ground *through* the intermediaries their tradition gave them, and mistaken the
+reliability of that feeling for evidence about what was met. It is as universal as anything in the
+record. It is still a feeling about the furniture.[^11]
 
 What survives the handover is not the phenomenology. It is the four propositions V.1 set down — the
 ground is complete and nothing is being added to it; it is not a being among beings; it cannot be
@@ -222,16 +218,16 @@ The reason, as V.5 gave it, is that if your method for reaching the ground is to
 the mind, drop the aggregates, forget the limbs — then what you converge on has nothing in it, because
 your instrument removed everything on the way up. The report is honest. The instrument selected it.
 
-This breaks the test V.1 built, and it is better to say so than to leave the crack for a reader to
-find. That test asks whether the procedures are *unlike*: sitting still, spinning, starving,
-chanting, and drinking a bitter decoction are as unlike as procedures get, and their agreement is
-therefore hard to explain as any one procedure's artefact. True. But unlikeness is not independence.
-Four of those five are unlike in every respect except the one that determines the answer: **they all
-remove.** Independence requires that the instruments differ *in direction*, and a family of
-procedures can be maximally various in technique while pointing, to the last one, the same way. This
-is not the deflation V.1 ran on its own test, one nervous system under many stressors, which V.1
-fenced off from the propositions: that one runs on the substrate and this one on the direction, and
-it reaches inside the fence, because the second storey is a proposition.
+The test V.1 built does not catch this. That test asks whether the procedures are *unlike*: sitting
+still, spinning, starving, chanting, and drinking a bitter decoction are as unlike as procedures
+get, and their agreement is therefore hard to explain as any one procedure's artefact. True. But
+unlikeness is not independence. Four of those five are unlike in every respect except the one that
+determines the answer: **they all remove.** Independence requires that the instruments differ *in
+direction*, and a family of procedures can be maximally various in technique while pointing, to the
+last one, the same way. This is not the deflation V.1 ran on its own test, one nervous system under
+many stressors, which V.1 fenced off from the propositions: that one runs on the nervous system and
+this one on the direction, and it reaches inside the fence, because the second storey is a
+proposition.
 
 One observation, a single case rather than a trend. The Daoist material is the one place in this
 ancestry where the answer to *what do I do with this* is not *contemplate* but *acquire the skill*,
@@ -253,23 +249,25 @@ the direction — it converges, it is sincerely reported, and what it measures i
 
 ---
 
-**Which is why the reports converge on structure and diverge on furniture.**
+**Which is why the reports converge on the four propositions and diverge on furniture.**
 
-Not because structure is deep and furniture is shallow. Because they answer different demands.
+Not because the propositions are deep and furniture is shallow. Because they answer different
+demands.
 
-The structure is what is left when everything the procedure contributed and everything the tradition
-contributed has been taken out. It is thin by construction — a ground that is complete, that is not a
-being, that has no inside to address, that no name reaches. Nobody could live in that. It is the
-load-bearing part of a *claim*.
+The four propositions are what is left when everything the tradition contributed has been taken
+out, and on one case everything the procedure contributed too. They are thin by construction — a
+ground that is complete, that is not a being, that has no inside to address, that no name reaches.
+Nobody could live in that. They are the load-bearing part of a *claim*.
 
 The furniture is the load-bearing part of a *life*. V.1 listed it and left the list standing without
 explaining it: whether the ground wills, whether it knows you, how many intermediaries stand between,
 whether the world is an emanation or a making or an appearance, whether the dead persist and in what.
 Here is the explanation. **Every item on that list is something a tradition needs in order to do
-anything at all**, and not one of them is derivable from the structure. You cannot bury a child with a structural claim. You cannot instruct a novice, or
-keep a calendar, or say what is owed to a neighbour, from a proposition about namelessness. The
-furniture is what gets added when a report has to become a way of going on, and it is added by people
-who are not lying and who mostly do not notice they are adding.
+anything at all**, and not one of them is derivable from the four propositions. You cannot bury a
+child with a proposition about completeness. You cannot instruct a novice, or keep a calendar, or
+say what is owed to a neighbour, from a proposition about namelessness. The furniture is what gets
+added when a report has to become a way of going on, and it is added by people who are not lying and
+who mostly do not notice they are adding.
 
 And so the traditions disagree about it, sharply, and cannot all be right. That disagreement is not
 the weakness in the case. **It is the strongest single indication that they were looking at
@@ -280,9 +278,9 @@ had to live in it afterwards, agree about where the walls are and argue about ev
 the reports it leans on hardest.**
 
 > **THE MYSTICS' REPORT**
-> **ON RECORD:** Collected: four reports, in four languages, across thirteen centuries.
-> **SEES:** The ground, reported as structure — complete, not a being, with no inside to address and
-> no name that reaches it. Four languages, thirteen centuries, three branches.
+> **ON RECORD:** Collected: four reports, in four languages, across some two thousand years.
+> **SEES:** The ground, reported in four propositions — complete, not a being, with no inside to
+> address and no name that reaches it. Four languages, two thousand years, two branches.
 > **NULL SPACE:** ∅ Everything a life needs in order to be led: whether the ground wills, whether it
 > knows you, what is owed to the neighbour on Tuesday. The report is thin by construction and nobody
 > could live inside it. ◐ The procedure's own contribution, resolved badly — it arrives inside the
@@ -290,17 +288,17 @@ the reports it leans on hardest.**
 > **COMPLEMENTS:** Any tradition running a different technique at the same place, which these four
 > supply to one another. It is why their quarrel about the furniture is the strongest thing in the
 > case rather than the weakest.
-> **BOUNDARY:** Where structure ends and furniture begins. The reporter does not feel the crossing —
-> both arrive in one voice with one authority — and only one of the two survives being carried into a
-> language that has no word for the other.
-> **NAVIGATIONAL IMPLICATION:** Take the structure and let the furniture argue. Copies agree about
-> furniture and witnesses argue about it, so the argument is the credential, and a tradition that has
-> smoothed it away has told you which of the two it is.
+> **BOUNDARY:** Where the four propositions end and furniture begins. The reporter does not feel the
+> crossing — both arrive in one voice with one authority — and only one of the two survives being
+> carried into a language that has no word for the other.
+> **NAVIGATIONAL IMPLICATION:** Take the four propositions and let the furniture argue. Copies agree
+> about furniture and witnesses argue about it, so the argument is the credential, and a tradition
+> that has smoothed it away has told you which of the two it is.
 
 ---
 
 The next chapter takes the whole roster at once, and lets them argue — first about what they knew
-that we have lost, and then about the one thing every last one of them got wrong.
+that we have lost, and then about the one thing every road that names a summit got wrong.
 
 ---
 

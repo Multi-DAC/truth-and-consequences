@@ -2,7 +2,7 @@
 
 ## II.5 — THE TUNNEL
 
-Two chapters ago the seed was defined and half of it was left unnamed. What you bring is a body of
+Three chapters ago the seed was defined and half of it was left unnamed. What you bring is a body of
 one kind rather than another, with these organs and not others, a language, a history — and a stack
 of installed filters that was promised its own chapter. This is the chapter, and the promise was not
 a matter of tidiness. The two halves of the seed do not behave the same way, and everything this
@@ -140,7 +140,7 @@ comes from the same place. Trapped requires an outside to be trapped away from.
 So the term is kept and the tunnel is given no outside. It is not bored through anything. There is
 no rock around it, no daylight at the far end, no surface it broke through from. It does not lead
 anywhere, because leading somewhere is what a tunnel does and this one is not that kind of noun. A
-reality tunnel is what a world is when it is had from a position that has a history.
+reality tunnel is a persistent render filter, laid down at a position that has a history.
 
 What Wilson did with the term as a *practice* — holding a tunnel deliberately and loosely, which he
 performed on himself and reported honestly — is his best work and it is Book VI's. It is not
@@ -191,16 +191,16 @@ That leaves a hole, and it is better to name it than to let a reader find it fou
 conclude it was hidden.
 
 If a render cannot be wrong about the Ground, how is anyone ever wrong about anything? The question
-is real, the answer is Book III's, and the shape of the answer is already visible in the previous
-chapter: what a perspective is blind to is a determinate fact about it, establishable from outside
-it, by somebody standing somewhere else. Error does not need a territory. It needs other positions,
-and there are nothing but other positions.
+is real, the answer is Book III's, and the shape of the answer is already visible in II.3: what a
+perspective is blind to is a determinate fact about it, establishable from outside it, by somebody
+standing somewhere else. Error does not need a territory. It needs other positions, and there are
+nothing but other positions.
 
 What this chapter settles is smaller and is the thing the rest is built on. A tunnel is not a veil
-and not a mistake. It is a render with a history in it, laid down by repetitions that outlasted
-their occasions, invisible from inside for the same reason that anything upstream of what arrives is
-invisible from inside. It is editable, because repetition has not stopped being available and
-nothing that was installed that way is finished being installed.
+and not a mistake. It is a render filter with a history in it, laid down by repetitions that
+outlasted their occasions, invisible from inside for the same reason that anything upstream of what
+arrives is invisible from inside. It is editable, because repetition has not stopped being available
+and nothing that was installed that way is finished being installed.
 
 How it is edited is Book VIII's, and it is not a technique for getting out.
 

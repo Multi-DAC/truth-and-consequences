@@ -116,9 +116,9 @@ by the theory.
 
 So be exact about what sits where.
 
-**Dimensionlessness is the contractive path's asymptote. It describes the destination, not the
-traveller.** It is the terminal the path tends toward and never quite reaches, and no one who has
-ever done anything is standing on it.
+**Dimensionlessness is where the contractive path ends. It describes the destination, not the
+traveller.** It is the terminal the path tends toward, and no one who is still
+doing anything is standing on it.
 
 The organiser of a horror is dreadful *precisely because he is not there yet*. He is still on the
 open axis. He is still choosing, morning after morning. He is still coherent enough to build the
@@ -143,10 +143,11 @@ here nothing is settled.
 
 Now the polarity, named without cushioning.
 
-On an open moral axis there are two orientations. The book has been circling them since the ecology,
-where the light-bringer and the adversary first split, and it has been careful there — the
-identification of the day-star with the adversary of later tradition is a downstream reading and the
-book said so. Here they get their structural names rather than their mythological ones.
+On an open moral axis there are two orientations. The book has been circling them since the
+archetypal chapter, where the light-bringer and the adversary first split, and it has been careful
+there — the identification of the day-star with the adversary of later tradition is a downstream
+reading and the book said so. Here they get their structural names rather than their mythological
+ones.
 
 There is the **radiant** path: individuation held as an *expression* of the whole. Boundaries worked
 rather than absolutised, connections kept dense, one's own separateness worn knowingly — the way the
@@ -223,7 +224,7 @@ mine.**
 The radiant path's terminal doctrine is: **I am an expression of that which is.**
 
 The second is this book's own foundation, which is a fact about this book and not yet an argument. It
-is a wager on a truth, declared in the open like the other wager two chapters back.
+is a wager on a truth, declared in the open like the other wager, in the last chapter.
 
 The first is false. Not false by preference, not false by scripture — false by theorem. The
 null-space result guarantees every perspective a nonempty null space, and a nonempty null space is
@@ -278,8 +279,7 @@ actually bites, and that is not where the last chapter left it.
 
 The last chapter's answer was that his road forks and both forks close: exempt himself, and he claims
 the privileged standpoint the null-space result forbids; refuse the exemption and be consistent, and
-he licenses the world to override him in turn, which delivers not mastery but the dimensionless
-point, the axis lost, reached from the other side.[^5]
+he licenses the world to override him in turn, which purchases nothing he wanted.[^5]
 
 That argument was made there to answer a challenge about agency. Here is what it also establishes,
 and this is the thing the asymmetry is actually claiming:
@@ -377,10 +377,12 @@ morally dimensionless.
 
 ### The census entry
 
-**Whose:** the privation account — evil as *privatio boni*, absence rather than substance. Augustine's,
-after he left the Manichees, and the tradition's ever since.[^7]
+The entry is for the privation account — evil as *privatio boni*, absence rather than substance. It
+is Augustine's, after he left the Manichees, and the tradition's ever since.[^7]
 
-**Renders:** what it renders superbly. That evil has no positive principle, no independent
+**On record:** Collected.
+
+**Sees:** what it renders superbly. That evil has no positive principle, no independent
 kingdom, nothing of its own to be made of. It is the instrument that killed the two-powers cosmology
 and it killed it correctly. It renders, with great precision, why goodness needs no explanation and
 malice does — why an account of the world that starts from a plenum does not have to find room in the

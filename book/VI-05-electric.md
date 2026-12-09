@@ -77,12 +77,12 @@ including the broadcaster can supply. A newspaper cannot do suspense about the a
 only do suspense about what the reader has not reached yet on the page, which is a private
 suspense, and finishable at will by looking down.
 
-Call it **liveness**, and note what it does to the render. Under print, knowledge is identified
-with the record — VI.4's finding, and the reason its null space is the untransportable. Under
-liveness, something is added that the record cannot hold: the *unresolvedness*, which exists only
-during, and which the recording of the event destroys. Watch a recorded final, knowing the score,
-and you have the content and not the thing. Everything is present except the only property that was
-new.
+Note what the live broadcast does to the render. Under print, knowledge is identified
+with the record — VI.4's finding, and the reason its null space is the untransportable. Under the
+live broadcast, something is added that the record cannot hold: the *unresolvedness*, which exists
+only during, and which the recording of the event destroys. Watch a recorded final, knowing the
+score, and you have the content and not the thing. Everything is present except the only property
+that was new.
 
 ---
 
@@ -251,18 +251,19 @@ the render identifies *what is the case* with *what is carried*, carriage is sca
 allocation runs on audience size — so a thing's failure to appear is indistinguishable, from
 inside, from its not being there.
 
-**Which yields this chapter's navigational implication, and it is the harshest one in Book VI.**
+**Which yields this chapter's navigational implication, and it is the harshest one in Book VI so
+far.**
 
 This render cannot find what it is missing by paying closer attention, because attention is the
-resource being allocated. The medieval render could not find its error by looking harder, because
-looking harder performed the reassignment; the print render could not find what it lost by reading
-more, because reading is the operation that performs the exclusion. Here the trap closes one turn
-tighter: the exclusion *is* the allocation of your attention, so every increment of the diligence a
-person would naturally apply — watch more, watch more carefully, stay better informed — spends more
-of the exact resource whose allocation constitutes the filter. **The conscientious viewer is more
-completely inside this render than the careless one.** There is no amount of watching that gets you
-to the unshown, and the honest form of the effort is not more attention but attention spent
-somewhere the allocation does not reach.
+resource being allocated. The disenchanted render could not find its error by looking harder,
+because looking harder performed the reassignment; the print render could not find what it lost by
+reading more, because reading is the operation that performs the exclusion. Here the trap closes one
+turn tighter: the exclusion *is* the allocation of your attention, so every increment of the
+diligence a person would naturally apply — watch more, watch more carefully, stay better informed —
+spends more of the exact resource whose allocation constitutes the filter. **The conscientious
+viewer is more completely inside this render than the careless one.** There is no amount of watching
+that gets you to the unshown, and the honest form of the effort is not more attention but attention
+spent somewhere the allocation does not reach.
 
 And it is worth saying, since this book's whole method turns on it: none of this required anyone to
 lie. Every hour can be accurate. The render is made at the point of contact — a technology does not
@@ -278,6 +279,10 @@ about fifteen years.
 
 That is VI.6.
 
+The broadcast render belonged to the industrialized world, roughly 1920 to 1990, at its narrowest c.
+1950–1980: recent enough that most living adults were formed inside it, over recently enough to be
+looked at from outside, which is true of no other render in this book.
+
 ---
 
 ### CENSUS CARD — THE BROADCAST RENDER
@@ -286,10 +291,6 @@ That is VI.6.
 [[OWED: a source for its schedules]] The most-cited demonstration of its power over what people
 believe, the *War of the Worlds* panic of 1938, was searched for, in the hospitals and on the roads,
 and not found, by the accounts this chapter cites, and this card does not rest on it.
-
-**Whose:** the industrialized world, roughly 1920 to 1990, at its narrowest c. 1950–1980. Recent
-enough that most living adults were formed inside it; over recently enough to be looked at from
-outside, which is true of no other render in this book.
 
 **SEES:** the live event; the shared instant of an unsettled outcome; a common referent
 beneath disagreement; the national schedule as a structure of the day; attention as a budget.

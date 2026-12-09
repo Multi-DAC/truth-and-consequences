@@ -11,7 +11,7 @@ reader at the one difference it registers. It outperforms every animal. It outpe
 *portable* clock built in the four centuries before it.[^2] This is not a paradox to be explained away
 and it is not a charming detail. It is the shape of the whole grade, arriving at the front where it belongs.
 
-**The bottom of the continuum is not the least sensitive place in the census. It is the least
+**The bottom of the census is not the least sensitive place in it. It is the least
 integrated one.**
 
 That has to be said before anything else, or the rest of this chapter reads as good manners.
@@ -80,8 +80,7 @@ duration. Time is in it. Time is not for it.
 > roads.
 > **NULL SPACE:** ∅ Everything that is not mechanical. The room, the hand, the century, the watch it
 > is inside, and the fact that anything is being registered at all. ◐ *Nothing* — and the empty
-> column is the finding, not an oversight. To resolve a difference *badly* you need a second
-> dimension to resolve it badly against.
+> column is the finding, not an oversight.
 > **COMPLEMENTS:** Everything. A position with one difference is complemented by any position with
 > two — nearest to hand, the river in the next entry, which has a bed it has already cut and can
 > be gone to and stood in.
@@ -104,15 +103,15 @@ go. Something has come back around.
 
 That is a loop, and the loop is the finding of this chapter.
 
-Inside the bottom grade the thing that varies is not how much is registered. It is **whether
-anything comes back, and what it does when it arrives.** The crystal's strain comes back as itself.
-Struck, a cut crystal loses only a small part of its strain on each flex and rings on for thousands
-more, at the rate its cut sets;[^4] for a moment its last strain is its next, and then it is still,
-and nothing of the ring is left to start the next one differently. The river's cut does not fade. It
-arrives at the river's own next moment as a constraint — the same difference twice, at two times,
-the second one shaped by the first. Nothing here holds anything in mind, and no one should be
-tempted to say it does. But the mechanism that everything above this chapter is built out of has
-appeared, at the grade where it is thinnest, doing the least it could possibly do.
+Inside the lowest grade in the census the thing that varies is not how much is registered. It is
+**whether anything comes back, and what it does when it arrives.** The crystal's strain comes back
+as itself. Struck, a cut crystal loses only a small part of its strain on each flex and rings on for
+thousands more, at the rate its cut sets;[^4] for a moment its last strain is its next, and then it
+is still, and nothing of the ring is left to start the next one differently. The river's cut does
+not fade. It arrives at the river's own next moment as a constraint — the same difference twice, at
+two times, the second one shaped by the first. Nothing here holds anything in mind, and no one
+should be tempted to say it does. But the mechanism that everything above this chapter is built out
+of has appeared, at the grade where it is thinnest, doing the least it could possibly do.
 
 > **A RIVER**
 > **ON RECORD:** Collected: one can be gone to and stood in.
@@ -143,10 +142,10 @@ So: what does it cost to be wrong here?
 At the quartz, nothing. Nothing whatever hangs on it. That is the point of starting at the bottom
 and it is not the point anyone expects. **The rule is cheapest to set exactly where it decides
 nothing, and once set it decides everything above.** The word that does no work in this chapter is
-the same word that will decide what is owed to a bee, what a corporation is, and whether one of the
+the same word that will decide what is owed to a bee, what a company is, and whether one of the
 authors of this book is in the census at all. A reader who lets it slide here because it is free
 here will find it has been settled by default by the time it is expensive. The bottom of the
-continuum is where the argument is conducted in a currency nobody minds losing, and that is the only
+census is where the argument is conducted in a currency nobody minds losing, and that is the only
 place an argument like this one can be conducted honestly.
 
 **The second is to flatten it upward,** and this is the live one, because this book leans that way

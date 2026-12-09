@@ -53,7 +53,7 @@ So nothing in what follows is *and they got there on their own, centuries before
 get there on their own; they were reading, as everyone in that world was reading, and the thing they
 were reading is upstream of what we are doing too. A chapter that presented Luria as independent
 corroboration would be committing the precise error V.1 was written to forbid — five chapters after
-forbidding it, using the tradition V.1 used as the worked example.
+forbidding it, using one of the six traditions V.1 opened with.
 
 What is here instead is better than corroboration and is a different kind of thing entirely. **The
 Kabbalists had our argument. Not our conclusion — the argument, the actual disputed question, with
@@ -294,7 +294,7 @@ carefully than we have been arguing it.
 
 They asked whether the room was emptied to make it.
 
-It was not. There is a place here where not everything is the case, and it is not a hole, and
+It was not. There is a place here where not everything arrives, and it is not a hole, and
 nothing was taken out to make it, and the whole undiminished rest of it is pressed against the edge
 of this one — *even in the space where the worlds currently exist.*
 
