@@ -9,7 +9,7 @@ does not work and feels like it does.
 
 ### I. The filter you did not install
 
-Book III said the stack exists. Book VI said which layer your era put there and what it costs. This
+Book III said the stack exists. Book VI said which filter your era put there and what it costs. This
 chapter is the one where you go looking for yours, on a Tuesday, alone, with no equipment.
 
 Start with what is actually in the stack, because *filter* has been doing a lot of work as a
@@ -33,10 +33,10 @@ prices, and the prices are not itemised.
 **The family.** The one that was installed **before the apparatus that could have witnessed the
 installation existed.** This is a different order of invisibility from the first two and it is worth
 being precise about, because it is the one people believe they have handled. The era and the language
-are invisible to you now. The family layer was laid down while there was no *you now* to be present at
-it — the thing that would have to remember is downstream of the thing being remembered. So what you
-have is not a suppressed memory. It is an initial condition. You are not failing to recall it; there
-is nothing of the right type to recall.
+are invisible to you now. The family filter was laid down while there was no *you now* to be present
+at it — the thing that would have to remember is downstream of the thing being remembered. So what
+you have is not a suppressed memory. It is an initial condition. You are not failing to recall it;
+there is nothing of the right type to recall.
 
 **The wound.** And this one is different from all three, because it is the only one with a
 **mechanism that pushes back.** The other three are invisible passively — nothing maintains them,
@@ -44,11 +44,11 @@ nothing objects when you approach. The fourth is actively defended: approach reg
 approach is what the defence is for. That is a real distinction and not a poetic one, and it produces
 a specific practical consequence at the end of this section.
 
-Four layers, four mechanisms of invisibility. **And exactly one of them is repaired by the instrument
-the culture reaches for.** The therapeutic frame, carded in the previous chapter, is genuinely
-excellent at the fourth — a defended structure that resists inspection is precisely what its methods
-were built for, and it is better at that job than anything in Book V. It is not built for the first
-three, and it will nonetheless return an answer about them, because instruments do.
+Four filters, four mechanisms of invisibility. **And exactly one of them is repaired by the
+instrument the culture reaches for.** The therapeutic frame, carded in the previous chapter, is
+genuinely excellent at the fourth — a defended structure that resists inspection is precisely what
+its methods were built for, and it is better at that job than anything in Book V. It is not built
+for the first three, and it will nonetheless return an answer about them, because instruments do.
 
 That is the whole reason this chapter exists as something other than a referral. **A reader who takes
 their era, their language, and their initial conditions to an instrument calibrated for their wound
@@ -173,7 +173,7 @@ reader who arrives here directly.
 
 You are a perspective, which is a restriction; it is what makes you a somebody rather
 than a distribution over everybody; and it is not a screen placed in front of an
-otherwise complete view, it is the *shape of the aperture through which there is any view at all*.
+otherwise complete view, it is the *shape of any view there is at all*.
 What lies outside it does not arrive faintly. It does not arrive as a gap in the picture, an edge, or
 a darkness. **It does not arrive.** The picture is complete-looking from inside for the same reason
 the picture is a picture.[^3]
@@ -181,9 +181,9 @@ the picture is a picture.[^3]
 And now the practical consequence, which the theorem states and almost nobody draws: **your null
 space is patterned.** It is the sentence that turns a metaphysical result into a method: your blind
 spots are patterned, they are predictable, and they can be mapped, even though they cannot be directly
-observed. The restriction has a shape, the shape is stable, and a stable shape has consequences that
-recur; a null space that was random would leave errors that cancel, and there would be nothing to
-practise. **Recurrence is detectable from inside.** That is the opening, and it is the only one.
+observed. Your perspective has a shape, the shape is stable, and a stable shape has consequences
+that recur; a null space that was random would leave errors that cancel, and there would be nothing
+to practise. **Recurrence is detectable from inside.** That is the opening, and it is the only one.
 
 Four symptoms of null-space influence, then, and they are worth having in front of you because the
 rest of this chapter turns out to be about them:
@@ -211,7 +211,7 @@ they are called symptoms, and it is also why they are easy to file and hard to u
 There are three methods for illuminating the null space. One of them has already been spent
 in this book, one belongs to the next chapter, and the third does not work as stated.
 
-**Method 1 — complementary perspectives.** Get a being whose restriction differs from yours to tell
+**Method 1 — complementary perspectives.** Get a being whose perspective differs from yours to tell
 you what it sees. This is correct, it is the strongest of the three, and **Book VI already delivered
 it as a procedure**: convert one week of yourself into a dated behavioural artefact and hand it to
 somebody who is not you. VI.8 also stated its ceiling honestly, which is the part usually left off —
@@ -219,7 +219,7 @@ it will not put a seam in your picture, and you will not come out of it able to 
 It gives you a *report*, from outside, which you then have to take on trust. That is worth having and
 it is not repeated here.[^1]
 
-**Method 2 — tradition-switching.** Adopt, deeply enough to inhabit, a practice whose restriction
+**Method 2 — tradition-switching.** Adopt, deeply enough to inhabit, a practice whose filter
 differs from yours. That is the next chapter's entire subject and taking it here would strand it.
 
 **Method 3 — null-space mapping.** Even though you cannot see the contents of your null space, you
@@ -312,9 +312,9 @@ practice most people abandon in the autumn, having concluded that nothing was th
 measured was the sample size.**
 
 And there is a fourth property that is not an advantage and belongs here rather than in a note: it
-will find your fourth layer last, if at all. The wound defends, and the defence operates on the
+will find your fourth filter last, if at all. The wound defends, and the defence operates on the
 prediction as easily as on the memory. You will find the era's residuals and the language's residuals
-first, because nothing is guarding them. **A person who wants the fourth layer should use the
+first, because nothing is guarding them. **A person who wants the fourth filter should use the
 instrument built for it, which is not this one.**
 
 ---
@@ -345,7 +345,7 @@ So the bound, stated plainly, and it is a real limit rather than a caveat:
 > **A residual proves that your model is wrong. It does not tell you whether what is missing is
 > something you cannot see, or the model you are seeing with.**
 
-Both are null-space findings — the second is arguably the deeper one, since a defect in your
+Both are null-space findings — the second is the deeper one, since a defect in your
 predicting apparatus is a filter of the purest kind. But they call for opposite responses. If it is
 Neptune, look harder in a specified place. If it is Vulcan, stop looking and suspect the frame. **And
 the instrument does not distinguish them.** A reader who takes a robust residual as proof of a hidden
@@ -383,7 +383,7 @@ must be allowed to report.
 
 ### VII. What this leaves you holding
 
-Four layers, installed by four different parties, invisible in four different ways. One instrument
+Four filters, installed by four different parties, invisible in four different ways. One instrument
 disqualified for the job it is most often used for, and kept for the job it is unmatched at. One
 method repaired: not the silhouette, which cannot be seen, but the residual, which
 can be computed. One practice, cheap and slow and solitary, whose entire content is *write down what

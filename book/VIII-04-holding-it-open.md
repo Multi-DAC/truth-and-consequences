@@ -68,7 +68,7 @@ So the cost is entirely yours, and it is exact.
 **Attention is the only thing an open matter spends, and it spends it continuously.** Not at the
 moment you think about it. Continuously — a matter you are holding open occupies a standing
 allocation, and it is drawn from the same finite pool as everything else, because the scarcity is a
-fact about a restricted being and not about the world. The relevant unit is not *how much time did
+fact about being a perspective and not about the world. The relevant unit is not *how much time did
 I spend deliberating*. It is **how much of me was allocated, in the background, for how many weeks.**
 That is why three unresolved matters can leave a person with no capacity while a single enormous
 decision leaves them fine. The bill is not per decision. It is per open matter, per day, whether or
@@ -142,12 +142,12 @@ This has to be blunt, and both halves at once: **expansion is not always good; f
 always bad.** They are two navigational modes with structural consequences, not a virtue and a vice.
 
 Opening broadens what you can see and it has a limit that this book established in Book II: taken far
-enough, opening every dimension at once approaches dissolution, because the restriction that makes
-you a particular someone is the same restriction that keeps you out of most of it. There is no
+enough, opening every dimension at once approaches dissolution, because the perspective that makes
+you a particular someone is the same perspective that keeps you out of most of it. There is no
 version of you that is maximally open and still you. That is not a moral caution. It is the
 completeness result, and it applies to a Tuesday afternoon at very low amplitude: the person who
 holds everything open holds nothing in particular, and the diffuseness they experience is not a
-failure of discipline, it is the predicted phenomenology of a restriction being under-used.
+failure of discipline, it is the predicted phenomenology of a perspective being under-used.
 
 Closing narrows and buys intensity. It is the mechanism of expertise, of devotion, of survival, and
 of every hard thing anyone has ever finished. Its characteristic danger is also structural and can

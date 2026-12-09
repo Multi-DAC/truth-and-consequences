@@ -180,8 +180,8 @@ between things that have an inside and things that merely function — is the di
 not survive.
 
 So a card made for the philosophy of science is already the instrument for the atlas, and it does
-not have to be stretched to cover the census. The census is what a map of frameworks was doing all
-along.
+not have to be stretched to cover the census. The census is what an inventory of frameworks was
+doing all along.
 
 ---
 

@@ -189,7 +189,8 @@ deprivation, poison, isolation, sacrament, dialectic.
 There is no plausible account on which sitting still, spinning, starving, chanting, and drinking a
 bitter decoction of two plants are the same procedure. They are as unlike as procedures get.
 **And they return convergent readings about the structure of what they reach.** That is
-instrument-independence, and instrument-independence is the strongest thing an observational
+unlikeness of technique, which is half of instrument-independence; V.10 tests the other half.
+Instrument-independence is the strongest thing an observational
 argument can have — it is the reason no one now doubts the existence of cells, having seen them
 through glass, in stains, by electron beam, and by four techniques that share nothing but a target.
 
@@ -256,13 +257,14 @@ Two errors on the other side, and the second is ours.
 
 **The traditions are not saying the same thing.** The perennialist claim — one truth, many
 languages, the differences merely cultural — is false, and it is false in a way that would wreck
-this book if it were adopted quietly. What converges is structure. What diverges is furniture, and
-the furniture is not incidental to the people who own it. Whether the ground has a will, whether it
-knows you, whether there are intermediaries and how many, whether the world is an emanation or a
-making or an appearance, whether the dead persist and in what — the roads disagree, sharply, and
-they cannot all be right. A book that harmonises its ancestors has not read them. The last chapter
-of this book names one thing that every road naming a summit got wrong, which is possible only
-because they are being treated as making claims rather than as expressing a shared sensibility.
+this book if it were adopted quietly. What converges is a candidate for structure. What diverges is
+furniture, and the furniture is not incidental to the people who own it. Whether the ground has a
+will, whether it knows you, whether there are intermediaries and how many, whether the world is an
+emanation or a making or an appearance, whether the dead persist and in what — the roads disagree,
+sharply, and they cannot all be right. A book that harmonises its ancestors has not read them. The
+last chapter of this book names one thing that every road naming a summit got wrong, which is
+possible only because they are being treated as making claims rather than as expressing a shared
+sensibility.
 
 **And this book does not count itself.** Our agreement with the roster is not a fourth datum
 supporting the roster. It is the position doing the reading, and a reading cannot corroborate what

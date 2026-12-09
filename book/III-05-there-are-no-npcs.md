@@ -12,7 +12,7 @@ At speed that sounds like an enthusiasm. Slowly, it is a conjunction, and a read
 far has already signed all three of its terms.
 
 The first was signed in the naming. *Reactivity is awareness* — put down as a definition with its
-price on the label, forbidding a first moment, forbidding a floor, forbidding the one exemption
+price on the label, forbidding a first moment, forbidding a zero, forbidding the one exemption
 every other account keeps in reserve. The second was signed in the same place: the focusing is
 continuous, everything that reacts is somewhere on it, and there is no gate. The third was signed
 three chapters ago, when the last of the five denials was made against a friend. Nobody is playing
@@ -45,7 +45,7 @@ you can usually tell by watching it for a second.
 **That picture is right about the population and wrong about the infrastructure, and the split has
 to be made openly, because a metaphor that keeps the wrong half is worse than no metaphor at all.**
 
-The infrastructure went early. It was taken at the ground, and
+The infrastructure went early. It was taken at the Ground, and
 taken again by name when the maker was named — a thing elsewhere, hosting, switchable, with somebody
 in the room who could reach over. It is spent, it is not being argued a third time, and the only
 reason it comes up here is that removing it does something to the population that has not yet been

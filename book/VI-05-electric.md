@@ -3,7 +3,7 @@
 Try to remember the last time you watched something at the same moment as millions of other
 people, and not by arrangement.
 
-Not a thing you and some friends started at the same time on purpose. Not a stream you joined
+Not a thing you and some friends started at the same time on purpose. Not a livestream you joined
 because a chat window told you to. Something where the *only* time it existed was the time it was
 happening, so that everyone who saw it saw it then, and everyone who did not was simply not there —
 and where you knew, while it was going on, that the not-knowing in your own chest was also in

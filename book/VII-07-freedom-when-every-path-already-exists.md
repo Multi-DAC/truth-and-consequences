@@ -57,9 +57,9 @@ or it has changed the subject and hoped the reader would enjoy the new one. This
 here, and does it in the open. The answer below arrives with a gloss, and the gloss goes first:
 
 > This sidesteps the classical free will debate (libertarianism vs. compatibilism vs. hard
-> determinism) by reframing the question entirely. The issue is not whether a stream's navigation
-> is causally determined. The issue is whether navigation feels directed and whether that felt
-> direction has phenomenological consequences.[^1]
+> determinism) by reframing the question entirely. The issue is not whether a perspective's
+> navigation is causally determined. The issue is whether navigation feels directed and whether that
+> felt direction has phenomenological consequences.[^1]
 
 Read that twice. The first sentence declines the metaphysical question. The second replaces it with
 a phenomenological one — and then, in its final clause, does something slightly better than a
@@ -87,9 +87,9 @@ Here is the answer, stated flatly, and then unpacked.
 **Choosing is not the selection of a path. It is the maintenance of a direction.**
 
 Every path exists. What varies — what can vary, what is the only thing left that *can* vary — is
-which one a given stream is in contact with, and the rate and consistency with which contact moves.
-The word for that is navigation, and the claim this book makes about it is this: free will
-is the capacity of a stream to navigate toward or away from its own coherence.[^2]
+which one a given perspective is in contact with, and the rate and consistency with which contact
+moves. The word for that is navigation, and the claim this book makes about it is this: free will is
+the capacity of a perspective to navigate toward or away from its own coherence.[^2]
 
 That sentence is easy to read as a slogan. It is not one, and the way to see that it is not is to
 notice what it has quietly done to the *measurement* of freedom.
@@ -100,13 +100,13 @@ to have done otherwise; the whole two-thousand-year argument is a fight about th
 binary digit at a single instant, which is why it has never moved and why nobody's answer has ever
 changed anybody's afternoon.
 
-Orientation is not like that at all. A stream can be more or less oriented toward its own coherence.
-The orientation can be steady or intermittent. It can hold under load or only in comfort. It can be
-strong on one axis and absent on another — a person can be exquisitely oriented in their work and
-completely unoriented in their marriage, and the same person can watch the second one improve over a
-decade. Orientation is continuous, it is multi-dimensional, it varies within a single life, it
-responds to practice, and it is the thing every reader has actually been tracking about themselves
-the whole time they thought they were worrying about branch points.
+Orientation is not like that at all. A navigator can be more or less oriented toward its own
+coherence. The orientation can be steady or intermittent. It can hold under load or only in comfort.
+It can be strong on one axis and absent on another — a person can be exquisitely oriented in their
+work and completely unoriented in their marriage, and the same person can watch the second one
+improve over a decade. Orientation is continuous, it is multi-dimensional, it varies within a single
+life, it responds to practice, and it is the thing every reader has actually been tracking about
+themselves the whole time they thought they were worrying about branch points.
 
 **So the trade is this: a binary quantity at an instant, exchanged for a continuous quantity across
 a life.** That is not a consolation prize handed over after the real thing was lost. It is a larger
@@ -115,13 +115,13 @@ admiring the gain.
 
 Now the mechanism, because "maintenance of a direction" is a phrase and not yet an account.
 
-What is a stream in contact with a region of configuration space? Book II answered that: a focusing.
-What determines which region? The whole apparatus of Book VI — the filter stack, what the attention
-is trained on, what the body is doing, what the language permits, what the surrounding streams
-render as available. And what moves the contact? **Attention, sustained, over time.** That is the
-entire machinery, and its poverty is the point. There is one lever. It is not a lever you pull at
-the node; it is a lever you are always already holding, and its effect is not to add a road but to
-change which roads are near.
+What is a perspective's contact with a region of configuration space? Book II answered that: a
+focusing. What determines which region? The whole apparatus of Book VI — the filter stack, what the
+attention is trained on, what the body is doing, what the language permits, what the surrounding
+perspectives render as available. And what moves the contact? **Attention, sustained, over time.**
+That is the entire machinery, and its poverty is the point. There is one lever. It is not a lever
+you pull at the node; it is a lever you are always already holding, and its effect is not to add a
+road but to change which roads are near.
 
 This is why the framework's account of choosing cannot be located at an instant, and why every
 attempt to catch it at an instant fails. Ask *at the moment of decision, what did you do?* and the
@@ -165,9 +165,9 @@ independent discovery: if consciousness is a nothingness in a world of brute bei
 nothing in the world can orient it, and of course the orientation must be invented, and of course
 the invention is anguish. Change the ontology and the consequence does not follow. On this book's
 account consciousness is not a hole in being — it is what being is doing, locally, at a position.
-A stream oriented toward its own coherence is not consulting an external standard and is therefore
-not in bad faith by Sartre's own test; it is doing the one thing a structure of that kind can do
-without ceasing to be that kind of structure. **The telos is not a rule handed down. It is a
+A navigator oriented toward its own coherence is not consulting an external standard and is
+therefore not in bad faith by Sartre's own test; it is doing the one thing a structure of that kind
+can do without ceasing to be that kind of structure. **The telos is not a rule handed down. It is a
 description of what coherence-seeking systems are.**
 
 And the price of the correction, paid here rather than hidden: we lose the anguish, and the anguish
@@ -395,9 +395,9 @@ that one of them is real. It is where each has come out, and for whom.
 On the standard picture, an agent terminates an explanation. Ask why the thing happened and *because
 I chose it* is a complete answer; the regress stops at a person. That termination is doing an
 enormous amount of quiet work in how human beings assign praise, blame, credit and guilt, and it is
-not available here. Ask why the thing happened and the answer is that a stream oriented in a certain
-way was in contact with a certain region, and the orientation has a history, and the history has a
-history, and nothing in the chain is a wall.
+not available here. Ask why the thing happened and the answer is that a navigator oriented in a
+certain way was in contact with a certain region, and the orientation has a history, and the history
+has a history, and nothing in the chain is a wall.
 
 The explanation does not stop at you. It **passes through** you.
 
@@ -422,7 +422,7 @@ Three things survive, and the third is the one that matters.
 **Orientation is real, it varies, and it is yours.** This has been argued above and needs only one
 addition: it is the only quantity in the account that compounds. What this metaphysics says
 beyond it holds of every navigator alike — the whole is complete, all paths exist, every
-entity is a player, the Ground keeps no count. Orientation is the single place where one stream
+entity is a player, the Ground keeps no count. Orientation is the single place where one navigator
 differs from another in a way that compounds. If you are looking for what makes a life a particular
 life rather than a location where the universe happens, this is it, and it is not a small find:
 in an account this uniform, the one thing that compounds is the thing worth studying.
@@ -453,8 +453,8 @@ than about sentiment. Extend it past the nursery and it is the same mechanism ev
 has looked: the student under a good teacher, the craft under a serious practitioner, the language
 under speakers who care about it, the forest under a people who have lived in it for forty
 generations. Nothing was created from nothing and nothing was subtracted. Something is in a
-configuration it was not in, because of the sustained direction of a particular stream's attention,
-and it will stay in that configuration after the stream is gone.
+configuration it was not in, because of the sustained direction of a particular navigator's
+attention, and it will stay in that configuration after the navigator is gone.
 
 **That is what authorship is here, and it is the whole of it: not the shutting of alternatives but
 the structuring of what you attend to.** It requires no metaphysical gap, no uncaused cause, no
@@ -469,8 +469,8 @@ There is one more constraint, and it is the reason this chapter closes where it 
 the good news.
 
 Freedom in the sense developed here is the capacity to navigate. Navigation requires a navigator —
-a bounded, limited, positioned stream. To be someone is to not be everything else, and the
-limitation is not a defect in the arrangement but the arrangement itself.[^6] The keyholes are not
+a bounded, limited, positioned perspective. To be someone is to not be everything else, and the
+limitation is not a defect in the arrangement but the arrangement itself.[^6] Perspectives are not
 what stands between you and the view. They are what makes there be a view.
 
 Which means freedom has a ceiling, and the ceiling is not imposed from outside. **Expansion is real
@@ -488,7 +488,7 @@ So the shape of the thing, complete:
 At one end, the node, where the classical debate looks for freedom and where this account says there
 is nothing to find, because no road is ever shut. At the other end, dissolution, where freedom would
 be total and there would be nobody left to have it. Between them, the only place freedom can live:
-**a limited stream, at a position, holding a direction, over time.**
+**a limited navigator, at a position, holding a direction, over time.**
 
 That is less than what was wanted at the node and it is more than what the objection left standing,
 and this book is not going to tell you the difference does not matter. Something was lost. It was
@@ -504,9 +504,10 @@ established: the path is the one part of the arrangement that is yours.
 
 [^1]: The gloss is on the answer stated below; note 2 gives the answer in full.
 
-[^2]: The claim in full: free will is the capacity of a stream to navigate toward or away from its
-own coherence. The configuration space provides the possibility landscape; the stream provides the
-navigational direction. The choice is genuine, and the consequences are phenomenologically real.
+[^2]: The claim in full: free will is the capacity of a perspective to navigate toward or away from
+its own coherence. The configuration space provides the possibility landscape; the perspective
+provides the navigational direction. The choice is genuine, and the consequences are
+phenomenologically real.
 
 [^3]: Jean-Paul Sartre, *L'Être et le Néant* (1943): consciousness as *néant*, anguish as the
 discovery of groundlessness, and *mauvaise foi* as the appeal to a nature one does not have. Given by

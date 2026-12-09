@@ -235,8 +235,8 @@ definition.
 
 And the answer can fail here. If simple laws with long histories kept breaking in this world, far more often than they break in a typical history under any language fixed in advance, the answer would have failed for this world. One evening of marmalade would
 not do it. A world in which it kept happening would. Then the fallback applies: name the problem of induction as this
-book's open question, and stop claiming an answer. Part of it is open already, and named: which language, and why
-this weighting. At 7:46 the floor is still there.
+book's unanswered question, and stop claiming an answer. Part of it is unanswered already, and
+named: which language, and why this weighting. At 7:46 the floor is still there.
 
 ---
 

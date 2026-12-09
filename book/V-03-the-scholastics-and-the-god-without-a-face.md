@@ -69,8 +69,8 @@ part of him is, which means it is not located in the series at all. The search t
 enough stops finding contents and starts finding the condition of there being contents.
 
 **That is this book's method, performed around the year 390, by somebody who had never heard of it.**
-The whole approach here has been to take the inside view seriously and refuse to step outside it,
-on the grounds that there is no outside to step to — and the man who wrote the *Confessions* got
+The whole approach here has been to take the view from inside seriously and refuse to step outside
+it, on the grounds that there is no outside to step to — and the man who wrote the *Confessions* got
 to the same place by the same road, going in until in stopped being a direction.
 
 And then he arrives somewhere this book does not arrive.
@@ -256,14 +256,14 @@ tradition that asserts the free creation also asserts — in the same books, som
 page — that this object has no position and no inside and is not a member of any class. **The
 scholastics' own first three claims are what make their free creation unavailable.** Aquinas saw the
 difficulty and worked on it for a lifetime, and the machinery he built for it is the most impressive
-thing in the corpus. On the page where he says that the divine will is the divine essence, he also
-says that God's willing of things other than himself is not absolutely necessary, and he makes room
-for both with a distinction: God wills his own goodness by absolute necessity, and wills other things
-necessarily only on the supposition that he wills them.[^8] Whether that distinction succeeds has been
-disputed for eight centuries, and this chapter holds that it does not. The will has to be identical
-with the essence, and the essence is necessary, and the effect is contingent, and a necessary cause
-identical with its own act producing a contingent effect is not a resolution — it is the problem
-restated in a register where it is harder to see.
+thing in the scholastic corpus. On the page where he says that the divine will is the divine
+essence, he also says that God's willing of things other than himself is not absolutely necessary,
+and he makes room for both with a distinction: God wills his own goodness by absolute necessity, and
+wills other things necessarily only on the supposition that he wills them.[^8] Whether that
+distinction succeeds has been disputed for eight centuries, and this chapter holds that it does not.
+The will has to be identical with the essence, and the essence is necessary, and the effect is
+contingent, and a necessary cause identical with its own act producing a contingent effect is not a
+resolution — it is the problem restated in a register where it is harder to see.
 
 ---
 

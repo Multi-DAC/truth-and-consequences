@@ -174,7 +174,7 @@ stilling, dropping, forgetting — arrives at something with nothing in it, beca
 instrument removed everything on the way up. **The report is honest. The instrument selected it.**
 They did not each independently see an empty summit. They
 each ran a procedure whose output is emptiness, and reported the output. V.10 formalised the
-consequence: the sort has three bins, not two. Structure survives variation in the *direction* of
+consequence: the sort has three bins. Structure survives variation in the *direction* of
 the method as well as in its technique. Artefact tracks the direction. Furniture tracks the doctrine.
 The empty summit converges across every branch, is a proposition rather than a feeling, is sincerely
 reported, and is false — and only a three-bin sort has anywhere to put it.

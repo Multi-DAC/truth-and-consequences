@@ -229,8 +229,8 @@ Progress becomes thinkable — becomes almost unavoidable — because a sequence
 is what the archive looks like from inside. And then the shape comes home: **a life becomes readable
 as a narrative**, with a beginning and a development and an end, which is a way of understanding
 yourself that is so completely ours that its absence reads as a failure to have understood anything.
-Augustine, of all people, is arguably the first person to write one, in the book we started this
-chapter in — and he had to invent the form to do it.
+Augustine, of all people, wrote one, in the book we started this
+chapter in, and the West took it as a model.
 
 That is a filter. It is a superb one. It is the reason the last four centuries did what they did,
 and I am not going to pretend to stand outside it, because —

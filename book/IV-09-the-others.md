@@ -117,7 +117,7 @@ the beings. The footing changes at each step of a single story.
 > **NULL SPACE:** ◐ Unfilled by us, and not unfillable in principle. The reports show what it
 > registered while someone watched. What it missed would show only as a report of it failing to
 > notice something, and the instrument case holds none. ∅ Whatever is over the far side of the cut
-> IV.8 draws between the gods and the ground, which is not this entity's blindness but the fact that
+> IV.8 draws between the gods and the Ground, which is not this entity's blindness but the fact that
 > it, too, is on this side.
 > **COMPLEMENTS:** As on the god card, the narrow positions, and in the same direction. A
 > performance no aircraft matches supplies nothing of what a position has by being where it is: the
@@ -376,9 +376,9 @@ can be tested. This card rests on the same, and can fail the same way.
 > the ones it was closed to. On the largest question the two traditions disagree, and the card
 > prints both. In the Qur'an the jinn hear the recitation and some believe (72:1–2, 13–14). Kirk's
 > people have "no discernible Religion, Love, or Devotion towards God, the blessed Maker of all"
-> (§7, p.15). A census that merged the two would be inventing a third tradition. ∅ Whatever is over
-> the far side of the cut IV.8 draws, as on the god card: a nature "betuixt Man and Angel" is still
-> on this side.
+> (§7, p.15). A census that ran the two together would be inventing a third tradition. ∅ Whatever is
+> over the far side of the cut IV.8 draws, as on the god card: a nature "betuixt Man and Angel" is
+> still on this side.
 > **COMPLEMENTS:** We do, in the direction the surah records. The heavens are closed to their
 > listening: "we have sought [to reach] the heaven but found it filled with powerful guards and
 > burning flames" (72:8). What the surah has them hear, they hear from one of us: a group of them

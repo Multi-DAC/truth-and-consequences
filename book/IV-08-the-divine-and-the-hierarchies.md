@@ -93,14 +93,14 @@ somewhere, and it is not one of the things.
 
 ---
 
-**The ground behind the gods, and why the plural does not embarrass the singular.**
+**The Ground behind the gods, and why the plural does not embarrass the singular.**
 
 The complaint is old and it is usually delivered as a knockdown. *You have a thousand gods here.
 Every one of them is somebody's only one. They contradict each other on every substantive point. The
 plural refutes the singular.*
 
 It does not, and the reason is structural rather than diplomatic. **The gods are plural because they
-are positions, and positions are plural by construction. The ground behind them is singular because
+are positions, and positions are plural by construction. The Ground behind them is singular because
 it is not a position at all.** These are not two answers to one question competing for the same
 slot. They are answers to different questions, and the appearance of contradiction comes entirely
 from putting them on the same list.
@@ -121,7 +121,7 @@ the thing they were defending when they picked the win.
 **And it has a failure mode, which is the point of stating it structurally.** The error is not
 believing in one god or in many. The error is a god described as having no null space — no
 blindness, no boundary, no perspective, seeing everything from everywhere at once. That is not a
-god at full strength. That is a god being quietly promoted into the ground behind it, and the
+god at full strength. That is a god being quietly promoted into the Ground behind it, and the
 promotion deletes what it appears to exalt: an entity that has no position has no inside, and an
 entity with no inside cannot be met, addressed, disappointed, or loved back. Every apophatic
 tradition in the list above built its fence exactly there, and built it in the *other* direction
@@ -381,7 +381,7 @@ adjudicates them.
 
 **So no card is printed for this population here.** Not because the reports are weaker — they are more
 numerous and more consistent than anything else in this chapter. Because a card filled from the
-population's orientation would have a falsification line that could not be filled, and a card whose
+population's orientation would have nothing to print as its falsifier, and a card whose
 falsifier is empty is a permission with a name on it, which is the thing this book said in the
 previous chapter it would not print. IV.9 prints a card for the djinn and the fae on other ground, the
 god card's. There the convergence predicts nothing and is not asked to; it is tested as a claim of
@@ -406,7 +406,7 @@ you attach is more wrong than right; the *via negativa* proceeds by denial becau
 falsifies. That is not a dodge invented under pressure. It is the considered conclusion of the most
 rigorous theologians any of these traditions produced, arrived at in Athens, in
 Baghdad, in Cologne and in the Upanishads, and this chapter has already leaned on it once, hard,
-because it is the thing that makes the cut between the gods and the ground behind them.
+because it is the thing that makes the cut between the gods and the Ground behind them.
 
 And it would excuse everything here at a stroke: *of course the reports diverge on biography; of
 course no description checks out; of course the hierarchy's enumeration does not replicate — the
@@ -416,14 +416,14 @@ that it is correct.
 Refused, and the refusal has to be exact, because a sloppy version of it would throw away something
 the chapter needs.
 
-**Apophasis is correct about the ground behind the gods, and it is being lent to the gods.** Those
+**Apophasis is correct about the Ground behind the gods, and it is being lent to the gods.** Those
 are the two sides of the cut this chapter made in its third section, and the excuse works only by
 erasing the cut. What is on the far side has no predicates because it is not a position, and a claim
 about it is not the sort of thing that could be checked. What is on this side has predicates —
 domains, demands, silences, a shape of attention — because *that is what makes it somebody*, and
 anything with predicates can be wrong about them.
 
-A god that borrows the ground's immunity has stopped being a god. It cannot be met, because
+A god that borrows the Ground's immunity has stopped being a god. It cannot be met, because
 meeting requires an addressee with a position; it cannot be wrong, because it has no properties to
 be wrong about; and it cannot be right either. The traditions that built the *via negativa* built
 it as a fence in exactly this place and pointing in exactly this direction, and every one of them
@@ -431,8 +431,8 @@ warned about the promotion this excuse performs. Taking the clause would mean us
 cross the line it was built to mark.
 
 What the census has instead is thinner and it is what it can hold: the gods stay checkable to
-precisely the extent that they are gods and not the ground, which is the whole extent, because the
-ground is not in this chapter and never was.
+precisely the extent that they are gods and not the Ground, which is the whole extent, because the
+Ground is not in this chapter and never was.
 
 ---
 
@@ -501,7 +501,7 @@ somebody else can score it.
 
 The next chapter cards the others, among them the djinn and the fae this one refused. The one after
 it goes to the archetypal, and it inherits this one's cut in its hardest form. The gods are
-positions and the ground is not one. An archetype is neither, and the census will have to say what a
+positions and the Ground is not one. An archetype is neither, and the census will have to say what a
 third thing is.
 
 ---

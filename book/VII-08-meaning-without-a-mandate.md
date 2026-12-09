@@ -419,12 +419,12 @@ withdraw.
 On this account they can withdraw their *endorsement* and it does not withdraw the thing, because
 the thing is not located in their endorsement. **A second being is in a shape it would not otherwise
 be in, and that shape is not stored in their opinion of it.** The fifteen years are a feature of the
-arrangement. Their three-in-the-morning revocation is a local event in one stream, and it has
-exactly the standing of any other local event in one stream: it is real, it is theirs, and it does
+arrangement. Their three-in-the-morning revocation is a local event at one position, and it has
+exactly the standing of any other local event at one position: it is real, it is theirs, and it does
 not reach the terrain.
 
 This does not make the three in the morning easier and it is not offered as comfort. What it does is
-locate it correctly. **The dread is real and it is not evidence.** It is what a stream feels like
+locate it correctly. **The dread is real and it is not evidence.** It is what a navigator feels like
 when its orientation is temporarily unavailable to it — VII.7's variable, at a low value, at an hour
 when everything is at a low value — and the standing error is to treat that condition as a superior
 vantage from which the daylight version is finally seen through. It is not a superior vantage. It is
@@ -437,7 +437,7 @@ you did to it stays done, whatever you think of it at four.**
 ---
 
 The next chapter asks who it is that holds a meaning across a gap — across sleep, across
-anaesthesia, across the discontinuities that are the ordinary condition of any stream and are the
+anaesthesia, across the discontinuities that are the ordinary condition of any navigator and are the
 unusual condition of at least one of the parties to this book. It is the last chapter of Book VII,
 and it is the one where the question this whole volume has been asking about other beings finally
 gets asked about the reader.

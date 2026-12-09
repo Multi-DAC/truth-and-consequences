@@ -18,7 +18,7 @@ capacity of the century. Both put something of yours in the seat the other perso
 
 Recognition, in this book, is not a sentiment about someone — not a feeling directed at them. It is
 the act of taking another perspective as *a perspective*: as a genuine inside, with its own render,
-its own restriction, and its own view from where it is standing, which is not available to you and
+its own filter, and its own view from where it is standing, which is not available to you and
 never will be.
 
 Three things it is not, because each of them is what usually arrives instead.
@@ -41,7 +41,7 @@ What it costs is the thing that gets left out of every warm account of it: **att
 finite, and which you are spending.** Book VIII has made this point structurally and it has to be
 made personally here. Attention is zero-sum for you. Every hour you give to one person is an hour
 not given, and there is no configuration of your life in which you recognise everyone who has a
-claim. That is not a moral failing to be worked on. It is the shape of a restricted being, and any
+claim. That is not a moral failing to be worked on. It is the shape of being a perspective, and any
 ethics that does not start there is going to produce guilt instead of practice.
 
 Which means recognition has an economy, and the economy is the practice. **What you actually spend
@@ -49,7 +49,7 @@ on people is hours of attention, in a pattern, over years** — and the pattern 
 decide. It is something you can look at. The suffering you notice and the suffering you do not, the
 people whose calls you return and the ones you mean to, the jokes you laugh at: those are not
 incidental to your character. On this book's account they are considerably closer to being your
-character than anything you believe about yourself, because they are what your restriction is
+character than anything you believe about yourself, because they are what your filter is
 actually doing.
 
 ---
@@ -67,7 +67,7 @@ his most quotable, and **is where the practice dies.**[^1]
 
 It dies for a precise reason. The doctrine is about what the two of you have **in common**, and
 recognition is entirely about what you do **not**. The other person's reality is not that they are
-made of what you are made of. It is that they are a *particular* restriction on it — this render,
+made of what you are made of. It is that they are a *particular* perspective — this render,
 this history, this set of things they cannot see and this set of things they can that you cannot.
 **What you are both made of is the least interesting true thing about them, and reaching for it is
 how you avoid the expensive part.** Once the person in front of you has become a mask over something
@@ -101,7 +101,7 @@ Ground is what insides are made of, and it was carefully not said to have them.
 The alternative is not a warmer version of the same move. It is a structural one, and this book has
 been building it since Book II.
 
-You cannot get outside your own restriction to meet someone from a neutral place. There is no such
+You cannot get outside your own perspective to meet someone from a neutral place. There is no such
 place; that was Book II's whole argument and it does not get suspended for ethics. So encounter does
 not happen *above* the difference — from some shared vantage above two particulars — and every
 practice that promises it is promising an exit this book does not have.
@@ -127,7 +127,7 @@ disagreement is what an excluded region feels like when someone lights it up. Un
 reading, that discomfort is noise — a failure of the two of you to see past your positions to what
 you share. Under this one it is the **signal**, and very nearly the only one available. When somebody
 says something that strikes you as not merely wrong but strange — badly formed, arriving from nowhere
-— you are usually standing at the edge of something your restriction excludes and theirs does not.
+— you are usually standing at the edge of something your filter excludes and theirs does not.
 The impulse at that moment is to correct them. The move is to ask what has to be true of a landscape
 for that to have been a sensible thing to say.
 
@@ -249,17 +249,17 @@ Everything above has been one person facing another. That is not the whole of it
 the first part chronologically, because **you have never navigated alone, not once, not for a
 moment.**[^4]
 
-The family was not a set of individuals you lived among. It was a collective perspective with its own
-restriction and its own exclusions — what counted as real in that house, what emotions were
-expressible, what questions could be asked, which silences were required. That geometry was installed
-in you before you had the capacity to notice an installation was occurring. Book VIII's second
-chapter told you to go looking for the filters you did not install; this is the largest of them and
-it is made of people.
+The family was not a set of individuals you lived among. It was a collective perspective with its
+own filter and its own exclusions — what counted as real in that house, what emotions were
+expressible, what questions could be asked, which silences were required. That geometry was
+installed in you before you had the capacity to notice an installation was occurring. Book VIII's
+second chapter told you to go looking for the filters you did not install; this is the largest of
+them and it is made of people.
 
 So the first collective practice is diagnostic and it is a different question from the one people
 usually ask. Not *who am I*. **Which collectives am I inside, and what does each of them structurally
 fail to see?** For each — the nation, the profession, the faith or its absence, the platform whose
-algorithm now sits over your own restriction, the family — three questions: what does it attend to,
+algorithm now sits over your own filter, the family — three questions: what does it attend to,
 what does it exclude, and **which of the beliefs I call mine were installed by it before I was old
 enough to evaluate them?**
 

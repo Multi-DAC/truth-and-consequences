@@ -61,7 +61,7 @@ So the atlas needs a second instrument, and it gets one — with the cost stated
 adding apparatus is how a framework quietly stops being falsifiable. The cost is that a second
 notation can absorb any counterexample the first one rejects. The protection is that the second
 notation is **narrower** than the first, not wider: it carries fewer fields, it makes fewer claims,
-and it keeps the one line that can kill it.
+and it keeps the falsifier, the one thing that can kill it.
 
 Every atlas ever printed already has the instrument. Contour lines are not drawn because anything is
 standing on them. They are the shape of the ground, and they are why walkers who never met go the
@@ -299,7 +299,7 @@ it?
 **The answer available here has Irenaeus's form and not his content.** He stops the regress by
 fixing on one Artificer who formed things of Himself rather than from a model. The census stops it
 in the same place — at something that is not a copy of anything — and needs no maker to do it,
-because the ground is not a maker and never made anything. A landscape is not copied from a prior
+because the Ground is not a maker and never made anything. A landscape is not copied from a prior
 landscape. It has the shape it has, completely and at once, and there is no earlier version it was
 taken from. The regress runs until it reaches something that was not derived, and both accounts
 reach that, and only one of them then has to explain why the terminus has intentions.

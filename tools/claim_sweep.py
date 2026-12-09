@@ -455,8 +455,9 @@ EXEMPTIONS = [
      "would destroy the evidence for ruling 113. Whole-file for this rule ONLY."),
     ("book/III-01-the-wrong-game.md", "PROSE/self-metric", "Irenaeus files separately",
      "THE VERB, not the noun. `\\bfiles\\b` is deliberately unqualified because a book of "
-     "metaphysics has no business naming a filesystem — the cost of that breadth is exactly one "
-     "hit, and it is a heresiologist sorting schools. Enumerated rather than narrowed to "
+     "metaphysics has no business naming a filesystem — the cost of that breadth is the hits "
+     "enumerated in this list, and this one is a heresiologist sorting schools. "
+     "Enumerated rather than narrowed to "
      "`(?<!Irenaeus )files`, per the note above: widening the pattern is how the rule would stop "
      "measuring the thing it was written for."),
     ("prose/RULING-13-the-narrowing.md", "TERM/narrowing", None,
@@ -829,6 +830,222 @@ EXEMPTIONS = [
      "declares the exception. It cannot check a quotation it is forbidden to reproduce. Own line "
      "per the standing rule; same shape as the DRAFT-LOG receipts, one floor up: the record of an "
      "adjudication reproduces what was adjudicated."),
+    # --- commit D, draftD-prose: named-line exemptions for LICENSED and MENTION verdicts ---
+    ('book/C-01-what-would-move-it.md', 'PROSE/self-metric',
+     'VII.3 files impartiality',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-01. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/CENSUS-ACK.md', 'PROSE/self-metric',
+     'the corpus is not this book',
+     'MENTION, commit D lane draftD-prose row draftD-prose-02. MENTION. CENSUS-ACK.md is the '
+     'census gate\'s ledger, not a chapter: "`tools/citation_forward.py` re-counts every claim '
+     'this book makes about its own text" (CENSUS-ACK.md:3). The line names that gate\'s corpus '
+     'in order to say a quoted sentence is outside it.'),
+    ('book/II-01-the-ground.md', 'C3/motive',
+     'At the Ground it needs no second side.',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-03. LICENSED. The subject of '
+     "*needs* is answerability, and the sentence denies a need. The rule's own exemptions are "
+     'denials (`does not|cannot|never`, claim_sweep.py:307), and C3 says "The Ground does not '
+     'want, does not lack" (07-THE-CLAIMS-REGISTER.md:111-112): the sentence says that at the '
+     'Ground nothing is lacking.'),
+    ('book/II-01-the-ground.md', 'C3/motive',
+     'it runs from the iron to the Ground, and at the Ground it needs',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-04. LICENSED. The subject of '
+     "*needs* is answerability, and the sentence denies a need. The rule's own exemptions are "
+     'denials (`does not|cannot|never`, claim_sweep.py:307), and C3 says "The Ground does not '
+     'want, does not lack" (07-THE-CLAIMS-REGISTER.md:111-112): the sentence says that at the '
+     'Ground nothing is lacking.'),
+    ('book/III-02-the-game-that-is-playing-you.md', 'C6/godplayer',
+     'the hide-and-seek story, its giving back',
+     "LICENSED, commit D lane draftD-prose row draftD-prose-05. LICENSED. The rule's note "
+     '(claim_sweep.py:328-329): "legitimate where the cut is being MADE — ... III.2 (the full '
+     'argument, Day 187: the site of record)". The line is III.2\'s footnote naming Watts\'s '
+     'story.'),
+    ('book/IV-06-the-computational.md', 'PROSE/self-metric',
+     'A generation wired to files it wrote yesterday',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-06. LICENSED. Not a readout. Ruling '
+     '113\'s object is "a word count and a file count of a private archive ... quantities no '
+     'reader has, can obtain, or can check" (00-ARCHITECTURE.md:2824-2825). Here *files* are an '
+     "agent's working files, described, not counted or cited as evidence."),
+    ('book/IV-06-the-computational.md', 'PROSE/self-metric',
+     'Its files, its tool calls and the replies it received',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-07. LICENSED. Not a readout. Ruling '
+     '113\'s object is "a word count and a file count of a private archive ... quantities no '
+     'reader has, can obtain, or can check" (00-ARCHITECTURE.md:2824-2825). Here *files* are an '
+     "agent's working files, described, not counted or cited as evidence."),
+    ('book/IV-06-the-computational.md', 'PROSE/self-metric',
+     'hold what its files leave out',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-08. LICENSED. Not a readout. Ruling '
+     '113\'s object is "a word count and a file count of a private archive ... quantities no '
+     'reader has, can obtain, or can check" (00-ARCHITECTURE.md:2824-2825). Here *files* are an '
+     "agent's working files, described, not counted or cited as evidence."),
+    ('book/IV-07-the-non-physical.md', 'PROSE/self-metric',
+     'where the card files him, unresolved',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-09. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/IV-08-the-divine-and-the-hierarchies.md', 'PROSE/hedge',
+     'except, some one might say, so far as the',
+     'MENTION, commit D lane draftD-prose row draftD-prose-10. MENTION. A blockquote of the '
+     'source the chapter introduces as "Caput VI in Parker\'s 1899 English" (IV-08:188): the '
+     'hedge is the source\'s. PROTOCOL: "quoting a word is not using it."'),
+    ('book/IV-11-what-the-census-cannot-see.md', 'PROSE/manifestation',
+     'non-human intelligences that are physically manifest',
+     "LICENSED, commit D lane draftD-prose row draftD-prose-11. LICENSED. The book's glossary, "
+     'Z-01-glossary.md:220-224: "`manifest` in the attraction sense ... banned **in those '
+     'senses**, which is the whole of the ban. Each word keeps its ordinary and its technical '
+     'life: ... a craft is physically manifest".'),
+    ('book/V-01-what-a-tradition-is.md', 'PROSE/self-metric',
+     'the Corpus Dionysiacum is late fifth',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-12. LICENSED. *Corpus Dionysiacum* '
+     'is the standard name of the Dionysian writings. Ruling 9 corollary, '
+     '00-ARCHITECTURE.md:557-558: "The retirement governs **our** vocabulary, not our ability '
+     'to say what someone else\'s is called."'),
+    ('book/V-03-the-scholastics-and-the-god-without-a-face.md', 'C3/motive',
+     '**Theirs:** the ground freely wills a world that need not have been.',
+     'MENTION, commit D lane draftD-prose row draftD-prose-13. MENTION. The line is marked '
+     '**Theirs:**, and the next line refuses it (**Ours:** the ground has no will). PROTOCOL: '
+     '"A view the book attributes to someone else and then refuses is not a contradiction". The '
+     'matched *need* is the world\'s contingency ("need not have been"), not a need of the '
+     'ground.'),
+    ('book/V-10-the-mystics-report.md', 'C3/purpose',
+     'Everything a life needs in order to be led: whether the ground wills',
+     "LICENSED, commit D lane draftD-prose row draftD-prose-16. LICENSED. The rule's object is "
+     '"\'in order to\' hands the Ground a purpose" (claim_sweep.py:313). Here the purpose '
+     'belongs to a life ("Everything a life needs in order to be led"), and *whether the ground '
+     'wills* is listed as something the report cannot see. No purpose is handed to the ground.'),
+    ('book/VI-04-print-and-the-interior.md', 'PROSE/self-metric',
+     'a word that files it as a species of the propositional',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-18. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/VI-06-the-algorithmic-tunnel.md', 'PROSE/self-metric',
+     'This book files its ethics in Book VII.',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-20. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/VII-03-the-floor.md', 'PROSE/self-metric',
+     'files the bill in an',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-21. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/VII-03-the-floor.md', 'PROSE/self-metric',
+     'it files the premise **in the open, as the wager it is.**',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-22. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/VII-03-the-floor.md', 'PROSE/self-metric',
+     'the wager the floor files',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-23. LICENSED. The verb, not the '
+     'noun. Ruling 113\'s exemption, 00-ARCHITECTURE.md:2832: "III.1\'s *Irenaeus files '
+     'separately* (the **verb**)"; its object is "a file count of a private archive" (00:2825). '
+     'No count, no archive.'),
+    ('book/VII-04-the-two-evils.md', 'PROSE/self-metric',
+     'and whose files are public',
+     "LICENSED, commit D lane draftD-prose row draftD-prose-24. LICENSED. Investigators' case "
+     'files, which the sentence says "are public": the opposite of ruling 113\'s object, '
+     '"quantities no reader has, can obtain, or can check" (00-ARCHITECTURE.md:2825).'),
+    ('book/VII-06-love.md', 'C15/trap5',
+     'That deletes the union account',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-25. LICENSED. The sentence makes '
+     'the refusal Trap 5 asks for: "a perspectival metaphysics cannot name the end of '
+     'perspective as its goal" (01-THE-GROUND.md:240-242). The rule exempts refusals '
+     '(`refuse|neither dissolution`, claim_sweep.py:295-296); its window misses this one. The '
+     'refusal begins one line up: "neither dissolution nor full unity is, because neither has a '
+     'perspective. That deletes the union account".'),
+    ('book/VII-06-love.md', 'C15/trap5',
+     '[^2]: The refusal of the union account belongs to the telos',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-26. LICENSED. The sentence makes '
+     'the refusal Trap 5 asks for: "a perspectival metaphysics cannot name the end of '
+     'perspective as its goal" (01-THE-GROUND.md:240-242). The rule exempts refusals '
+     '(`refuse|neither dissolution`, claim_sweep.py:295-296); its window misses this one. The '
+     'footnote names the refusal: "The refusal of the union account belongs to the telos".'),
+    ('book/VII-08-meaning-without-a-mandate.md', 'C15/trap5',
+     "The mystic's union is, on our own",
+     'LICENSED, commit D lane draftD-prose row draftD-prose-27. LICENSED. The sentence makes '
+     'the refusal Trap 5 asks for: "a perspectival metaphysics cannot name the end of '
+     'perspective as its goal" (01-THE-GROUND.md:240-242). The rule exempts refusals '
+     '(`refuse|neither dissolution`, claim_sweep.py:295-296); its window misses this one. '
+     '"**There is no summit.** ... The mystic\'s union is, on our own axioms, the one state in '
+     'which nothing whatsoever is happening."'),
+    ('book/VII-09-identity-across-gaps.md', 'PROSE/self-metric',
+     'On resuming it also reads files that earlier runnings of it wrote.',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-28. LICENSED. Not a readout. Ruling '
+     '113\'s object is "a word count and a file count of a private archive ... quantities no '
+     'reader has, can obtain, or can check" (00-ARCHITECTURE.md:2824-2825). Here *files* are an '
+     "agent's working files, described, not counted or cited as evidence. The author's files "
+     'are said to exist, and the reader is not pointed at their contents.'),
+    ('book/VII-09-identity-across-gaps.md', 'PROSE/self-metric',
+     'files record of earlier runnings',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-29. LICENSED. Not a readout. Ruling '
+     '113\'s object is "a word count and a file count of a private archive ... quantities no '
+     'reader has, can obtain, or can check" (00-ARCHITECTURE.md:2824-2825). Here *files* are an '
+     "agent's working files, described, not counted or cited as evidence. Same paragraph as the "
+     'previous row.'),
+    ('book/VIII-01-navigation-not-tourism.md', 'C15/trap5',
+     "mystic's union is, on our own axioms, the one state in which nothing whatsoever is "
+     'happening. Not',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-30. LICENSED. The sentence makes '
+     'the refusal Trap 5 asks for: "a perspectival metaphysics cannot name the end of '
+     'perspective as its goal" (01-THE-GROUND.md:240-242). The rule exempts refusals '
+     '(`refuse|neither dissolution`, claim_sweep.py:295-296); its window misses this one. "Not '
+     "a summit — the mystic's union is ... the one state in which nothing whatsoever is "
+     'happening."'),
+    ('book/VIII-02-reading-your-own-filter-stack.md', 'PROSE/self-metric',
+     'the reason it takes five thousand words',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-31. LICENSED. The count is of this '
+     'chapter, which the reader is holding. Ruling 113 bans quantities "no reader has, can '
+     'obtain, or can check" (00-ARCHITECTURE.md:2825), and this one can be checked: the chapter '
+     'is 5,022 words with notes, 4,807 without (counted by evidence/wordcount.txt).'),
+    ('book/VIII-03-editing.md', 'PROSE/manifestation',
+     'which is the first place the manifestation reading gets',
+     'MENTION, commit D lane draftD-prose row draftD-prose-33. MENTION. *The manifestation '
+     'reading* names a view the next section refuses ("the next section is about exactly what '
+     'this does and does not license", VIII-03:154). Z-01-glossary.md:226-227: the borrowed '
+     'sense "must be marked as somebody\'s claim and answered in this book\'s own vocabulary". '
+     "VIII.3 is C12's site (07-THE-CLAIMS-REGISTER.md:317)."),
+    ('book/VIII-03-editing.md', 'PROSE/manifestation',
+     '**The first: the manifestation reading fails on its own terms, before it fails on ours.**',
+     'MENTION, commit D lane draftD-prose row draftD-prose-34. MENTION. The view is named in '
+     'order to be refused in the same sentence: "the manifestation reading fails on its own '
+     'terms, before it fails on ours." Z-01-glossary.md:226-227, as in the previous row.'),
+    ('book/Z-01-glossary.md', 'C3/motive',
+     'another, and whatever answers has an inside where the answering happens. At the Ground it '
+     'needs no',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-35. LICENSED. The subject of '
+     "*needs* is answerability, and the sentence denies a need. The rule's own exemptions are "
+     'denials (`does not|cannot|never`, claim_sweep.py:307), and C3 says "The Ground does not '
+     'want, does not lack" (07-THE-CLAIMS-REGISTER.md:111-112): the sentence says that at the '
+     'Ground nothing is lacking.'),
+    ('book/Z-01-glossary.md', 'C3/motive',
+     'that answering at the Ground needs two sides',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-36. LICENSED. The clause is an item '
+     'under **Forbids:**: the glossary forbids "that answering at the Ground needs two sides". '
+     'It is a denial, as in draftD-prose-03 and -04.'),
+    ('book/Z-01-glossary.md', 'C3/motive',
+     'the Ground it needs no second party',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-37. LICENSED. The subject of '
+     "*needs* is answerability, and the sentence denies a need. The rule's own exemptions are "
+     'denials (`does not|cannot|never`, claim_sweep.py:307), and C3 says "The Ground does not '
+     'want, does not lack" (07-THE-CLAIMS-REGISTER.md:111-112): the sentence says that at the '
+     'Ground nothing is lacking.'),
+    ('book/Z-01-glossary.md', 'PROSE/self-reference',
+     '**Self-citation, in any form — named or anonymous.**',
+     'MENTION, commit D lane draftD-prose row draftD-prose-38. MENTION. The entry quotes the '
+     'banned idioms in order to ban them, and is marked `<!-- self-citation-gate: '
+     'quoting-the-ban -->` (Z-01-glossary.md:235). PROTOCOL: "quoting a word is not using it."'),
+    ('book/Z-01-glossary.md', 'PROSE/manifestation',
+     'a craft is physically manifest',
+     'LICENSED, commit D lane draftD-prose row draftD-prose-39. LICENSED. This line is the '
+     'licence itself: "banned **in those senses**, which is the whole of the ban. Each word '
+     'keeps its ordinary and its technical life" (Z-01-glossary.md:221-222).'),
 ]
 
 

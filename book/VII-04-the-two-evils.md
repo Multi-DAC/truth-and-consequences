@@ -47,7 +47,7 @@ known for a century and moral philosophy has never borrowed:
 
 > **From inside an ordered phase, the order-parameter presents as law. From outside, it presents as
 > contingency. Both presentations are veridical about their respective positions, and neither is
-> about the ground.**
+> about the Ground.**
 
 What is borrowed is narrow and structural: a system below a symmetry-breaking transition has a state
 variable that is definite from inside the ordered phase and arbitrary from outside it. Nothing is
@@ -60,9 +60,9 @@ away. It is what an ordered phase is, from inside. The felt bindingness of moral
 phenomenology of living within a settled symmetry. The variance is the plurality of settlements.
 
 Neither datum embarrasses the other. The realist's law-feeling is accurate reporting from inside a
-phase. The relativist's variance is accurate reporting across phases. What neither is reporting on is
-the ground, and the reason the argument never resolved is that both sides assumed one of them must
-be.
+phase. The relativist's variance is accurate reporting across phases. What neither is reporting on
+is the Ground, and the reason the argument never resolved is that both sides assumed one of them
+must be.
 
 Two consequences follow immediately, and they are the reason this section is not a digression.
 
@@ -298,10 +298,10 @@ position, made in conduct, fully available to inspection, and false for the same
 version is false.
 
 The figure it does not reach is the one the last chapter's second limit conceded: the sophisticated
-egoist, who claims an index rather than an exemption and grants every other aperture the identical claim from
-its own. He performs no exemption, nothing here convicts him, and that concession stands. What the
-seat convicts is the man who withholds from another the standing he takes for himself — a different
-man, and the one who does the harm.
+egoist, who claims an index rather than an exemption and grants every other perspective the
+identical claim from its own. He performs no exemption, nothing here convicts him, and that
+concession stands. What the seat convicts is the man who withholds from another the standing he
+takes for himself — a different man, and the one who does the harm.
 
 The doctrine was the *limit*. The exemption is the *seat*. The book needed the limit to show that the
 two paths are not equally true at their summits; it needs the seat to say anything at all about

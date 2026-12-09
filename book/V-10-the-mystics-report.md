@@ -205,7 +205,7 @@ metaphysics with a null space marked in it.
 ---
 
 **Except that one proposition converges and is an artefact anyway, which means the sorting has three
-bins and not two.**
+bins.**
 
 V.5 found it and gave the reason for it. Nearly every road in this ancestry builds a second storey —
 an ultimate register from which the world you are standing in gets downgraded, and a summit that has no

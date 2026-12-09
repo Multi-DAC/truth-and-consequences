@@ -219,7 +219,8 @@ daylight, cones: refresh near sixty, pooling over something between fifteen and 
 The rate goes up fourfold and the window comes down between twofold and nearly sevenfold [[OWED: the
 integration figures given (about 100 ms; 15–50 ms) make the window ratio two- to nearly sevenfold; a
 psychophysics source for "fourfold"]] and the product moves at most twofold. **You change sampling
-speed by a factor of four every evening and time does not change texture at dusk.**
+speed by a factor of four every evening, and the texture of a moment moves less than the speed
+does.**
 
 Then the part that has to be told against ourselves, because it is the reason the finding is worth
 anything. Run the same product across species with published numbers and it does not cancel. It
@@ -418,8 +419,8 @@ tolerance. Given by doctrine, not quoted.
 
 [^8]: Chris R. Reid, Tanya Latty, Audrey Dussutour and Madeleine Beekman, "Slime mold uses an
 externalized spatial 'memory' to navigate in complex environments," *PNAS* 109 (2012): 17490–94: the
-saturation experiment, in which the whole substrate is coated in extracellular slime. Given by doctrine,
-not quoted.
+saturation experiment, in which the whole surface is coated in extracellular slime. Given by
+doctrine, not quoted.
 
 [^9]: Kevin Healy, Luke McNally, Graeme D. Ruxton, Natalie Cooper and Andrew L. Jackson, "Metabolic
 rate and body size are linked with perception of temporal information," *Animal Behaviour* 86 (2013):

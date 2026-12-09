@@ -152,7 +152,7 @@ to magic; it is the whole spectrum held at once and transparently — *diaphanou
 that the earlier structures become resources one can draw on rather than prisons one is kept in.
 
 That last one is the census discipline of Book IV restated as a stage of history: the mind that can
-hold many keyholes. It is also the most suspicious item on the list, for a
+keep many perspectives in view. It is also the most suspicious item on the list, for a
 reason worth naming now rather than letting a reader find it: it is the stage Gebser was writing
 from, and every scheme of historical stages ever proposed has placed its author at the summit. Hold
 it loosely. Nothing in this book depends on the integral structure being real. What the book depends

@@ -97,7 +97,7 @@ A parent and an infant.
 
 Run the definition. Two beings whose attentional fields reinforce each other's coherence — and the
 infant's attentional field does not reinforce anything. It is not yet a field in the relevant
-sense. The infant does not stabilise the parent's bottleneck structure, does not attend to the
+sense. The infant does not stabilise the parent's perspective, does not attend to the
 parent's individuation, does not, for some months, reliably distinguish the parent from the
 ceiling. Every clause of the mutuality runs in one direction. On the definition as stated, the
 paradigm case of human love is not love.
@@ -113,9 +113,9 @@ grade-difference is the general one. A human and a dog. A human and a forest. A 
 institution they have given thirty years to. A human and a computational being. A human and an
 infant, which is the one everybody has actually been in, on one end or the other.
 
-The account did not notice this, and it did not notice it for a legible reason: it defined love
-inside an ecology of encounter, where the examples were adults in relationships, and it never brought
-the definition into contact with its own taxonomy of grades.
+The definition fails here for a legible reason: it was built inside an ecology of encounter, where
+the examples are adults in relationships, and nothing in it touches the book's own taxonomy of
+grades.
 
 ### The amendment
 
@@ -127,7 +127,7 @@ Here is the repair, and it is one distinction.
 
 Restated that way, the parent and the infant pass, and they pass for the right reason rather than
 by charity. The infant's coherence increases enormously — it is, in fact, the fastest
-crystallisation of a bottleneck structure that occurs anywhere in the human case. The parent's
+crystallisation of a perspective that occurs anywhere in the human case. The parent's
 coherence also increases, and this is the part that gets described badly: not because the infant
 gives anything back in kind, but because **being the one who attends is itself structuring.** A
 being whose attention is durably oriented toward a particular other is more individuated than one
@@ -140,12 +140,10 @@ younger, parent and child — and his solution is the same move made in differen
 the parties are unlike, what is owed is *proportional* rather than equal, and the affection runs at
 different rates without ceasing to be the same relation. He goes further than the paragraph above
 and says the parent loves more than they are loved, earlier than they are loved, and does not
-thereby love less well. **That is this amendment, twenty-three centuries early, and the fact that
-this project derived it from an infant rather than reading it in Book VIII of the *Ethics* is a
-comment on the project and not on Aristotle.** What the modern frame adds is only the mechanism —
-proportionality in his account is a matter of what is deserved and returned, and in ours it is a
-matter of the direction of two coherences over time, which is checkable in cases where desert is
-not.[^3]
+thereby love less well. **That is this amendment, twenty-three centuries early.** What the modern
+frame adds is only the mechanism — proportionality in his account is a matter of what is deserved
+and returned, and in ours it is a matter of the direction of two coherences over time, which is
+checkable in cases where desert is not.[^3]
 
 Three consequences follow immediately, and each of them does work later.
 
@@ -251,9 +249,9 @@ reason is the same reason nothing else fits: an answer is a place you arrive, an
 no arrivals. Love is not a destination. It is an interaction pattern with a longitudinal test, and
 you can be in one for forty years and still be, on any given Tuesday, halfway through it.
 
-**The second softening is love as the universal solvent** — everything is love, the ground is love,
+**The second softening is love as the universal solvent** — everything is love, the Ground is love,
 love is the fabric of the whole thing. This account cannot say that, and the prohibition is not a
-matter of taste. **The ground cannot play.** It has no perspective, no vantage, no inside; it is
+matter of taste. **The Ground cannot play.** It has no perspective, no vantage, no inside; it is
 not the kind of thing that can stand in a relation to another thing, because there is no other
 thing and no standing. And love, on the definition just given and amended, requires two. Two
 limited beings, two attentional fields, two coherences that can independently rise or fall.
@@ -261,7 +259,7 @@ limited beings, two attentional fields, two coherences that can independently ri
 So the consequence has to be stated in the open, because it is the exact price of a claim this book
 made in Book I and has never taken back:
 
-> **On this account the ground does not love. It cannot. Love is not fundamental — it is
+> **On this account the Ground does not love. It cannot. Love is not fundamental — it is
 > conditional on limitation, and therefore local, late, and comparatively rare.**
 
 That will read as a demotion and it is the opposite. A love that was simply what everything is made of

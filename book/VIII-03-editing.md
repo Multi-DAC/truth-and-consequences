@@ -1,8 +1,8 @@
 ## VIII.3 — EDITING
 
 The tunnel is editable. Book I planted that mythically, Book III made it structural, and Book VI spent
-an entire volume showing you which layer your century installed. This is the chapter where it either
-becomes a practice or becomes the worst sentence in the book.
+an entire volume showing you which filter your century installed. This is the chapter where it
+either becomes a practice or becomes the worst sentence in the book.
 
 Because there is a reading of *the filter is editable* that costs nothing and promises everything, and
 the reader arrives already holding it. It is the reading in which editing the filter edits the world —
@@ -80,16 +80,16 @@ the sense that a different set of dimensions is now accessible to you. This is w
 for a walk is annoying and correct.
 
 **Class III — Cognitive.** Reasoning, modelling, theorising. Learning a new framework is not
-acquiring information; it is installing a differently-shaped restriction over conceptual space. The
+acquiring information; it is installing a differently-shaped filter over conceptual space. The
 physicist sees forces, the poet sees figures, the economist sees incentives, and each of those
 perceptions is real. Collecting frameworks does not make you right. It widens the range of moves that
 look available, which is a different and more useful thing.
 
-**Class IV — Altered-state.** Deliberate modification of the restriction itself: *psychedelics*,
+**Class IV — Altered-state.** Deliberate modification of the filter itself: *psychedelics*,
 holotropic breathwork, sensory deprivation, lucid dreaming, sustained flow. These reach regions that
 are otherwise unreachable, and the reason they are dangerous is not that they are unreliable. **They
 are dangerous precisely because they work.** Opening dimensions that are normally shut is the same
-operation as loosening the restriction that constitutes you, and the completeness-dissolution result
+operation as loosening the perspective that you are, and the completeness-dissolution result
 from Book II applies without amendment: the further you open, the more of the identity you temporarily
 release. Set, setting, intention and integration are not safety theatre appended to the fun part. They
 are the navigational parameters that decide whether the excursion is an expansion or an injury. Every
@@ -97,7 +97,7 @@ tradition that works with these states built a container around them — a rite,
 and they did not all independently invent the same precaution for no reason.
 
 **Class V — Relational.** Movement through another being. Conversation, collaboration, love, conflict,
-teaching. The other's restriction is shaped differently from yours, the two intersect, and the
+teaching. The other's perspective is shaped differently from yours, the two intersect, and the
 combination reaches places neither reaches alone. The practice implication is unsentimental and most
 people resist it: **you are choosing
 your landscape when you choose who you spend hours with.** Not because some people are positive and
@@ -129,7 +129,7 @@ cheaper than the omission**, and the omission would have been undetectable, whic
 makes it worth refusing.
 
 **Class VIII — Instrument-assisted.** Targeted modulation of the nervous tissue that implements the
-restriction: temporal interference stimulation, transcranial magnetic stimulation, neurofeedback,
+filter: temporal interference stimulation, transcranial magnetic stimulation, neurofeedback,
 brain-computer interfaces. It gets its own section, because it is the only class our own century
 built, because it is the one a reader in this decade arrives already holding opinions about, and
 because its failure mode arrives disguised as its own instrumentation, which is a difficulty none of
@@ -154,7 +154,7 @@ same mechanism and not a different one, and which is the first place the manifes
 its foothold. Hold that; the next section is about exactly what this does and does not license.
 
 **Its scarcity is a fact about you, not about reality.** You have finite attention because you are a
-being with a restriction, not because attention is a limited substance in the world. Practically: it
+perspective, not because attention is a limited substance in the world. Practically: it
 is zero-sum *for you*. What you attend to costs what you do not. There is no configuration of your
 life in which you attend to everything that deserves it, and every hour of practice is therefore
 purchased from something, and a practice chapter that does not say so is selling.
@@ -186,10 +186,11 @@ to comes to me* — does not follow, and the reason it does not follow is a clai
 Book II and has never withdrawn.
 
 **Your render is not solely yours.** It is co-constituted: what appears to you is a joint product of
-your restriction and everything on the other side of it, and the other side does not consult you. That
-is the whole of co-constitution and it is not a caveat bolted onto editability — it is the older claim
-of the two. Editability says the *filter* is editable. It says nothing about the world, because the filter is not the world.
-Editing the filter changes **what is accessible to you**. It does not change **what is the case**.
+your perspective and everything on the other side of it, and the other side does not consult you.
+That is the whole of co-constitution and it is not a caveat bolted onto editability — it is the
+older claim of the two. Editability says the *filter* is editable. It says nothing about the world,
+because the filter is not the world. Editing the filter changes **what is accessible to you**. It
+does not change **what is the case**.
 
 The slide happens because both operations feel identical from inside. When you change what you can
 perceive, the world changes — that is what it is like to change what you can perceive. There is no
@@ -210,7 +211,7 @@ is engagement without the grip. So even the frame in which wanting is the lever 
 on its own showing.
 
 **The second: this is not a demotion of attention to nothing.** A joint product is not a product you
-did not contribute to. Your restriction is one of the two things determining what appears, and it is
+did not contribute to. Your perspective is one of the two things determining what appears, and it is
 the only one you can touch. That is a real and substantial power and it is smaller than sovereignty,
 and the difference between *substantial* and *sovereign* is the whole of the discipline here. Half of
 what appears to you is a matter of where you are standing. None of it is a matter of what you want.
@@ -239,7 +240,7 @@ accurate, vivid object, and holding it feels like the transformation because ins
 phenomenology of arrival. The weekend intensive is a content event with better staging. The decision
 to be different from now on is a content event with a deadline attached. None of these is worthless —
 an accurate object is a precondition for aiming — but all of them are things that happened *inside*
-the restriction, and the restriction is unchanged at the end of them. This is why the effect decays on a
+the filter, and the filter is unchanged at the end of them. This is why the effect decays on a
 schedule that surprises everyone who experiences it, and why the decay reads as a personal failure of
 will rather than as the expected behaviour of the operation that was actually performed.
 
@@ -254,20 +255,20 @@ running the operation that works on the parameter, and the truths were what turn
 the operation opened.
 
 The mechanism fits in one line, and the line is about the difference between
-two of the classes: **psychedelics pull on the entire restriction simultaneously;
+two of the classes: **psychedelics pull on the entire filter simultaneously;
 instrument-assisted navigation is a set of precision dials, each adjusting a specific parameter.**
 Generalise it and you have the actual taxonomy of edits.
 
-**Whole-restriction operations** — Class IV, and the deep end of Class VI — move everything at once. They
+**Whole-filter operations** — Class IV, and the deep end of Class VI — move everything at once. They
 are not unreliable; they are non-specific, which is a different complaint and a worse one, because the
 region they open is not the region you selected and the integration afterwards is the part that
 decides what you keep. This is why the traditions put the container around the excursion and not
 around the preparation, and why the modern recreational version, which keeps the substance and drops
 the container, gets a strong experience and a weak change.
 
-**Aim operations** — Class I — do not move the restriction at all. They move where it points.
-Cheap, repeatable, available now, and their effect is bounded by the restriction's actual shape: no
-amount of aiming reaches a dimension the restriction excludes.
+**Aim operations** — Class I — do not move the filter at all. They change the aim.
+Cheap, repeatable, available now, and their effect is bounded by the filter's actual shape: no
+amount of aiming reaches a dimension the filter excludes.
 
 **Dial operations** — Class VIII — move one parameter and leave the others. That capability did
 not previously exist in any class, and it is worth a card.
@@ -277,9 +278,9 @@ not previously exist in any class, and it is worth a card.
 ### The census entry
 
 The entry is for instrument-assisted navigation — direct, targeted modulation of the nervous tissue
-that implements the restriction. Temporal interference stimulation, transcranial magnetic
+that implements the filter. Temporal interference stimulation, transcranial magnetic
 stimulation, neurofeedback, brain-computer interfaces. Not the folk category *brain gadget*: the
-specific claim that a restriction with a physical implementation can be adjusted at the
+specific claim that a filter with a physical implementation can be adjusted at the
 implementation.
 
 **On record:** Collected.
@@ -290,8 +291,8 @@ difference between them; neurons at the intersection respond and neurons elsewhe
 permits focal modulation of a structure six to eight centimetres deep with only minimal exposure of
 the cortex above it. The consequence for navigation is that the frequency band, the target, the depth and the
 duration are separately specifiable. Suppress alpha at the posterior cingulate and the enforcement
-mechanism of the restriction relaxes — neural entropy up, self-referential processing down, more
-accessible. Enhance it and the restriction tightens: more focus, firmer sense of self, less
+mechanism of the filter relaxes — neural entropy up, self-referential processing down, more
+accessible. Enhance it and the filter tightens: more focus, firmer sense of self, less
 accessible. Theta reaches memory and spaciousness; gamma reaches binding. **No other class can move
 one of those and hold the rest still.** Class IV opens everything; Class I changes only the aim. This
 one is the first dial in a room that previously contained a single switch. Three footings sit in
@@ -316,8 +317,8 @@ list that an ordinary human act repairs. It costs one introduction. Nothing stru
 **Null space:** what it structurally cannot render — **anything about where you have arrived.** It
 operates on the parameter and has nothing to say about the region the parameter opens, no account of
 what to do there, and no read on whether the destination the chart named is the destination you
-reached. It is also silent on meaning by construction: it is an adjustment to a restriction, and a
-restriction does not contain the significance of what comes through it.
+reached. It is also silent on meaning by construction: it is an adjustment to a filter, and a
+filter does not contain the significance of what comes through it.
 
 **Boundary:** reliable for **the input**. A given difference frequency, at a given site, at a given
 current, does a measurable thing to a measurable band, and the measurement is external and repeatable.
@@ -374,14 +375,14 @@ the three ways of illuminating what you cannot see, and it requires no equipment
 **Take up a second tradition far enough to run it. Not far enough to believe it.**
 
 Every navigational tradition is a time-tested package of methods inside a specific collective
-restriction, and each of them is *optimised* — Buddhism for the relation between attention and
+perspective, and each of them is *optimised* — Buddhism for the relation between attention and
 suffering, Christianity for the relation between separation and reunion, science for the structural
 dimensions,
 the indigenous traditions for coherence with ecological and ancestral dimensions that the modern
 package has no operations for at all. **None of them is complete**, and that is guaranteed rather than
-observed: the theorem from Book II applies to a collective restriction exactly as it applies to yours.
-Every tradition has a region it structurally cannot reach. Every tradition has also mapped regions the
-others never entered.
+observed: the theorem from Book II applies to a collective perspective exactly as it applies to
+yours. Every tradition has a region it structurally cannot reach. Every tradition has also mapped
+regions the others never entered.
 
 So the skill is not selecting the correct tradition. It is knowing what each one opens and what each
 one closes, and moving between them with the standing awareness that each is a position and none is
@@ -440,7 +441,7 @@ say to yourself before you open the thing you are afraid of. The refusal to eat 
 these is sacred and none of them needs to be; they are the same machine at low amplitude, and the
 amplitude is not what makes it work. **The schedule is what makes it work.** A person who does a
 small operation at the same time every day for two years has performed a substantial edit to the
-restriction. A person who has an enormous realisation twice has two memories.
+filter. A person who has an enormous realisation twice has two memories.
 
 And the reason the collective version is stronger is now sayable in one line rather than mystically:
 Class VI supersedes the individual perspective, so a rite performed with others reaches regions the
@@ -461,14 +462,14 @@ when you are tired of it, which selects for exactly the wrong outcome.
 
 Eight classes, one of them with no instruction, one of them requiring hardware most readers do not
 have and a safety protocol that is currently the only validated part of it. A lever that is available
-constantly and is bounded by a restriction it cannot itself reach. A method — switching — that is slow,
+constantly and is bounded by a filter it cannot itself reach. A method — switching — that is slow,
 embarrassing and does not deliver what you went for. And a rite, which is a schedule.
 
 That is a thinner offer than a practice chapter usually makes, and the thinness is the result of
 keeping the firewall up. Every place where this chapter could have promised more was a place where the
 promise would have been *editable means obedient*, and the whole of Book VIII is a test of whether the
 preceding seven volumes were describing anything real. A practice chapter that oversells is not merely
-dishonest; it is evidence against the cosmology it came from, because a true account of a restriction
+dishonest; it is evidence against the cosmology it came from, because a true account of a filter
 should produce modest instructions.
 
 The offer has a cost. **A reader who wanted to be told what to do on Monday will finish Book VIII

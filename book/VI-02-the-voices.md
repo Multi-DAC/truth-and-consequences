@@ -144,7 +144,7 @@ it supports it without any hypothesis about hallucination at all. If the bicamer
 false — if Jaynes made a category error out of a genre difference and built four hundred pages on it
 — the *Iliad* still has no word for the mind, decisions still arrive with faces on them, and the sea
 is still wine-dark. **The load-bearing claim and the spectacular claim are not the same claim, and
-this book's whole credibility depends on never letting them merge.**
+this book's whole credibility depends on never letting them run together.**
 
 ---
 

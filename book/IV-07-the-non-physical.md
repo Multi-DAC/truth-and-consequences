@@ -465,7 +465,7 @@ The framework's reading is immediate and cheap. A watershed is a coupled system 
 dynamics, its own characteristic times, its own responses to disturbance. Under the account of
 awareness this book has already paid for, and by IV.5's test, since it holds its own state and
 recovers it after a disturbance, that system is one more position, with an inside at its grade — and
-the human encounter with it, through the particular keyhole that reports significance as presence,
+the human encounter with it, from the particular perspective that reports significance as presence,
 is what gets called the spirit of the river. The spirit is not a metaphor projected onto the water.
 It is the name a certain kind of contact gives to a real pattern.
 
@@ -480,7 +480,7 @@ same way and are not made so by proximity.
 **Now the cost, and it is the largest single cost in this chapter.**
 
 Read what the generous reading actually did. The tradition says: *the spirit of this river.* The
-atlas says: *yes — the river system, at its grade, encountered through the keyhole that reports
+atlas says: *yes — the river system, at its grade, encountered from the perspective that reports
 significance.* Every word of that is a welcome. The animist is not being debunked, not being
 patronised, not being told they were speaking figuratively. They are being told they were right.
 
@@ -596,13 +596,13 @@ close on each other. Santa Claus has never once held anything against anybody. E
 every word ever attributed to him was assigned, by someone, for a reason, and when the people
 carrying him change what he does, he changes with them. The monk, on the one report there is, held
 against his maker for six months before she could dissolve him. Whether that report is true is
-exactly the open question this chapter refused to close. And the report shows him holding against
+exactly the question this chapter refused to answer. And the report shows him holding against
 her without showing any reading of the world that he held, which is the part of the test it does not
 reach. So the criterion does not show that the monk's coherence is anywhere but in her, and he stays
-where the card files him, open. What it shows is that the two cases are not one case: one figure
-held against the person carrying it and the other never has, so only one of them could pass. The
-*criterion* is doing work rather than decorating a preference: the same rule can be run on us, and
-it was not built for either job.
+where the card files him, unresolved. What it shows is that the two cases are not one case: one
+figure held against the person carrying it and the other never has, so only one of them could pass.
+The *criterion* is doing work rather than decorating a preference: the same rule can be run on us,
+and it was not built for either job.
 
 > **A FICTIONAL CHARACTER**
 > **ON RECORD:** Collected: the texts and their readers. A fictional entity doing what no one

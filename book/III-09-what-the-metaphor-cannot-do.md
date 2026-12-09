@@ -126,7 +126,7 @@ Ours has no edge. There is no ordinary life this is a temporary sphere within, b
 *within*; there is nothing on the other side of the line for the game to be a holiday from, and no
 moment at which it was marked off, because marking off is something done inside what is the case by
 something that is already in it. What Huizinga describes as play's condition is, for us, exactly the
-elsewhere that was refused at the ground. **The frame's most defining feature is one we deny**, and
+elsewhere that was refused at the Ground. **The frame's most defining feature is one we deny**, and
 we deny it while going on using the frame.
 
 What we take from him is the name, because a thing you deny still needs one. The bounded space is

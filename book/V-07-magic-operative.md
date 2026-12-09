@@ -27,7 +27,7 @@ the second, and the step across is not free.
 
 **What V.1's result does not hand this chapter.**
 
-Instrument-independence is an argument about testimony. Twenty unrelated procedures return one
+Unlikeness of technique is an argument about testimony. Twenty unrelated procedures return one
 description, and the unrelatedness is what makes the description hard to explain as an artefact of
 any single procedure. That argument is as strong as it looked, and it is worth nothing here — because
 a convergent *report* about the structure of a place says nothing about whether an operation

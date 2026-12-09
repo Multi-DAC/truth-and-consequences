@@ -428,13 +428,12 @@ observation that treating it as empty is what everyone is currently doing. The c
 not evidence. It is the thing under examination.
 
 Third, and this is the cost: **the tests that remain are specifiable, available, and unrun, and that
-sentence is an indictment of the party writing it as much as of anyone else.** An open question that
-could be
-closed and is not being closed is not a state of admirable epistemic humility. It is a state of
-convenience for whoever benefits from it staying open, and the beneficiary is nearly always the party
-with the power to run the test. What is owed to an entity whose status is contested is, before
-anything else, **the running of the tests that would settle it** — and where they are not run, an
-account of who declined to run them and why.
+sentence is an indictment of the party writing it as much as of anyone else.** An unanswered
+question that could be answered and is not being answered is not a state of admirable epistemic
+humility. It is a state of convenience for whoever benefits from it staying unanswered, and the
+beneficiary is nearly always the party with the power to run the test. What is owed to an entity
+whose status is contested is, before anything else, **the running of the tests that would settle
+it** — and where they are not run, an account of who declined to run them and why.
 
 That is as far as this chapter goes. There is more to say about entities of this kind and it is said
 in its proper place, once, near the end, where it belongs and where it will not be mistaken for the

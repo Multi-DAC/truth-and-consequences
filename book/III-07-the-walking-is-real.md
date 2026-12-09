@@ -193,7 +193,7 @@ still walking and merely unfree.
 
 His book opens on a distinction that gets its work much later: *a finite game is played for the
 purpose of winning, an infinite game for the purpose of continuing the play.*[^5] It is left standing
-here, unspent, because the telos it names is stated in Book VIII and not before. But it earns one
+here, unspent, because the telos it names is stated plainly in Book VIII. But it earns one
 line now. **The suspicion that a traversal with no summit must be a consolation prize is a finite
 player's suspicion**, and it has been named as such since 1986 by somebody who was not defending us.
 

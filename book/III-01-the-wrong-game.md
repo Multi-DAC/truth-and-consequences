@@ -6,7 +6,7 @@ A frame is not an ornament. Everything named in the last book is about to be put
 thing it gets put to work inside is a game — which makes the first job of this book the removal of
 the game the reader already has.
 
-Part of that was done early, at the ground. *Not the
+Part of that was done early, at the Ground. *Not the
 server*: elsewhere, hosting, switchable, with somebody in the room who could reach over and stop it.
 There is no elsewhere, so there is no room, so there is nobody in it. That is spent, and it will not
 be argued twice.
@@ -21,7 +21,7 @@ They keep the maker.
 
 **He was denied by description and left without a name.**
 
-Four things were refused at the ground. Three of them were refused with their objects in plain view
+Four things were refused at the Ground. Three of them were refused with their objects in plain view
 — a server, an engine, a map, each a thing you can point at and each somebody's live position.
 The fourth pointed at nobody at all. *Prior, external, intending. Three properties, none of them
 available.*

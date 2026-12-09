@@ -299,9 +299,9 @@ which costs this one something:
 > **COMPLEMENTS:** Anything that begins from an injury and refuses to dissolve it. Book VII's floor,
 > which needs the second party to stay genuinely other for anything to have been done to them. The
 > Hebrew prophets. A court.
-> **BOUNDARY:** The second storey. Up to it this is the best account in the whole ancestry of what an
-> aperture is; past it there is an ultimate register from which the world you are standing in gets
-> downgraded, and a summit with no perspective in it and therefore nothing that is the case for
+> **BOUNDARY:** The second storey. Up to it this is the best account in the whole ancestry of what a
+> perspective is; past it there is an ultimate register from which the world you are standing in
+> gets downgraded, and a summit with no perspective in it and therefore nothing that is the case for
 > anyone.
 > **NAVIGATIONAL IMPLICATION:** Take the count, the co-constitution, the empty search and the skill.
 > Decline the storey. What these roads found is the ground you are on; what they built over it is a

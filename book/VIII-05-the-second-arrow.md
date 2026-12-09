@@ -71,13 +71,13 @@ property that makes them usable here — they are not diagnoses, they are respon
 having one.
 
 **Acknowledge the limitation.** *I cannot see everything that is influencing me right now.* Said
-plainly, not as humility and not as a mood — as a structural fact about a restricted being, and one
+plainly, not as humility and not as a mood — as a structural fact about being a perspective, and one
 that has been argued rather than assumed for seven volumes. What this buys is small and immediate: it
 takes the question *why can I not get on top of this* off the table, and that question is the engine
 of most of the shame in the room. You are not failing to see something visible.
 
-**Read the indirect signals.** You are a perspective, and a composite one, and the parts have
-different restrictions, which means they have **different exclusions**. Your body knows things your
+**Read the indirect signals.** You are a perspective, and a composite one, and the parts are
+shaped differently, which means they have **different exclusions**. Your body knows things your
 deliberation does not — not mystically, structurally: it is a sub-perspective with its own geometry
 and it is sampling a region your thinking excludes. The practical form is unglamorous. What is your
 sleep doing. What is your appetite doing. What have you stopped doing that you used to do without
@@ -85,7 +85,7 @@ noticing you stopped. Those are readings from an instrument that is not the one 
 and in a bad month they are frequently the only reliable channel you have.
 
 **Build alliances with people whose exclusions are not yours.** Not people who agree — agreement is
-usually a sign of a shared restriction, which means a shared region neither of you can see.
+usually a sign of a shared filter, which means a shared region neither of you can see.
 And the tell is worth having, because it inverts the usual reading: **the
 discomfort of genuine disagreement is what it feels like to have your own excluded region lit up.**
 That sensation is information, it is unpleasant, and it is unpleasant in a way that is very easily
@@ -126,7 +126,7 @@ The person cannot give an account of what else there is, does not experience the
 narrowness, and would describe what is happening to them as *seeing clearly for the first time*. That
 is the tell, and it is the same tell as the collapsing-early failure of the last chapter, which is not
 a coincidence: both are focusings that present as clarity, and clarity is the phenomenology of a
-restriction being tightened.
+filter being tightened.
 
 Three checkable versions, because a criterion that cannot be run is a mood:
 

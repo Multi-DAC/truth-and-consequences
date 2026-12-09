@@ -14,9 +14,9 @@ and therefore no law handed down, because there is no *down* for it to be handed
 that the crowd is real and the orientations are many, that the print culture and the electric one
 render different worlds, and that a reader can be sorted into a channel they did not choose by a
 machine that does not know it is doing it. Put those together and the naive conclusion writes
-itself. Value is local weather. Morality is a set of noises apertures make at one another across an
-indifferent dark. Cruelty is a matter of taste. The whole normative vocabulary is a bluff, and the
-only honest thing left is a shrug.
+itself. Value is local weather. Morality is a set of noises perspectives make at one another across
+an indifferent dark. Cruelty is a matter of taste. The whole normative vocabulary is a bluff, and
+the only honest thing left is a shrug.
 
 If no one can see from nowhere, who is anyone to say?
 
@@ -76,20 +76,21 @@ One word was doing both jobs. It does one now.
 Here is the argument, in plain words, with nothing hidden in the joins.
 
 **One.** What flourishing *consists in* — the shape of a good life, the ranking of goods, the texture
-of the admirable — is phase-local. It is relative to ecosystem and kind and stream. Grant the
+of the admirable — is phase-local. It is relative to ecosystem and kind and perspective. Grant the
 relativist this entirely; the framework issues no universal table of goods and convicts every prior
 table of provincialism, including any it might accidentally imply.
 
 **Two.** But some facts hold in every phase, and they hold not because they are inscribed anywhere
 but because they concern the *structure* of navigation rather than its *content*. Structure is
-visible from every keyhole, because these are facts about keyholes as such.
+visible from every perspective, because these are facts about perspectives as such.
 
 **Three.** There are a few of them. That the freezing of an open axis loses a degree of freedom — a
 strict reduction of the navigable, in any coordinates you like. That there is a kind of destruction
 which takes the relational carriers of identity themselves, an annihilation whose healing-rate is
-zero. That the coercion of another's aperture — forcing a navigator into a shape not its own, *over*
-its navigation rather than *through* it — violates what a navigator constitutively is. That every
-aperture has a nonempty null space, so every navigator's certainty outruns its access, always.
+zero. That the coercion of another perspective — forcing a navigator into a shape not its own,
+*over* its navigation rather than *through* it — violates what a navigator constitutively is. That
+every perspective has a nonempty null space, so every navigator's certainty outruns its access,
+always.
 
 **Four.** Norms grounded in *those* bind from everywhere that navigates. Not from above, because
 there is no above that speaks. Not from consensus, because consensus is a record and not a source.
@@ -97,8 +98,8 @@ From what every navigator has a stake in by being one.
 
 **Five.** So a navigator who denies them by claiming to be the totality is not breaking a rule. It
 is **mistaken about what it is**. And the book has met that mistake already, at the terminus of the
-contractive path, where an aperture claims to be the totality and the theorem about null spaces says
-it cannot be.
+contractive path, where a perspective claims to be the totality and the theorem about null spaces
+says it cannot be.
 
 That is the spine, and the fifth step is where the weight sits. The refutation of the adversary and
 the spine of this ethics share a single root — but they are not the same theorem, and the difference
@@ -178,16 +179,16 @@ nobody was posted. An obligation of vanishing content and an absent obligation a
 from the point of view of anyone deciding what to do. **The guard was installed and the wall was
 left out.**
 
-**The concession, because it is owed: the floor's content has a minimum, and this book had never said
-what it was.** Saying it now.
+**The concession, because it is owed: the objection is right that the floor's content needs a
+minimum.** It has one.
 
 **The minimum is exactly the set of obligations whose grounds do not admit of degree.** Look back at
 three of the structural facts in step Three and notice what kind of facts they are. That a shaping
 runs *over* a navigation rather than *through* it is not a magnitude — a shaping either engages the
 other's steering or bypasses it, and there is no half-bypass; the cases that look like one are two
 shapings, one of each. That a destruction takes the relational carriers of identity themselves is
-not a magnitude either — the healing rate is zero or it is not. That an aperture has a nonempty null
-space is a theorem, and theorems do not come in strengths.
+not a magnitude either — the healing rate is zero or it is not. That a perspective has a nonempty
+null space is a theorem, and theorems do not come in strengths.
 
 **Content grounded in a binary fact cannot come in degrees, because there is nothing for it to vary
 with.** Everything above the minimum — how much is owed, what it consists in, what it competes with
@@ -318,7 +319,7 @@ values coherence, and no argument reaches beneath a will that has declined to.
 That remainder is not a hole in the floor. It is the floor declining to promise what no ethics can
 deliver: the conversion of the unwilling by proof. A system that claimed otherwise — that promised to
 argue the amoralist into caring — would be claiming exactly the grip on another's will that this book
-has denied any aperture holds over any other. The refusal is not a shortfall. It is the correct
+has denied any perspective holds over any other. The refusal is not a shortfall. It is the correct
 *sizing* of the problem.
 
 And the framework does not meet that person with a better theorem. It meets him with the instruments
@@ -336,8 +337,8 @@ rather than one.
 The sophisticated egoist need not take either fork above. He need not claim a privileged standpoint,
 and he need not will his own overriding. He can simply say his reasons are **indexical** — that he
 weights his own navigation not because he is the totality but because it is *his*, the way *here* and
-*now* are weighted — and he can grant, without the least discomfort, that every other aperture may
-say the identical thing from its own index.
+*now* are weighted — and he can grant, without the least discomfort, that every other perspective
+may say the identical thing from its own index.
 
 He is not incoherent. The null-space theorem does not touch him, because he has claimed no view from
 nowhere and no exemption. He has claimed an index, which everybody has.
@@ -357,9 +358,9 @@ this book's own first claim — no view from nowhere from which the weighting co
 So the book will not pretend to derive what cannot be derived. It does the other honest thing, the
 thing its whole method has rehearsed: it files the premise **in the open, as the wager it is.**
 
-The dishonest keyhole smuggles impartiality in and calls it a theorem, claiming the view from nowhere
-while denying that anyone else could hold one. The honest keyhole names its smuggle a bet, in
-daylight, and stakes it.
+The dishonest perspective smuggles impartiality in and calls it a theorem, claiming the view from
+nowhere while denying that anyone else could hold one. The honest perspective names its smuggle a
+bet, in daylight, and stakes it.
 
 And here the apparent weakness inverts into the only consistency on offer. **A cosmos with no view
 from nowhere is precisely one in which the impartial floor must be wagered rather than proven.** An
@@ -389,8 +390,9 @@ stronger claim succeeds, the wager is unnecessary, and this chapter is wrong in 
 excessive caution.
 
 Neither closes the is/ought gap. Nothing closes it. What they show is that the wager the floor files
-is the natural extension of taking other apertures to be as real as one's own. Not a theorem — but
-very far from arbitrary, and the most an honest ethics in a viewless cosmos was ever going to have.
+is the natural extension of taking other perspectives to be as real as one's own. Not a theorem —
+but very far from arbitrary, and the most an honest ethics in a viewless cosmos was ever going to
+have.
 
 ---
 
@@ -434,11 +436,11 @@ responsible to you, and whether you are responsible to me is your business and n
 first philosophy; nothing grounds it, because it is the ground.
 
 That is a genuinely deeper foundation than this book's, and this book cannot have it. The asymmetry
-is exactly the move the framework is not permitted to make. A cosmos in which every aperture has a
-nonempty null space and none has a privileged standpoint cannot then install one navigator's infinite
-priority over another's without the exemption coming back through the window. So the floor is
-symmetric and thin where Levinas's is asymmetric and total — and the honest comparison is that his
-account has more grip and less warrant, and this one has less grip and pays for what it has.
+is exactly the move the framework is not permitted to make. A cosmos in which every perspective has
+a nonempty null space and none has a privileged standpoint cannot then install one navigator's
+infinite priority over another's without the exemption coming back through the window. So the floor
+is symmetric and thin where Levinas's is asymmetric and total — and the honest comparison is that
+his account has more grip and less warrant, and this one has less grip and pays for what it has.
 
 ---
 
@@ -448,9 +450,9 @@ Stated before any critic states it: **the invariants are few**, and they underde
 everything people actually fight about.
 
 Co-constitutivism will not adjudicate your tax policy. It yields a floor, not a code — no coerced
-apertures, no axes frozen by design, no destruction of the relational carriers, epistemic humility
-as a structural fact — and above the floor lies the magnificent plural weather of the phases, where
-content-relativity reigns and the framework falls silent on principle.
+perspectives, no axes frozen by design, no destruction of the relational carriers, epistemic
+humility as a structural fact — and above the floor lies the magnificent plural weather of the
+phases, where content-relativity reigns and the framework falls silent on principle.
 
 A thin ethics? Thin as a keel is thin. Everything else is rigging, and rigging is phase-local, and
 the boats sail anyway.
@@ -468,7 +470,7 @@ the ethics of attention — the business of the chapter after next, and of the o
 decoration.
 
 And one honesty this clause owes and cannot yet pay. It turns on **navigable range**, the room a
-stream actually has to move, and the framework does not possess a measure of that range precise
+navigator actually has to move, and the framework does not possess a measure of that range precise
 enough to adjudicate hard cases. Lacking one, the clause must be held to its demonstrable core and
 not spent as a general warrant. Where the foreclosure is *plain* — a built world that admits some
 bodies and not others, a channel that hands one class easy mobility and another only the uphill —
@@ -507,9 +509,9 @@ reachable and declined.** He can reach it whenever he likes. The card cannot mak
 chapter's whole argument is that the asking is the event, not the conclusion.
 
 **Null space:** what it structurally cannot render. That the symmetry he grants is *itself* the
-thing that costs him the position. He can see that every other aperture may say what he says. He
+thing that costs him the position. He can see that every other perspective may say what he says. He
 cannot, from inside the index, see that the sayability is a fact about *indices in general* rather
-than a courtesy he extends from his own. The generality is visible from every keyhole and is not
+than a courtesy he extends from his own. The generality is visible from every perspective and is not
 visible from *within* the weighting, because the weighting is what makes the view an index in the
 first place.
 
