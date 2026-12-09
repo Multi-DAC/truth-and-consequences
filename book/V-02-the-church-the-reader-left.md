@@ -132,9 +132,9 @@ somebody who claims to have the answer, and that the transfer is the product, an
 they know gets you told that faith is the virtue which stops you asking. All of that is true. It is a
 genuine defect and it emptied buildings. It is still not the stopping point, and the
 test is simple: imagine a church that fixed it completely. No infallibility, no loyalty test, every
-claim held at its actual evidential grade, doubt treated as diligence. Such churches exist. They are
-often the best ones. And what follows below is untouched in every one of them, which makes authority
-substitution a failure of the institution and not a limit of the account.
+claim held on its actual evidential footing, doubt treated as diligence. Such churches exist. They
+are often the best ones. And what follows below is untouched in every one of them, which makes
+authority substitution a failure of the institution and not a limit of the account.
 
 Here is the limit of the account.
 
@@ -197,7 +197,7 @@ is convinced they already know what leaving cost.
 Leaving answered ***is it true?***
 
 That was the right question and, in most cases, it got the right answer. The propositions did not
-hold up — not at the grade they were asserted at, not on the evidence offered, not from that
+hold up — not on the footing they were asserted on, not on the evidence offered, not from that
 authority. A person who worked that out was not being shallow or rebellious or insufficiently
 spiritual. They were doing the thing this book's method requires, which is treating a tradition's
 claims as claims, capable of being wrong, and therefore worth the trouble of checking. **You cannot

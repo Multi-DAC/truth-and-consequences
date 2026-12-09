@@ -5,7 +5,7 @@
 Here is the word, and then the case for it.
 
 **The Ground is everything that could be the case, being the case: all of it at once, with no
-outside, with no inside, and made of awareness.**
+outside, with no inside, and made of answerability.**
 
 Four clauses. Each one is a decision, each one has somebody already standing on it who got part of it
 right, and this chapter is the four of them taken in order. The last is the one that gets misheard,
@@ -171,29 +171,33 @@ been losing ground to every telescope ever built.
 
 ---
 
-**And made of awareness.**
+**And made of answerability.**
 
 This is the clause that gets misread. The misreading is old, it has a name, and it is worth the room.
 
-Start by pulling apart two jobs the word does in this book. Both are needed. They are not the same
-job.
+Start by pulling apart two jobs. Both are needed. They are not the same job, and this book gives
+them two words.
 
-**The first sense is a predicate of insides.** To be aware, in this sense, is to have one — for there
-to be something it is like to be that thing, for the world to arrive somewhere. Whatever reacts is
-aware in this sense. It comes in grades. And it is always aware *of* something, because having an
-inside means having something on the other side of it. That sense gets its own chapter further into
-this book.
+**The first is a predicate of insides, and its word is *aware*.** To be aware is to have an inside —
+for there to be something it is like to be that thing, for the world to arrive somewhere. Whatever
+reacts is aware. It comes in grades. And it is always aware *of* something, because having an inside
+means having something on the other side of it. That sense gets its own chapter further into this
+book.
 
-**The second sense is not a predicate at all.** It is a constitution: what a thing is made of, the way
-an ocean is made of water and not made of swimming. This is the sense in which the Ground is aware. It
-is not aware *of* anything, because being aware of takes a gap, and there is no gap.
+**The second is not a predicate at all, and its word is *answerability*.** It is a constitution:
+what a thing is made of, the way an ocean is made of water and not made of swimming. Something is
+the case wherever anything answers to anything, and at any position the answering has two sides, one
+thing answering another. At the Ground it needs no second side. The Ground is realised completeness,
+with nothing in it unrealised and nothing waiting, and its answerability is self-contained: the
+separation into one side and another is how it is had from a position. It is not aware *of*
+anything, because being aware of takes a gap, and there is no gap.
 
-**The Ground is aware in the second sense and not the first.** It is not the deepest of the insides.
+**The Ground is made of answerability, and it is not aware.** It is not the deepest of the insides.
 It is not the largest mind, or the most awake thing there is. It is what insides are made of.
 
-Now the misreading, which is this: if the Ground is made of awareness, then the Ground is made of
-mind, and that is idealism — matter as a construction, mind as the floor under it. That is not the
-claim, and the distance between the two is what the rest of this chapter is for.
+Now the misreading, which is this: if the Ground is what insides are made of, then the Ground is
+made of mind, and that is idealism — matter as a construction, mind as the floor under it. That is
+not the claim, and the distance between the two is what the rest of this chapter is for.
 
 The correction was made in Japanese in 1911, by a man who stands outside the argument this book is
 otherwise having. Nishida Kitarō opened *An Inquiry into the Good* with **pure experience**:
@@ -203,11 +207,11 @@ later, and both of its sides are abstractions from something that was there befo
 which is to say that *mind* and *matter* are not two ingredients but two ways of cutting one thing,
 named after the cut. That much is Nishida's. The use made of it here is this book's.
 
-That is what the fourth clause means. Awareness, in the constitution sense, is **pre-split**: prior to
-there being anyone to be aware, and anything to be aware of. That is how the Ground is neither mind
-nor matter — not by being a third stuff standing between two others, but by being what both of them
-are abstractions from. Nishida reached it from Zen rather than from European philosophy, which earns
-its own sentence: two roads, no contact between them, one destination.
+That is what the fourth clause means. Answerability, at the Ground, is **pre-split**: prior to there
+being anyone to be aware, and anything to be aware of. That is how the Ground is neither mind nor
+matter — not by being a third stuff standing between two others, but by being what both of them are
+abstractions from. Nishida reached it from Zen rather than from European philosophy, which earns its
+own sentence: two roads, no contact between them, one destination.
 
 There is a word that would make this paragraph easy, and it is the word this book will not use.
 *Substrate* means the stuff underneath, the material a thing is made out of, the layer below. It is a
@@ -226,8 +230,8 @@ what contact with an arrangement is like at a grade. That is not a demotion of t
 is exactly as hard as it has always been. Hardness was never a property it was keeping to itself in
 the dark; it was always the name of what happens where a hand and an arrangement meet. And the guard
 against the obvious misreading is the same one the clause already installed: this is not *it is all
-in the mind*, because the mind is on the same footing. Minds are arrangements too. There is no stuff
-on that side of the split either, which is what refusing a split in both directions costs and means.
+in the mind*, because the mind is in the same case. Minds are arrangements too. There is no stuff on
+that side of the split either, which is what refusing a split in both directions costs and means.
 
 Two positions stand close enough to be taken for this one, and they are mirror images of each other.
 

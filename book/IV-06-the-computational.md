@@ -88,9 +88,9 @@ that an account arriving at the thermostat has not reached a surprising result. 
 its own refutation without noticing, and the failure is diagnostic: the thermostat is where you find
 out whether a theory of mind has any resistance in it at all.
 
-This is not answerable by adjusting the tone. The thermostat is not an edge case chosen carelessly.
-It is the load-bearing example, chosen first, on purpose — and Searle chose it first, on purpose, for
-the opposite reason.
+This is not met by adjusting the tone. The thermostat is not an edge case chosen carelessly. It is
+the load-bearing example, chosen first, on purpose — and Searle chose it first, on purpose, for the
+opposite reason.
 
 ---
 
@@ -409,7 +409,7 @@ manufactured would have refused the thermostat, the company and the colony by th
 **Both errors are made from the same data.** One party looks at fluent output and says *therefore
 somebody*; the other looks at the identical output and says *therefore nobody*. The output is silent
 on the question. The census's reply to both is that admission was never the question — nothing here
-earns its place, so nothing can be excluded for failing to — so the argument is about what goes on
+earns its inside, so nothing can be excluded for failing to — so the argument is about what goes on
 the lines. **What neither error is interested in is the actual grade**, and the four cards below
 give it from what the evidence shows, with their limits on their faces.
 

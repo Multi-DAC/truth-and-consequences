@@ -247,13 +247,14 @@ nineteenth-century parent, and it has no ancestor on this list.
 
 **One thing stays out, and the reason goes on the page.**
 
-The eight-circuit model — the scheme that grades states of mind onto a fixed ladder of neural
-circuits — is not used in this book.[^8] Not because it is disreputable, and not because a critic would
-raise an eyebrow at it. It is out because the ladder is asserted rather than found: the grading
-records a real observation about the ordering of states, the neurology was bolted on afterwards and
-was never the evidence for it, and adopting the package means carrying a claim about brains that its
-own author, Timothy Leary, arrived at by introspection. We do not hold it. The graded observation underneath it is a
-different matter, and Book VI has to deal with that on its own terms.
+The eight-circuit model — the scheme that sorts states of mind onto a fixed ladder of neural
+circuits — is not used in this book.[^8] Not because it is disreputable, and not because a critic
+would raise an eyebrow at it. It is out because the ladder is asserted rather than found: the
+sorting records a real observation about the ordering of states, the neurology was bolted on
+afterwards and was never the evidence for it, and adopting the package means carrying a claim about
+brains that its own author, Timothy Leary, arrived at by introspection. We do not hold it. The
+observation of an order underneath it is a different matter, and Book VI has to deal with that on
+its own terms.
 
 ---
 

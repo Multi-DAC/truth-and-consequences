@@ -124,7 +124,7 @@ Every term in this book has exactly one name, and where a second word appears fo
 is an image, used once, and never a term. This costs the prose something and it is worth it. Three
 names for one thing feels like range to the person writing and reads as three things to the person
 reading — three things they have just failed to distinguish, which they will assume is their fault.
-It is not their fault. It is a writer enjoying his vocabulary at a reader's expense.
+It is not their fault. It is a writer enjoying a vocabulary at a reader's expense.
 
 **substrate** — not used. The reader has met it twice already: as the hardware the simulation runs
 on, and as the neural tissue the mind is supposed to be a process in. Both senses put something

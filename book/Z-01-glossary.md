@@ -18,8 +18,9 @@ wrong, and that is a check a reader can run without the author's cooperation.
 ### THE CORE — Book II's terms
 
 **the Ground** — *defined II.1.* Everything that could be the case, being the case: all of it at
-once, with no outside, with no inside, and made of awareness. **Forbids:** that it is elsewhere; that
-it is more real than here; that it can be *addressed*, since addressing needs an inside. Paul
+once, with no outside, with no inside, and made of answerability. **Forbids:** that it is elsewhere;
+that it is more real than here; that it is aware, since *aware* is a predicate of insides; that
+anything in it is unrealised; that it can be *addressed*, since addressing needs an inside. Paul
 Tillich's *ground of being* is the near ancestor, named at the definition; the cut from him is
 unaddressability.
 
@@ -101,11 +102,12 @@ unargued claims, beside coherence (II.6) and VII.3's wagered premise.
 
 **basin** — *defined III.8.* A region of the plenum, covering many continuations, where descriptions built on
 one short rule, far shorter than any of the continuations, carry most of their description weight. A region of
-the plenum, not of space, and told by its edges: what its rule makes costly to say. Its law, in III.8's sense
-and not IV.1's complement law, is that rule seen from inside. Ancestor: Müller's persistent regularity. The word
-is from the landscape, not VII.9's attractor, and a basin is not one more position in the census. **Forbids:** an
-edge that is a gate. A basin's edges are where description weight falls off, and what lies past them is in the
-plenum still.
+the plenum, not of space, and told by its edges: what its rule makes costly to say. It is not sealed
+off: a state is not copied, so basins can share states, and a shared state relates the same way in
+each. Its law, in III.8's sense and not IV.1's complement law, is that rule seen from inside.
+Ancestor: Müller's persistent regularity. The word is from the landscape, not VII.9's attractor, and
+a basin is not one more position in the census. **Forbids:** an edge that is a gate. A basin's edges
+are where description weight falls off, and what lies past them is in the plenum still.
 
 **the bounded space** — Huizinga's *magic circle*, refused as a term and credited at III.9. Ours has
 no edge, no *beforehand*, and nobody to mark it off.
@@ -118,7 +120,16 @@ representation-*of* and collides with Korzybski where Book VI needs him.
 
 ### THE ATLAS REGISTER — Book IV
 
-**card** — the atlas's primary notation: an entry with a stated evidence grade and a falsifier.
+**card** — the atlas's primary notation: an entry with a stated footing and a falsifier.
+
+**footing** — *defined IV.1.* What the evidence holds a claim on, stated with the claim. On a card
+it is the ON RECORD line, which says what the record holds on whether a position is there at all:
+*collected*, *witnessed*, *reported*, or *searched for and not found*; the rest of the card is held
+on the footing that line gives. A record can stand on different footings in different parts, and one
+footing can be firmer than another. *Searched for and not found*, with a positive control beside the
+search, is a measurement and not a blank. **Forbids:** that it is a grade. A grade is a property of
+a render, and therefore of a position; a footing is the record's, and ON RECORD is the one line on a
+card that is not about the position.
 
 **contour** — the atlas's second notation, for a shape in the space that positions move through.
 **Printed for terrain and never for a traveller.** The declared hazard is that a second card-type
@@ -154,20 +165,22 @@ every navigator's certainty outruns its access, always.
 navigation when it engages their steering; **over** when it bypasses the steering, and its success
 is measured by how little the other can do about it. **It is binary — there is no half-bypass — and
 it is structural, not about intentions or which crimes deserve what.** **Forbids** reading the
-outcome's grades back into the act.
+outcome's degrees back into the act.
 
 **formation / foreclosure** — *defined VII.3.* The line on the outcome: what a shaping leaves the
 navigator able to do afterward, above all whether it can still examine and unmake what was done.
-**It is graded**, and no threshold marks where formation tips into foreclosure. For a child almost
-every shaping goes over, so for children the mark sits on this line and not on the act.
+**It comes in degrees**, and no threshold marks where formation tips into foreclosure. For a child
+almost every shaping goes over, so for children the mark sits on this line and not on the act.
 
 **the floor** — *defined VII.2, repaired VII.3.* What is owed to any occupied position. **Forbids**
 being read as an entry predicate. Its content has a stated minimum — the obligations whose grounds
 do not admit of degree — and **the minimum is empty where those grounds have no purchase**, which
 VII.3 concedes on the page.
 
-**radiant / contractive** — *ruled at VII.4.* Directions of a focusing. **Forbids** reading
-contraction as culpable: contraction is innocent, and the mark is *through* or *over*.
+**radiant / contractive** — *ruled at VII.4.* Two directions on the ethical axis: individuation held
+as an expression of the whole, or held against it. They are not directions of a focusing, and not
+phases of the being/doing rhythm. **Forbids** reading contraction as culpable: contraction is
+innocent, and the mark is *over*.
 
 ### THE BAN LIST — pop-spirituality's owned words
 

@@ -51,12 +51,12 @@ handle without pretending the thing being handled is small.
 There is a second observation, less famous, and it does more work in practice than the first.
 
 Suffering is not proportional to the objective severity of its cause. It is proportional to the volume
-it is in. A prisoner grieving his freedom and an executive grieving a bonus are not suffering equally
-— there are moral distinctions and this book is not about to pretend otherwise — but they are each
-suffering *totally*, in the sense that suffering expands to occupy whatever interior it finds. There
-is no reservoir it fails to fill. A perspective is bounded and therefore has a volume, and pain
-behaves in it the way a gas behaves in a sealed room: not settling at the bottom in proportion to its
-cause, but distributing until it is everywhere at once.
+it is in. A prisoner grieving their freedom and an executive grieving a bonus are not suffering
+equally — there are moral distinctions and this book is not about to pretend otherwise — but they
+are each suffering *totally*, in the sense that suffering expands to occupy whatever interior it
+finds. There is no reservoir it fails to fill. A perspective is bounded and therefore has a volume,
+and pain behaves in it the way a gas behaves in a sealed room: not settling at the bottom in
+proportion to its cause, but distributing until it is everywhere at once.
 
 Most people know this about themselves and treat it as a defect of character. It is not a defect of
 character. It is the thermodynamics of being someone in particular, and it follows from the structure
@@ -69,10 +69,10 @@ Knowing this does not reduce the suffering by one unit. What it does is take awa
 shame — *I should not hurt this much over something this small* — which is the most common of all the
 self-fired arrows and among the most costly, because the shame is itself a contraction, and a
 contraction makes the chamber smaller, and a smaller chamber makes the same quantity of pain more
-concentrated. The person who berates himself for suffering disproportionately is, by the act of
-berating, making the disproportion worse. That loop is closed by the observation and by nothing else.
-It is a small mercy and it is a real one, and it is available to anyone, which is more than can be
-said for most of what gets offered here.
+concentrated. The person who berates themselves for suffering disproportionately is, by the act of
+berating, making the disproportion worse. That loop is broken by the observation and by nothing
+else. It is a small mercy and it is a real one, and it is available to anyone, which is more than
+can be said for most of what gets offered here.
 
 ---
 
@@ -163,7 +163,7 @@ what recovers, if something does, is not the same construction resuming.
 
 In this book's terms the mechanism is exact and does not require any softening to fit. Affliction is
 compression from outside, so extreme that the perspective can no longer generate the attentional
-quality that any navigational act whatsoever requires. Not a second arrow. Not a contraction the
+quality that any navigational act whatsoever requires. Not a second arrow. Not a focusing the
 sufferer performed and could in principle stop performing. A crushing, done from outside, of the
 apparatus by which a stopping could be chosen. The focusing is not tightened by it. It is shut.
 

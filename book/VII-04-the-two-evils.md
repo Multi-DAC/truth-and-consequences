@@ -1,7 +1,7 @@
 ## VII.4 — THE TWO EVILS
 
-The floor is laid and it is thin. It says: not over, and not frozen — and the last chapter argued the
-first half of that at length and only named the second half, which is not enough for a criterion.
+The floor is laid and it is thin. It says: not over — and the last chapter argued that at length,
+and only named the frozen axis beside it, which is not enough to say what freezing is.
 
 This chapter is the polarity itself. It is the one the reader has been waiting for since the
 cosmology stopped being architecture and started being about conduct, and it is the one most likely
@@ -19,7 +19,7 @@ about as long as there has been philosophy.
 The realist says it is a fact. Not a preference, not a convention — a fact, of the same standing as
 *water is H₂O*, discovered rather than decided, true whether or not anyone assents. He has the better
 of the phenomenology and he knows it. Nobody experiences their deepest moral convictions as taste. A
-man watching a child tormented does not feel a preference being violated; he feels a law being
+person watching a child tormented does not feel a preference being violated; they feel a law being
 broken, and the feeling has the texture of *discovery*, not of *disapproval*.
 
 The relativist says it is not a fact but a settlement. Look across cultures, across centuries, across
@@ -127,8 +127,8 @@ evildoers are lessened. It says **the pole they steer for is a lessening** — t
 competence is the competence of a position contracting *with great skill*, still able to turn and
 refusing.
 
-Which is where lived evil actually lives, and why it is answerable, and why it is dreadful rather
-than pitiable.
+Which is where lived evil actually lives, and why it can be called to account, and why it is
+dreadful rather than pitiable.
 
 And it is what the traditions that thought hardest about the damned kept concluding to their own
 discomfort: that the demonic is *less* free than we are, not more daring. The literature keeps
@@ -196,9 +196,9 @@ literature, a discipline, a set of exemplars, and an account of what the other i
 perceives itself as the good and the other as the fallen. From inside either, the polarity reverses
 sign.
 
-**No fact about the dynamics ranks them.** The relativist was right — on the loop, where the question
-is open, the polarity really does flip with vantage, and any book that pretends otherwise is
-smuggling its conclusion into its physics.
+**No fact about the dynamics ranks them.** The relativist was right — on the open axis, where the
+question is open, the polarity really does flip with vantage, and any book that pretends otherwise
+is smuggling its conclusion into its physics.
 
 One guard, immediately, because the sentence above is one careless comma from the oldest respectable
 way to get this wrong.
@@ -279,7 +279,7 @@ actually bites, and that is not where the last chapter left it.
 The last chapter's answer was that his road forks and both forks close: exempt himself, and he claims
 the privileged standpoint the null-space result forbids; refuse the exemption and be consistent, and
 he licenses the world to override him in turn, which delivers not mastery but the dimensionless
-point, the loop's corpse reached from the other side.[^5]
+point, the axis lost, reached from the other side.[^5]
 
 That argument was made there to answer a challenge about agency. Here is what it also establishes,
 and this is the thing the asymmetry is actually claiming:
@@ -340,7 +340,7 @@ Neither account subsumes the other, and the disagreement is over where the failu
 her reading of the case. Both are pointed at the same place, which is that the mark of evil is not
 the doctrine and never was.
 
-### The mark, and it is a conjunction
+### The mark
 
 So the mark of evil, in its settled form, is neither direction nor intensity.
 
@@ -352,29 +352,28 @@ that read every drawing-in as wickedness would have to indict every act of devot
 Not intensity: the mild bureaucrat in the middle of the machine is doing more harm than the vivid
 brute at the edge of it, and every honest accounting of the last hundred years says so.
 
-**The mark is the conjunction:** *coercive-and-locked.*
+**The mark is the act:** *coercive.*
 
-**Coercive** — contraction imposed *over* another navigator's agency rather than *through* it. That is
-the last chapter's distinction and it is doing its work here unchanged.
+**Coercive** — forcing another navigator into a shape not its own, *over* its navigation rather than
+*through* it. That is the last chapter's distinction and it is doing its work here unchanged.
 
-**Locked** — frozen at the point rather than cycling on the axis. That is this chapter's own
-contribution, and it is why the order-parameter account had to come first: without it, *locked* is a
-mood, and a criterion made half of structure and half of mood is not a criterion.
+**Locked** — frozen into a single settled value, the axis lost — is not a second condition. It is
+what a being can become, and the order-parameter account had to come first so that it would be a
+phase description and not a mood.
 
-**Both conditions, or it is not the mark.** A coercion that is not locked is an event on the open
-loop — terrible, culpable, and answerable, committed by someone still able in principle to turn. A
-locking that is not coercive is a tragedy or a diminishment, and there are many of those, and they
-are not this. The murderer mid-choice is on the circle, terribly: still a someone, still navigating.
-The frozen tyranny that has sealed every exit is at the point.
+A coercion by someone still able in principle to turn is an event on the open axis: terrible,
+culpable, and accountable. A locking that is not coercive is a tragedy or a diminishment, and there
+are many of those, and they are not the mark. The murderer mid-choice is on the open axis, terribly:
+still a someone, still navigating. The frozen tyranny that has sealed every exit has lost the axis.
 
 And the difference between them is not degree. It is dimension.
 
 **That is what the chapter's title has been pointing at.** The traditions kept naming two evils and
 kept struggling to hold them in one account — the tyrant who overrides, and the soul that has
 closed to a point. Every attempt to reduce one to the other has failed, because they are not the
-same failure. They are the two conditions of a single conjunction: **evil-as-event lives on the open
-loop; evil-as-state is the loop's corpse.** One is a thing done. The other is a thing become. Unified
-not by being the same, but by being the two halves of one mark, neither of which is sufficient alone.
+same failure. **Evil-as-event lives on the open axis; evil-as-state is the axis lost.** One is a
+thing done. The other is a thing become, the fallen angels' condition: not superlatively wicked, but
+morally dimensionless.
 
 ### The census entry
 
@@ -394,7 +393,7 @@ reconstruct how a thing was actually built, and whose files are public. The fore
 literature on organised, instrumental harm, which has an axis for capacity because it cannot function
 without one. The military historian, for whom the formidability of an enemy is the first fact and not
 an embarrassment. And, closer than any of those, **anyone who has worked under a competent bully and
-can tell you in detail how good he was at it** — a witness most readers have and few think to
+can tell you in detail how good the bully was at it** — a witness most readers have and few think to
 consult, because the vocabulary the culture hands them for the encounter is the privation
 vocabulary, which has no word for what they saw. All of these are reachable. **What none of them
 supply is the metaphysics**, and the account under this card is still the reason the two-powers
@@ -437,12 +436,12 @@ Arendt could put them in one frame.
 
 ### Where this leaves the book
 
-The floor said *not over*. This chapter has said *and not frozen*, and has shown that the two are one
-criterion rather than two, which is why neither half convicts alone.
+The floor said *not over*, and that is the whole of the mark. This chapter has said what *frozen*
+is: not a second condition but the axis lost, a thing a being becomes rather than a thing it does.
 
 It has also given away, deliberately, the thing a reader might have hoped for. There is no verdict
-here about which people are bad. The mark is a structural test on a relation and an axis, and running
-it requires knowing what is actually happening between two navigators over time — which is expensive,
+here about which people are bad. The mark is a structural test on a relation, and running it
+requires knowing what is actually happening between two navigators over time — which is expensive,
 frequently unavailable, and exactly the kind of work moral confidence exists to avoid. What the
 chapter forbids is the shortcut: reading intensity as the mark, or direction as the mark, or a
 professed doctrine as the mark. Those are the three cheap versions and all three are wrong.

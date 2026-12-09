@@ -328,9 +328,9 @@ instrument has ever come near and would not know how to write down.**
 the one this render actually commits.** A complement can fail by not existing, or by existing out of
 reach — `VI.6` is the volume's clearest case of the second. **Here the complement is reachable, free
 and standing next to you, and is discounted on arrival**, because it comes without a number and the
-render has already decided what an unnumbered report is worth. Accessibility was never the binding
-constraint. **Admissibility is.** That is worse than distance, since distance is at least visible as
-distance, and a witness you have already downgraded feels like a witness you consulted.
+render already counts an unnumbered report for less than a numbered one. Accessibility was never the
+binding constraint. **Admissibility is.** That is worse than distance, since distance is at least
+visible as distance, and a witness you have already discounted feels like a witness you consulted.
 
 **BOUNDARY:** the point at which something would have to be counted. Invisible in ordinary
 conversation. Asserts itself at the moment of decision, where the option carrying a number wins by

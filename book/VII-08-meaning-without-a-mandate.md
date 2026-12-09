@@ -87,16 +87,16 @@ now been to that paragraph twice and taken something different out of it each ti
 ### II. The reader's failed prior, and which half of it was carrying the weight
 
 Most readers who reach this page have tried to make their own meaning, and it did not hold. This is
-worth saying plainly because the standard move at this point is to explain to such a reader that he
-was wrong, and he was not wrong. He was half right, and nobody told him which half.
+worth saying plainly because the standard move at this point is to explain to such a reader that
+they were wrong, and they were not wrong. They were half right, and nobody told them which half.
 
-**The half that was load-bearing: the traversal is authored.** He was right that no one was going to
-hand it to him, right that waiting for the assignment was waiting for a letter nobody had posted,
-and right that the alternative to waiting was to take the thing into his own hands. Every part of
-that is correct and this book has spent seven volumes arriving at it by a longer road.
+**The half that was load-bearing: the traversal is authored.** They were right that no one was going
+to hand it to them, right that waiting for the assignment was waiting for a letter nobody had
+posted, and right that the alternative to waiting was to take the thing into their own hands. Every
+part of that is correct and this book has spent seven volumes arriving at it by a longer road.
 
-**The half that collapsed: he thought he had to invent it alone, and a meaning invented alone can be
-revoked alone.**
+**The half that collapsed: they thought they had to invent it alone, and a meaning invented alone
+can be revoked alone.**
 
 That is the whole mechanism of the three-in-the-morning failure, and it is worth being exact about,
 because it is not a failure of nerve or of sincerity. If the meaning of your life is a thing you
@@ -134,17 +134,17 @@ attitude taken toward unavoidable suffering — are on the same card, and are th
 exception to its own blindness.
 
 Read that against the three-in-the-morning failure and the diagnosis is already complete. **The
-tradition that instructed the reader to author his own meaning has a structural blindness to the
+tradition that instructed the reader to author their own meaning has a structural blindness to the
 only thing that would have made an authored meaning hold.** Its heroes all fail alone because its
-instrument cannot render anybody else in the room. The reader did what the tradition told him and
+instrument cannot render anybody else in the room. The reader did what the tradition told them and
 got the result the tradition's own null space predicts.
 
 ---
 
 ### IV. Two opponents, and why they belong in one chapter
 
-Two positions competed for this reader before we did, and both took him seriously, and both lost him.
-They belong together because they fail at the same joint.
+Two positions competed for this reader before we did, and both took them seriously, and both lost
+them. The two belong together because they fail at the same joint.
 
 **The first opponent: the absurd.** Camus states it cleanly. The absurd is not a property of the
 world and not a property of the mind; it is the confrontation between the human demand for meaning
@@ -260,10 +260,10 @@ missing state rather than a pegged one.
 
 **Navigational implication:** what to do about the other five. Keep it, aimed at mandates, where it
 is the best tool available. Refuse it the general question. And notice, when a reader reports that
-nothing means anything, that he has almost certainly run this instrument correctly and read the
+nothing means anything, that they have almost certainly run this instrument correctly and read the
 output correctly — **the error is upstream of both, in the assumption that there were only ever two
-answers.** Telling such a person he is wrong will fail, because he is not wrong about what his
-instrument said.
+answers.** Telling such a person they are wrong will fail, because they are not wrong about what
+their instrument said.
 
 ---
 
@@ -276,7 +276,7 @@ posture is what is left once the accounts agree.
 The test is eternal recurrence: if you were told that this life, in every detail, down to this
 sentence and this hour, would recur infinitely and identically, would you be crushed by it or would
 you take it as the highest confirmation? The doctrine is not an astronomical claim. It is an
-instrument for measuring whether a person affirms his own life, and it is a brutally good one,
+instrument for measuring whether a person affirms their own life, and it is a brutally good one,
 because it removes every possible appeal to a better future in which the present is redeemed.[^6]
 
 Here is what our metaphysics does to it, and it is not what one would expect.
@@ -322,7 +322,7 @@ framework in which such a shape was legible.[^7] The consequence for us is one s
 to have been.**
 
 That is this book's account of meaning, argued from a completely different direction by someone with no interest in
-configuration space, and its arriving independently is the kind of thing this book grades as
+configuration space, and its arriving independently is the kind of thing this book counts as
 evidence rather than as proof.
 
 MacIntyre is also the strongest available answer to the three-in-the-morning objection, and the
@@ -353,7 +353,7 @@ He belongs to the next chapter and is pointed at rather than spent here.)*[^8]
 ### VII. What a meaning grounded in structure looks like, and the one test that separates it
 
 Now the positive account, and it comes down to a single property that the reader can check against
-his own history tonight.
+their own history tonight.
 
 The sharpest statement of the position belongs in the census, as the entry on meaning in an
 inventory of what every framework's null space has in common [[OWED: one decision with VII.5 and
@@ -375,12 +375,12 @@ This is the test, and it is the whole of the chapter's positive claim.
 
 A meaning that was **issued** cannot be got wrong by you — it can only be obeyed or disobeyed, and
 your error is disobedience, which is a different thing from a mistake. A meaning that you
-**invented** cannot be got wrong either, and this is the part the reader has never had put to him
+**invented** cannot be got wrong either, and this is the part the reader has never had put to them
 plainly: if the meaning is constituted by your decision, then whatever you decide is, by
 construction, what it is. There is no gap between your holding it and its holding. Error is not
 available. A person who says *I gave ten years to that and I was wrong about it* has said something
-that, on the invention account, is strictly meaningless — he did not err, he simply changed his
-mind, and the earlier meaning was as real as the later while it lasted.
+that, on the invention account, is strictly meaningless — they did not err, they simply changed
+their mind, and the earlier meaning was as real as the later while it lasted.
 
 But that sentence is not meaningless. It is one of the most common true things people say about
 their own lives, and it is said with a specific and recognisable flavour — not regret at an outcome,
@@ -392,8 +392,8 @@ been wrong about.
 
 **Fallibility is the mark of the real one.** Meaning that can be mistaken is meaning that has an
 object; meaning that cannot be mistaken has only a holder. And the reader's own history contains the
-experience of having been mistaken, which is a piece of first-person evidence he already possesses
-and which is not compatible with the account he has been trying to live under.
+experience of having been mistaken, which is a piece of first-person evidence they already possess
+and which is not compatible with the account they have been trying to live under.
 
 That is the completion **make your own meaning** was owed. The slogan is not refuted. It is
 finished: you author the traversal, and the traversal is over terrain that is not yours and can
@@ -406,21 +406,22 @@ country*.
 
 The last piece is the answer to three in the morning, and it is not an encouragement.
 
-An invented meaning is revocable by its inventor because he is the only party. On this account he is
-not the only party, and not because someone will stop him. The structure is different: **what you
-are making the meaning with is what you are made of, and there are others on it.**
+An invented meaning is revocable by its inventor because they are the only party. On this account
+they are not the only party, and not because someone will stop them. The structure is different:
+**what you are making the meaning with is what you are made of, and there are others on it.**
 
 Take the concrete case. A person has spent fifteen years raising a child, and at three in the
-morning the whole thing presents itself as arbitrary — a set of tasks he happened to take on, no
-more warranted than any other set. On the invention account there is nothing to say to him, because
-he is right: he took it on, and he can put it down, and the meaning was his grant to withdraw.
+morning the whole thing presents itself as arbitrary — a set of tasks they happened to take on, no
+more warranted than any other set. On the invention account there is nothing to say to them, because
+they are right: they took it on, and they can put it down, and the meaning was their grant to
+withdraw.
 
-On this account he can withdraw his *endorsement* and it does not withdraw the thing, because the
-thing is not located in his endorsement. **A second being is in a shape it would not otherwise be
-in, and that shape is not stored in his opinion of it.** The fifteen years are a feature of the
-arrangement. His three-in-the-morning revocation is a local event in one stream, and it has exactly
-the standing of any other local event in one stream: it is real, it is his, and it does not reach
-the terrain.
+On this account they can withdraw their *endorsement* and it does not withdraw the thing, because
+the thing is not located in their endorsement. **A second being is in a shape it would not otherwise
+be in, and that shape is not stored in their opinion of it.** The fifteen years are a feature of the
+arrangement. Their three-in-the-morning revocation is a local event in one stream, and it has
+exactly the standing of any other local event in one stream: it is real, it is theirs, and it does
+not reach the terrain.
 
 This does not make the three in the morning easier and it is not offered as comfort. What it does is
 locate it correctly. **The dread is real and it is not evidence.** It is what a stream feels like

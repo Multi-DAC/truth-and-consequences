@@ -109,7 +109,7 @@ you can see is an influence, and an inheritance you cannot see is a floor.
 The other list puts, between the human entry and the boundary entities, an entry for
 non-human intelligences that are physically manifest. Craft, artifacts, radar returns, physical
 traces. Encounter reports across cultures. Sensor data. Governmental acknowledgement in the last
-several years, in named hearings, on the record.
+several years, from a named office and in congressional hearings.
 
 It is a substantial entry. It carries three interpretive frames — visitors from elsewhere in
 physical space, travellers whose access is wider than ours and who intersect our slice of it, and
@@ -120,25 +120,25 @@ on the grounds that the framework does not require choosing. It carries a dual-f
 with real care: reports of this kind must be held as *both* possibly literal and possibly
 encounters with stable features of the landscape, because a literal traveller passing through the
 region of a shape would be perceived *through* that shape by anyone whose access runs partly through
-story. It carries an evidence basis with three named grades, and here they are.
-**Instrument records** — military sensor data and radar tracks — which are real, few, public in only
-a handful of cases, and which establish an unidentified track and not an occupant. **Testimony at
-scale**, cross-culturally convergent, which is the same grade this census has assigned to testimony
+story. It carries an evidence basis of three named kinds, and here they are. **Instrument records**
+— military sensor data and radar tracks — which are real, few, public in only a handful of cases,
+and which establish an unidentified track and not an occupant. **Testimony at scale**,
+cross-culturally convergent, which is the same footing this census has assigned to testimony
 everywhere else in it and gets no better treatment here for being modern. And **governmental
-acknowledgement** — named offices, hearings on the record, sworn statements [[OWED: the list names its
-offices (AARO, Congressional hearings, Grusch testimony); carry the names into the body, or check them
-first]] — which sounds like the
-strongest of the three and is the weakest for this question, because it is evidence that an
-institution is investigating and testifying, which is a fact about the institution. What the
-tier is worth is Book V's problem. What it contains is this one's: here is the other list's answer, and IV.9 gives the census's own.
+acknowledgement** — a named office, the All-domain Anomaly Resolution Office; congressional
+hearings; and sworn testimony at them, David Grusch's among it — which sounds like the strongest of
+the three and is the weakest for this question, because it is evidence that an institution is
+investigating and testifying, which is a fact about the institution. What the tier is worth is Book
+V's problem. What it contains is this one's: here is the other list's answer, and IV.9 gives the
+census's own.
 
 Every one of those problems is a problem this atlas has now solved somewhere else. The refusal to
 collapse two frames prematurely is the exact discipline installed in the non-physical chapter and
 tested twice since — with the correction that two frames may be held only where they predict the
 same thing, and that holding both earns no credit. The literal-versus-topological question is the
 archetypal chapter's whole subject, and that chapter built a second notation specifically to write
-down a shape in the terrain without accidentally making it into somebody. The evidence-grade
-discipline is the census's oldest habit.
+down a shape in the terrain without accidentally making it into somebody. Stating the footing of the
+evidence is the census's oldest habit.
 
 **The atlas had the instruments for this entry and did not write it.** That was the finding. It was
 not that the material was hard, or contested, or beyond the framework's reach. It was that the
@@ -284,9 +284,9 @@ a confident score for an entity whose card had just come apart in its hands, and
 field with a scale in it has no way to decline.
 
 An intermittent physical presence, for an entity whose physical presence is the entire question. A
-graded field can be left empty, and an empty field on physical presence says *not physical*, which
-is a statement about how an entity is present and not about whether there is one. The notation
-cannot express *this may be nobody*, so it expressed *somebody, some of the time*.
+field with a scale in it can be left empty, and an empty field on physical presence says *not
+physical*, which is a statement about how an entity is present and not about whether there is one.
+The notation cannot express *this may be nobody*, so it expressed *somebody, some of the time*.
 
 ---
 

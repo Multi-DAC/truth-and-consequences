@@ -91,10 +91,10 @@ Her argument is not "printing spread ideas faster." It is about **fixity**. Befo
 of a text was a fresh opportunity for error, and errors accumulated down the generations of
 copying; the natural direction of a manuscript tradition is *drift*. After print, a run of a
 thousand copies is a thousand instances of the same object. And that changes something structural
-about what knowledge can be. You can now say *page 412* to a man in another country and have him
+about what knowledge can be. You can now say *page 412* to someone in another country and have them
 look at what you are looking at. You can compare editions and find the discrepancy. You can correct
-an error and have the correction propagate instead of dissolving. Errors, for the first time,
-become **cumulative in the opposite direction** — they get found and removed rather than bred.
+an error and have the correction propagate instead of dissolving. Errors, for the first time, become
+**cumulative in the opposite direction** — they get found and removed rather than bred.
 
 On Eisenstein's account that is the precondition for nearly everything that follows: standardised
 reference, the cross-checkable citation, the possibility of a scientific community that is not a
@@ -371,7 +371,7 @@ to the untransportable in the only place the render is looking.
 >
 > **MECHANISM:** the render identifies knowledge with the *record*. What cannot be
 > recorded without degradation is not recorded; what is not recorded does not enter the body of the
-> known; the body of the known is what the render inspects when it asks what there is.
+> known; the body of the known is what the render counts as what there is.
 >
 > **NAVIGATIONAL IMPLICATION:** **this render cannot find what it lost by reading more.** Reading
 > is the operation that performs the exclusion. Every honest additional page moves the ratio the

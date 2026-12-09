@@ -138,9 +138,8 @@ dial is not decisiveness. It is tolerance for a loss you have to watch yourself 
 
 ### IV. Both ends are real, and neither one is the good end
 
-This has to be blunt, and both halves at once: **expansion is not always good;
-contraction is not always bad.** They are two navigational modes with structural consequences,
-not a virtue and a vice.
+This has to be blunt, and both halves at once: **expansion is not always good; focusing is not
+always bad.** They are two navigational modes with structural consequences, not a virtue and a vice.
 
 Opening broadens what you can see and it has a limit that this book established in Book II: taken far
 enough, opening every dimension at once approaches dissolution, because the restriction that makes
@@ -170,7 +169,7 @@ see. **The rhythm is the competence, and neither of its phases is.** That is the
 chapter has to say about the principle; the last chapter of this book is where it is stated properly,
 and it is the last thing the book says for that reason.
 
-What is answerable is the narrower question, and it is the only one a practice can address: **for
+What can be answered is the narrower question, and it is the only one a practice can address: **for
 this matter, today, is contact available?** If yes, the matter is open and holding it is paying for
 something. If no, it is closed and the holding is paying for nothing.
 

@@ -16,7 +16,7 @@ refuse.
 ### I. What this book will not promise, said before anything is offered
 
 The order matters. A practice section that opens with what it offers and mentions the limits at the
-end has arranged its material so that the reader has already bought before he sees the terms. Here
+end has arranged its material so that the reader has already bought before they see the terms. Here
 are the terms first.
 
 **It will not give you a technique that reliably produces a state.** No sequence of instructions in
@@ -39,7 +39,7 @@ and this book has never claimed otherwise.
 this volume works, to the extent it works, for people who believe none of Books I through VII. The
 attentional practices predate the theory by twenty-five centuries and were developed by people with
 incompatible cosmologies, several of whom would have found ours repellent. So **the practice working
-is not evidence that the account is true**, and any reader who was preparing to treat his own
+is not evidence that the account is true**, and any reader who was preparing to treat their own
 improvement as a confirmation should be told now that it isn't one. Practices work under wrong
 cosmologies constantly; that fact is the whole basis of the strongest opponent in this chapter.
 
@@ -56,21 +56,21 @@ distinction does not survive contact.
 
 If attention is the lever — VII.7's finding, and the only lever the account has — then reading is
 not preparation for navigation. **Reading is navigation.** The reader who worked through Book IV's
-census is not someone who now knows about the census; he is someone whose attention spent hours
-in a region it had not previously occupied, and the region is now nearer. That is a movement,
-it had a cost, and it will show up in what occurs to him unbidden three months from now.
+census is not someone who now knows about the census; they are someone whose attention spent hours
+in a region it had not previously occupied, and the region is now nearer. That is a movement, it had
+a cost, and it will show up in what occurs to them unbidden three months from now.
 
 So the distinction cannot be between knowing and doing. Both are doing. What it is between is
 **movements that return you to where you started and movements that do not.**
 
-That is what tourism is, precisely. A tour is a closed loop with a good view. It is real motion — the
+That is what tourism is, precisely. A tour is a round trip with a good view. It is real motion — the
 tourist genuinely goes, genuinely sees, and comes back having seen. What defines it is that the
-terrain is not different for his having been on it, he is not different except in the inventory of
-things he has now seen, and the loop is designed to close. **Nothing in that description is an
-insult, and the failure to notice that is why most versions of this chapter go wrong.** Tourism is
-pleasant, it is often expensive, and people who do it are not fools. It is simply a different
-operation from the one this book is about, and the two are almost impossible to tell apart from
-inside on any given afternoon.
+terrain is not different for their having been on it, they are not different except in the inventory
+of things they have now seen, and the trip is designed to end where it began. **Nothing in that
+description is an insult, and the failure to notice that is why most versions of this chapter go
+wrong.** Tourism is pleasant, it is often expensive, and people who do it are not fools. It is
+simply a different operation from the one this book is about, and the two are almost impossible to
+tell apart from inside on any given afternoon.
 
 There is a test, and it is the only one this chapter offers as reliable. It is in the next section
 but one, because it depends on the telos, and the telos has to be stated first.
@@ -124,11 +124,11 @@ Now the test, and it follows from the second half of the telos rather than the f
 **Tourism is exploration with the other players treated as scenery.**
 
 That is the whole distinction, and it is sharper than any distinction based on effort, sincerity, or
-depth of interest. A tourist can be enormously earnest. He can read more, travel further, and care
-more visibly than the navigator does. What makes him a tourist is that the things he encounters are
-*content* — material for his experience, entries in his inventory, features of a landscape whose
-function is to be looked at. The forest is scenery. The tradition is scenery. The person across the
-table is scenery with opinions.
+depth of interest. A tourist can be enormously earnest. They can read more, travel further, and care
+more visibly than the navigator does. What makes them a tourist is that the things they encounter
+are *content* — material for their experience, entries in their inventory, features of a landscape
+whose function is to be looked at. The forest is scenery. The tradition is scenery. The person
+across the table is scenery with opinions.
 
 And the reason this is the correct cut, rather than a moralising one, is that it follows directly
 from a claim made four books ago and defended at length: **there are no NPCs.** If every entity is a
@@ -160,10 +160,10 @@ checkable.
 
 **A cosmology held as a hobby makes a prediction about itself: that nothing downstream of it will
 differ.** If a reader can accept every claim in this book and have an entirely unchanged Tuesday,
-then one of two things is true, and both are worth knowing. Either he is not actually holding the
-claims — he is holding a *representation* of them, which is a different mental object with different
-consequences and is what most philosophical assent consists of — or the claims do not say what they
-appear to say.
+then one of two things is true, and both are worth knowing. Either they are not actually holding the
+claims — they are holding a *representation* of them, which is a different mental object with
+different consequences and is what most philosophical assent consists of — or the claims do not say
+what they appear to say.
 
 And this book made claims of a kind that cannot be held inertly.
 
@@ -176,8 +176,8 @@ medium in which your life happens is in fact the mechanism by which it moves, an
 spending it without a budget.
 
 None of those can be believed and shelved. **A claim that can be believed and shelved is a claim
-being held at the wrong grade** — which is a diagnosis this book can make in its own vocabulary, and
-is the last piece of theory before the practice starts.
+being held on the wrong footing** — which is a diagnosis this book can make in its own vocabulary,
+and is the last piece of theory before the practice starts.
 
 ---
 
@@ -186,7 +186,7 @@ is the last piece of theory before the practice starts.
 **Whose:** the therapeutic frame — therapy-as-metaphysics, which is the culture's default and this
 book's blindest spot, because it is the water. Not any particular modality: the shared instrument
 underneath CBT and psychodynamics and coaching and most of what is meant by *self-work*, and the one
-the reader has almost certainly used, probably to his benefit.
+the reader has almost certainly used, probably to their benefit.
 
 **Renders:** what it renders superbly, and this section is long because the instrument is very
 good and a short paragraph here would be dishonest. Distress. Dysfunction. Trauma, and the actual
@@ -205,10 +205,10 @@ that answers the question directly. **And the cheapest and least respectable wit
 friend who will say that the thing you are working toward is not worth having, and who is not being
 paid.** That last one is genuinely reachable — most readers have such a person and can identify them
 in ten seconds — and it is the clearest case in Book VIII of the `VI.8` failure: **not distance,
-admissibility.** The render has a well-developed vocabulary for discounting exactly this witness. He
-is projecting, he has his own material, he is not a professional, this is *your* journey. Each of
-those is sometimes true and together they constitute a complete immune system against the only line
-of report the instrument cannot generate for itself.
+admissibility.** The render has a well-developed vocabulary for discounting exactly this witness.
+They are projecting, they have their own material, they are not a professional, this is *your*
+journey. Each of those is sometimes true and together they constitute a complete immune system
+against the only line of report the instrument cannot generate for itself.
 
 **Null space:** what it structurally cannot render. **Whether what you are oriented toward is worth
 being oriented toward.** It can tell you that you are distressed about X, that your distress is
@@ -297,8 +297,9 @@ volume, so it goes at the front rather than in a note.
 small subtraction from the self. Every lapse in the practice is a lapse in the practitioner. The
 account gives you no principled way to rest, because rest is non-traversal and you are the
 traversing — and this is precisely the failure mode that eats serious practitioners, in every
-tradition, and produces the specific kind of exhausted person who cannot stop without feeling that he
-is disappearing. The path account *generates* that pathology. It does not merely fail to prevent it.
+tradition, and produces the specific kind of exhausted person who cannot stop without feeling that
+they are disappearing. The path account *generates* that pathology. It does not merely fail to
+prevent it.
 
 **If you are the attractor, the gap is nothing.** Sleep is not a subtraction. The unpractised month
 is not a deletion. The shape is a property of the dynamics, and the dynamics resume, and they resume

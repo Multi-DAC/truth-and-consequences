@@ -236,7 +236,7 @@ handed to a species with a common appetite for systematising, might produce simi
 that route rather than by anything being seen. That is live. It is not answered here and this
 book does not know how to answer it.
 
-**So the grade, flat, once, and it holds for all eleven chapters of this book.**
+**So the footing, flat, once, and it holds for all eleven chapters of this book.**
 
 The convergence is **evidence** for the structure the traditions share. It is **not proof** of it.
 It raises the probability of an account that was argued for on other grounds entirely, and it does

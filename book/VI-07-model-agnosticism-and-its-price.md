@@ -226,7 +226,7 @@ does work, look at what did the work. *I am depressed* improves not because *am*
 its replacement smuggled in a date and a first-person observer. **Korzybski already had a name for
 that operation — dating and indexing — and it requires banning nothing.**
 
-The honest verdict, stated as a grade rather than a verdict: E-Prime buys a small, real,
+The honest verdict, stated as a footing rather than a verdict: E-Prime buys a small, real,
 inconsistently replicated attentional effect at a large and continuous syntactic cost, and the part
 that does the buying is the substitution, not the prohibition. As a two-week exercise to find out
 how much of your speech consists of unearned identifications, it is excellent and this book

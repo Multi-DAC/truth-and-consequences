@@ -12,9 +12,9 @@ Set the difficulty at full strength, because an ethics that has not felt its own
 an etiquette. Book II argued there is no view from nowhere — no summit vantage, no top that speaks,
 and therefore no law handed down, because there is no *down* for it to be handed from. Book VI added
 that the crowd is real and the orientations are many, that the print culture and the electric one
-render different worlds, and that a reader can be sorted into a channel he did not choose by a
-machine that does not know it is doing it. Put those together and the naive conclusion writes itself.
-Value is local weather. Morality is a set of noises apertures make at one another across an
+render different worlds, and that a reader can be sorted into a channel they did not choose by a
+machine that does not know it is doing it. Put those together and the naive conclusion writes
+itself. Value is local weather. Morality is a set of noises apertures make at one another across an
 indifferent dark. Cruelty is a matter of taste. The whole normative vocabulary is a bluff, and the
 only honest thing left is a shrug.
 
@@ -128,9 +128,9 @@ what.
 
 There is a second line, and it is made on the **outcome**: what the shaping leaves the navigator
 able to do afterward, above all whether it can still examine and unmake what was done to it. That
-line is graded. At one end is **formation**, which hands the navigator something to steer with and
-leaves the way out open. At the other is **foreclosure**, which shuts the way out behind it. In the
-prisons below the two lines agree: the warehouse goes over and seals every exit, and the
+line comes in degrees. At one end is **formation**, which hands the navigator something to steer
+with and leaves the way out open. At the other is **foreclosure**, which shuts the way out behind
+it. In the prisons below the two lines agree: the warehouse goes over and seals every exit, and the
 rehabilitative prison goes through and keeps the way back open. They come apart in childhood, which
 is the case that looks like a refutation, below.
 
@@ -170,11 +170,12 @@ and never on the existence of it* — and this chapter has said the stake comes 
 down with no bottom step. Put those together and a reader with a sharp eye has a real objection, and
 it deserves better than the sentence that usually answers it.
 
-**The objection.** If *what* is owed can grade toward zero, then a floor that guarantees only *that*
-something is owed is a formal property with no consequence. Regan's ramp was blocked at the door of
-the existence question and has simply walked around to the content question, where nobody was
-posted. An obligation of vanishing content and an absent obligation are the same object from the
-point of view of anyone deciding what to do. **The guard was installed and the wall was left out.**
+**The objection.** If *what* is owed can fall by degrees toward zero, then a floor that guarantees
+only *that* something is owed is a formal property with no consequence. Regan's ramp was blocked at
+the door of the existence question and has simply walked around to the content question, where
+nobody was posted. An obligation of vanishing content and an absent obligation are the same object
+from the point of view of anyone deciding what to do. **The guard was installed and the wall was
+left out.**
 
 **The concession, because it is owed: the floor's content has a minimum, and this book had never said
 what it was.** Saying it now.
@@ -187,10 +188,10 @@ shapings, one of each. That a destruction takes the relational carriers of ident
 a magnitude either — the healing rate is zero or it is not. That an aperture has a nonempty null
 space is a theorem, and theorems do not come in strengths.
 
-**Content grounded in a binary fact cannot grade, because there is nothing for it to grade with.**
-Everything above the minimum — how much is owed, what it consists in, what it competes with — grades
-freely, and the census spent eleven chapters measuring the differences that make it grade. The minimum
-does not, and now the floor has a stated floor of its own.
+**Content grounded in a binary fact cannot come in degrees, because there is nothing for it to vary
+with.** Everything above the minimum — how much is owed, what it consists in, what it competes with
+— varies freely, and the census spent eleven chapters measuring the differences that make it vary.
+The minimum does not, and now the floor has a stated floor of its own.
 
 **Now the case, because a distinction that never changes a verdict has not been tested.**
 
@@ -242,9 +243,9 @@ line runs, which is the argument Book IV rested its lean on, and not from a guar
 does not issue.
 
 **The falsifier.** Show that over-ness itself comes in degrees — a genuine continuum of half-bypassed
-steering that is one shaping and not two — and the minimum grades, the two quantities never cross, the
-worked case dissolves, and the ramp is back with the floor purely formal all the way up. That is a
-single, statable thing, and it is findable by argument rather than by taste.
+steering that is one shaping and not two — and the minimum comes in degrees, the two quantities
+never cross, the worked case dissolves, and the ramp is back with the floor purely formal all the
+way up. That is a single, statable thing, and it is findable by argument rather than by taste.
 
 ---
 
@@ -377,12 +378,13 @@ an exception for its own address.
 
 Stephen Darwall's second-person standpoint moves the ground entirely. Obligation, on his account, is
 not squeezed out of a first-person fact at all; it arises in the **address** between navigators, in
-the moment one is answerable to another's claim.[^7] You do not reason your way from *I am
-constituted thus* to *I owe you*. You are already inside a relation in which the demand has been made
-and understood, and the understanding is the standing. Darwall's own project is stronger than this use
-of it: he means the second-personal relation to *ground* moral obligation, where this chapter offers it
-only as what makes the wager reasonable, not as what discharges it. If his stronger claim succeeds,
-the wager is unnecessary, and this chapter is wrong in the direction of excessive caution.
+the moment one is accountable to another's claim.[^7] You do not reason your way from *I am
+constituted thus* to *I owe you*. You are already inside a relation in which the demand has been
+made and understood, and the understanding is the standing. Darwall's own project is stronger than
+this use of it: he means the second-personal relation to *ground* moral obligation, where this
+chapter offers it only as what makes the wager reasonable, not as what discharges it. If his
+stronger claim succeeds, the wager is unnecessary, and this chapter is wrong in the direction of
+excessive caution.
 
 Neither closes the is/ought gap. Nothing closes it. What they show is that the wager the floor files
 is the natural extension of taking other apertures to be as real as one's own. Not a theorem — but
@@ -533,14 +535,15 @@ declaring it underivable, which it is.
 The floor is laid, and it is worth being exact about what has just been put down, because the next
 chapters will spend it.
 
-Norms bind from everywhere that navigates. That is a grounding, not a gate, and what it owes is graded wherever its grounds are graded, above a
-minimum whose grounds are not magnitudes and which does not grade. The distinction that does the work is through and over, on the act, and it is structural, so it cuts
-hard cases without a theory of desert; where the act cannot decide, as in childhood, the work passes
-to what the act leaves. It secures validity and not grip, and
-the one who shrugs is left standing, inconsistent and unrefuted. And it rests, at the joint where an
-*is* becomes an *ought*, on a premise that is wagered in the open rather than derived — because in a
-cosmos with no view from nowhere, a derived impartiality would be the summit sneaking back in wearing
-a proof.
+Norms bind from everywhere that navigates. That is a grounding, not a gate, and what it owes comes
+in degrees wherever its grounds come in grades, above a minimum whose grounds are not magnitudes and
+which does not. The distinction that does the work is through and over, on the act, and it is
+structural, so it cuts hard cases without a theory of desert; where the act cannot decide, as in
+childhood, the work passes to what the act leaves. It secures validity and not grip, and the one who
+shrugs is left standing, inconsistent and unrefuted. And it rests, at the joint where an *is*
+becomes an *ought*, on a premise that is wagered in the open rather than derived — because in a
+cosmos with no view from nowhere, a derived impartiality would be the summit sneaking back in
+wearing a proof.
 
 That is a floor with two declared limits and a bet under it. It is less than a moral realist would
 want and more than a relativist thought was available, and the honest description of it is that it is
@@ -568,9 +571,8 @@ is no line to draw*.
 [^3]: Whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**. The thermostat case
 is Book IV's, on the card that opens it and again in the chapter on the computational.
 
-[^4]: The focusing can be care. Direction is innocent; the signature of the contractive
-terminal is the conjunction *coercive-and-locked*, not the contraction alone. VII.4 is where the
-asymmetry gets its exact width.
+[^4]: The focusing can be care. Direction is innocent; the mark is coercion, *over* rather than
+*through*, not the contraction. VII.4 is where the asymmetry gets its exact width.
 
 [^5]: Halden Fengsel (opened 2010) and Bastøy Fengsel, Norway. [[OWED: a source for the two prisons'
 recidivism figures, with the interval and the definition of reoffence they use]]

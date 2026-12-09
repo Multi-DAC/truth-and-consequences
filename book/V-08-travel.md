@@ -37,7 +37,7 @@ claim, and `travel` contains one. The word does not merely describe what these p
 says there is a *there*, that a distance was crossed, and that something was carried back over it.
 Every part of that is a mechanism, and none of it is the effect. **This chapter takes them apart in
 front of you** — not because the material is embarrassing, but because it is the strongest place in
-the book to do it, and because a book that only ever grades other people's claims has not
+the book to do it, and because a book that only ever assesses other people's claims has not
 demonstrated anything about itself.
 
 III.9 already ran a test of this kind, on the game metaphor, and stated the reason: *"A limit you
@@ -93,7 +93,7 @@ technique gets promoted into a cosmology while nobody is watching.
 chapter and the least interesting to the people who care most about the subject. A specific,
 teachable, culture-independent procedure reliably produces a distinctive alteration in what is
 available to a person, and it does so in practitioners who do not share a cosmology, a language or a
-century. The reports have internal structure that survives translation. **Grade: ordinary.** Not
+century. The reports have internal structure that survives translation. **Footing: ordinary.** Not
 ordinary as in unimpressive — ordinary as in *this is the sort of claim that ordinary evidence
 establishes, and ordinary evidence has established it.* It is a claim about an operator's condition,
 which is the cheapest class of claim in the whole book, because the operator is right there.
@@ -101,12 +101,12 @@ which is the cheapest class of claim in the whole book, because the operator is 
 **Second: the mechanism of the induction — that the drum entrains the brain to a particular rhythm
 and the rhythm is the journey.** This is the explanation nearly every popular account gives, and it
 is the one that should make you careful, because it is the point at which a practice acquires a
-laboratory. **Grade: weak, and weak in a specific and checkable way.** The beat rate that is supposed
-to do the entraining is quoted differently by different authorities in the same literature — a fact
-about the literature, not about brains, and a fact of the kind that a real physical constant does not
-generate.[^6] **What would settle it:** a protocol independent of the institutes that teach the
-practice, comparing the induction at the claimed rate against monotonous percussion at rates the
-theory says should not work.
+laboratory. **Footing: weak, and weak in a specific and checkable way.** The beat rate that is
+supposed to do the entraining is quoted differently by different authorities in the same literature
+— a fact about the literature, not about brains, and a fact of the kind that a real physical
+constant does not generate.[^6] **What would settle it:** a protocol independent of the institutes
+that teach the practice, comparing the induction at the claimed rate against monotonous percussion
+at rates the theory says should not work.
 
 That study is not hard and it is not expensive, and it has been run. In March 2026 a
 cognitive-neuroscience laboratory with no stake in the practice put forty listeners through ten
@@ -115,28 +115,28 @@ controls, with EEG and an implicit measure alongside the questionnaire.[^7] **Th
 rescue the rate.** What predicted an altered report was not the tempo but the listener: those whose
 neural tracking at theta ran strongest reported more across *every* rhythm, including the rates the
 entrainment story says should not work. That is a finding about susceptibility, not about
-entrainment, and it leaves this grade where it was.
+entrainment, and it leaves this footing where it was.
 
 **Third: that a distance was crossed and a place was arrived at.** This is the mechanism inside the
 word, and it is the one this book denies — not because it is outlandish, but because the denial was
 made in I.3, before any of this material was in view, and for reasons that had nothing to do with
-shamans. **Grade: denied by us, and this is where the honesty costs something.**
+shamans. **Denied by us, and this is where the honesty costs something.**
 
 Because look at our position. We hold that there is no elsewhere to go to and nothing to fetch back
 from it. A body of reports arrives that describes going somewhere and fetching something back. And we
-grade the going as unproven mechanism and the state as real effect — **which is exactly the division
-our metaphysics needs the evidence to fall into.**
+assess the going as unproven mechanism and the state as real effect — **which is exactly the
+division our metaphysics needs the evidence to fall into.**
 
 That is not an argument. That is a party with a live interest in a result, announcing the result.
 
-**So here is the grading run on us, at the same volume.** Our warrant for the third claim is not
-evidential and we are not going to pretend it is. It is structural: it follows from the account of focusing and the render, and it stands or falls
-with that account and not with anything in this chapter. If that account is wrong, this grade is
-wrong, and no amount of shamanic testimony will have been what
-showed it. **What would change our minds is not a better report. It is a defeat upstream.** A reader
-who thinks we have graded this to suit ourselves is entitled to that suspicion, and the correct place
-to press it is III.4, where it is a metaphysical argument that can be attacked, rather than here, where
-it would only be a quarrel about anecdotes.
+**So here is the assessment run on us, at the same volume.** Our warrant for the third claim is not
+evidential and we are not going to pretend it is. It is structural: it follows from the account of
+focusing and the render, and it stands or falls with that account and not with anything in this
+chapter. If that account is wrong, this denial is wrong, and no amount of shamanic testimony will
+have been what showed it. **What would change our minds is not a better report. It is a defeat
+upstream.** A reader who thinks we have assessed this to suit ourselves is entitled to that
+suspicion, and the correct place to press it is III.4, where it is a metaphysical argument that can
+be attacked, rather than here, where it would only be a quarrel about anecdotes.
 
 That is the whole of the book's license, stated where it can be checked. We cite the evidence where
 evidence exists. We claim the system's own warrant where it does not. **And we say, in each case,
@@ -249,7 +249,7 @@ got it from a metaphysics that made the geography unnecessary, and the geography
 territory better than anything we would have written from scratch.
 
 The demarcation is now installed and it has been run on a case where it was cheap. The state was
-easy to grade, our own interest in the answer was easy to declare, and the divergence had a test
+easy to assess, our own interest in the answer was easy to declare, and the divergence had a test
 attached that nobody will be embarrassed by.
 
 The next chapter runs it on a case where every one of those is false.

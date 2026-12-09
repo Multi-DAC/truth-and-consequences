@@ -32,14 +32,15 @@ Religious claims are claims about the world. *A man was executed and three days 
 *The universe was made, on purpose, by an agent, for a reason.* *A book was dictated.* These are
 not poetry and were never offered as poetry; they are assertions about what happened, and an
 assertion about what happened answers to evidence, the same way a claim about tectonics or
-antibiotics answers to evidence. There is no second kind of truth that these get graded under.
+antibiotics answers to evidence. There is no second kind of truth that these get assessed under.
 
-Graded under the only kind there is, they fail. The historical claims fail the way historical claims
-fail — late sources, interested sources, sources that disagree with each other about the parts a
-witness could not have got wrong. The cosmological claims fail by costing more than they explain, and
-this is Dawkins's cut and it is a good one: an agent complex enough to design a world is a larger instance
-of the thing the world was puzzling about, so the explanation arrives owing more than it pays. The
-textual claims fail on inspection, and they fail hardest where they are most insisted upon.[^2]
+Assessed under the only kind there is, they fail. The historical claims fail the way historical
+claims fail — late sources, interested sources, sources that disagree with each other about the
+parts a witness could not have got wrong. The cosmological claims fail by costing more than they
+explain, and this is Dawkins's cut and it is a good one: an agent complex enough to design a world
+is a larger instance of the thing the world was puzzling about, so the explanation arrives owing
+more than it pays. The textual claims fail on inspection, and they fail hardest where they are most
+insisted upon.[^2]
 
 And then the move that makes the whole structure work, and the one the demolition was actually
 aimed at — Dawkins's again, at the Edinburgh International Science Festival in 1992, twelve years
@@ -163,10 +164,10 @@ is not evidential. **It is that one of them can embarrass us and the other canno
 Now put that next to what this book actually holds. This is an account on which awareness is not
 produced by matter, on which the physical is not the base case, on which the thing every tradition
 in this book was handling is real and is what everything is made of. **The asymmetry runs directly
-against the position it is protecting.** A materialist filter on an idealist account is not caution.
-Caution would be symmetric — it would slow down the claims we like at the same rate as the claims we
-find awkward. This slows down exactly one side, and it is the side our own argument says is
-substantive.
+against the position it is protecting.** A materialist filter on an account that is not materialist
+is not caution. Caution would be symmetric — it would slow down the claims we like at the same rate
+as the claims we find awkward. This slows down exactly one side, and it is the side our own argument
+says is substantive.
 
 So it is not rigour. It is a preference about which sort of person we would rather be mistaken in
 front of, and the answer is: we would rather be caught out by a mystic than by a skeptic. That is a
@@ -231,9 +232,9 @@ about the terrain that a person can use one tradition's directions inside anothe
 Fasting, sleeplessness, breath held to a count, repetition until the repeating stops being
 something you do — these are operations, and the operators knew what they were for, and they wrote
 down what happens with the flat specificity of people reporting rather than composing. The
-convergence is evidence. It is not proof, and that grade was given once, in V.1, for the whole of
-Book V. But evidence is what it is, and the reason it has been treated as a curiosity about human psychology is
-not that somebody assessed it and found it thin.
+convergence is evidence. It is not proof, and that was said once, in V.1, for the whole of Book V.
+But evidence is what it is, and the reason it has been treated as a curiosity about human psychology
+is not that somebody assessed it and found it thin.
 
 That is all. The defence of it is not here. V.1 states the deflationary reading at full strength —
 that twenty unrelated procedures may be twenty ways of pushing one nervous system out of its

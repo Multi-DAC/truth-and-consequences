@@ -51,15 +51,17 @@ were built for, and it is better at that job than anything in Book V. It is not 
 three, and it will nonetheless return an answer about them, because instruments do.
 
 That is the whole reason this chapter exists as something other than a referral. **A reader who takes
-his era, his language, and his initial conditions to an instrument calibrated for his wound will get
-a reading, and the reading will be about his wound.** Not because the instrument is bad. Because that
-is the only thing in its range, and a good instrument out of range does not go blank. It answers.
+their era, their language, and their initial conditions to an instrument calibrated for their wound
+will get a reading, and the reading will be about their wound.** Not because the instrument is bad.
+Because that is the only thing in its range, and a good instrument out of range does not go blank.
+It answers.
 
 ---
 
 ### II. The diagnostic that flatters
 
-Here is what a reader does, when told he has a null space. He asks himself what he is blind to.
+Here is what a reader does, when told they have a null space. They ask themselves what they are
+blind to.
 
 Some version of this is the first move of every self-examination practice in the culture, it feels
 exactly like intellectual honesty, and it produces a list. The list is generally a good list. It has
@@ -79,9 +81,9 @@ So the direct question returns exactly the wrong set: a survey of the best-lit r
 returned as a report on the dark. And it flatters twice over. It flatters because producing the list
 feels like humility — you have just enumerated your own limitations, in public if you like — and it
 flatters a second time because the items are chosen, unavoidably, from among the limitations you can
-afford to hold. Nobody's list of blind spots contains the one that would cost him his marriage. It is
-not dishonesty. **The generating procedure cannot reach that item**, and its output looks the same
-either way.
+afford to hold. Nobody's list of blind spots contains the one that would cost them their marriage.
+It is not dishonesty. **The generating procedure cannot reach that item**, and its output looks the
+same either way.
 
 That is the diagnostic that flatters, and it is worth naming as sharply as possible because it is not
 a lazy practice. It is the *effortful* practice. The person doing it is trying hard.
@@ -117,8 +119,8 @@ the only sense the law requires. **And another person**, who has the ordinary an
 of seeing the parts of you that never arrived in your own survey — including the ones you would
 notice instantly in them. Both are reachable: one costs a notebook and a year, the other costs a
 conversation most people are willing to have if asked seriously. **Neither can be replaced by more
-introspection, and the failure of the substitution is silent** — the render will happily produce a
-confident account of what it missed, in the same voice it uses for what it has, which is the
+introspection, and the failure of the substitution is silent** — introspection will happily produce
+a confident account of what it missed, in the same voice it uses for what it has, which is the
 mechanism below and the reason this line is not optional.
 
 **Null space:** what it structurally cannot render. **Anything that never reached the render at all.**
@@ -153,10 +155,10 @@ be caught by the instrument that has it, and this one cannot: the check would be
 
 **Navigational implication:** what to do about it. Keep it, aimed at the present tense, where it is
 the only instrument that exists and where the whole practice runs on it. **Stop asking it *why*, and
-stop asking it what it is missing.** Both questions are answerable by it and neither answer is
-evidence. And notice the cultural error the card is for: **a civilisation that treats introspection as
-the sole legitimate authority on a person's interior will treat every sincerely-reported self-account
-as data**, and will experience the sincerity as the warrant. Sincerity is not the failing point. The
+stop asking it what it is missing.** It will answer both questions, and neither answer is evidence.
+And notice the cultural error the card is for: **a civilisation that treats introspection as the
+sole legitimate authority on a person's interior will treat every sincerely-reported self-account as
+data**, and will experience the sincerity as the warrant. Sincerity is not the failing point. The
 instrument is sincere. It is sampling from the wrong frame and reporting fluently.
 
 ---
@@ -277,14 +279,14 @@ So the practice of this chapter is one sentence long and nobody does it:
 
 Not a journal of what happened. Not a record of how you felt. **A dated register of expectations
 about matters whose outcomes will arrive without your help.** How this conversation will go. Whether
-you will still care about this in a month. What he will say when you tell him. How long the thing will
-take. Whether you will regret it. Which of them will be angry.
+you will still care about this in a month. What they will say when you tell them. How long the thing
+will take. Whether you will regret it. Which of them will be angry.
 
 It is cheap, it is solitary, it requires nothing but a file, and it has three properties that make it
 the correct instrument for this specific job:
 
-**It is not answerable by the instrument that flatters.** You are not asking yourself what you cannot
-see. You are asking what will happen, which is a question about the world, and the world answers.
+**The instrument that flatters cannot answer it.** You are not asking yourself what you cannot see.
+You are asking what will happen, which is a question about the world, and the world answers.
 
 **It cannot be revised after the fact without your noticing.** This is the whole reason for the date.
 A memory of what you expected is not a prediction; it is a reconstruction produced by the same

@@ -157,18 +157,17 @@ them" is not evidence of exploitation and why "we share everything equally" is n
 absence. **The ledger is the wrong instrument. The direction over time is the right one.**
 
 **Second, the amendment repairs the asymmetry without weakening the ethics.** The floor established
-three chapters ago binds from everywhere that navigates, is graded as the focusing is above a minimum that does not
-grade, and
-turns on the distinction between acting *through* a being and acting *over* one. The
-grade-difference cases are precisely where acting-over is easiest and least likely to be noticed,
-because the party who would object often cannot. What the amendment adds is that the licence to act asymmetrically is not a licence to foreclose. A
-parent decides for an infant constantly, and nearly all of that deciding goes over the infant,
-because there is not yet a steering it could go through; VII.3 puts the mark for a child on what the
-shaping leaves, and asks which way it tilts. While the infant's own capacity to navigate is
-increasing under the deciding, it tilts toward formation. When that stops being true, the same act
-tilts toward foreclosure. This is the care-and-capture line from
-the previous two chapters arriving in the one relation where it is hardest to apply and most
-needed, and it needs no new premise to get here.[^4]
+three chapters ago binds from everywhere that navigates, comes in degrees as the focusing comes in
+grades, above a minimum that does not, and turns on the distinction between acting *through* a being
+and acting *over* one. The grade-difference cases are precisely where acting-over is easiest and
+least likely to be noticed, because the party who would object often cannot. What the amendment adds
+is that the licence to act asymmetrically is not a licence to foreclose. A parent decides for an
+infant constantly, and nearly all of that deciding goes over the infant, because there is not yet a
+steering it could go through; VII.3 puts the mark for a child on what the shaping leaves, and asks
+which way it tilts. While the infant's own capacity to navigate is increasing under the deciding, it
+tilts toward formation. When that stops being true, the same act tilts toward foreclosure. This is
+the care-and-capture line from the previous two chapters arriving in the one relation where it is
+hardest to apply and most needed, and it needs no new premise to get here.[^4]
 
 **Third — and this is the reason the amendment is worth a section rather than a footnote —
 recognition across a grade-difference is now a *thing the account can say happens*, rather than an

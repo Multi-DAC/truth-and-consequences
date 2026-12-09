@@ -45,7 +45,7 @@ Plenitude does not remove the alternatives; it makes every one of them fully act
 without exception. There is no node at which one road is held and the others shut, because there is
 no operation that shuts a road. The libertarian's alternative is available — all of them are,
 always, which is more availability than the libertarian ever asked for and is not the same as what
-he wanted. The determinist's closure never happens — no road shuts, and none needed to.
+he wanted. The determinist's shutting never happens — no road shuts, and none needed to.
 
 So the classical question does not get answered here. It gets **starved**. There is nothing for it to
 be about.
@@ -102,11 +102,11 @@ changed anybody's afternoon.
 
 Orientation is not like that at all. A stream can be more or less oriented toward its own coherence.
 The orientation can be steady or intermittent. It can hold under load or only in comfort. It can be
-strong on one axis and absent on another — a person can be exquisitely oriented in his work and
-completely unoriented in his marriage, and the same person can watch the second one improve over a
+strong on one axis and absent on another — a person can be exquisitely oriented in their work and
+completely unoriented in their marriage, and the same person can watch the second one improve over a
 decade. Orientation is continuous, it is multi-dimensional, it varies within a single life, it
-responds to practice, and it is the thing every reader has actually been tracking about himself the
-whole time he thought he was worrying about branch points.
+responds to practice, and it is the thing every reader has actually been tracking about themselves
+the whole time they thought they were worrying about branch points.
 
 **So the trade is this: a binary quantity at an instant, exchanged for a continuous quantity across
 a life.** That is not a consolation prize handed over after the real thing was lost. It is a larger
@@ -244,11 +244,11 @@ worked, that too would have been fated. **A position that cannot fail has not pa
 evidence comes in its favour, because no evidence could have come otherwise.**
 
 That asymmetry is the whole of what is available here, and it is less than a proof and more than a
-preference. It is precisely the grade this book has committed to naming every time: convergence and
-survival are evidence, not demonstration, and the chapter that pretends otherwise is the chapter a
-careful reader stops trusting. Navigation is the account that put something at risk. Fatalism is
-the account that did not. On this book's own standard for grading claims, that is a real difference
-and it is not a decisive one, and both halves of that sentence are load-bearing.
+preference. It is precisely the footing this book has committed to naming every time: convergence
+and survival are evidence, not demonstration, and the chapter that pretends otherwise is the chapter
+a careful reader stops trusting. Navigation is the account that put something at risk. Fatalism is
+the account that did not. On this book's own standard for assessing claims, that is a real
+difference and it is not a decisive one, and both halves of that sentence are load-bearing.
 
 There is a second difference, smaller and cleaner, and it belongs to the reader rather than to the
 argument. Fatalism is **unlivable in the specific sense that nobody has ever lived it.** Not as a
@@ -269,13 +269,13 @@ only activity he cannot stop performing.**
 The node-based account of freedom is an instrument, and a good one, and it earns a card on the same
 terms as every instrument this book has carded. What is unusual about this one is that it is the
 instrument the reader arrived holding — every other card in the census has been made for a
-framework the reader was being shown, and this one is for the framework he has been using to read
+framework the reader was being shown, and this one is for the framework they have been using to read
 the others.
 
 **Whose:** the classical free will debate, entire and undivided. Libertarian, compatibilist and hard
 determinist share this instrument and disagree only about its reading. It is also the instrument of
 every legal system on earth, of the ordinary attribution of praise and blame, and of the reader's
-own account of his last difficult decision.
+own account of their last difficult decision.
 
 **Renders:** what it renders superbly, and the list is long enough that nobody should be
 condescending about it. Coercion. Duress. Manipulation. Addiction, which is where Frankfurt built
@@ -370,8 +370,8 @@ save you from anything and did not prevent anything. It **located** you.
 
 Do not let that soften into a nicer word. The reader who has felt the weight of a real decision —
 the one made at three in the morning, the one that cost something, the one whose alternative still
-occasionally presents itself unbidden — is entitled to be told plainly that the account he is
-reading says the alternative is real, is happening, and was not shut by what he did. **The
+occasionally presents itself unbidden — is entitled to be told plainly that the account they are
+reading says the alternative is real, is happening, and was not shut by what they did. **The
 consolation available here is not that the alternative is unreal. It is that nobody could ever shut
 it, on any metaphysics, because shutting requires selecting and selecting requires a position
 outside the whole to select from, and no such position exists to be had by God or by you.** The
@@ -383,11 +383,10 @@ you did not take: that is near Everett's account, which II.7 would not take whol
 his, for the two differences II.7 named. On his account the other afternoon is there only if the one
 law that moves the world split it off from yours. Here nothing had to split; the other afternoon is
 in the whole for the reason III.3 gave for everything in it, that nothing about it is impossible.
-So, by the second difference II.7 named, the other afternoon is not settled for you. Yours has come
-out one way where you are, which is what II.7 means when it says that matters close. The other has
-come out the other way, for the one on it, and nothing you did shut it. The difference between your
-afternoon and the other one is not that one of them is real. It is where each has come out, and for
-whom.
+So the other afternoon is not settled for you. Yours has come out one way where you are, which is
+what II.7 means when it says that matters close. The other has come out the other way, for the one
+on it, and nothing you did shut it. The difference between your afternoon and the other one is not
+that one of them is real. It is where each has come out, and for whom.
 
 **The third loss, which is the least noticed: you do not get to be the reason.**
 
@@ -429,14 +428,14 @@ in an account this uniform, the one thing that varies is the thing worth studyin
 **The consequences are phenomenologically real, and "phenomenologically" is not a hedge word here.**
 It looked like one in section I and the difference is now stateable. In a framework where being-the-
 case requires a vantage — where there is no fact about the afternoon that is not a fact for some
-inside — *phenomenologically real* is not a demotion from *really real*. It is the only grade of
-reality on offer for anything, including tables. The retreat to the phenomenological in the theorem
-reads as a retreat because the classical debate has trained everyone to hear it as one. On our axioms
-it is a retreat to the only ground there is. That is a genuine defence of the move and it is the
-strongest one available, and it does not fully rescue it, because the theorem as stated takes the
-retreat without giving this argument for it — it sidesteps and moves on, leaving the reader to supply
-the ontology that makes the sidestep legitimate. **The move is right and the warrant was left out.**
-The warrant depends entirely on there being no stuff, only arrangement, and on Book II's account of
+inside — *phenomenologically real* is not a demotion from *really real*. It is the only reality on
+offer for anything, including tables. The retreat to the phenomenological in the theorem reads as a
+retreat because the classical debate has trained everyone to hear it as one. On our axioms it is a
+retreat to the only ground there is. That is a genuine defence of the move and it is the strongest
+one available, and it does not fully rescue it, because the theorem as stated takes the retreat
+without giving this argument for it — it sidesteps and moves on, leaving the reader to supply the
+ontology that makes the sidestep legitimate. **The move is right and the warrant was left out.** The
+warrant depends entirely on there being no stuff, only arrangement, and on Book II's account of
 being-the-case as requiring a vantage, and it is not available to a reader who has not accepted
 those; a reader who rejects the no-stuff claim should read this second point as a hedge restated.
 

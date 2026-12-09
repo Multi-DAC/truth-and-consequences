@@ -342,7 +342,7 @@ studies that switched it on disagree.
 **Era:** roughly 2009 to now, still running — **the only render in this book that can be tested
 from inside**, because it is live and people can be randomized into and out of it. Every prior
 chapter reached its era through convergence across independent routes, because 1200 CE cannot be
-assigned to a treatment arm. This one has an experiment, and the evidence grade in this chapter is
+assigned to a treatment arm. This one has an experiment, and the evidence in this chapter is
 therefore different in kind from VI.3's, VI.4's and VI.5's. The convergence warrant is **not** taken
 here and is not claimed; the argument does not rest on convergence, and saying so is the point.
 

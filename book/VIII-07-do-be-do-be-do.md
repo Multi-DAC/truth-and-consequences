@@ -243,20 +243,24 @@ said this way. *Open* is II.7's: a matter is open when more than one way it coul
 is not the same as not yet known. *Collapse* is II.7's as well, and II.7 is the one chapter with the
 standing to have spent it, because a collapse is a thing the reader has already watched happen to a lung,
 a bridge, a market and a folding chair — **a structure that was holding itself open stops, all at once,
-and where there was an arrangement there is now one settled fact.** And *informed* is the grade: a
-collapse happens at the grade of whatever it happened at, and there is no collapse from nowhere.
+and where there was an arrangement there is now one settled fact.** And *informed* is VIII.4's three
+conditions: the contact comes from outside the part of you doing the asking, it could have come out
+otherwise, and it lands. That is what the sentence forbids: settling a matter without contact. A
+collapse still happens at the grade of whatever it happened at, and there is no collapse from
+nowhere.
 
 And it is a comparison, which is what keeps it from being a mood. **A system that holds its matters
 open until an informed measurement collapses them ends up nearer to where its own motion was tending
 than one that settles early, or never settles at all** — nearer by a measure this book already has:
 II.6's distance between where a thing is and where its own going is taking it, which is called
 *dissonance* when it is read from inside and is the same distance when it is read from outside.
-Settling early makes the measurement at a grade that had not arrived yet; never settling leaves the
-matter live past the point where keeping it live was doing anything, which is §V's dead phase at the
-size of a whole system. **That is the part of the sentence that can be wrong**, and it goes wrong the
-day somebody finds a thing that holds to its own going better by settling sooner. This book does not
-contain the apparatus that would test it: a test has to declare how the distance is measured, and the
-shape of the space being compared on decides which measure is right.
+Settling early, in the case the sentence forbids, takes the answer before any contact has arrived;
+never settling leaves the matter live past the point where keeping it live was doing anything, which
+is §V's dead phase at the size of a whole system. **That is the part of the sentence that can be
+wrong**, and it goes wrong the day somebody finds a thing that holds to its own going better by
+settling sooner. This book does not contain the apparatus that would test it: a test has to declare
+how the distance is measured, and the shape of the space being compared on decides which measure is
+right.
 
 Held still, that same condition reads as a coupling, and the coupling is the form most of this book has
 used it in. A system has a *structure* — what it is, its boundaries, its form, the distinctions that make
@@ -275,13 +279,16 @@ the person's account of who they are and the shape of their days no longer refer
 
 Being and doing are that condition made temporal — and here the terminator is the whole of the point,
 because the oscillation *is* the holding and the collapsing, running in a life. **Being is the holding
-open. Doing is the informed measurement that collapses it.** Every distinction you make settles
-something that was live until you made it, and settles it at the grade you made it from; every phase of
-being is a matter left live a while longer. That is why §I could define the two the way it did without
-having earned this sentence yet. **Structure is what doing produces and being perceives. Process is what
-being permits and doing performs.** Run only one and the coupling breaks in the predictable direction: pure doing makes structure faster than anything can perceive it, which is how
-a life fills with things that no longer mean anything; pure being perceives structure it is no longer
-making, which is how a person becomes an excellent describer of a life they are not living.
+open. Doing is what calls up the informed measurement that collapses it: the act goes out, and what
+comes back from outside is the measurement.** Every distinction you make, once the world has
+answered it, settles something that was live until then, and settles it at the grade you made it
+from; every phase of being is a matter left live a while longer. That is why §I could define the two
+the way it did without having earned this sentence yet. **Structure is what doing produces and being
+perceives. Process is what being permits and doing performs.** Run only one and the coupling breaks
+in the predictable direction: pure doing makes structure faster than anything can perceive it, which
+is how a life fills with things that no longer mean anything; pure being perceives structure it is
+no longer making, which is how a person becomes an excellent describer of a life they are not
+living.
 
 Neither the word *balance* nor the word *harmony* is the right one, and both are refused deliberately.
 Balance implies a static point, and there is not one. **The condition is dynamic — it is held by moving,

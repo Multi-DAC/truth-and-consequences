@@ -3,8 +3,8 @@
 ## V.9 — THE ROAD BEING WALKED NOW
 
 The previous chapter closed by saying it had run the demarcation on a case where the state was easy
-to grade, our own interest in the answer was easy to declare, and the divergence had a test attached
-that nobody would be embarrassed by.
+to assess, our own interest in the answer was easy to declare, and the divergence had a test
+attached that nobody would be embarrassed by.
 
 **Every one of those is false here.**
 
@@ -33,10 +33,10 @@ would have let the census stay hole-shaped while looking repaired.
 
 That worked, and it cost something nobody priced. **An enumeration honest enough to be worth having
 already performed a good deal of the reading.** Naming three frames is most of the way to comparing
-them. Naming three evidence grades is most of the way to grading. So this chapter arrives at a case
-its own atlas has partly opened, and it says so here rather than quietly re-performing the opening as
-though it were new. The reprise is deliberate; what follows is what IV.11 did not do, which is decide
-anything.
+them. Naming three kinds of evidence is most of the way to assessing them. So this chapter arrives
+at a case its own atlas has partly opened, and it says so here rather than quietly re-performing the
+opening as though it were new. The reprise is deliberate; what follows is what IV.11 did not do,
+which is decide anything.
 
 ---
 
@@ -101,23 +101,24 @@ susceptible to having seen a paperback cover. The analysts who read their return
 return in public circulation reaches you through that reading, so only the sensor half of the
 instrument is free of the culture.
 
-**They are also few, and they establish an unidentified track and not an occupant.** How few, no
-published figure says: the government's counts tally reports, most of which resolve to balloons, drones,
-clutter and sensor artefact, and do not break out the tracks that survive analysis [[OWED: ODNI's 2021 preliminary assessment and
-AARO's annual reports, read for the share of reports resolved and for whether any count breaks out
-multi-sensor tracks that survive analysis]].[^5] That gap is not
-a technicality. It is the entire distance between the two arms of this chapter. The sensor record says
-*something was there, moving in a way we cannot yet account for.* It does not say what was inside it,
-because there is no *inside it* in a radar return. Every occupant in this subject comes from the arm
-that failed the branch test, and every instrument in this subject is silent about occupants.
+**They are also few, and, on the accounts read, they establish an unidentified track and not an
+occupant.** How few, no published figure says: the government's counts tally reports, most of which
+resolve to balloons, drones, clutter and sensor artefact, and do not break out the tracks that
+survive analysis [[OWED: ODNI's 2021 preliminary assessment and AARO's annual reports, read for the
+share of reports resolved and for whether any count breaks out multi-sensor tracks that survive
+analysis]].[^5] That gap is not a technicality. It is the entire distance between the two arms of
+this chapter. The sensor record says *something was there, moving in a way we cannot yet account
+for.* It does not say what was inside it, because there is no *inside it* in a radar return. Every
+occupant in this subject comes from the arm that failed the branch test, and every instrument in
+this subject is silent about occupants.
 
-Add the public acknowledgement, and be careful about what it is worth. Named offices, hearings on the
-record, sworn testimony from people with careers to lose. IV.11 made this particular grading and it
-holds, and it is the one thing here that should surprise nobody: **acknowledgement is evidence that an
-institution is investigating and testifying, which is a fact about the institution.** A government
-office publishing that it has reviewed its own historical records and found no verifiable evidence of
-non-human technology is exactly as much a fact about that office as the hearings are. Both go in the
-same column, and the column is not the phenomenon.[^6]
+Add the public acknowledgement, and be careful about what it is worth. Named offices, hearings held
+in open session, sworn testimony from people with careers to lose. IV.11 made this particular
+assessment and it holds, and it is the one thing here that should surprise nobody: **acknowledgement
+is evidence that an institution is investigating and testifying, which is a fact about the
+institution.** A government office publishing that it has reviewed its own historical records and
+found no verifiable evidence of non-human technology is exactly as much a fact about that office as
+the hearings are. Both go in the same column, and the column is not the phenomenon.[^6]
 
 ---
 
@@ -155,9 +156,10 @@ asymmetry: an origin in time rather than in space, and therefore a concentration
 particular period rather than a uniform sampling of history.
 
 Where they agree, the book is licensed to hold them together, and they do agree on one thing: **the
-record is not empty. Something unidentified has been tracked on independent instruments.** That is
-all the agreement holds, and unidentified is not the same as not ours. Every frame in the running
-says that much, and so does the null this chapter meets below; this book says it too.
+record is not empty. It holds reports that something unidentified has been tracked on independent
+instruments.** That is all the agreement holds, and unidentified is not the same as not ours. Every
+frame in the running says that much, and so does the null this chapter meets below; this book says
+it too.
 
 Now the divergence, which is not subtle. **Frames one and three predict that the instrument record
 and the testimony record converge. Frame two predicts that they come apart.**
@@ -167,9 +169,9 @@ occupants, and getting thinner as the identifiable fraction of the reports gets 
 occupant testimony is thick, detailed, populated, consistent — and fails the branch test. Where the
 testimony is about objects, the record has not decided. IV.9's instrument case, four aircrew and, by
 one pilot's account, a cruiser's radar, is the convergence frames one and three predict, and it
-stays at IV.9's grade until the radar data is released whole and read by people who did not collect
-it. The pattern that can be graded is the one frame two predicted, and by the rule this book made in
-public, that is the pick.
+stays on IV.9's footing until the radar data is released whole and read by people who did not
+collect it. The pattern that can be assessed is the one frame two predicted, and by the rule this
+book made in public, that is the pick.
 
 **And it is at exactly this point that the chapter is in the most danger it has been in all book,
 because frame two is ours.**
@@ -216,7 +218,7 @@ seen through the shape; the absent report is the traveller in a region where nob
 that way. **There is no observation it excludes**, which means it cannot be the reason for believing
 anything.
 
-The right grade for it is: **a structural point about perception, correctly derived from this book's
+The right place for it is: **a structural point about perception, correctly derived from this book's
 own commitments, and not evidence about the tier.** It goes where I.3's ruling about what lies
 outside your focus goes — into the account of how reports are made, not into the account of what
 happened. A chapter may state it once. It may not lean on it, and this one does not.
@@ -244,27 +246,27 @@ an unresolved difficulty is supposed to look like on a page.
 is to hold their testimony unfalsifiable — to grant it a special category where it cannot be checked
 and therefore cannot be credited. This tier gets the ordinary bar for a large physical claim: not
 raised because the subject is disreputable, not lowered because the framework is sympathetic. The
-witnesses are owed the same treatment as Plotinus, which is to be read closely, graded honestly, and
-told where the argument fails.
+witnesses are owed the same treatment as Plotinus, which is to be read closely, assessed honestly,
+and told where the argument fails.
 
 ---
 
-**The grades, flat, one line each, because this is what the demarcation is for.**
+**The footings, flat, one line each, because this is what the demarcation is for.**
 
 **The state is real and the reports are honest.** People are reporting what happened to them.
-Grade: high, and it is the same grade this book gave the mystics.
+Footing: firm, and it is the same footing this book gave the mystics.
 
-**Something unidentified has been tracked on independent instruments.** Grade: real, small, and
-about tracks rather than occupants.
+**Reports say something unidentified has been tracked on independent instruments.** Footing: small,
+on witnesses' accounts, and about tracks rather than occupants.
 
-**The testimony is convergent.** Grade: **not independent** — one branch, datable nodes, fails V.1's
-test. Convergence here is evidence about a shared culture and it is not evidence about a shared
-object.
+**The testimony is convergent.** Footing: **not independent** — one branch, datable nodes, fails
+V.1's test. Convergence here is evidence about a shared culture and it is not evidence about a
+shared object.
 
-**Three interpretive frames.** Grade: frames one and three not supported by the record that can be
-graded, frame two indistinguishable from the null, and none of them a finding.
+**Three interpretive frames.** Footing: frames one and three not supported by the record that can be
+assessed, frame two indistinguishable from the null, and none of them a finding.
 
-**Institutional acknowledgement.** Grade: a fact about institutions.
+**Institutional acknowledgement.** A fact about institutions.
 
 ---
 
@@ -284,9 +286,9 @@ graded, frame two indistinguishable from the null, and none of them a finding.
 > to be watched.
 > **BOUNDARY:** Where a fact about institutions is read as a fact about the sky. Acknowledgement is
 > data about acknowledgers, and the crossing is hard to feel because both arrive in the same week.
-> **NAVIGATIONAL IMPLICATION:** Grade the legs separately and refuse the bundle. State real; tracks
-> small and real; convergence cultural; frames not findings. A reader persuaded by the total rather
-> than by any term in it has been persuaded by an addition nobody performed.
+> **NAVIGATIONAL IMPLICATION:** Assess the legs separately and refuse the bundle. State real; tracks
+> small, on witnesses' accounts; convergence cultural; frames not findings. A reader persuaded by
+> the total rather than by any term in it has been persuaded by an addition nobody performed.
 
 ---
 
@@ -297,9 +299,9 @@ parts they were sure of.
 **This one is being walked now, by us, and the difference is not that our instruments are better.**
 It is that we can watch the record being assembled — see the coinage enter the language, see the
 image enter circulation, see the shape of the reports change after a publication date. **No previous
-chapter in this book had that, and every previous chapter would have graded worse if it had.** The
-mystics got three branches because the transmission was old enough to be traced. We get one branch
-because ours is new enough to be watched.
+chapter in this book had that, and every previous chapter would have come out weaker if it had.**
+The mystics got three branches because the transmission was old enough to be traced. We get one
+branch because ours is new enough to be watched.
 
 That is not a reason to be pleased with ourselves. It is a reason to expect that the next century
 will be able to run this test on Book V, and to write it now as though they already can.
@@ -334,4 +336,18 @@ people sitting still.
 
 [^6]: Department of Defense, All-domain Anomaly Resolution Office (AARO), *Report on the Historical Record
     of U.S. Government Involvement with Unidentified Anomalous Phenomena (UAP), Volume I* (8 March 2024;
-    63 pages, unclassified; covering 1945 to October 2023). Read in the original.
+    63 pages, unclassified; covering 1945 to October 2023). Read in the original. The office is
+    named in law at 50 U.S.C. § 3373(a)(2), "The office established under paragraph (1) shall be
+    known as the 'All-domain Anomaly Resolution Office'", as amended by Public Law 117-263 (23
+    December 2022). The hearings, each in open session: the House Permanent Select Committee on
+    Intelligence, Subcommittee on Counterterrorism, Counterintelligence, and Counterproliferation,
+    "Unidentified Aerial Phenomena", 17 May 2022 (Ronald S. Moultrie, Scott W. Bray); the Senate
+    Armed Services Committee, Subcommittee on Emerging Threats and Capabilities, on "the Mission,
+    Activities, Oversight, and Budget of the All-domain Anomaly Resolution Office", 19 April 2023
+    (Sean M. Kirkpatrick, its director); the House Committee on Oversight and Accountability,
+    Subcommittee on National Security, the Border, and Foreign Affairs, "Unidentified Anomalous
+    Phenomena: Implications on National Security, Public Safety, and Government Transparency", 26
+    July 2023, Serial No. 118-53 (Ryan Graves, David Grusch, David Fravor, sworn); and two
+    subcommittees of the same committee, "Unidentified Anomalous Phenomena: Exposing the Truth", 13
+    November 2024, Serial No. 118-135 (Tim Gallaudet, Luis Elizondo, Michael Shellenberger, Michael
+    Gold). Read in the original, in the transcripts.

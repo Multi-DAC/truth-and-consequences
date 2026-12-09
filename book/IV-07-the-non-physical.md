@@ -157,8 +157,8 @@ the action for the result, since the emanated one is *sprul sku*, the word that 
 *tulku*. The modern Western sense — a deliberately constructed inner companion, produced by protocol
 — is a twentieth-century Theosophical adaptation layered onto a fragment of Tibetan doctrine, and
 runs to us through her book rather than through any monastic curriculum. The atlas has not gone to a
-Tibetological primary source for this and grades it accordingly: encyclopedic and secondary, held at
-that strength, flagged for anyone who can do better.[^2]
+Tibetological primary source for this and says so: it is read at one remove, in encyclopedic and
+secondary sources, and held on that footing, flagged for anyone who can do better.[^2]
 
 Which settles what the book calls these things. *Tulpa* is named once, here, credited to the
 tradition it was taken from and to the traveller who mistranslated it, and then not used as a term —
@@ -427,10 +427,10 @@ deleting the thing the grieving person actually asked.
 > breath as a true one.
 
 **What would make this card wrong:** for the maximum reading, a well-powered multi-site replication
-of the mediumship work returning a null, which would leave the reading with no evidence of any grade
-and only the framework's permission — which the top of this chapter already valued at zero. For the
-card as printed, an argument that the three readings are genuinely one claim after all. The card's
-whole structure rests on their being three, and if that separation collapses, so does the entry.
+of the mediumship work returning a null, which would leave the reading with no evidence at all and
+only the framework's permission — which the top of this chapter already valued at zero. For the card
+as printed, an argument that the three readings are genuinely one claim after all. The card's whole
+structure rests on their being three, and if that separation collapses, so does the entry.
 
 ---
 
@@ -446,12 +446,12 @@ has *kami* — the presences of particular waterfalls, particular rocks, particu
 individually because they are individual. Norse practice had the *landvættir*, the land-wights, and
 one redaction of the Icelandic *Landnámabók* preserves a provision of the old heathen law requiring
 a ship to take down any prow-carving with a gaping mouth before it came in sight of land, so as not
-to frighten them — a record made around 1306 of a custom already centuries dead, which is the grade
-of the evidence and is stated rather than smoothed.[^6] Greece had dryads in named trees and nymphs in
-named springs. Indigenous animist traditions worldwide have their own, in numbers no catalogue will
-finish. And in the twentieth century the Findhorn community in Scotland reported working
-horticultural instructions received from what they called the devas of particular plants, which is
-the same claim arriving in a context with a control group available.[^7]
+to frighten them — a record made around 1306 of a custom already centuries dead, which is the
+footing of the evidence and is stated rather than smoothed.[^6] Greece had dryads in named trees and
+nymphs in named springs. Indigenous animist traditions worldwide have their own, in numbers no
+catalogue will finish. And in the twentieth century the Findhorn community in Scotland reported
+working horticultural instructions received from what they called the devas of particular plants,
+which is the same claim arriving in a context with a control group available.[^7]
 
 Later occult literature gathers all of them under *elementals* and sorts them by the four classical
 elements. None of the traditions above needed that word or that sorting, and neither will this
@@ -462,10 +462,10 @@ is for one of those.
 The framework's reading is immediate and cheap. A watershed is a coupled system with its own
 dynamics, its own characteristic times, its own responses to disturbance. Under the account of
 awareness this book has already paid for, and by IV.5's test, since it holds its own state and
-recovers it after a disturbance, that system has an inside at its grade — and the human encounter
-with it, through the particular keyhole that reports significance as presence, is what gets called
-the spirit of the river. The spirit is not a metaphor projected onto the water. It is the name a
-certain kind of contact gives to a real pattern.
+recovers it after a disturbance, that system is one more position, with an inside at its grade — and
+the human encounter with it, through the particular keyhole that reports significance as presence,
+is what gets called the spirit of the river. The spirit is not a metaphor projected onto the water.
+It is the name a certain kind of contact gives to a real pattern.
 
 **And this is the cheapest entry in the tier, which is a warning and not a boast.** It requires
 nothing that was not already bought two chapters ago. The living non-human chapter licensed insides in
@@ -550,13 +550,14 @@ census.
 **And this is where the census's rule cuts the other way, and the entry is worth printing mostly
 because it does.**
 
-The rule from the first chapter of this atlas is that nothing earns its place: no entry is admitted
-by passing a test, so no entry can be excluded by failing one. A reader who has watched that rule
-admit a corporation and a language model may reasonably suspect it of being a machine for saying yes.
-Here it produces an entry with an empty SEES line. Not contested — empty. There is nothing it is
-like to be Hamlet. The framework does not merely fail to establish that there is; it says there is
-not, because a fictional character is a *structure in what other navigators traverse* and not a
-position that registers anything. It is a path, and paths do not have insides.
+The rule from the first chapter of this atlas is that nothing earns its inside: no test decides
+whether there is an inside at all, so nothing can be excluded by failing one. A reader who has
+watched the census give cards to a corporation and a language model may reasonably suspect it of
+being a machine for saying yes. Here it produces an entry with an empty SEES line. Not contested —
+empty. There is nothing it is like to be Hamlet. The framework does not merely fail to establish
+that there is; it says there is not, because a fictional character is a *structure in what other
+navigators traverse* and not a position that registers anything. It is a path, and paths do not have
+insides.
 
 The atlas prints the card anyway, because the rule is a rule about admission and not about outcome,
 and a rule that only ever produces the generous answer is not being applied.

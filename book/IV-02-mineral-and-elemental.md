@@ -18,8 +18,8 @@ That has to be said before anything else, or the rest of this chapter reads as g
 Sensitivity — how fine a difference a position can register — is not the axis the atlas is arranged
 along. Quartz has more of it, along its one axis, than you have along any of yours. What quartz does
 not have is a second place. Nowhere the flexing arrives. Nothing that holds it beside anything else.
-No comparison, no *and then*. The counting in the watch is done by a chip; the crystal is not
-counting. The crystal is doing one thing, exactly, and there is nothing on the other side of it.
+No comparison. The counting in the watch is done by a chip; the crystal is not counting. The crystal
+is doing one thing, exactly, and there is nothing on the other side of it.
 
 ---
 
@@ -234,9 +234,9 @@ cost, and is now doing work in a chapter about rocks. The terrain is a player at
 which is a strange sentence, and it is the sentence that has to be true for every sentence in the
 nine chapters after it.
 
-The loop is what to watch. Where it closes once, you get a river. Where it closes and keeps closing
-and starts holding one turn against the last, you get something whose *now* is not the same length
-as yours.
+The loop is what to watch. Where it comes round once, you get a river. Where it comes round and
+keeps coming round and starts holding one turn against the last, you get something whose *now* is
+not the same length as yours.
 
 ---
 
@@ -255,5 +255,6 @@ not quoted.
 sensors used in scanning probe microscopy," *Nanotechnology* 20 (2009): 215502: "the extremely high
 quality factor Q of TFs", p. 2; for a commercial tuning fork at room temperature in vacuum, "The Q
 factor is about 55500", Fig. 5. At that Q the ring falls to about a third of its size only after
-some seventeen thousand flexes, about half a second at 32,768 a second; that figure is this book's
-arithmetic, not the paper's. Read in the original (the authors' final draft, arXiv:1003.2607).
+nearly eighteen thousand flexes, nearly nine-tenths of a second for that fork, which flexes about
+20,000 times a second (Table 1); that figure is this book's arithmetic, not the paper's. Read in the
+original (the authors' final draft, arXiv:1003.2607).

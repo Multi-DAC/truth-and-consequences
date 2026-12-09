@@ -12,7 +12,7 @@ of a frightened face. Iron is violet. Sheep are the colour of wine as well. Acro
 twenty-eight thousand lines, in a poetry of relentless physical specificity — the fat of a thigh
 bone, the exact way a spear enters a body — there is no word doing the work our word *blue* does,
 under a Mediterranean sky, beside a Mediterranean sea. Gladstone counted the light-and-dark terms
-instead and found them everywhere, dense and finely graded. He drew the conclusion that the Greeks
+instead and found them everywhere, dense and finely divided. He drew the conclusion that the Greeks
 of Homer's era perceived colour differently than we do, and was laughed at for a century.[^1]
 
 The chapter you are reading is about what to make of that, and the answer is the whole of Book VI in
@@ -29,7 +29,7 @@ Take the honest version of the objection first, because it is the reading almost
 for and it is not stupid.
 
 *The Greeks saw exactly what you see.* The photons were the same, the retinas were the same, the sea
-was the same sea. What differed was vocabulary and convention — a poetic register that graded the
+was the same sea. What differed was vocabulary and convention — a poetic register that sorted the
 world by brightness and saturation rather than by hue, plus a dye industry that had no fast blue and
 therefore no commercial reason to name one. Homer had our world and an unfamiliar way of talking
 about it. On this reading the interesting fact is linguistic, the underlying reality is untouched,
@@ -181,7 +181,7 @@ built to avoid. The line is drawn here, in the open, and Book VI.3 and V.7 are b
 
 Gladstone's colour argument is the reason this chapter opened where it did, and it is also the reason
 the chapter cannot end in triumph, because the strongest version of his claim has been refuted and
-the refutation is the honest way into the grade.
+the refutation is the honest way to the footing.
 
 In 1969 Brent Berlin and Paul Kay surveyed basic colour terms across ninety-eight languages and
 found something that looks fatal to the whole line of argument: the terms do not vary freely. They
@@ -213,12 +213,12 @@ not a metaphor for the civilisational claim. It is the same claim, three orders 
 smaller, where it can be measured — and everything this book says about eras is an *extrapolation*
 from that measured base to a scale where nobody can run the experiment.
 
-Say the grade plainly, because the chapters after this one will lean on it. **The mechanism is
-patent-grade: replicated, controlled, with a null result under interference that behaves the way a
+Say the footing plainly, because the chapters after this one will lean on it. **The mechanism is
+established: replicated, controlled, with a null result under interference that behaves the way a
 real effect behaves.** The civilisational extension is not. It is inference from a documented small
 effect plus a philological record plus a phenomenology of history, and Gebser is a phenomenology of
-history rather than a measured science — the book holds him at that weight throughout and will not
-quietly upgrade him in a later chapter when the argument gets hard.
+history rather than a measured science — the book holds him on that footing throughout and will not
+quietly raise him in a later chapter when the argument gets hard.
 
 So: what would make this wrong?
 

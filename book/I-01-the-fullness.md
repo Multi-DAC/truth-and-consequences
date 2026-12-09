@@ -61,11 +61,12 @@ Nobody chose that. Nothing arranged it. There is no sentence in this book in whi
 decides, permits, allows, or lets. Those are all verbs with a before and an after in them, and with
 somebody standing at the before end doing the deciding, and there is neither.
 
-It is aware.
+It is not aware.
 
-Not aware *of.* Being aware of something takes a gap: one thing here, another thing there, a distance
-to look across. There is no there. Awareness is not a job the Fullness performs. It is what the
-Fullness is made of, the way an ocean is made of water and not made of swimming.
+Being aware takes an inside, and being aware *of* something takes a gap: one thing here, another
+thing there, a distance to look across. There is no there. Answerability is not a job the Fullness
+performs. It is what the Fullness is made of, the way an ocean is made of water and not made of
+swimming, and in it the answering needs no other side.
 
 It is not lonely. Loneliness is the shape an absence makes, and nothing is absent.
 

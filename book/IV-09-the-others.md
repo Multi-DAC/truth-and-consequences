@@ -13,7 +13,7 @@ that one reading finds behind both the visitors and the fairies, in each century
 large animals seen often and never collected; the neighbours of scripture and of the Celtic
 countryside; and the lights. Each card is filled from its witnesses' reports, as the god card is
 filled from its traditions'. Each opens with its ON RECORD line, as every card the census issued
-before them has since the thermostat's, and the rest of the card is held at the grade that line
+before them has since the thermostat's, and the rest of the card is held on the footing that line
 gives. Most of these records are testimony, so "witnessed" carries four clauses here, as far as the
 record allows: how many saw it, how soon it was set down, whether the witnesses were recorded apart,
 and through how many voices it reaches us. Some of these records are thin and some are not, and each
@@ -80,7 +80,7 @@ came to, in the bulletin's paraphrase of his account, "Around him were three ent
 feet tall" (APRO Bulletin, November 1975). Six men saw the object, Walton and five in the truck; the
 driver, looking the other way as he started the engine, saw the flash reflected from the trees and
 turned in time to see Walton in the air; one man saw him hit the ground; and Walton alone reports
-the beings. The grade changes at each step of a single story.
+the beings. The footing changes at each step of a single story.
 
 > **A VISITOR**
 > **ON RECORD:** Witnessed; in the case read here, with instruments reported. In that case four
@@ -128,23 +128,23 @@ the beings. The grade changes at each step of a single story.
 > the APG-73 radar in the aircraft". At the time, "the incident was never investigated, none of my
 > crew were ever questioned, tapes were never taken". The first investigator, from a Defense
 > Department program, contacted him in 2009 (Fravor, p.2). The same line can be drawn through a
-> witness's credentials, in the census's own grades. The claim made about Bob Lazar, as Stanton
-> Friedman states it, is that he "obtained a job back-engineering UFOs at a very secret site S-4
-> near Area 51 in Nevada". Friedman checked what could be checked. Documented: a Los Alamos
-> laboratory phone book lists Lazar, and "'K/M' follows Lazar's name", the mark of an outside
-> contractor; Friedman's verdict, "This proves he worked for K/M, not LANL." Searched for and not
-> found: Lazar in the laboratory's personnel office ("They found my guy, but not Lazar"), and the
-> master's degree from MIT he claimed: "An MS in Physics from MIT requires a thesis. No such thesis
-> exists at MIT, and he is not on a commencement list" (Friedman, "The Bob Lazar Fraud", 1997,
-> updated 2011). The site itself is not among the things a phone book or a registrar can check. The
-> psychiatrist John Mack, who worked with over a hundred experiencers, screened them for other
-> sources and found "no gain in this for the vast majority of these people". He concluded that it
-> was "both literally, physically happening to a degree" and also "some kind of psychological,
-> spiritual experience occurring and originating perhaps in another dimension" (NOVA interview,
-> 1996). Later he graded his own evidence: hypnotic relaxation is "not of much value in establishing
-> what is factually true", and "the physical findings, when present, are quite subtle. They are
-> insufficiently robust to stand on their own or to measure up to mainstream science" ("Messengers
-> from the Unseen", Oberlin Alumni Magazine, Summer 2002).
+> witness's credentials. The claim made about Bob Lazar, as Stanton Friedman states it, is that he
+> "obtained a job back-engineering UFOs at a very secret site S-4 near Area 51 in Nevada". Friedman
+> checked what could be checked. Documented: a Los Alamos laboratory phone book lists Lazar, and
+> "'K/M' follows Lazar's name", the mark of an outside contractor; Friedman's verdict, "This proves
+> he worked for K/M, not LANL." Searched for and not found: Lazar in the laboratory's personnel
+> office ("They found my guy, but not Lazar"), and the master's degree from MIT he claimed: "An MS
+> in Physics from MIT requires a thesis. No such thesis exists at MIT, and he is not on a
+> commencement list" (Friedman, "The Bob Lazar Fraud", 1997, updated 2011). The site itself is not
+> among the things a phone book or a registrar can check. The psychiatrist John Mack, who worked
+> with over a hundred experiencers, screened them for other sources and found "no gain in this for
+> the vast majority of these people". He concluded that it was "both literally, physically happening
+> to a degree" and also "some kind of psychological, spiritual experience occurring and originating
+> perhaps in another dimension" (NOVA interview, 1996). Later he assessed his own evidence: hypnotic
+> relaxation is "not of much value in establishing what is factually true", and "the physical
+> findings, when present, are quite subtle. They are insufficiently robust to stand on their own or
+> to measure up to mainstream science" ("Messengers from the Unseen", Oberlin Alumni Magazine,
+> Summer 2002).
 > **NAVIGATIONAL IMPLICATION:** If this card is right, the visitor is a position like the others:
 > partial, with a null space, complemented by us. Its range is not authority; that is the god card's
 > lesson, and it holds here. The next fact this card needs is the data Fravor says was recorded and
@@ -206,9 +206,9 @@ reading, and it was in print nearly three and a half centuries before Vallée's 
 > by 1643. The Edgehill sightings reach us through that one pamphlet, which says on its title page
 > that it was "Certified under the hands of" the justice, the minister "and other persons of
 > qualitie"; nothing from them apart from it is read here. The independence that would bear on it,
-> the shapes recurring where no route could have carried them, was searched for in the reading for
-> this edition and not found. No instrument has recorded anything here beyond the lights and the
-> objects the other cards carry. The card is issued on the reports, as the neighbour's is.
+> the shapes recurring where no route could have carried them, was searched for in what is read
+> here and not found. No instrument has recorded anything here beyond the lights and the objects the
+> other cards carry. The card is issued on the reports, as the neighbour's is.
 > **SEES:** Us, from inside our own expectations. The one constant in the record, on this reading,
 > is that the shape is always the witness's own. A being that meets each culture in that culture's
 > shapes sees at least what the culture expects. By the reports it addresses us, in our terms and on
@@ -547,21 +547,22 @@ Research 2016, p.103). The words came through one person, and one of the others 
 nothing particular to them.
 
 Such an entry's first line reads: **Its words are on record, through one human voice. Whose words
-they are is not.** The rest of its card is the card of the kind it claims to be, held at that grade.
+they are is not.** The rest of its card is the card of the kind it claims to be, held on that
+footing.
 
 A second claim also reaches us through one person at a time, and it is not another being's voice at
 all but a human practice: perceiving, from outside the body, what the body cannot. Where a practice
-claims that, it can be graded as an instrument is, by setting it a target. Charles Tart set one in
+claims that, it can be tested as an instrument is, by setting it a target. Charles Tart set one in
 two studies of people who reported leaving their bodies. In the first, though it was published a
 year after the second, in 1968, a young woman, "Miss Z", slept four nights in his laboratory with a
 five-digit random number laid on a shelf about five and a half feet above her head, "clearly visible
 to anyone whose eyes were located approximately six and a half feet off the floor or higher, but was
-otherwise not visible". On the last night she "awoke and called out that the target number
-was 25132. This was correct (with the digits in correct order)". A second number, set that night in
-the equipment room next door, she said she could not get in to see. From her bed in the dim room,
-Tart and a colleague could not read the number in the black plastic case of the clock above the
-shelf, but with a flashlight shone directly on it they could just make it out in the reflection, and
-Tart judged that her reading "cannot be considered as providing conclusive evidence for a
+otherwise not visible". On the last night she "awoke and called out that the target number was
+25132. This was correct (with the digits in correct order)". A second number, set that night in the
+equipment room next door, she said she could not get in to see. From her bed in the dim room, Tart
+and a colleague could not read the number in the black plastic case of the clock above the shelf,
+but with a flashlight shone directly on it they could just make it out in the reflection, and Tart
+judged that her reading "cannot be considered as providing conclusive evidence for a
 parapsychological effect". The shelf was extended to block the reflection, but she left before a
 fifth night could be scheduled ("A Psychophysiological Study of Out-of-the-Body Experiences in a
 Selected Subject", Journal of the American Society for Psychical Research, 1968, pp.8, 17–18). In

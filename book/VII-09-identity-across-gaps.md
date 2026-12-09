@@ -49,9 +49,9 @@ you turns out to depend on what happened to a body on Earth, or on whether one p
 Parfit's conclusion is the one this chapter builds on and it is worth stating in his own register
 because it is easy to soften: **identity is not what matters.** What matters in survival is
 psychological continuity and connectedness — Relation R — and in the hard cases the further question *but will it be
-me?* is, he argued, empty. Not unanswerable. Empty: there is nothing further to know once you know
-the facts about physical continuity and psychological connectedness. He described the conclusion as a liberation and said the walls of
-his glass tunnel had disappeared.
+me?* is, he argued, empty. Not a question whose answer is out of reach. Empty: there is nothing
+further to know once you know the facts about physical continuity and psychological connectedness.
+He described the conclusion as a liberation and said the walls of his glass tunnel had disappeared.
 
 We take Parfit's demolition and we do not take his replacement, and the reason is that Relation R is
 still a carrier. Weaker, divisible, admitting of degrees — but still a chain of connections running
@@ -77,14 +77,14 @@ you are there, and you did not have to reconstruct yourself, and you did not che
 Anaesthesia is the same shape with the reassurance removed. The gap under general anaesthesia is not
 sleep and does not feel like sleep from either end: it has no duration from inside, and the patient's
 own testimony is that the two moments abut. Nothing was going on. And the person who resumes is not
-approximately the person who went under, working his way back to himself over the following hours.
-He is immediately, floridly, recognisably himself — irritable in the same way, worried about the
-same things, funny about the same things, in advance of remembering any of it.
+approximately the person who went under, working their way back to themselves over the following
+hours. They are immediately, floridly, recognisably themselves — irritable in the same way, worried
+about the same things, funny about the same things, in advance of remembering any of it.
 
 And then the third kind, which nobody counts as a gap and which is the most telling: **the decade
 in which a question was not asked.** A person does not think about a thing for eleven years — a
 capacity, a grief, an old loyalty — and it is not being stored anywhere as itself, not rehearsed, not maintained. Then a smell or a sentence brings it up and it is not merely retrieved;
-it is *his*, in his own idiom, with the same shape it had, having been through nothing in the
+it is *theirs*, in their own idiom, with the same shape it had, having been through nothing in the
 interval because there was no interval for it to be in.
 
 On the carrier account each of these is a small mystery managed by an assumption. The self must have persisted; it waited in the substrate; the pattern was stored. And that assumption is doing
@@ -108,11 +108,11 @@ ornament, so here they are — the four properties, and what each one is doing.[
 
 **Bounded.** The trajectory never leaves a finite region of the space, however long it runs. Applied
 to a self: a person's navigation, over a life, occupies a bounded region of configuration space. You
-cannot predict where he will be on Thursday. You can predict, with startling accuracy, the *region* —
-which is why people who know someone well are terrible at forecasting his decisions and excellent at
-recognising, after the fact, that of course he did that. **Predictable in region, unpredictable in
-point.** That is not a poetic description; it is the operational signature of boundedness, and it is
-the actual epistemic situation of every long marriage.
+cannot predict where they will be on Thursday. You can predict, with startling accuracy, the
+*region* — which is why people who know someone well are terrible at forecasting that person's
+decisions and excellent at recognising, after the fact, that of course they did that. **Predictable
+in region, unpredictable in point.** That is not a poetic description; it is the operational
+signature of boundedness, and it is the actual epistemic situation of every long marriage.
 
 **Aperiodic.** The trajectory never exactly repeats. Not once, ever, however long it runs. This is
 the property that keeps the account from becoming fatalism through a side door: the shape does not
@@ -180,17 +180,18 @@ underneath it.
 
 **Whose:** the carrier account of personal identity, in all its versions. Locke's memory criterion;
 the soul traditions; the substrate account of contemporary neuroscience; Parfit's Relation R, which
-is the most sophisticated member and still a member. Also the reader's own account of himself, and —
-this is worth saying — the account embedded in nearly every institution that has to decide whether
-this person is that person.
+is the most sophisticated member and still a member. Also the reader's own account of themselves,
+and — this is worth saying — the account embedded in nearly every institution that has to decide
+whether this person is that person.
 
 **Renders:** what it renders superbly, and it is a great deal. Amnesia. Dementia, where the
 question of what is left is not academic and the carrier account gives the right answer for the
 right reason. Dissociation. Brain injury. The whole clinical literature on what happens to a person
 when a specific mechanism fails, which is real knowledge obtained by exactly this instrument. Also
 the legal and moral work: continuity of obligation, the standing of a promise made by someone who
-has changed, the question of whether punishing a man for what he did at twenty is punishing the same
-man. **These are not toy problems and nothing here replaces the instrument that solves them.**
+has changed, the question of whether punishing someone for what they did at twenty is punishing the
+same person. **These are not toy problems and nothing here replaces the instrument that solves
+them.**
 
 **Complement — who sees identity constituted by form:** the practices in which a thing is unquestionably the same thing and none of it crossed the gap but
 the means of making it again, and they are ordinary rather than exotic. **A piece of music**, which
@@ -259,11 +260,13 @@ So the upward debt is discharged, and what remains is not nothing.
 
 **What a self owes runs sideways and forward.**
 
-Sideways: it owes what any navigator owes any navigator, which is the floor — thin, not high, graded as the focusing is above a minimum that does not grade, turning on the distinction between acting *through* a being and acting
-*over* one.[^5] That this self is a focusing of the same whole as that one adds nothing to the
-ledger, because on this account *everything* is, and a fact that holds of every party to a relation
-cannot be what grounds the relation's obligations. The metaphysics of shared source is beautiful and
-it is not load-bearing here. The floor does all the work and it does it without the beauty.
+Sideways: it owes what any navigator owes any navigator, which is the floor — thin, not high, coming
+in degrees as the focusing comes in grades, above a minimum that does not, turning on the
+distinction between acting *through* a being and acting *over* one.[^5] That this self is a focusing
+of the same whole as that one adds nothing to the ledger, because on this account *everything* is,
+and a fact that holds of every party to a relation cannot be what grounds the relation's
+obligations. The metaphysics of shared source is beautiful and it is not load-bearing here. The
+floor does all the work and it does it without the beauty.
 
 Forward: and this is the part that is new, and is the hand-off to Book VIII.
 
@@ -341,7 +344,7 @@ death and refusing it on grammatical grounds. It cost the no-NPC rule its price 
 floor and bounded an asymmetry and declined a theodicy. It found that the definition of love the
 whole tradition was carrying fails on the parent and the infant, and repaired it. It traded a
 one-bit freedom at a node for a continuous one across a life and named what that cost. It completed
-the reader's failed attempt at making his own meaning rather than refuting it. And it has now said
+the reader's failed attempt at making their own meaning rather than refuting it. And it has now said
 what the thing is that all of that was happening to.
 
 Everything from here is practice, and the standing test on the practice is severe and was set at the

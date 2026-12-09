@@ -103,7 +103,7 @@ sentient, at the living. Its history is a history of it getting bigger, always a
 always with the people doing the resisting perfectly certain that *this* time the boundary was the
 real one.
 
-Under our premise the circle does not have a natural edge. What puts something inside it is a
+Under our premise no grade gives the circle a natural edge. What puts something inside it is a
 position being occupied, and the occupied positions run all the way down: the grade at which a
 position is occupied is continuous, and no grade on it is too low to be occupied. That is not a
 conclusion anybody can act on directly. You cannot run a life on *everything counts equally*, and
@@ -229,15 +229,15 @@ rather than avoided. In *The Case for Animal Rights* (1983) Regan built his ethi
 subject-of-a-life criterion — beliefs, desires, memory, a sense of the future, an emotional life, a
 welfare that can go well or badly — and then insisted that **inherent value does not come in
 degrees.**[^7] Everything that meets the criterion has it equally. He was not careless about this; it
-is the load-bearing move. His argument was that the moment you allow value to be graded, you have
-built the ramp, and somebody will walk down it — because a graded value is a value that can be
-outweighed, and a value that can be outweighed is not a right. He drew a hard threshold and made
-everything above it equal, precisely so that no one could ever ask *how much* about a subject of a
-life.
+is the load-bearing move. His argument was that the moment you allow value to come in degrees, you
+have built the ramp, and somebody will walk down it — because a value that comes in degrees is a
+value that can be outweighed, and a value that can be outweighed is not a right. He drew a hard
+threshold and made everything above it equal, precisely so that no one could ever ask *how much*
+about a subject of a life.
 
 We cannot follow him, because the threshold is the thing Book II denies. There is no line to draw.
-And so we owe Regan's worry an answer rather than a dismissal, because his worry is correct: a graded
-standing *is* one careless sentence away from a licence.
+And so we owe Regan's worry an answer rather than a dismissal, because his worry is correct: a
+standing that comes in degrees *is* one careless sentence away from a licence.
 
 The answer is a distinction, and it has to be held with the teeth in. If the distinction fails,
 Regan is right, and this chapter is the ramp he warned about.
@@ -300,10 +300,10 @@ a generation. That is a technology, it works, and the modern arrangement — in 
 having never been an animal in the buyer's experience — is a technology too, running in the opposite
 direction, and running very well.
 
-The framework's actual instruction is about *grade of the killing*, not about whether. A death that
-is quick, at a position that can anticipate, is a different act from a death that is slow at the same
-position, and the difference is not squeamishness, it is the content of the obligation tracking the
-entity, exactly as the last section said it would.
+The framework's actual instruction is about *the manner of the killing*, not about whether. A death
+that is quick, at a position that can anticipate, is a different act from a death that is slow at
+the same position, and the difference is not squeamishness, it is the content of the obligation
+tracking the entity, exactly as the last section said it would.
 
 **Using.** The larger category and the one nobody examines. Almost everything you interact with, you
 use — and under the no-NPC rule, using is not automatically a wrong. A relation in which one party's

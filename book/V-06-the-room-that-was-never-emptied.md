@@ -188,10 +188,10 @@ to be available *to*. Something has to not be immediately given before there is 
 
 That is the second of this book's claims that the Kabbalists were holding: **sometimes the focusing
 is the care.** Not care as compensation for the focusing — care as the same act, described from the
-side of what it made possible. Book VII is where that gets argued properly, and it gets argued there
-because it is difficult and because it is one careless sentence away from becoming something ugly.
-Here it is only being noticed, in a tradition that stated it in the sixteenth century and never
-seems to have found it strange.
+side of what it made possible; on the other side, as above, nothing is served. Book VII is where
+that gets argued properly, and it gets argued there because it is difficult and because it is one
+careless sentence away from becoming something ugly. Here it is only being noticed, in a tradition
+that stated it in the sixteenth century and never seems to have found it strange.
 
 You already know the shape of it from the small end. Every act of attention you have ever paid to
 one person was a not-attending to everything else, and it was not a loss with an apology attached —

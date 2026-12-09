@@ -43,37 +43,38 @@ record holds on whether the position is there at all. Its ancestor is Herodotus,
 went what in his history rested on his own sight, judgment and inquiry, and what on what he had
 heard, and who wrote down the rule this line keeps: his business was "to set down that which is told
 me", but not to believe all of it, and he asked that this "hold good for the whole of my
-history".[^4] It uses four ordinary grades. *Collected*: the thing itself is held, or anyone who
+history".[^4] It uses four ordinary footings. *Collected*: the thing itself is held, or anyone who
 doubts it can go to it and look. *Witnessed*: someone who saw it gave an account, and the line says,
 as far as the record allows, how many saw it, how soon it was set down, whether the witnesses were
 recorded apart, and through how many voices it reaches us. *Reported*: accounts of it are on record,
 and the card does not rest on any one witness's own account. *Searched for and not found*: someone
 looked, with the methods that find such a thing, and found nothing. Where an instrument has recorded
-it, or failed to, the line says so, and a card whose record stands at different grades in different
-parts carries more than one grade and says which part stands where. The rest of the card is held at
-the grade this line gives. Under a line that says *reported*, the five lines after it describe the
-position as reported. They do not describe it faintly, and they do not need to, because the doubt
-has a line of its own. The thermostat's line, at the head of its card above, is one word:
-*Collected.* Without the line the census would have no way to write down that there may be nobody
-here, and IV.11 gives the argument.
+it, or failed to, the line says so, and a card whose record stands on different footings in
+different parts carries more than one footing and says which part stands where. The rest of the card
+is held on the footing this line gives. A footing is the record's and not the position's, so it is
+never a grade. Under a line that says *reported*, the five lines after it describe the position as
+reported. They do not describe it faintly, and they do not need to, because the doubt has a line of
+its own. The thermostat's line, at the head of its card above, is one word: *Collected.* Without the
+line the census would have no way to write down that there may be nobody here, and IV.11 gives the
+argument.
 
-He got the main thing right. He put the grade on the page, beside a report or at the head of a run
-of them, where a reader can weigh it, and a report he doubted he still set down whole, with the
-doubt beside it, which is what this line does for a card. He went to look where looking was
-possible: he heard of a temple of Heracles at Tyre and sailed there to see it. And he counted
-voices: even Aristeas, he says, did not claim to have gone beyond the Issedones, and spoke of what
-lay northward by hearsay, from what the Issedones had told him. What he did not have is most of this
-line. His marks are mostly his own access, what he saw and what he heard, where this line says what
-the record holds. He counts judgment as a source beside sight and inquiry, and the line has no grade
-for judgment. Of the four clauses a witnessed grade carries, he has the first and the last here and
+He got the main thing right. He put his mark on the page, beside a report or at the head of a run of
+them, where a reader can check it, and a report he doubted he still set down whole, with the doubt
+beside it, which is what this line does for a card. He went to look where looking was possible: he
+heard of a temple of Heracles at Tyre and sailed there to see it. And he counted voices: even
+Aristeas, he says, did not claim to have gone beyond the Issedones, and spoke of what lay northward
+by hearsay, from what the Issedones had told him. What he did not have is most of this line. His
+marks are mostly his own access, what he saw and what he heard, where this line says what the record
+holds. He counts judgment as a source beside sight and inquiry, and the line has no footing for
+judgment. Of the four clauses a witnessed footing carries, he has the first and the last here and
 there. And his not-found is a witness not found, not a search for the thing with the methods that
-would find it.[^5] All four clauses, and a grade for absence, are older than this book in the law.
+would find it.[^5] All four clauses, and a footing for absence, are older than this book in the law.
 It establishes no matter at the mouth of one witness, only "at the mouth of two witnesses, or at the
 mouth of three"; it puts witnesses out of the room so that they cannot hear each other; it lets a
 witness who can no longer recall a matter well read in a record they made while it was fresh; it
 lets in a report inside a report only if each part passes on its own; and it lets in, past the rule
 against hearsay, testimony that a diligent search found no record, where a public office regularly
-kept records of that kind, to prove that the matter did not occur.[^6] But the law grades in order
+kept records of that kind, to prove that the matter did not occur.[^6] But the law assesses in order
 to admit or exclude, and the census, as this chapter goes on to say, has no gate at its door. The
 line takes the law's clauses and leaves its gate.
 
@@ -118,9 +119,9 @@ after it is the strong one — with a single exception, which is this same card 
 thermostat returns with its designer subtracted, and its complement line there reads *Unchanged*,
 because what covers a gap does not depend on who named the gap. The weak form is carried at both
 sites deliberately, and they are the only two. **Of the fifty-five cards that carry this field
-across the whole volume, two decline to name a complement you could reach, and both of them are the
-thermostat.** The rest answer with somebody or something you could go to, or say on their own face
-why they cannot — which is the next thing that has to be admitted.
+across the whole volume, two answer it in the weak form, and both of them are the thermostat.** The
+rest answer with somebody or something you could go to, or say on their own face why they cannot —
+which is the next thing that has to be admitted.
 
 **And the honest version has a cost that must be stated rather than absorbed: it produces a
 ranking, of precisely the kind this line exists to prevent.** Positions whose complements are
@@ -137,7 +138,7 @@ the law says it never does. It can exist and be **out of reach** — `VI.6`, whe
 witness is a company's internal instrumentation and no reader will ever see it. It can be reachable,
 free, standing in the room, and **inadmissible**, discounted on arrival for arriving in the wrong
 currency: `VI.8`'s case, and `VIII.1`'s, and the worst of them, because distance at least presents as
-distance and a witness you have already downgraded feels like a witness you consulted. It can be
+distance and a witness you have already discounted feels like a witness you consulted. It can be
 reachable and **declined** — `VII.3`, where the position has a standing motive not to ask and the
 card cannot make it ask. And it can be reachable in two halves held by **institutions that do not
 speak to each other**, which is `VIII.3` and is the only one on this list that an ordinary human act
@@ -204,12 +205,12 @@ census does not have a bouncer.
 
 What follows from that is the practical rule for the next ten chapters, and it should be stated
 before a reader watches it operate and mistakes it for laxity: **nothing in this atlas earns its
-inside.** Not the mineral, not the archetype, not the god. No inside is admitted because it passed a
-test, which means none can be excluded for failing one, which means the arguments this book will
-have with its opponents are never about admission. They are about *what kind* — about the shape of a
-card and, where a whole is made of other positions, about how many cards. That count has one test,
-IV.5's, and it is not at the door: a whole that fails it is not an entry turned away, because there
-was no further entry there to admit. Everything composing it is already in. The corporation is in by
+inside.** Not the mineral, not the god. No test decides whether there is an inside at all, which
+means nothing can be excluded for failing one, which means the arguments this book will have with
+its opponents are never about admission. They are about *what kind* — about the shape of a card and,
+where a whole is made of other positions, about how many positions there are. That count has one
+test, IV.5's, and it is not at the door: a whole that fails it is not turned away, because there was
+no further position there to admit. Everything composing it is already in. The corporation is in by
 its people, and IV.5's test counts it once more.
 
 In the game register the same rule reads shorter, and it is the sentence Book III spent nine
@@ -358,8 +359,12 @@ decapod crustaceans and cephalopod molluscs alongside vertebrates. Given by doct
 [[OWED: publisher, date and the Act's definition are checked; confirm the review's count and
 conclusion on the report itself, then the grade becomes "read in the original"]].
 
-[^3]: [[OWED: a controls reference for the on/off thermostat's differential: it switches on at one
-setting and off at another a little above it, so its switch carries which way it last went]]
+[^3]: Carl J. Spezia, "Lesson 4: On/Off Control Applications and Designs", slides for ET 438b,
+Sequential Control and Data Acquisition, Department of Technology, SIUC (handout dated 25 April
+2016), p.4, slides 7 and 8. A furnace controller with a "3 degree differential gap" turns the
+furnace on when the room falls below 72 degrees and off at 75, and its "Output depends on
+temperature and previous output state". The gap, "also known as dead zone", is added "to improve the
+stability of an on/off controller", and it "reduces cycling". Read in the original.
 
 [^4]: Herodotus, *Histories*, translated by A. D. Godley, Loeb Classical Library, vol. 3 (London:
 William Heinemann; Cambridge, Mass.: Harvard University Press, 1938; first printed 1922), 7.152.3.

@@ -105,11 +105,13 @@ opposite side of the world. It is not a vagueness or a matter of degree. It coul
 diagram, and Mariotte drew it. [[OWED: that Mariotte drew the gap; the figure and its page in the
 *Nouvelle découverte*]]
 
-**It is mappable from outside.** He knew where it was before he had ever caught it happening, because
-he worked it out from the structure of the thing that was doing the seeing. Somebody else, standing
-somewhere else, with a different instrument, established a fact about the shape of his vision that he
-could not establish from inside it. This is available generally, and it is what the rest of this book
-spends its time doing.
+**Its outline is mappable, from outside and from inside.** He knew where it was before he had ever
+caught it happening, because he worked it out from the structure of the thing that was doing the
+seeing. And the two marks let anyone check that outline with the very eye that has the hole in it:
+walk back until the second mark goes out. What neither route reaches is what lies in the hole. From
+inside, the content stays out of reach; the outline does not. And somebody else, standing somewhere
+else, with a different instrument, can establish that outline from outside it. This is available
+generally, and it is what the rest of this book spends its time doing.
 
 **And from inside, it does not present as absence.** You do not see a hole. There is no dark patch,
 no ragged edge, no sense of something withheld. The world arrives seamless, and the seam is the point

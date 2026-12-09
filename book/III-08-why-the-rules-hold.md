@@ -141,6 +141,9 @@ The walls need a name for what they bound. Defined in the form Book II uses:
 - It is a region of the plenum, not of space. A basin is not somewhere. It is a run of continuations that one rule covers.
 - It is told by its edges. Its rule makes some continuations expensive, and those are its shape in negative.
   A basin is drawn by what it makes costly, the way a valley is drawn by the hills around it.
+- It is not sealed off. Basins do not tile the plenum, and another basin does not reach this one
+  only at an edge. A state is not copied, so a state that continuations of two basins both pass
+  through is one state, in both, and it relates the same way in each.
 - Its law, in this chapter's sense and not IV.1's complement law, is that rule, seen from inside. Its edge is
   what the law makes costly to say. VII.4 says the same from the other side: "From inside an ordered phase, the
   order-parameter presents as law."
@@ -155,10 +158,16 @@ Is a basin a being? In the census's terms, that asks whether it is one more posi
 
 On its law alone, the basin fails. Nothing that happens inside it changes its rule, and the weight over the
 plenum does not move. There is an apparent loop: the law holds for an hour, every history inside grows, and the next lawful hour weighs more. But that is weight conditioned on a history, held by the perspectives inside, and
-conditioning is not a cause. The loop closes in them, not in the basin.
+conditioning is not a cause. The loop comes round in them, not in the basin.
 
 The next move is to meet it as this universe, and that does not work either. The universe is not the basin. The
-basin is a run of continuations; this universe is one physical whole inside each of them, and whatever loop it closes changes nothing about the basin's rule. Nor does the universe clearly pass on its own account. General relativity couples matter and geometry, and the coupling does close loops: matter gathers into wells that steer what falls in next, as IV.2's river cuts a bed and the bed then tells the river where to go. But those loops close in galaxies and clusters, each in its own place, not at a level that belongs to the universe as one whole. Whether the universe is one more position over its parts is left open here.
+basin is a run of continuations; this universe is one physical whole inside each of them, and
+whatever loop comes round in it changes nothing about the basin's rule. Nor does the universe
+clearly pass on its own account. General relativity couples matter and geometry, and the coupling
+does make loops: matter gathers into wells that steer what falls in next, as IV.2's river cuts a bed
+and the bed then tells the river where to go. But those loops come round in galaxies and clusters,
+each in its own place, not at a level that belongs to the universe as one whole. Whether the
+universe is one more position over its parts is left open here.
 
 So, on IV.5's test, **the basin is not one more position.** Its law is a shape of weights that answers nothing, which puts it below IV.2's quartz, whose crystal at least answers strain; and, like IV.5's traffic jam, it has no place where it holds anything about itself. What would change that is a held thing at the basin's own level that comes back: a dynamics of law, laws that change by being followed. Its signature would be constants drifting over cosmic time, though a drift could also come from a field moving under a deeper law that does not change, and physics has not confirmed any drift.[^12] Until one is made good, a basin is terrain that other positions move through, what IV.10 calls a contour and not a card, and the census gets a question at the size of the universe.
 
@@ -242,8 +251,8 @@ time-indexed form. Lewis credits him with moving first off the tally: Forrest "a
 certain sense in which deceptive worlds predominate, though without a difference in cardinality" (p. 118).
 
 [^3]: David Lewis, *On the Plurality of Worlds* (Oxford: Blackwell, 1986), §2.5, "A Road to Scepticism?", pp.
-115–123; the objection stated, p. 116. Read in a scan of the original; the OCR was checked against the page images
-for the pages quoted.
+115–123; the objection stated, p. 116. Read in the original; the pages quoted checked on the page
+images.
 
 [^4]: Lewis, *Plurality*: the numbers and the linear order, p. 118; "clear meaning in the infinite case" and "some
 vestige," p. 121, where he weighs whether to fault the first step of Forrest's indirect argument.

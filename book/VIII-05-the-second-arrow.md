@@ -103,8 +103,8 @@ full information will wait forever.*
 
 ### III. The focusing that is care, and the one that is damage
 
-Book VII established that a focusing can be the form love takes — that a person contracted around a
-sick child is not malfunctioning, and that the focusing is sometimes exactly the care. It also
+Book VII established that a focusing can be the form love takes — that a person focused on a sick
+child is not malfunctioning, and that the focusing is sometimes exactly the care. It also
 established what is not being claimed: nothing is being said in favour of the focusing that damages.
 
 Practically, that leaves a discrimination to make, and it cannot be made by how it feels, for all the
@@ -116,16 +116,16 @@ So the test is not *is this narrow* — of course it is narrow, that is what foc
 
 > **Does the rest of the landscape still exist for you, even unvisited?**
 
-A focusing that is care is a **choice that remains a choice.** The parent contracted around the sick
-child knows there is a world outside the ward, is not visiting it, and could tell you what is in it.
-The focusing is total in allocation and not in ontology. When the crisis ends, the field is still
-there and they walk back out into it, tired.
+A focusing that is care is a **choice that remains a choice.** The parent focused on the sick child
+knows there is a world outside the ward, is not visiting it, and could tell you what is in it. The
+focusing is total in allocation and not in ontology. When the crisis ends, the field is still there
+and they walk back out into it, tired.
 
 A focusing that is damage has **eaten the rest of the field.** Not deprioritised it — dissolved it.
 The person cannot give an account of what else there is, does not experience the narrowness as a
 narrowness, and would describe what is happening to them as *seeing clearly for the first time*. That
 is the tell, and it is the same tell as the collapsing-early failure of the last chapter, which is not
-a coincidence: both are contractions that present as clarity, and clarity is the phenomenology of a
+a coincidence: both are focusings that present as clarity, and clarity is the phenomenology of a
 restriction being tightened.
 
 Three checkable versions, because a criterion that cannot be run is a mood:
@@ -151,13 +151,13 @@ of control** — sort what is up to you from what is not, and spend yourself onl
 the oldest version of this chapter's advice and it survives, with one correction that matters more
 than it looks.[^1]
 
-The cut is **chosen versus imposed.** It is not *contraction versus something else*, and the
-difference is the whole of Book VII's amendment: **what is imposed on you is not a contraction you
-performed badly.** Affliction is not a focusing done wrong, not an excessive focusing, not the same
-motion at a higher setting. It is compression from outside of the very apparatus by which a focusing
-could have been chosen or refused. Put the imposed thing on the contraction axis and you have
-smuggled in an agent who could have done otherwise, which is precisely the accusation the doctrine
-exists to prevent, wearing the doctrine's own clothes.
+The cut is **chosen versus imposed.** It is not *focusing versus something else*, and the difference
+is the whole of Book VII's amendment: **what is imposed on you is not a focusing you performed
+badly.** Affliction is not a focusing done wrong, not an excessive focusing, not the same motion at
+a higher setting. It is compression from outside of the very apparatus by which a focusing could
+have been chosen or refused. Put the imposed thing on the focusing axis and you have smuggled in an
+agent who could have done otherwise, which is precisely the accusation the doctrine exists to
+prevent, wearing the doctrine's own clothes.
 
 So the practical form of the cut, corrected: **the chosen side is real and is smaller than the Stoics
 thought; the imposed side is not a worse version of the chosen side; and the failure mode of the

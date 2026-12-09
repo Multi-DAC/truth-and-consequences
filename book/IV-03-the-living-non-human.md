@@ -28,8 +28,8 @@ the difference is not size, and it is not fidelity. **What makes a record a memo
 lost.** Stone keeps its past perfectly and keeps it for nobody; nothing about the keeping is
 addressed to a next moment. The trap's count is worse by every measure available — shorter, cruder,
 wrong about slugs — and it is *held*, by the thing that is going to use it, against the moment it is
-for. A loop that closes, and then closes again, with one turn kept against the last. Here it is, in
-a plant, running on chemistry, with nothing in it any anatomist would call a nerve.
+for. A loop that comes round, and then comes round again, with one turn kept against the last. Here
+it is, in a plant, running on chemistry, with nothing in it any anatomist would call a nerve.
 
 ---
 
@@ -148,15 +148,15 @@ includes the fungus.
 Which forces the question this grade raises and the last one could not: how many insides is that?
 
 The framework's answer is the one the question was not expecting. **It does not have to be one.** A
-position can only be where a loop closes, and in a mycelium they close at several sizes at the same
-time — at the growing tip, at the advancing front, across the network. Print a card at each size at
-which they close and the whole holds something about itself there, which is IV.5's test. Neither
-card is the true one and neither summarises the other, and there is no fact of the matter waiting
-underneath to settle which is the real organism, because *organism* was our word for the size that
-mattered to us. **Individuation is not something the census discovers about a being. It is a
-statement about which loop is being asked after.** This is the point at which the atlas stops being
-a list of things and becomes a list of closures, and it is worth flagging as this chapter's own
-reach, because a later book will make a reader pay for it.
+position can only be where a loop comes round, and in a mycelium loops come round at several sizes
+at the same time — at the growing tip, at the advancing front, across the network. Print a card at
+each size at which they come round and the whole holds something about itself there, which is IV.5's
+test. Neither card is the true one and neither summarises the other, and there is no fact of the
+matter waiting underneath to settle which is the real organism, because *organism* was our word for
+the size that mattered to us. **Individuation is not something the census discovers about a being.
+It is a statement about which loop is being asked after.** This is the point at which the atlas
+stops being a list of things and becomes a list of loops, and it is worth flagging as this chapter's
+own reach, because a later book will make a reader pay for it.
 
 And one neighbour worth printing alongside, on condition of first saying what it is not.
 *Physarum polycephalum* is a slime mould. It is not a fungus, not a plant and not an animal, and it
@@ -188,7 +188,7 @@ atlas of what a null space is like from inside. Nothing is absent. Everything re
 > fronts carry on, and whether there are now two of it or still one is a question with no answer
 > inside the fungus and a different answer in every discipline outside it.
 > **NAVIGATIONAL IMPLICATION:** When looking for a being, do not look for a centre first. A position
-> can be spread out; the loops can close at several sizes in one body; and a memory can be kept
+> can be spread out; the loops can come round at several sizes in one body; and a memory can be kept
 > somewhere other than in the thing that uses it — in which case saturating the terrain destroys it
 > more completely than erasing it would.
 
@@ -242,12 +242,13 @@ on something close to a mouse's schedule.[^10]
 Their claim is about the family; the rate this chapter needs is one member of it. That is a smaller
 thing to be handed, and it is the honest size of what the literature actually establishes.
 
-The evidence grades are not equal and the gap is where a reader should stand. Within one eye, clean
-and co-measured. Across mammals, strong, but it is the neural rhythm — the measurable correlate of a
-binding rate, not a felt moment — it is mammals only, and it is a compressed band rather than one
-rigid clock. Nobody has a bee's binding rate on a bench, and there is no procedure on offer for
-getting one. So *the bee's moment is near ours in length* is the framework's prediction, carried by a
-regularity that holds every place it can be measured, and it is not a measurement of a bee.
+The footings of the evidence are not equal and the gap is where a reader should stand. Within one
+eye, clean and co-measured. Across mammals, strong, but it is the neural rhythm — the measurable
+correlate of a binding rate, not a felt moment — it is mammals only, and it is a compressed band
+rather than one rigid clock. Nobody has a bee's binding rate on a bench, and there is no procedure
+on offer for getting one. So *the bee's moment is near ours in length* is the framework's
+prediction, carried by a regularity that holds every place it can be measured, and it is not a
+measurement of a bee.
 
 What is dead outright is the picture everyone starts with. **A fast eye does not buy a fast life.**
 

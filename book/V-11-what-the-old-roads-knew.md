@@ -43,7 +43,7 @@ a ban list.**
 
 Book II established that no name reaches it. This book then does what a careful modern project does: it
 rules certain words out of use and prints the ruling. That is a real instrument and it is a crude
-one. The *via negativa* is the same instinct with nine hundred years of craft on it — a graded
+one. The *via negativa* is the same instinct with nine hundred years of craft on it — a stepwise
 practice of saying, unsaying, and then unsaying the unsaying, so that a speaker can keep talking
 about what has no attributes for the length of a book without either falling silent or quietly
 smuggling a face back in. Dionysius has a procedure for it. Cusanus has a procedure for it.[^5] What

@@ -242,7 +242,9 @@ history, a stack of installed filters. It is not an opinion and not a preference
 
 **The procedure** is not a program. Nobody wrote it, and nothing is following instructions. It is
 the whole game: what can be the case, in the only sense of *can* this book allows — which is the one
-where nothing is keeping the other arrangements out.
+where nothing is keeping the other arrangements out. It is the interaction itself: the answering
+that is the case wherever anything answers to anything, met at a position as one thing answering
+another.
 
 Neither is the world. A seed is a number until it is run; a procedure is a form until something is
 run through it. And what comes out is not a compromise between them, not a blend, not one of them

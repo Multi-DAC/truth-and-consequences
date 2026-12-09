@@ -157,13 +157,13 @@ is zero-sum *for you*. What you attend to costs what you do not. There is no con
 life in which you attend to everything that deserves it, and every hour of practice is therefore
 purchased from something, and a practice chapter that does not say so is selling.
 
-**Contraction creates topology.** When attention narrows — through fear, obsession, devotion,
-necessity — it cuts channels: deep, narrow canyons in the landscape. Those channels are how expertise
-happens, how devotion happens, how the survivor perceives danger with a precision nobody else has.
-They are real capability. And they constrain lateral movement in exact proportion to the depth they
-grant. You can go very far in one direction and find you cannot turn. This is the single most useful
-diagnostic in the chapter, because it explains why the thing you are best at is frequently adjacent to
-the thing you cannot do, and why that adjacency is structural rather than a personal failing.
+**Focusing creates topology.** When attention narrows — through fear, obsession, devotion, necessity
+— it cuts channels: deep, narrow canyons in the landscape. Those channels are how expertise happens,
+how devotion happens, how the survivor perceives danger with a precision nobody else has. They are
+real capability. And they constrain lateral movement in exact proportion to the depth they grant.
+You can go very far in one direction and find you cannot turn. This is the single most useful
+diagnostic in the chapter, because it explains why the thing you are best at is frequently adjacent
+to the thing you cannot do, and why that adjacency is structural rather than a personal failing.
 
 **Mutual internal attention stabilises.** Beings whose parts attend to each other — the organs of a
 body, the members of a family, the departments of a working institution — hold coherence when external
@@ -198,13 +198,14 @@ what the data looks like from the only seat you have.
 
 Three consequences, all of them practical.
 
-**The first: the manifestation reading fails on its own terms, before it fails on ours.** Contracted
-attention — wanting hard, gripping, checking whether it has arrived yet — is the operation that cuts a
-narrow channel. That is the third of the four, and it is the mechanism of expertise; applied to an outcome it is
-the mechanism by which the outcome recedes, because what you have built is a deep canyon oriented
-toward a thing you do not have. The traditions that noticed this called it non-attachment, and every
-one of them was careful to say that non-attachment is not indifference. It is engagement without the
-grip. So even the frame in which wanting is the lever gets the sign wrong on its own showing.
+**The first: the manifestation reading fails on its own terms, before it fails on ours.** Focused
+attention — wanting hard, gripping, checking whether it has arrived yet — is the operation that cuts
+a narrow channel. That is the third of the four, and it is the mechanism of expertise; applied to an
+outcome it is the mechanism by which the outcome recedes, because what you have built is a deep
+canyon oriented toward a thing you do not have. The traditions that noticed this called it
+non-attachment, and every one of them was careful to say that non-attachment is not indifference. It
+is engagement without the grip. So even the frame in which wanting is the lever gets the sign wrong
+on its own showing.
 
 **The second: this is not a demotion of attention to nothing.** A joint product is not a product you
 did not contribute to. Your restriction is one of the two things determining what appears, and it is
@@ -227,7 +228,7 @@ for whom this is currently untrue.
 
 ### V. What actually changes a filter, and what only feels like it does
 
-With the firewall in place, the mechanical question is answerable, and it turns out to have a clean
+With the firewall in place, the mechanical question can be settled, and it turns out to have a clean
 answer that most practice literature does not state.
 
 Almost everything that feels like it changed a filter changed the **contents** of the render instead.
@@ -288,12 +289,12 @@ mechanism of the restriction relaxes — neural entropy up, self-referential pro
 accessible. Enhance it and the restriction tightens: more focus, firmer sense of self, less
 accessible. Theta reaches memory and spaciousness; gamma reaches binding. **No other class can move
 one of those and hold the rest still.** Class IV opens everything; Class I changes only the aim. This
-one is the first dial in a room that previously contained a single switch. Three grades sit in this
-field and do not average: the physics of the interference envelope is established, the alpha/DMN
-association is well attested [[OWED: a source for the alpha/DMN association, VIII.3 card]], and the
-step from a stimulation parameter to a navigational state is a prediction. The posterior-cingulate
-alpha mechanism stands or falls with the caution that the state protocols are theoretical starting
-points, not validated destinations.
+one is the first dial in a room that previously contained a single switch. Three footings sit in
+this field and do not average: the physics of the interference envelope is established, the
+alpha/DMN association is well attested [[OWED: a source for the alpha/DMN association, VIII.3
+card]], and the step from a stimulation parameter to a navigational state is a prediction. The
+posterior-cingulate alpha mechanism stands or falls with the caution that the state protocols are
+theoretical starting points, not validated destinations.
 
 **Complement — who has been where the parameter opens:** the traditions holding maps of the region,
 which is the entire content of Book V and is why Book V is in this book. A teacher inside one of

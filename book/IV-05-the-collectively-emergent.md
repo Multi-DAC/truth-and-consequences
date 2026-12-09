@@ -15,7 +15,7 @@ and lucky enough, and get far enough up, you will eventually reach someone senio
 signed something — and they will tell you they signed off on a recommendation, which was assembled
 from three earlier recommendations, none of whose authors believed they were making a decision.
 
-The chain does not end in a person. It closes.
+The chain does not end in a person. It comes back on itself.
 
 And the rule is still there. It has been there for eleven years. It survived two reorganisations and
 a change of ownership. When the circumstances that produced it stopped applying, it was *revised* —
@@ -38,8 +38,8 @@ entry for that something.
 
 Not *like* a being. Not *usefully modelled as* one. Not a legal fiction that behaves as if. A
 company is an entity of this census, at a grade, with an inside — and the reason to say so plainly
-is that the test it has to pass was set in public, before anything collective was in view, and it
-passes on the same terms as a body does.
+is that the test it has to pass was set before this chapter, on a body and on a river, and it passes
+on the same terms as a body does.
 
 Book II gave four conditions, and said that a thing meeting all four coheres and keeps cohering. The
 first of them, Separation as the census reads it, is the census's one test for unity, and this is
@@ -54,12 +54,14 @@ had.
 
 The entries before this one already answer to it. The cut crystal keeps its card by its ring:
 struck, its last strain comes back as its next, at a rate set by the cut of the whole piece. Quartz
-that does not ring, a vein in a hillside, keeps a record and nothing comes back to it, so its card
-is its lattice's, as the mountain's is its rock's. The river keeps its card by the bed it holds, and
-the thermostat by one bit.
+that does not ring, a vein in a hillside, keeps a record and nothing comes back to it [[OWED: a
+source that quartz held in rock, as in a vein, does not ring]], so its card is its lattice's, as the
+mountain's is its rock's. The river keeps its card by the bed it holds, and the thermostat by one
+bit. [[OWED: what the colony and the mycelium hold at a level of their own; IV.3 says the colony's
+decision is held by nobody]]
 
 The other three conditions are not further tests. They say how well a whole that has passed coheres,
-which is its grade. Run them.
+which is its grade. Run all four, the test first.
 
 **Separation.** The levels have to be genuinely distinct, with something real held at each boundary.
 A desk is not a team, a team is not a division, a division is not the whole; each holds information
@@ -92,7 +94,7 @@ by people who cannot name it is itself a datum.
 it stops. This is the condition that makes a company mortal in a way a stone is not: it does not
 wear out, it stops being performed, and when it stops there is no body left. Nothing is buried.
 
-Four for four, on conditions written for a body, applied without amendment.
+Four for four, on conditions written for a body.
 
 **Now the negatives, because a test that admits everything has tested nothing.** A traffic jam fails
 the test, and there is nothing for the other three to grade. It has one level. There are cars, and

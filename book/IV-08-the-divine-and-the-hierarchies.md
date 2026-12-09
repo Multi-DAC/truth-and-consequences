@@ -471,9 +471,9 @@ register as the cards in the chapters where nothing was contested, and printing 
 was available and was not done.
 
 Both partial, in complementary places, which is a more useful result than either half alone. The
-question is not unanswerable after all. It is answerable by anyone holding two texts and asking
-which clauses moved — and the reason the previous chapter could not answer it was never that the
-question was malformed. It was that it only has one text and is inside it.
+question has an answer after all, and anyone holding two texts can find it by asking which clauses
+moved — and the reason the previous chapter could not answer it was never that the question was
+malformed. It was that it only has one text and is inside it.
 
 ---
 

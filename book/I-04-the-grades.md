@@ -64,7 +64,7 @@ none of.
 
 So nothing is licensed by depth. A grade is a position, not a permission. Being deep confers no
 warrant, settles no claim, wins no argument, and buys nothing from anyone. Nothing is awarded here,
-because awarding wants somebody to do it, and there is nobody: no ledger, no assessor, no long list
+because awarding wants somebody to do it, and there is nobody: no ledger, no judge, no long list
 with the rich end at the top and the iron at the bottom and a hand keeping the score.
 
 That is the ladder gone. Do not now flatten what is left standing.

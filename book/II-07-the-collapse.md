@@ -61,7 +61,7 @@ for no reason is one part of a person telling another part something it did not 
 a thing are genuinely distinct — that was the first of the four conditions, and it is what makes
 this possible — so one of them can be a real other to another, and the contact between them is a
 real measurement with a real outcome. What is *not* possible is the whole of you consulting the
-whole of you. That is the closed loop, and it is the most comfortable room in the world.
+whole of you. That is the sealed loop, and it is the most comfortable room in the world.
 
 ---
 
@@ -196,9 +196,9 @@ world, moved by one law; what is actual on his account is what that state contai
 could go that the law never produces is in no branch. The Ground is every arrangement that is not
 impossible, whether or not any law produces it. On that this book takes its side, and the argument
 is open. The second is grade, and it is the cut already made with Rovelli: Everett too relativises
-the state, and asks of what it is relative to only that it keep a record; this account relativises
-the settling, to a perspective at a grade, and carries the three obligations. VII.7 needs both when
-it keeps real the afternoon you did not choose.
+the state, to the state of whatever it has interacted with; this account relativises the settling,
+to a perspective at a grade, and carries the three obligations. VII.7 needs the first when it keeps
+real the afternoon you did not choose.
 
 Second, and more important: none of the above is evidence for anything claimed here. The claim of
 this chapter is that the settling of the open is one structure wherever it happens, and the
@@ -291,12 +291,12 @@ doctrine, not quoted.
 title and place of Wigner's 1984 paper]]: "This writer's earlier belief that the role of the physical
 apparatus can always be described by quantum mechanics […] implied that 'the collapse of the wave
 function' takes place only when the observation is made by a living being — a being clearly outside the
-scope of our quantum mechanics." The argument that moved him is Zeh's, cited across the volume at pp. 66, 75, 215–216, 271,
-334, 338, 341, 583, 606 and 615; H. D. Zeh, "On the Interpretation of Measurement in Quantum Theory,"
-*Foundations of Physics* 1 (1970), 69–76. [[OWED: whether the 1984 paper itself credits Zeh, as the body
-says]] Quoted at one remove (through Michael Esfeld, "Essay Review:
-Wigner's View of Physical Reality," *Studies in History and Philosophy of Modern Physics* 30B (1999),
-145–154, whose page references are to the *Collected Works* volume).
+scope of our quantum mechanics." Zeh's argument is cited across the volume at pp. 66, 75, 215–216,
+271, 334, 338, 341, 583, 606 and 615; H. D. Zeh, "On the Interpretation of Measurement in Quantum
+Theory," *Foundations of Physics* 1 (1970), 69–76. [[OWED: whether the 1984 paper itself credits
+Zeh, as the body says]] Quoted at one remove (through Michael Esfeld, "Essay Review: Wigner's View
+of Physical Reality," *Studies in History and Philosophy of Modern Physics* 30B (1999), 145–154,
+whose page references are to the *Collected Works* volume).
 
 [^6]: Carlo Rovelli, "Relational Quantum Mechanics," *International Journal of Theoretical Physics* 35
 (1996), 1637–1678. Given by doctrine, not quoted.
@@ -306,6 +306,7 @@ Application to the Locality of Quantum Mechanics," *American Journal of Physics*
 749–754. Given by doctrine, not quoted.
 
 [^8]: Hugh Everett III, "'Relative State' Formulation of Quantum Mechanics," *Reviews of Modern Physics*
-29, no. 3 (1957), 454–462: one wave equation as the complete theory, p. 455; "nothing can ever be
-settled," p. 457; the branching observer state and the note added in proof, "there is no such
-transition," p. 459. Read in the original.
+29, no. 3 (1957), 454–462: one wave equation as the complete theory, p. 455; a state "defined only
+*relative* to the state of the object system" and "nothing can ever be settled," p. 457; the
+branching observer state and the note added in proof, "there is no such transition," p. 459. Read in
+the original.

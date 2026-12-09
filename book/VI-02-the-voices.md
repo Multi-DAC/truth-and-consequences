@@ -44,7 +44,7 @@ Williams is right, and the correction is worth more than the thing corrected, an
 what this chapter needs. Because the claim being made here is not *the Greeks lacked the capacity for
 an interior.* It is the claim of VI.1, applied to a second column of the same lexicon: **the world
 that arrived for them had different furniture in it, and the furniture is legible in what they had
-words to distinguish.** A culture whose language grades a dozen shades of brightness and has no term
+words to distinguish.** A culture whose language marks a dozen shades of brightness and has no term
 doing the work of *blue* is a culture whose sea shows up differently. A culture that has five words
 for interior motions and no word that gathers them, and that narrates its hardest decisions as the
 arrival of a god, is a culture in which the experience of deciding shows up differently — not as a
@@ -164,15 +164,15 @@ disposal.
 The discipline this book uses instead has three parts, and they were just performed rather than
 described, which is the point of doing it here.
 
-**One: say what the evidence carries, at the grade it carries it, in a sentence with no softener in
-it.** The *Iliad*'s psychological lexicon differs from the *Odyssey*'s in the ways Snell describes.
-That is not *arguably*. It is countable, and Snell counted it — at second hand here, and checkable by
-anyone. The next claim down — that this reflects a difference in how deciding was experienced — is weaker, is a
-reading, and gets said as a reading. The claim below that — that the mechanism was auditory
-hallucination generated in the right temporal lobe — is weaker still and is where the evidence stops
-being able to decide. **Three claims, three grades, three different sentences.** The failure that
-produces both adoption and the tag is the same failure: treating them as one claim and then either
-accepting or rejecting the bundle.
+**One: say what the evidence carries, and how firmly, in a sentence with no softener in it.** The
+*Iliad*'s psychological lexicon differs from the *Odyssey*'s in the ways Snell describes. That is
+not *arguably*. It is countable, and Snell counted it — at second hand here, and checkable by
+anyone. The next claim down — that this reflects a difference in how deciding was experienced — is
+weaker, is a reading, and gets said as a reading. The claim below that — that the mechanism was
+auditory hallucination generated in the right temporal lobe — is weaker still and is where the
+evidence stops being able to decide. **Three claims, three footings, three different sentences.**
+The failure that produces both adoption and the tag is the same failure: treating them as one claim
+and then either accepting or rejecting the bundle.
 
 **Two: say where the mechanism is open, in the open, at the moment you use the claim** — not in a
 footnote, not in a caveat paragraph at the end that the reader has already learned to skip. It is
@@ -185,9 +185,9 @@ either would break the link between lexicon and render that this chapter and VI.
 Jaynes's claim specifically: a securely dated pre-1200 BC text with unambiguous introspective
 narration — a character deliberating privately, in a mind-space, and choosing — would end it.
 
-**And that is conviction, not hedging, and the difference is exact.** Hedging refuses to say anything
-at any grade, so that nothing said can be wrong. What has been done here is the opposite: three
-things asserted flatly at three different strengths, with the strength stated and the breaking
+**And that is conviction, not hedging, and the difference is exact.** Hedging refuses to say
+anything on any footing, so that nothing said can be wrong. What has been done here is the opposite:
+three things asserted flatly on three different footings, with the footing stated and the breaking
 condition named for each. **A claim you can say what would kill is a claim you are actually holding.
 A claim with a tag on it is one you have put down.**
 

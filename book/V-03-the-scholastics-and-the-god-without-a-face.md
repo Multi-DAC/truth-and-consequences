@@ -209,10 +209,10 @@ This account cannot say any of that.
 
 The Ground here cannot play, and the reasons it cannot play are the reasons it cannot want: playing
 takes not-knowing, stakes, duration, and an inside for the stakes to matter to, and it has none of
-these. It is aware in the sense of being what awareness is made of, and not in the sense of being
-aware *of* anything, because being aware of takes a gap and there is no gap. **A thing with no gap
-and no inside does not have ends. It does not prefer. It is not the direction of anything's
-appetite, because directions are had by things with positions.**
+these. It is not aware, because being aware is having an inside; it is what insides are made of, and
+it is not aware *of* anything, because being aware of takes a gap and there is no gap. **A thing
+with no gap and no inside does not have ends. It does not prefer. It is not the direction of
+anything's appetite, because directions are had by things with positions.**
 
 So: their ground grounds ethics and ours does not. Meaning in this account is neither issued from
 above nor invented from below, and the *neither* is doing real work — it is the refusal of exactly
