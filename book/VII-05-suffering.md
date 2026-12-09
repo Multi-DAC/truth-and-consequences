@@ -67,8 +67,8 @@ regardless of what is being felt.
 
 Knowing this does not reduce the suffering by one unit. What it does is take away the second arrow of
 shame — *I should not hurt this much over something this small* — which is the most common of all the
-self-fired arrows and among the most costly, because the shame is itself a contraction, and a
-contraction makes the chamber smaller, and a smaller chamber makes the same quantity of pain more
+self-fired arrows and among the most costly, because the shame is itself a focusing, and a further
+focusing makes the chamber smaller, and a smaller chamber makes the same quantity of pain more
 concentrated. The person who berates themselves for suffering disproportionately is, by the act of
 berating, making the disproportion worse. That loop is broken by the observation and by nothing
 else. It is a small mercy and it is a real one, and it is available to anyone, which is more than

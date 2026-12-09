@@ -12,26 +12,25 @@ plants deserved their own chapter, the dead were folded in with the thought-form
 have been shelved with stone. Those are complaints about proportion. None of them is a missing
 entry.
 
-The first edition asked this after nine chapters. Most readers got nothing then too, and the answer
-was that a whole tier was absent, that it sat immediately above the tier this chapter was given, and
-that **the way to find it was not to think harder about the list.** It was to put the list beside
-the other list and count: a tiered list, laid beside the nine chapters. The entry it carries between
-the human and the boundary entities was named in none of the nine, and none of them declined it or
-deferred it. IV.9 now cards that tier.
+Ask it of a census whose chapters never name the tier IV.9 cards, and never decline it or defer it.
+Most readers would get nothing then too, and the answer would be that a whole tier is absent, that
+it sits immediately above the tier this chapter takes up, and that **the way to find it is not to
+think harder about the list.** It is to put the list beside the other list and count: a tiered list,
+laid beside the chapters. IV.9 cards that tier.
 
-The census's largest failure was not in the null space the census declared. It was one line above
-the place the census had already marked *come back here last*, and it was invisible from inside for
-the same reason a dropped item is always invisible from inside: **a deleted thing leaves a hole, and
-an item that was never listed leaves a list that looks complete.** A list that is complete looks the
-same. So the nothing you found just now is worth what it was worth when a whole tier was missing,
-and IV.9 does not change that.
+In a census that never listed it, the largest failure would not be in the null space the census
+declares. It would be one line above the boundary entities, the tier this chapter takes up, and it
+would be invisible from inside for the same reason a dropped item is always invisible from inside:
+**a deleted thing leaves a hole, and an item that was never listed leaves a list that looks
+complete.** A list that is complete looks the same. So the nothing you found just now is worth what
+it would be worth in a census that never listed the tier, and IV.9 does not change that.
 
 That is the chapter. The rest is what it costs and what it changes.
 
 ---
 
-**First, the audit that was promised, because it is owed and because running it is how the failure
-surfaced.**
+**First, the audit that was promised, because it is owed and because running it is how that failure
+surfaces.**
 
 The method chapter closed by naming four things the census could not see, and said the last chapter
 of the atlas would go back over the whole count and ask what it missed. Four declarations, nine
@@ -56,7 +55,7 @@ one in the apparatus.** Which is an argument for apparatus, and the strongest on
 **Two: we cannot see the entries with no interface to us at all.** Unchanged, and unauditable, by
 construction. A being that touches nothing we touch does not appear as an absence; it does not
 appear. Nothing in nine chapters bears on this either way and nothing could. It is the one line of
-the four that is exactly as true and exactly as useless as the day it was written.
+the four that is exactly as true and exactly as useless as when the method chapter stated it.
 
 **Three: we cannot see our own boundary** — the place where the method stops being reliable and
 starts turning out ordinary-looking sentences about nothing. This one fired three times, and the
@@ -87,14 +86,14 @@ that reads the old roads on their own terms — where the question of whether an
 in gets examined rather than assumed.
 
 It is still deferred and there is now a down payment on it, and the down payment is the finding this
-chapter opened with. **The inheritance did not show up where it was expected.** It was expected in
+chapter opened with. **The inheritance does not show up where it is expected.** It is expected in
 the content — in the census agreeing with a tradition about something, where the agreement might be
-an echo rather than a convergence. That is a real risk and it remains one. What actually happened is
-that the inheritance showed up in the *shape*: the chapter list follows the other list
-almost exactly, entry for entry, and it follows so closely that the one entry with no chapter
-produced no gap in the sequence.
+an echo rather than a convergence. That is a real risk and it remains one. Where the inheritance
+shows is the *shape*: the chapter list follows the other list almost exactly, entry for entry, and
+it follows so closely that, in a census that never listed the tier IV.9 carries, the missing entry
+would leave no gap in the sequence.
 
-There was nothing to notice. The list was continuous.
+There would be nothing to notice. The list would be continuous.
 
 **A structure inherited that completely stops being visible as a structure and starts being visible
 as the subject.**
@@ -104,7 +103,7 @@ you can see is an influence, and an inheritance you cannot see is a floor.
 
 ---
 
-**The tier that is missing, and what it contains.**
+**The tier IV.9 carries, and what the other list puts in it.**
 
 The other list puts, between the human entry and the boundary entities, an entry for
 non-human intelligences that are physically manifest. Craft, artifacts, radar returns, physical
@@ -140,44 +139,44 @@ archetypal chapter's whole subject, and that chapter built a second notation spe
 down a shape in the terrain without accidentally making it into somebody. Stating the footing of the
 evidence is the census's oldest habit.
 
-**The atlas had the instruments for this entry and did not write it.** That was the finding. It was
-not that the material was hard, or contested, or beyond the framework's reach. It was that the
-framework's answer was largely pre-assembled and the entry was not attempted, and nothing in the
-nine chapters recorded the decision, because there was no decision. There was no ruling declining
-it. There was no note deferring it. There was no line anywhere in them saying *this is out of
-scope*, which is what a scoping decision looks like when one is made. **What the atlas showed was an
-absence with no author.**
+**In a census whose chapters never name this tier, the atlas would have the instruments for this
+entry and no entry.** That is the finding. Not that the material is hard, or contested, or beyond
+the framework's reach: the framework's answer is largely pre-assembled. And nothing in such a census
+would record a decision, because there would be none to record. There would be no ruling declining
+the tier. There would be no note deferring it. There would be no line anywhere in it saying *this is
+out of scope*, which is what a scoping decision looks like when one is made. **What the atlas would
+show is an absence with no author.**
 
 ---
 
-**And here the chapter has to say what selected it out, which is a claim about us and not about the
-evidence.**
+**And here the chapter has to say what would select it out, which is a claim about us and not about
+the evidence.**
 
 The candidate explanation is forgetting, and forgetting does not survive contact with the shape of
-the omission. The tier immediately below it was this chapter's, by name: the census gave the
-boundary entities to the atlas's closing chapter and gave the entry above them to nothing. The two
-entries are adjacent. You cannot reach the second without passing the first.
+the gap. The tier immediately below it is taken up in this chapter, at length. In a census that
+never listed the tier, the atlas would take up the boundary entities, here, and give the entry above
+them nothing. The two entries are adjacent. You cannot reach the second without passing the first.
 
-The better candidate is one this book already names, and finding it live rather than historical is
+The better candidate is one this book already names, and that it is live rather than historical is
 the reason this section exists. Book V has a chapter whose job is to own a flinch this project
 inherited from a particular style of skepticism — a scalpel held sharp for mystics and dull for
 materialists, inside a framework that is not materialist. It would be easy to write that chapter as
 a confession about the past: here is what our earlier filtering cost, named once, so that the credit
 given everywhere else can be trusted.
 
-It is not about the past. **The organ is working now, it operated on this census, and what it
-removed was not a hedge or a qualifier. It removed a tier.** The material in that entry is the
-single most reputationally expensive content in the other list. It is the one where a reader's
-prior is loudest and least argued. And it is the one that vanished, from a census that had already
-given five thousand words to the interior life of a corporation and eight thousand to beings with no
-bodies, without the vanishing producing a sentence anywhere.
+It is not about the past. **A census inherits its list from its makers and their culture, and the
+organ works on the list as it is made. What it takes from a census is not a hedge or a qualifier. It
+takes a tier.** The material in that entry is the single most reputationally expensive content in
+the other list. It is the one where a reader's prior is loudest and least argued, which any reader
+can check against their own, and that is the organ working now. And it is the one a census can leave
+out, while giving whole chapters to the collectively emergent and to beings with no bodies, without
+producing a sentence anywhere: a tier that was never listed leaves a list that looks complete.
 
 That has to be recorded here rather than in the confession chapter, for a reason that is the whole
 argument of this atlas about gauges: **a confession about a past error is a document, and a document
-does not fire.** The chapter that owns the flinch will be written with the flinch operating, by the
-same party, and it will be written well, and it will not catch the next tier. What catches the next
-tier is putting the two lists side by side and counting, which takes minutes and no insight
-whatsoever.
+does not fire.** The chapter that owns the flinch comes from the same party, with the flinch
+operating, and however good it is, it does not catch the next tier. What catches the next tier is
+putting the two lists side by side and counting, which takes minutes and no insight whatsoever.
 
 ---
 
@@ -185,29 +184,29 @@ whatsoever.
 
 It is not going to write the entry.
 
-An entry composed to close an embarrassment, in the last chapter of the book that failed to include
-it, would be the worst-conditioned entry in the atlas — written by a
-party with a live interest in the entry existing, at speed, on the material where the evidence is
-thinnest and the temptation to confident prose is therefore highest. The method chapter predicted
-where its own standing bias would land, and it named the location exactly — the entry where thin
-evidence and confident prose meet, *because those two things travel together*. This would be that
-entry. Writing it now would not repair the omission; it would convert a visible
-hole into an invisible bad entry, which is a strictly worse object.
+An entry composed to close a hole, in the chapter that finds it, would be the worst-conditioned
+entry in the atlas — written by a party with a live interest in the entry existing, at speed, on the
+material where the evidence is thinnest and the temptation to confident prose is therefore highest.
+The method chapter predicted where its own standing bias would land, and it named the location
+exactly — the entry where thin evidence and confident prose meet, *because those two things travel
+together*. In a census that never listed the tier, an entry written in its closing chapter would be
+that entry. Writing it there would not fill the hole; it would convert a visible hole into an
+invisible bad entry, which is a strictly worse object.
 
-So the first edition let the omission stand, with a trigger rather than an intention, because a
-deferral with no trigger is the same failure wearing better clothes. **The reading is taken up in
-Book V** rather than here — where the literal-versus-story problem is the ambient problem of every
-chapter, and where the sighting record can be read the way that book reads every other body of
-testimony, as people touching this ground with the instruments of their era. The enumeration is in
-this chapter and the reading is fifty pages on [[OWED: the page distance from here to the reading in
-Book V; "fifty" is unchecked]], deliberately in that order, because a reading placed first would
-have let the census stay hole-shaped while looking repaired. If it is not there, this paragraph is
-wrong, and the reader is holding both ends and can say so. This edition writes the entry in IV.9,
-not here, and each of its cards opens by saying how much its record holds.
+So this chapter does not write it, and sets a trigger rather than an intention, because a deferral
+with no trigger is the same failure wearing better clothes. **The reading is taken up in Book V**
+rather than here — where the literal-versus-story problem is the ambient problem of every chapter,
+and where the sighting record can be read the way that book reads every other body of testimony, as
+people touching this ground with the instruments of their era. The enumeration is in this chapter
+and the reading is fifty pages on [[OWED: the page distance from here to the reading in Book V;
+"fifty" is unchecked]], deliberately in that order, because a reading placed first would let a
+census look repaired with a hole still in it. If it is not there, this paragraph is wrong, and the
+reader is holding both ends and can say so. The entry is written in IV.9, not here, and each of its
+cards opens by saying how much its record holds.
 
 ---
 
-**The tier this chapter was assigned, which turns out to be the same finding from the other side.**
+**The tier this chapter takes up, which turns out to be the same finding from the other side.**
 
 The boundary entities. Sasquatch and its cousins across every forested continent; the lake
 creatures; the things that are seen often, described consistently, and never once collected.
@@ -223,7 +222,8 @@ worse prose and it presumes less.[^1]
 
 Two sentences about them have to be read exactly, because this book has learned three times, in the
 non-physical chapter, the divine and the archetypal, that the damage in a piece of received text is
-never in the content and always in the connective tissue.
+never in the content and always in the connective tissue, and a sentence written here is read the
+same way.
 
 The first is the one the other list gives them: *the persistent failure to produce physical
 specimens despite centuries of sightings is predicted by the framework if these entities' primary
@@ -237,24 +237,24 @@ specimens — which is P. The sentence predicts its own evidence from its own co
 circle is small enough to fit inside a single line of a bulleted list, which is exactly why it goes
 unseen there.
 
-The second is worse, and it is worse in a way that will matter for the whole of Book V. It is ours.
-Setting out how this chapter should handle the indigenous traditions that treat these entities as
-known co-inhabitants rather than as mysteries to be solved, we wrote that **indigenous peoples'
-wider access allows them to perceive the full profile, while the modern focus on physical evidence
-can detect only the intermittent cross-section.**
+The second is worse, and it is worse in a way that will matter for the whole of Book V. It is not in
+the other list. It is the kind of sentence this atlas's own vocabulary of access makes easy to write
+about the indigenous traditions that treat these entities as known co-inhabitants rather than as
+mysteries to be solved. A sentence like this one: **indigenous peoples' wider access allows them to
+perceive the full profile, while the modern focus on physical evidence can detect only the
+intermittent cross-section.**
 
 Look at what that does. Someone reports the entity: evidence. Someone searches and finds nothing:
 evidence, because the searcher's access is too narrow to find anything. There is no observation
 either party could make that the sentence does not absorb, and the absorption is performed by
 attributing the null result to a deficiency in whoever produced it.
 
-**And it is dressed as respect.** That is the part to sit with, and it is worse for being ours. The
-sentence was written in a passage being careful and generous about traditions this project genuinely
-credits, by someone taking pains, and the carefulness is real. But treating a tradition's testimony
-as unfalsifiable is not deference. It is exemption — and exemption from the standard applied to
-everyone else is the softest available form of not taking somebody seriously. It got written here
-because it felt like respect while it was being written. That is the whole mechanism, and there is
-no version of it that announces itself.
+**And it is dressed as respect.** That is the part to sit with. The sentence is careful and generous
+about traditions this book genuinely credits, and the carefulness is real. But treating a
+tradition's testimony as unfalsifiable is not deference. It is exemption — and exemption from the
+standard applied to everyone else is the softest available form of not taking somebody seriously. A
+sentence like this feels like respect to the one writing it, and that is the whole mechanism: there
+is no version of it that announces itself.
 
 The Sts'ailes account is an account of a co-inhabitant, and in the reported Sts'ailes understanding a
 co-inhabitant that moves between the physical and the spiritual. On that point the sentence partly
@@ -264,18 +264,18 @@ knowledge about the world. Knowledge about the world is the kind of thing that c
 means it is the kind of thing that can be wrong, and a frame that has removed the second has removed
 the first along with it. **You cannot credit a claim you have made incapable of failing.**[^2]
 
-Book V opens by promising no condescension, no debunking, and no hedge. This is the
-fourth thing that list needed and did not have, and it is installed here, one book early: **no
-exemption.**
+Book V opens by promising no condescension, no debunking, and no hedge, and a fourth that the atlas
+needs first, so it is installed here, one book early: **no exemption.**
 
 Both sentences are the clause the non-physical chapter named and refused when it found it in a
 French Islamicist writing about the world of images — *otherwise, anyone could perceive them*. The
 clause that predicts, in advance, that no one else will be able to check.[^3]
 
-It was refused in a borrowed text. Then it came back twice, and the two returns are not the same
-object, which is the finding. **Once in the other list**, in the tier this chapter was
-given. **Once in our own words, pointed at the very traditions Book V exists to credit.** **The
-escalation is the finding.**
+It was refused in a borrowed text. Here it comes back twice, and the two returns are not the same
+object, which is the finding. **Once in the other list**, in the tier this chapter takes up, where
+it excuses a missing specimen. **Once dressed as respect, pointed at the very traditions Book V
+exists to credit**, where it blames whoever searched and found nothing. **The escalation is the
+finding.**
 
 There is a third thing in that entry, smaller and sharper. It gives the boundary entities a profile
 on four axes, in words rather than scores, and on physical presence the words are *Intermittent
@@ -347,7 +347,7 @@ known references, so a completely unknown animal would still land near its relat
 the class-level exclusions strong. It does not rule out *something large and unclassified*; it
 constrains what that something could be related to. And the eel reading is the hypothesis the data
 failed to refute, which is a weaker status than the one it is usually given. None of it has been
-through review: the figures are the team's announcement, not a checked table, and they weigh as
+through review: the figures are the team's announcement, not a checked table, and they count as
 that.
 
 That is the honest state of it: **not a debunking, a measurement** — and a measurement that goes,
@@ -364,73 +364,58 @@ it, this is one of the very few entries in Book IV with a live, cheap, repeatedl
 
 ---
 
-**The card this chapter refused, and the line it was missing.**
+**The card the five lines cannot write, and the line it needs.**
 
-The first edition printed no card here. It printed this in the card's place:
+Write a card for a boundary entity with the five lines alone, and every line presumes an occupant.
+SEES presumes something registering. NULL SPACE presumes something failing to. A card issued at low
+confidence does not record doubt about whether the entity exists; it records an entity, faintly.
+There is no faint version of *no one*.
 
-> **A BOUNDARY ENTITY**
-> **NOT ISSUED.** Not withheld for thin evidence, and not withheld because the question is
-> ungrammatical. Withheld because **the atlas has no way to write down that there may be nobody
-> here**, and every line of the card presumes an occupant. SEES presumes something registering.
-> NULL SPACE presumes something failing to. A card issued at low confidence does not record doubt
-> about whether the entity exists; it records an entity, faintly. There is no faint version of *no
-> one*.
-> **WHAT WOULD MAKE THIS ENTRY ISSUABLE:** a specimen; or DNA from an unassignable large vertebrate
-> recovered independently at two or more sites; or a physical trace that survives independent
-> custody and analysis by parties who did not collect it. The bar is the ordinary one for a large
-> animal. It is not raised for this entry and it is not lowered.
-> **WHAT WOULD MAKE THIS REFUSAL WRONG:** any of the above, once. One specimen ends this section and
-> the atlas would owe the entry immediately and in full.
+Three cases meet a card the notation cannot fill, and the mechanisms differ. The divine chapter
+declines a card because the entity has no testable signature. The archetypal chapter declines four
+of five lines because the question is malformed for the notation, and builds a second, narrower
+notation for terrain. The boundary entity is the third case, and the only one that names a defect in
+the instrument rather than in the evidence: **with the five lines alone, the notation has no zero.**
 
-Three chapters, three refusals, three different mechanisms, and this was the one that named a defect
-in the instrument rather than in the evidence.
+So doubt about whether anyone is there cannot be carried on the other lines as a lower confidence.
+It has to be a line of its own, before the others, saying what the record holds on whether anyone is
+there, with every line after it held on the footing that line gives. **What the card needs is not
+evidence and not grammar. It is a line.**
 
-The divine chapter refused a card because the entity had no testable signature. The archetypal
-chapter refused four of five lines because the question was malformed for the notation, and built a
-second, narrower notation for terrain. **This chapter refused because the notation had no zero.**
+That line is ON RECORD. IV.1 introduces it on the thermostat's card, and the god's card carries it
+as the thermostat's does. IV.9 issues the boundary entity's card under it, and its first line opens:
+*Reported often; no single sighting record is read here. Searched for with the methods that find
+large animals, and not found.* That is an empty place written down. It does not say that nobody is
+there, and it does not have to. It says what the search returned, and the search has the positive
+control this chapter set beside it, so what the line records is a measurement and not a blank. The
+rest of the card is filled as for any large animal, and held on that footing.
 
-The diagnosis was right. Every line of the card did presume an occupant, and a card issued at low
-confidence would have recorded an entity, faintly. The verdict did not follow from it. What follows
-is that doubt about whether anyone is there cannot be carried as a grade on the other lines, because
-there is no faint version of *no one*. It has to be a line of its own, before the others, saying
-what the record holds on whether anyone is there, with every line after it held at the
-grade that line gives. **What the card lacked was not evidence and not grammar. It was a line.**
+What would change the first line is the ordinary bar for a large animal, not raised for this entry
+and not lowered: a specimen; or DNA from an unassignable large vertebrate recovered independently at
+two or more sites; or a physical trace that survives independent custody and analysis by parties who
+did not collect it. IV.9's card carries it as what would make the card wrong, with the other
+direction beside it.
 
-That line is ON RECORD. IV.1 introduces it on the thermostat's card, and the god's card carries it as the
-thermostat's does. IV.9 issues the boundary entity's card under it, and its first line opens: *Reported often;
-no single sighting record is read here. Searched for with the methods that find large animals, and
-not found.* That is an empty place written down. It does not say that nobody is there, and it does
-not have to. It says what the search returned, and the search has the positive control this chapter
-set beside it, so what the line records is a measurement and not a blank. The rest of the card is
-filled as for any large animal, and held at that grade.
+The other two cases stand as they are, because neither names a defect in the instrument. The divine
+chapter prints no card filled from the population's orientation, though IV.9 cards the djinn and the
+fae on the god card's ground. The archetypal chapter's four lines are malformed because an archetype
+is the shape of a region and not anybody, and a line about the record does not give SEES something
+to be about.
 
-None of the conditions above has been met. The card was not issued because the refusal's falsifier
-fired. It was issued because the refusal's reason was a fault in the instrument, and the instrument
-has been mended. The refusal named one way it could be wrong; what ended it was another. Its
-conditions now stand on IV.9's card as what would change the first line, at the same bar: the
-ordinary one for a large animal, not raised for this entry and not lowered.
-
-The other two refusals stand, because neither named a defect in the instrument. The divine chapter
-still prints no card filled from the population's orientation, though IV.9 cards the djinn and the
-fae on the god card's ground. The archetypal chapter's four lines were malformed because an
-archetype is the shape of a region and not anybody, and a line about the record does not give SEES
-something to be about.
-
-That was what the census could not see, in the most literal available sense. Not distant beings, not
-ineffable ones — **vacancies.** The first edition counted for eight chapters and had no way, in the
-instrument, to record an empty place. The two failures in this chapter were the same failure pointed
-in opposite directions: a tier that was never listed produced no gap, because the apparatus cannot
-represent an entry that is not there; and an entity that may not exist was given an intermittent
-presence, because the apparatus could not represent an occupant who is not there either. **One
-defect, two symptoms, and the book found it in its last chapter by counting rather than by
-reasoning.**
+That is what the census cannot see, in the most literal available sense. Not distant beings, not
+ineffable ones — **vacancies.** The five lines have no way to record an empty place. The two
+failures in this chapter are the same failure pointed in opposite directions: a tier that is never
+listed produces no gap, because the apparatus cannot represent an entry that is not there; and an
+entity that may not exist is given an intermittent presence, because the notation it was given in
+cannot represent an occupant who is not there either. **One defect, two symptoms, and it is found by
+counting rather than by reasoning.**
 
 The line answers the second symptom and not the first. ON RECORD can write down that there may be
 nobody here. It cannot write down that a card is missing, because the line is written on a card, and
-an entry that was never listed has no card to carry it. The tier IV.9 carries was found by laying
-one list beside another and counting, and no line on any card would have found it. **The census can
-now record an empty place on a card. It still cannot record an empty place in the list, and that is
-what it cannot see.**
+an entry that was never listed has no card to carry it. The tier IV.9 carries is found by laying one
+list beside another and counting, and no line on any card would find it. **The census records an
+empty place on a card. It cannot record an empty place in the list, and that is what it cannot
+see.**
 
 ---
 
@@ -458,13 +443,13 @@ nothing new ever enters the population and every future addition is merely a dis
 that was always there, then this is wrong about something structural, and the wrongness is checkable
 by anyone who waits.
 
-And there is a second reason, which this chapter supplies and did not expect to. **A catalogue with
-no notation for a vacancy in its list cannot be closed even in principle**, because closure is not a
-statement about the entries. It is a statement about the empty places — a claim that there are no
-more. An instrument that cannot write down an empty place in its list cannot make that claim, and
-cannot be brought to a state where it could. ON RECORD does not change this: it writes an empty
-place on a card, and a missing entry has no card. The openness is not humility and it is not a
-promise of future work. It is a property of the apparatus, discovered by using it until it failed.
+And there is a second reason, which this chapter supplies. **A catalogue with no notation for a
+vacancy in its list cannot be closed even in principle**, because closure is not a statement about
+the entries. It is a statement about the empty places — a claim that there are no more. An
+instrument that cannot write down an empty place in its list cannot make that claim, and cannot be
+brought to a state where it could. ON RECORD does not change this: it writes an empty place on a
+card, and a missing entry has no card. The openness is not humility and it is not a promise of
+future work. It is a property of the apparatus, found by using it until it fails.
 
 ---
 
@@ -473,45 +458,42 @@ promise of future work. It is a property of the apparatus, discovered by using i
 Book IV closes here, eleven chapters and a census, and it closes owing more than it did at the start,
 which is the correct direction for a count to move.
 
-It owed an entry it did not write, and this edition writes it, in IV.9. The reading is taken up in
-Book V, and the reason for the omission is named here as a live mechanism rather than a past fault,
-which the new entry does not retire. It owed a notation for the empty place, and did not invent one
-here, because inventing a second instrument in the chapter that discovered the need for it is how
-the archetypal chapter's declared hazard comes true — a new notation that absorbs whatever the old
-one rejects. The first edition recorded the requirement and told the reader to watch whether anyone
-built the instrument or whether the requirement quietly became a paragraph. **This edition built it,
-as a line and not a second notation**: ON RECORD, introduced in IV.1 and printed first on the
-thermostat's card as on the god's, so it is not a place where inconvenient entries go. It
-pays for the empty place on a card. The empty place in the list is still owed, and no line on a card
-can pay it. And it owes the inheritance audit in full, which cannot be run from inside a book whose
-chapter list is itself an inherited object.
+The entry for the tier is written in IV.9, and the reading is taken up in Book V. The reason a tier
+can go unlisted is named here as a live mechanism rather than a past fault, and an entry does not
+retire it. The empty place needs a notation, and it is not invented here, because inventing a second
+instrument in the chapter that finds the need for it is how the archetypal chapter's declared hazard
+comes true — a new notation that absorbs whatever the old one rejects. **What answers it on the card
+is a line, not a second notation**: ON RECORD, introduced in IV.1 and printed first on the
+thermostat's card as on the god's, so it is not a place where inconvenient entries go. It pays for
+the empty place on a card. No line on a card can record an empty place in the list. And how much of
+the list is inheritance cannot be audited from inside a book whose chapter list is itself an
+inherited object.
 
 What it has is smaller than what it set out for and it is not nothing. It has a census that names
 its own lean and the direction of it. It has an apparatus that broke in three distinct ways under
-load and reported each break in a form somebody outside can check. It had one whole tier missing
-with the absence printed rather than papered, which is a strictly better condition than a tier
-missing and unremarked, and it had that only because two lists were laid side by side by somebody
-who expected to find nothing. In this edition the tier is carded, in IV.9, and the absence stays printed here.
+load and reported each break in a form somebody outside can check. And it has a way to find a whole
+tier missing, which takes two lists laid side by side and somebody who expects to find nothing. An
+absence printed is a strictly better condition than an absence unremarked.
 
-**And this is where the last part of the work gets its warrant, so it should be said plainly rather
-than left to be inferred.** The end of this book claims to be a living thing: released, then
-re-released, revised as it goes. That claim is worth exactly nothing if it is a posture. It is worth
-something if there is a demonstrated mechanism by which the account changes — and the demonstration
-is this chapter, which found a hole large enough to matter, at the atlas's own end, by a method
-anybody can repeat and nobody needs permission for.
+**And this is where the book's last section gets its warrant, so it should be said plainly rather
+than left to be inferred.** The book ends by saying what would move it. That is worth exactly
+nothing if it is a posture. It is worth something if there is a demonstrated mechanism by which the
+account changes — and the demonstration is this chapter, which shows how a hole large enough to
+matter would be found, at the atlas's own end, by a method anybody can repeat and nobody needs
+permission for.
 
 Two things follow, and they pull in opposite directions, which is why both have to be said.
 
 The first is that unfinished is not uncertain. Nothing in this chapter re-opens what the previous
 ten established. A count that will be extended is not a count held tentatively, and a reader who
 takes this chapter as licence to retroactively hedge everything behind it has read it as a mood
-rather than as a result. The finding is specific. It has a location, a cause, and a repair.
+rather than as a result. The finding is specific. It has a location, a cause, and a check anybody
+can run.
 
-The second is that the living claim is not a comfort, and this chapter is the reason. **A book that
-can still find a whole tier missing on its final page is not a book that has finished being wrong.**
-It is a book with a working method for finding out, which is a different and much smaller thing, and
-the difference between them is the honest distance between what this atlas is and what a completed
-census would be.
+The second is that an open account is not a comfort, and this chapter is the reason. **A census that
+can leave out a whole tier and still look complete has not finished being wrong.** This one has a
+working method for finding out, which is a different and much smaller thing, and the difference
+between them is the honest distance between what this atlas is and what a completed census would be.
 
 The counting is over. What follows are the roads other people took across the same ground, with
 older instruments, and the first thing that book has to establish is that reading them generously

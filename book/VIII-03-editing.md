@@ -110,7 +110,7 @@ theatre. The collective being's perspective supersedes the individual ones and g
 no member can reach alone. This is not a poetic way of saying that groups are motivating. It is the
 mechanism by which a congregation, a march, a drum circle and an operating room all report the same
 structural experience under wildly different accounts of it. And the risk is symmetrical and gets
-mentioned less: group contraction is exactly as real as group expansion, and the mob, the cult and the
+mentioned less: group focusing is exactly as real as group expansion, and the mob, the cult and the
 panic are the same machine running the other way.
 
 **Class VII — Macroscopic quantum.** Theoretical. Movement that would exploit quantum coherence at the
@@ -466,6 +466,11 @@ promise would have been *editable means obedient*, and the whole of Book VIII is
 preceding seven volumes were describing anything real. A practice chapter that oversells is not merely
 dishonest; it is evidence against the cosmology it came from, because a true account of a restriction
 should produce modest instructions and an untrue one produces magnificent ones.
+
+The offer has a cost. **A reader who wanted to be told what to do on Monday will finish Book VIII
+underserved**, and *that follows from the argument* is a true explanation and not a remedy. If the
+account is true, the thinness is correct and disappointing at the same time. If someone shows it is
+untrue, the thinness was just thinness.
 
 What the reader has, at the end, is a set of operations that reliably change where they are standing,
 no operation that changes what is standing there, and a taxonomy precise enough to tell which is

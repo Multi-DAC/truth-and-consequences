@@ -24,6 +24,19 @@ anything in it is unrealised; that it can be *addressed*, since addressing needs
 Tillich's *ground of being* is the near ancestor, named at the definition; the cut from him is
 unaddressability.
 
+**answerability** — *defined II.1.* What the Ground is made of. Something is the case wherever
+anything answers to anything; at any position the answering has two sides, one thing answering
+another, and whatever answers has an inside where the answering happens. At the Ground it needs no
+second side: the Ground is realised completeness, and the separation into sides is how it is had
+from a position. **Forbids:** that the Ground is aware, since *aware* is a predicate of insides;
+that answering at the Ground needs two sides; that answerability gives the Ground a structure; pure
+potentials standing apart from what is the case. The word is Bakhtin's, in Liapunov's English, where
+it is the ethical act of a unique person; the cut from him is that here it is not ethical, and at
+the Ground it needs no second party. The idea's ancestor is Alfred North Whitehead, whose
+prehensions are "concrete facts of relatedness" (*Process and Reality*, p. 22); the cut from him is
+his realm of pure potentials ([[OWED: the page of Category of Existence (v), and p. 44, checked
+against the 1978 printing]]), which the Ground forbids.
+
 **the Focusing** — *defined II.2.* The specification of something diffuse. The Ground is diffuse; a
 Perspective is a specification of it. **Forbids:** that anything is subtracted to make one. A lens
 destroys no light.
@@ -50,13 +63,13 @@ the felt rightness of going the way one goes — **the claim being that these ar
 its two sides.** **Forbids:** the demoted sense in which *coherent* is a property of accounts. Here
 it is a property of things. This is the book's largest unargued claim and its own apparatus says
 so. **What the two sides are, more exactly, since they are not the same kind of object:** the
-structural side is a quantity — how closely a thing holds to the way it is going, measured along
+structural side is a quantity — how closely a thing's levels agree with one another, measured along
 whichever of its dimensions you measure it along — and the felt side is not a second measurement of
 that quantity but the identity claim itself, which is why no amount of measuring will settle it.
-**And a third quantity gets no word in this book at all:** how spread or how concentrated a
-thing's going is, which varies independently of whether its levels agree. It is real and it is
-measurable. **This book does not name it** — said rather than fixed, because the vocabulary is
-closed and a term first admitted in back matter is a term admitted without a chapter.
+**And a third quantity gets no word in this book at all:** how spread or how concentrated a thing's
+going is, which varies independently of whether its levels agree. It is real and it is measurable.
+**This book does not name it** — said rather than fixed, because the vocabulary is closed and a term
+first admitted in back matter is a term admitted without a chapter.
 
 **the Collapse** — *defined II.7.* The resolution of an open matter into one way it went, for a
 perspective and at its grade. **Forbids:** that the quantum case is the source. The subatomic

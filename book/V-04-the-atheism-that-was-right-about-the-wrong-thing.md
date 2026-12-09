@@ -146,8 +146,8 @@ stop it, because nothing in the position distinguishes *the answer you were give
 
 The atlas said the hard thing about this chapter in advance, and it is quoted here rather than
 answered later, because it is right: *a confession about a past error is a document, and a document
-does not fire. The chapter that owns the flinch will be written with the flinch operating, by the
-same party, and it will be written well, and it will not catch the next tier.*
+does not fire. The chapter that owns the flinch comes from the same party, with the flinch
+operating, and however good it is, it does not catch the next tier.*
 
 Correct. So this is not a confession, and the reader should hold it to that.
 

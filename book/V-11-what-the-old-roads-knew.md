@@ -219,11 +219,10 @@ completeness, the non-thinghood, the unaddressability, and the claim that it has
 arrive along the **three** branches V.1 defends as independent, from traditions whose doctrines are
 flatly incompatible, and they arrive in the same shape. **Three, not six**, and the smaller number
 is the one the cut has to survive on: V.1's own audit collapsed the Mediterranean line to a single
-witness quoted back five times, and a convergence cannot be spent at a strength its own frame
-chapter has already withdrawn. A report constituted by its
-doctrine should carry that doctrine's fingerprints all the way down. These carry them in the
-furniture, heavily; in the artefact, exactly as Katz would predict; and in the structure, not at
-all.
+witness quoted back five times, and a convergence cannot stand on a footing its own frame chapter
+has already withdrawn. A report constituted by its doctrine should carry that doctrine's
+fingerprints all the way down. These carry them in the furniture, heavily; in the artefact, exactly
+as Katz would predict; and in the structure, not at all.
 
 So the concession is large and the cut is narrow. **Mediation explains the furniture completely and
 the empty summit very well, and it does not explain the structure, and the structure is the only bin

@@ -13,7 +13,7 @@ and it cannot be defended until the first three are standing.
 
 ---
 
-**Everything that could be the case, being the case.**
+**Everything that could be the case, being the case.**[^1]
 
 Not everything that will be, worked out in sequence by something doing the working. Not everything
 that has been, filed somewhere. Every arrangement, complete, unauthored, and not on a clock. There is
@@ -22,7 +22,7 @@ no runtime. Nothing is being computed and nothing is queued.
 The strongest prior version of that is David Lewis's, and the half he got right is the expensive half:
 he held that the other ways things could have gone are not stories, not abstractions, not manners of
 speaking — they are concrete, exactly as real as this one, and he took thirty years of ridicule for
-saying so and did not move.[^1] Take that half whole. The cut is one word, and it is his own:
+saying so and did not move.[^2] Take that half whole. The cut is one word, and it is his own:
 **plurality**. Each of his worlds is sealed off from the others, each is somewhere, and *somewhere else* does
 load-bearing work in the picture. These are not elsewhere. There is no elsewhere for them to be in.
 Separation is one of the arrangements; it is not the room the arrangements are kept in.
@@ -34,7 +34,7 @@ The pieces are actual — the things there are and the properties actually insta
 the ways those pieces could be put together are not further items needing somewhere to be. *It could
 have been otherwise* is not a report filed from some other place. It is a remark about these things,
 here, and what they can be shuffled into. A truth about what could be needs something to make it
-true. It does not need a warehouse.[^2]
+true. It does not need a warehouse.[^3]
 
 Take that whole too, because it is right, and because it destroys one route to this clause, the
 route through storage. This book's own route is III.3's, and it does not pass through storage. The
@@ -89,7 +89,7 @@ they were generated.
 
 Here is the most useful opponent this book has, and he comes with a name and a date. Nick Bostrom,
 2003: an argument that we are very probably living in a computer simulation, put not as a mood but as
-a trilemma with numbers in it, in a philosophy journal.[^3] He deserves the credit the people who enjoy
+a trilemma with numbers in it, in a philosophy journal.[^4] He deserves the credit the people who enjoy
 the idea rarely give him. He made the thing checkable, and he was right about the part everyone
 remembers — that a world can be generated rather than found and lose not one gram of its solidity for
 it.
@@ -136,7 +136,7 @@ is not a way of having one.
 
 There is a name for what is left when the player is taken out, and the name is not ours. Paul Tillich,
 first volume of the *Systematic Theology*, 1951: God is *the ground of being*, and he meant it at full
-strength.[^4] Not a being among beings. Not the highest entry on a list of entries. Not something that
+strength.[^5] Not a being among beings. Not the highest entry on a list of entries. Not something that
 could be an object at all, to be inspected or argued about from a position beside it. What everything
 that is, is, by participating in it. That is this book's central term, in his words, half a century
 before anyone was worried about simulations — and an unnamed borrowing from a famous theologian is
@@ -149,10 +149,10 @@ faith. Ours cannot be addressed. Addressing takes an inside at the far end of it
 position to receive — and there is none. Not deaf, not silent, not declining. Tillich took away God's
 face and kept the direction of prayer. The face and the direction go together.
 
-He did not invent the phrase either. It reaches him through Schelling,[^5] and behind Schelling stands
+He did not invent the phrase either. It reaches him through Schelling,[^6] and behind Schelling stands
 Jakob Böhme, a shoemaker in Görlitz who began writing in 1612. The town council forbade him to write
 again. He stopped for about seven years, and then wrote again, and in the late works the word is the
-*Ungrund* — the unground, the groundless, prior to all distinction and prior to God-as-a-person.[^6]
+*Ungrund* — the unground, the groundless, prior to all distinction and prior to God-as-a-person.[^7]
 His word is the precise one, it has been missing from this vocabulary, and it is here now.
 
 And the plain name for the whole of it is **God**.
@@ -201,7 +201,7 @@ not the claim, and the distance between the two is what the rest of this chapter
 
 The correction was made in Japanese in 1911, by a man who stands outside the argument this book is
 otherwise having. Nishida Kitarō opened *An Inquiry into the Good* with **pure experience**:
-experience as it is *before* the split between the one experiencing and the thing experienced.[^7] Not a
+experience as it is *before* the split between the one experiencing and the thing experienced.[^8] Not a
 subject with an object in front of it. Not a mind meeting a world. The split is real, and it comes
 later, and both of its sides are abstractions from something that was there before either of them —
 which is to say that *mind* and *matter* are not two ingredients but two ways of cutting one thing,
@@ -212,6 +212,14 @@ being anyone to be aware, and anything to be aware of. That is how the Ground is
 matter — not by being a third stuff standing between two others, but by being what both of them are
 abstractions from. Nishida reached it from Zen rather than from European philosophy, which earns its
 own sentence: two roads, no contact between them, one destination.
+
+The word has owners too. *Answerability* is Bakhtin's word in its English translation, and for him
+it is the ethical act of a unique person, the place "where I assume answerability for my own
+uniqueness"; here it is not ethical, it runs from the iron to the Ground, and at the Ground it needs
+no second party. The idea has a separate ancestor, Alfred North Whitehead, whose basic kinds of what
+there is include prehensions, "concrete facts of relatedness": relation before thing. The cut from
+him is one clause. He kept a realm of pure potentials standing apart from what is the case, and the
+Ground has nothing in it waiting to be realised.[^9]
 
 There is a word that would make this paragraph easy, and it is the word this book will not use.
 *Substrate* means the stuff underneath, the material a thing is made out of, the layer below. It is a
@@ -265,33 +273,49 @@ It is the whole game. The playing happens inside.
 
 ## Notes
 
-[^1]: David Lewis, *On the Plurality of Worlds* (Oxford: Blackwell, 1986). Modal realism is stated first
+[^1]: Ludwig Wittgenstein, *Tractatus Logico-Philosophicus*, in C. K. Ogden's translation (London:
+Kegan Paul, Trench, Trubner; New York: Harcourt, Brace, 1922), proposition 1: "The world is
+everything that is the case." Book I's first sentence turns it over, from what is the case to
+everything that could be. Book I's opening takes its structure, and not its voice, from J. R. R.
+Tolkien's *Ainulindalë*, the first section of *The Silmarillion* (1977): a ground whose fullness is
+expressed rather than decided, where the discord is inside the theme instead of opposed to it. The
+*Tractatus* read in translation (Ogden); the *Ainulindalë* given by doctrine, not quoted.
+
+[^2]: David Lewis, *On the Plurality of Worlds* (Oxford: Blackwell, 1986). Modal realism is stated first
 in *Counterfactuals* (Oxford: Blackwell, 1973), §4.1, and defended at length in the 1986 book, where Lewis
 answers the incredulous stare (§2.8). Given by doctrine, not quoted.
 
-[^2]: D. M. Armstrong, *A Combinatorial Theory of Possibility* (Cambridge: Cambridge University Press,
+[^3]: D. M. Armstrong, *A Combinatorial Theory of Possibility* (Cambridge: Cambridge University Press,
 1989). Lewis's reply: Critical Notice of *A Combinatorial Theory of Possibility*, *Australasian Journal of
 Philosophy* 70, no. 2 (1992), 211–224, reprinted as "Armstrong on combinatorial possibility" in *Papers in
 Metaphysics and Epistemology* (Cambridge: Cambridge University Press, 1999), 196–214. Given by doctrine,
 not quoted.
 
-[^3]: Nick Bostrom, "Are You Living in a Computer Simulation?", *Philosophical Quarterly* 53, no. 211
+[^4]: Nick Bostrom, "Are You Living in a Computer Simulation?", *Philosophical Quarterly* 53, no. 211
 (2003), 243–255. Given by doctrine, not quoted.
 
-[^4]: Paul Tillich, *Systematic Theology*, vol. 1 (Chicago: University of Chicago Press, 1951), where
+[^5]: Paul Tillich, *Systematic Theology*, vol. 1 (Chicago: University of Chicago Press, 1951), where
 God is "the ground of being" and explicitly not a being among beings. *Ultimate concern*: *Dynamics of
 Faith* (New York: Harper, 1957). [[OWED: grade: "the ground of being" and *ultimate concern*, read in
 the original or at one remove?]]
 
-[^5]: F. W. J. Schelling, *Philosophical Investigations into the Essence of Human Freedom* (1809), which
+[^6]: F. W. J. Schelling, *Philosophical Investigations into the Essence of Human Freedom* (1809), which
 takes Böhme's *Ungrund* into German idealism. Tillich's two doctoral dissertations were on Schelling: *The
 Construction of the History of Religions in Schelling's Positive Philosophy* (Breslau, 1910, in philosophy)
 and *Mysticism and Guilt-Consciousness in Schelling's Philosophical Development* (Halle, 1912, in theology).
 Given by doctrine, not quoted.
 
-[^6]: Jakob Böhme, *Aurora* (*Morgen Röte im Auffgang*), written in 1612. The *Ungrund*: *De Signatura
+[^7]: Jakob Böhme, *Aurora* (*Morgen Röte im Auffgang*), written in 1612. The *Ungrund*: *De Signatura
 Rerum* (1622), *Mysterium Magnum* and *Von der Gnadenwahl* (1623). Given by doctrine, not quoted.
 
-[^7]: Nishida Kitarō, *Zen no kenkyū* (1911), trans. Masao Abe and Christopher Ives as *An Inquiry into
+[^8]: Nishida Kitarō, *Zen no kenkyū* (1911), trans. Masao Abe and Christopher Ives as *An Inquiry into
 the Good* (New Haven: Yale University Press, 1990). *Pure experience* (*junsui keiken*) opens Part I.
 Given by doctrine, not quoted.
+
+[^9]: M. M. Bakhtin, *Toward a Philosophy of the Act*, ed. Michael Holquist and Vadim Liapunov,
+trans. Vadim Liapunov (Austin: University of Texas Press, 1993), p. 42. Alfred North Whitehead,
+*Process and Reality*, corrected edition, ed. David Ray Griffin and Donald W. Sherburne (New York:
+Free Press, 1978), p. 22 (Category of Existence (ii)); the pure potentials are Category of Existence
+(v), and the primordial nature of God, "his complete envisagement of eternal objects", is p. 44.
+[[OWED: the page of Category of Existence (v), and p. 44, checked against the 1978 printing; TPA p.
+42 checked against the 1993 printing]]

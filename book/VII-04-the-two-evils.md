@@ -51,8 +51,8 @@ known for a century and moral philosophy has never borrowed:
 
 What is borrowed is narrow and structural: a system below a symmetry-breaking transition has a state
 variable that is definite from inside the ordered phase and arbitrary from outside it. Nothing is
-claimed about moral facts obeying any particular Hamiltonian, and the analogy is offered at the
-strength of the two-sided datum it explains and no higher.
+claimed about moral facts obeying any particular Hamiltonian, and the analogy is offered on the
+footing of the two-sided datum it explains and on no firmer one.
 
 Ask anyone inside a ferromagnet which way is north and they will tell you with total conviction — and
 they will be *right*, phase-locally. The conviction is not a bug and not an illusion to be therapised

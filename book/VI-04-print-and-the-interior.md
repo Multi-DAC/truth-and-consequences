@@ -174,10 +174,10 @@ The honest answer has two parts, and only one of them is comfortable.
 
 The comfortable part: yes, deliberately, and the rule for it was written before Book VI opened.
 **Convergence is evidence and not proof, and this book must say which, every time.**
-The instrument was built at the end of Book V, and these three chapters are it working. A
-convergent witness is worth something — it is worth a great deal when the witness came by a road
-you did not take — and it is worth less than a proof, and the difference has to be stated at each
-use rather than allowed to blur across a book.
+The instrument comes from Book V, and these three chapters are it working. A convergent witness is
+worth something — it is worth a great deal when the witness came by a road you did not take — and it
+is worth less than a proof, and the difference has to be stated at each use rather than allowed to
+blur across a book.
 
 The uncomfortable part: **all three chapters performed that move and none of them declared it.** VI.1,
 VI.2 and VI.3 state, between them, that two insides make two real worlds, that the render is made at

@@ -249,7 +249,7 @@ tradition in this book had said the opposite, or had never existed. Book V could
 volume tomorrow and Books I to IV would lose corroboration and not a single premise. That is what
 *evidence, not proof* means when it is operational rather than decorative. This is the last time it
 is said. Nothing in the ten chapters ahead is going to trail an apology, and a reader who wants to
-know the strength of a claim in Book VII should come back to this paragraph rather than expect it
+know the footing of a claim in Book VII should come back to this paragraph rather than expect it
 re-hedged in the sentence.
 
 Two errors on the other side, and the second is ours.

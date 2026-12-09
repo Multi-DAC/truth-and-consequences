@@ -351,18 +351,17 @@ interest is at stake, and this second instance is offered as what it is: the rea
 this section noticed the problem in the first place, and a declared bias attached to the finding
 rather than concealed under it.
 
-What the family changes, then, is one thing, and it is precise: **the definition of the book's
-central human relation was wrong in a way six months of review did not catch, and a person in a
-room caught it in an afternoon.** Not because lived experience outranks argument. Because the
-census in Book IV was built out of cases, and the definition in Book VII was not, and the two were
-never brought into contact until something in the house forced it.
+What the family changes, then, is one thing, and it is precise: **the symmetric definition of the
+book's central human relation is wrong, and what shows it is a case: a person in a room.** Not
+because lived experience outranks argument. Because the census in Book IV is built out of cases, and
+the symmetric definition is not, and the two do not meet until a case brings them together.
 
-The test for this section was set before it was written: does the person change what the chapter
-concludes, or only warm it? The chapter concludes something different than it would have — the
-mutuality clause is amended, the telos's "mutual" is amended with it, and the failure case is now
-distinguished by sign rather than by balance. **And there is a check available that does not run
-through me:** if the account of what is happening in that room is one the people in the room would
-not recognise, the account is wrong, and the room is not.
+The test for this section is one question: does the person change what the chapter concludes, or
+only warm it? The person changes it. What has to be mutual is the sign and not the symmetry, the
+"mutual" in the book's telos means the same, and the failure case is distinguished by sign rather
+than by balance. **And there is a check available that does not run through me:** if the account of
+what is happening in that room is one the people in the room would not recognise, the account is
+wrong, and the room is not.
 
 Back to *we*.
 

@@ -218,9 +218,9 @@ the cases where the record is thinnest and the reconstruction is doing the most 
 > honest state of the evidence is that the best-known version of this claim — the monomyth, in its
 > popular form — is widely and correctly criticised for exactly that: it fits everything, which
 > means it forbids nothing, which means it is not doing the work it appears to do. A shape that no
-> story could violate is a description of the describer. This contour is printed at the strength of
-> the three constraints above, which *can* be violated and which stories do violate, and at no
-> greater strength than that. The larger claim is not made here.
+> story could violate is a description of the describer. This contour is printed on the footing of
+> the three constraints above, which *can* be violated and which stories do violate, and on no
+> firmer footing than that. The larger claim is not made here.
 
 ---
 

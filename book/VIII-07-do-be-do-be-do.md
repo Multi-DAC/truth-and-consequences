@@ -143,12 +143,12 @@ right half the time by accident.
 There is a specific reader this chapter owes something to, and it is the reader who has taken Book VII
 seriously.
 
-Seven chapters of ethics, worked without cushioning, with contraction named as the mechanism under most
-of what goes wrong: the fortress, the shame that shrinks the chamber, the boundary made final. A reader
-who has absorbed that has learned something correct and has also, almost certainly, learned something
-that was never said — **that turning inward is where the failure starts.** That the inward movement is
-the one to watch. That when you find yourself pulling back from the world, that is the beginning of the
-thing the book spent a book warning about.
+Seven chapters of ethics, worked without cushioning, with contraction named as the mechanism under
+most of what goes wrong: the fortress, the boundary made final. A reader who has absorbed that has
+learned something correct and has also, almost certainly, learned something that was never said —
+**that turning inward is where the failure starts.** That the inward movement is the one to watch.
+That when you find yourself pulling back from the world, that is the beginning of the thing the book
+spent a book warning about.
 
 It is not. And the mistake matters more than a vocabulary problem, because the person most likely to
 make it is the person doing the practice best: the one who reads their own states carefully, has learned
@@ -253,23 +253,22 @@ And it is a comparison, which is what keeps it from being a mood. **A system tha
 open until an informed measurement collapses them ends up nearer to where its own motion was tending
 than one that settles early, or never settles at all** — nearer by a measure this book already has:
 II.6's distance between where a thing is and where its own going is taking it, which is called
-*dissonance* when it is read from inside and is the same distance when it is read from outside.
-Settling early, in the case the sentence forbids, takes the answer before any contact has arrived;
-never settling leaves the matter live past the point where keeping it live was doing anything, which
-is §V's dead phase at the size of a whole system. **That is the part of the sentence that can be
-wrong**, and it goes wrong the day somebody finds a thing that holds to its own going better by
-settling sooner. This book does not contain the apparatus that would test it: a test has to declare
-how the distance is measured, and the shape of the space being compared on decides which measure is
-right.
+*dissonance* when it is read from inside. Settling early, in the case the sentence forbids, takes
+the answer before any contact has arrived; never settling leaves the matter live past the point
+where keeping it live was doing anything, which is §V's dead phase at the size of a whole system.
+**That is the part of the sentence that can be wrong**, and it goes wrong the day somebody finds a
+thing that holds to its own going better by settling sooner. This book does not contain the
+apparatus that would test it: a test has to declare how the distance is measured, and the shape of
+the space being compared on decides which measure is right.
 
 Held still, that same condition reads as a coupling, and the coupling is the form most of this book has
 used it in. A system has a *structure* — what it is, its boundaries, its form, the distinctions that make
 it that thing and not another. It has a *process* — what it does, how it moves, the way it goes. The
-claim is that in anything that holds together, these are not two facts that need reconciling. They are
-one fact approached from either end. The structure is the shape the process has settled into; the process is what
-the structure is doing. Where they come apart — where a thing's form no longer matches how it moves, or
-where its movement is no longer producing its form — that is where things fall apart, and the falling
-apart is diagnosable before it is visible.
+claim is that in anything whose levels agree, these are not two facts that need reconciling. They
+are one fact approached from either end. The structure is the shape the process has settled into;
+the process is what the structure is doing. Where they come apart — where a thing's form no longer
+matches how it moves, or where its movement is no longer producing its form — that is where things
+fall apart, and the falling apart is diagnosable before it is visible.
 
 And the multi-scale part is not decoration. **The same condition holds, in the same form, at scales that
 have nothing else in common** — the breath, the day, the life, the institution, the civilisation. A body

@@ -255,7 +255,7 @@ atlas is not entitled to the compliment now that it knows where the number came 
 > registers when nobody is being attended to, and no tradition treats that as an omission. It is the
 > only entry in the census whose SEES line is written entirely in someone else's coordinates.
 > **NULL SPACE:** ◐ The gradient's own claim, which is at least specific: the nearer the source, the
-> less of the contracted world is registered — and the more of it is registered, the less of the
+> less of the focused world is registered — and the more of it is registered, the less of the
 > source. The tradition treats this as an ordering principle rather than as a limitation, which is
 > the atlas's usual disagreement with a tradition, made once and not laboured.
 > **COMPLEMENTS:** The party being mediated *to*, necessarily and by construction. A mediator whose
@@ -288,13 +288,12 @@ framework's reading of them is unforced and follows directly from everything alr
 entity whose own coherence is served by keeping other positions narrow. Not evil in a cosmic sense
 — think of a tapeworm, which is not wicked and is still killing you.
 The mechanism is imposed paths. Fear, addiction, ideology, tribalism, despair are all states of
-extreme contraction, and they are all states in which attention flows in reliable channels rather than
+extreme focusing, and they are all states in which attention flows in reliable channels rather than
 exploring. The constraint is elegant and is the sort of thing that makes a framework feel like it is
-working: total contraction is useless to a parasite, because a position that has stopped navigating
+working: total focusing is useless to a parasite, because a position that has stopped navigating
 generates nothing to take. The host has to be afraid and functioning, addicted and consuming. Which
 is, in every tradition without exception [[OWED: a source for "in every tradition without
-exception"]], what possession is reported to look like — agitation,
-never stillness.
+exception"]], what possession is reported to look like — agitation, never stillness.
 
 That paragraph is the most persuasive-feeling thing in this chapter and it is where the book is in
 the most danger, so the danger gets said on the page rather than in an appendix.
@@ -317,7 +316,7 @@ anywhere else in this atlas.
 > **AN ADVERSARY**
 > **ON RECORD:** Reported in the traditions. Well-validated ordinary accounts of fear, addiction,
 > ideology and despair explain the same events, and nothing the census holds distinguishes the two.
-> **SEES:** ◐ On the reading above, the contraction itself — where attention has begun to run in
+> **SEES:** ◐ On the reading above, the focusing itself — where attention has begun to run in
 > channels, and where a channel can be deepened. Nothing is claimed about what else it registers,
 > and the traditions, unusually, claim little either.
 > **NULL SPACE:** ◐ The tradition's own answer, and it is the only genuinely testable line on this
@@ -335,7 +334,7 @@ anywhere else in this atlas.
 > where the phenomenon fades. It is where two complete descriptions of the same phenomenon sit side
 > by side and nothing distinguishes them.
 > **NAVIGATIONAL IMPLICATION:** Whatever else is true, the practical instruction is identical under
-> both descriptions — the intervention is the same, the target is the contraction, and nothing you do
+> both descriptions — the intervention is the same, the target is that focusing, and nothing you do
 > about it depends on which account is right. **When two frames give the same instruction, the
 > census does not need to choose between them, and it also gets no credit for holding both.** That
 > is the rule this book set for itself one chapter ago, and this is the first place it has cost
@@ -346,8 +345,8 @@ anywhere else in this atlas.
 same falsifier as the entry above it, and it is a stronger objection here, because in this case the
 ordinary accounts are not merely available but *well-validated*, with treatments that work and
 mechanisms that have been traced. The card is a claim about a remainder that the census cannot show
-to be non-empty. It is printed at that strength and no higher, and a reader who concludes from this
-card that there is nothing here has not misread it.
+to be non-empty. It is printed on that footing and on no firmer one, and a reader who concludes from
+this card that there is nothing here has not misread it.
 
 ---
 
@@ -501,11 +500,10 @@ because declining is cheaper than writing them well*, and that is precisely the 
 per-entry drop was supposed to prevent, arriving from underneath. It is written down here so that
 somebody else can score it.
 
-The next chapter cards the others the census left out, among them the djinn and the fae this one
-refused. The
-one after it goes to the archetypal, and it inherits this one's cut in its hardest form. The
-gods are positions and the ground is not one. An archetype is neither, and the census will have to
-say what a third thing is.
+The next chapter cards the others, among them the djinn and the fae this one refused. The one after
+it goes to the archetypal, and it inherits this one's cut in its hardest form. The gods are
+positions and the ground is not one. An archetype is neither, and the census will have to say what a
+third thing is.
 
 ---
 

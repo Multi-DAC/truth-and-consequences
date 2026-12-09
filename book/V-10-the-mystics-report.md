@@ -163,7 +163,7 @@ is free of the count and this book owed it.
 
 ---
 
-**What is actually invariant, and it does not all weigh the same.**
+**What is actually invariant, and it does not all count the same.**
 
 James did one thing in those lectures better than his conclusion, and it is his four marks. He said a
 state counts as mystical if it is *ineffable* — the subject says immediately that no adequate report

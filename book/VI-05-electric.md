@@ -199,9 +199,9 @@ and calls it the spectacle — a social relation between people mediated by imag
 unrelated disciplines, three vocabularies with no shared ancestor, one structure described in all
 three. That agreement is worth something. It is worth exactly what this book's rule on convergence
 says it is worth: it is
-**evidence and not proof**, and its strength lies in the independence of the routes rather than in
-the number of them. This book takes the shared structural observation from all three and takes
-none of their programmes — not Anderson's account of nationalism, not Wu's remedies, and
+**evidence and not proof**, and the footing it gives lies in the independence of the routes rather
+than in the number of them. This book takes the shared structural observation from all three and
+takes none of their programmes — not Anderson's account of nationalism, not Wu's remedies, and
 emphatically not Debord's revolutionary conclusion. Conclusions adopted, mechanisms declined,
 declared here rather than performed quietly, which is the fourth time in this book and the reason
 the rule exists.

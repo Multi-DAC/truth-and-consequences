@@ -2,10 +2,9 @@
 
 ## IV.9 — THE OTHERS: VISITORS, NEIGHBOURS, AND THE UNCOLLECTED
 
-The census has no bouncer. Its rule was stated before the first card was written: "nothing in this
-atlas earns its place. Not the mineral, not the corporation, not the archetype, not the god. No
-entry is admitted because it passed a test, which means no entry can be excluded for failing one"
-(p.216). The arguments are about the shape of a card, "never about whether there is a card".
+The census has no bouncer. Its rule is IV.1's: "nothing in this atlas earns its inside. Not the
+mineral, not the god." The arguments are "never about admission. They are about *what kind* — about
+the shape of a card".
 
 This chapter carries the populations the human record reports, and the census owes them cards on the
 same terms. They are the visitors seen with craft, by pilots and by people on the ground; the being
@@ -17,7 +16,13 @@ before them has since the thermostat's, and the rest of the card is held on the 
 gives. Most of these records are testimony, so "witnessed" carries four clauses here, as far as the
 record allows: how many saw it, how soon it was set down, whether the witnesses were recorded apart,
 and through how many voices it reaches us. Some of these records are thin and some are not, and each
-first line says how much its record holds.
+first line says how much its record holds. Before this census, J. Allen Hynek rated reports of
+unidentified flying objects: he gave each report two numbers, one for how strange it was and one for
+how probable it was that it happened as reported, and he would not rate a report from a single
+witness above 3 out of 10, which counts witnesses as the witnessed footing does; but he rated only
+reports that had passed his screening, and one that failed it "would not have been admitted for
+consideration", where the census, as IV.1 says, has no gate at its door (Hynek, *The UFO
+Experience*, Corgi reprint, 1974, pp.41–43).
 
 ---
 
@@ -310,8 +315,8 @@ that describe an animal.
 > find could close cheaply. A null cannot close it, as the survey's authors say, and the survey of hairs so
 > far is modest: 57 samples received, 30 sequenced. The asking comes with a positive control: new
 > large animals are still found by these methods, and IV.11 gives the cases. So the null here is a
-> measurement, not a blank. Look with the instruments, report what they return, and weigh the null
-> by the control.
+> measurement, not a blank. Look with the instruments, report what they return, and read the null
+> against the control.
 
 **What would make this card wrong:** in one direction, a specimen; or DNA from an unassignable large
 vertebrate, recovered independently at two or more sites; or a physical trace that survives
@@ -350,7 +355,7 @@ can be tested. This card rests on the same, and can fail the same way.
 > through one voice: the chapter of scripture through the one it tells to say, "It has been revealed
 > to me" (72:1); Kirk's seers through Kirk; Evans-Wentz's witnesses through Evans-Wentz, who took
 > them one at a time, "permitting all witnesses to give their own testimony in their own way and in
-> its native setting", and then weighed them, and who counts second-hand and third-hand evidence
+> its native setting", and then judged them, and who counts second-hand and third-hand evidence
 > among what he took down (p.18). The agreement this card rests on is between the two traditions,
 > not between witnesses recorded apart within one.
 > **SEES:** Its own commonwealth first. Both traditions give these people a society. In the Qur'an

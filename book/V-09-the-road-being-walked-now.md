@@ -225,16 +225,17 @@ happened. A chapter may state it once. It may not lean on it, and this one does 
 
 ---
 
-**Two sentences this chapter is not allowed to write, and both were available.**
+**Two sentences this chapter is not allowed to write, and both are available.**
 
 The first: *the failure to produce specimens is what the framework predicts.* IV.11 refused that one,
 in that chapter, about this material.
 
 The second: *a modern focus on physical evidence can only detect the cross-section, so the thinness
-of the instrument record is expected.* **IV.11 did not find that one in somebody else's text. We wrote it, and IV.11 caught it as ours.** It is printed here because it is a real temptation
-and this book has already taken it once. It is not printed as a move the book declined. **A straw
-temptation refused on the page reads as more rigorous than a real one**, and nothing about the prose
-distinguishes them, which is why this paragraph says which is which.
+of the instrument record is expected.* **This one is not in somebody else's text. It is what the
+correct sentence above becomes when it is used rather than stated.** It is printed here because it
+is a real temptation, and not as a move set up to be declined. **A straw temptation refused on the
+page reads as more rigorous than a real one**, and nothing about the prose distinguishes them, which
+is why this paragraph says which is which.
 
 Both would end the difficulty in a paragraph. Both make the same move: **the conclusion guaranteeing
 the premises.** A framework that explains why its own evidence is missing has stopped being able to

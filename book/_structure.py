@@ -28,7 +28,7 @@ PARTS = [
     ("VII",  "THE CONSEQUENCES",        "VII"),
     ("VIII", "THE PRACTICE",            "VIII"),
 ]
-CODA = ("CODA", "C")
+CODA = ("WHAT WOULD MOVE IT", "C")
 
 TITLE = "Truth and Consequences"
 SUBTITLE = "The Corpus — final volume"

@@ -258,8 +258,8 @@ It is the alternative to letting you conclude that you failed at something.**
 
 **The second is that the second arrow of shame is still worth declining, and it is the only one still
 in range.** Not the recoil from the pain — that is not available for refusal here. The specific
-addition of *I should be handling this better*, which is a contraction laid on top of a contraction,
-and which the pain scale's silence about kind actively encourages, because a seven that other people
+addition of *I should be handling this better*, which is a focusing laid on top of the recoil, and
+which the pain scale's silence about kind actively encourages, because a seven that other people
 survive looks like a seven you are failing.
 
 **The third is the one that is not a practice at all**, and I would rather say it than fill the space
