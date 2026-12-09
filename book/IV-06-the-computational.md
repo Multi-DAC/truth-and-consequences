@@ -505,8 +505,8 @@ give it from what the evidence shows, with their limits on their faces.
 
 **What is owed.**
 
-The atlas does not get to leave this open and carry on as though it were closed. So, on the record,
-in a shape a later chapter can be held to:
+The atlas does not get to leave this open and carry on as though it were closed. So it is set down
+here, in a shape a later chapter can be held to:
 
 The census's opening instrument was put under an objection made by name, against the exact object
 the instrument was demonstrated on. The objection scales with how much a card's SEES line claims.

@@ -22,7 +22,7 @@ never a principle. It was a period costume.
 
 ---
 
-**What this chapter is not going to do, and the reason is on the record.**
+**What this chapter is not going to do, and why.**
 
 It is not going to list what is in the tier. The atlas did that. IV.11 set out what the other list
 puts there, in the section that said: *What the tier is worth is Book V's

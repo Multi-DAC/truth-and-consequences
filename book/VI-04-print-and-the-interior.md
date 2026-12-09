@@ -338,6 +338,10 @@ to the untransportable in the only place the render is looking.
 
 > **CENSUS CARD — THE PRINT RENDER**
 >
+> **ON RECORD:** Collected: the printed archive, which this render counts as what is known, and this
+> page. The history of its installing is read here from two historians who disagree, Eisenstein and
+> Johns, neither of them quoted here.
+>
 > **Whose:** ours, and the reader's while reading this. Installed unevenly from the sixteenth
 > century, standard by the nineteenth, invisible by the twentieth.
 >

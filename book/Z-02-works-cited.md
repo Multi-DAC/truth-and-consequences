@@ -67,6 +67,7 @@
 - *Greek, Roman and Byzantine Studies* (1968) — VI.4
 - *Grooming, Gossip and the Evolution of Language* (Faber, 1996) — IV.5
 - *Groundwork of the Metaphysics of Morals* (1785) — VII.2
+- *Histories* (London: William Heinemann; Cambridge, Mass.: Harvard University Press, 1938) — IV.1
 - *Homo Ludens* (Haarlem: Tjeenk Willink, 1938) — III.9
 - *Honeybee Democracy* (Princeton University Press, 2010) — IV.3
 - *Ideologie und Utopie* (Bonn: Friedrich Cohen, 1929) — VI.8

@@ -188,17 +188,17 @@ is not an accusation of fraud and does not need to be.
 **And here is what would break it**, because a pick with no defeat condition is a preference wearing
 an argument's clothes. A prospective protocol, target selected after the practitioner is already in
 the state, criterion fixed in advance, misses recorded at the same weight as hits, run at scale and
-independently. Protocols of that shape have been run, and the results are on the record.[^8] In the ganzfeld the
-receiver is put in a mild altered state and then picks the target from four candidates, so a quarter
-of sessions hit by chance and every session counts, the misses with the hits. Bem and Honorton's
-series scored 106 hits in 329 sessions, 32 per cent, and three other laboratories reported 33 to 37
-per cent in 1995. Milton and Wiseman then pooled thirty studies from seven independent laboratories
-and found that they failed to confirm the effect: their combined result was not significantly above
-chance. Storm, Tressoldi and Di Risio pooled twenty-nine studies run from 1997 to 2008 and found 483
-hits in 1,498 trials, 32 per cent again. The meta-analysts disagree about how to pool, and the
-disagreement reaches back: Storm and his colleagues report that, counted as trials and not as
-studies, Milton and Wiseman's own database gives 327 hits in 1,198, 27 per cent, which is above
-chance.
+independently. Protocols of that shape have been run, and the results are published.[^8] In the
+ganzfeld the receiver is put in a mild altered state and then picks the target from four candidates,
+so a quarter of sessions hit by chance and every session counts, the misses with the hits. Bem and
+Honorton's series scored 106 hits in 329 sessions, 32 per cent, and three other laboratories
+reported 33 to 37 per cent in 1995. Milton and Wiseman then pooled thirty studies from seven
+independent laboratories and found that they failed to confirm the effect: their combined result was
+not significantly above chance. Storm, Tressoldi and Di Risio pooled twenty-nine studies run from
+1997 to 2008 and found 483 hits in 1,498 trials, 32 per cent again. The meta-analysts disagree about
+how to pool, and the disagreement reaches back: Storm and his colleagues report that, counted as
+trials and not as studies, Milton and Wiseman's own database gives 327 hits in 1,198, 27 per cent,
+which is above chance.
 
 The government's remote-viewing programme was read in 1995 by two evaluators, Utts and Hyman, and
 they did not disagree about whether an effect was there. Both found a statistically significant

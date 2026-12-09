@@ -55,7 +55,7 @@ claims about two things and a relation between them. This is the claim that the 
 what you are, at the root, is not an item standing in front of the whole, but the whole, being the
 case *here*, in this position, salted through with the same thing everywhere you sip.
 
-That is the flip, and it is the oldest form of it on record.
+That is the flip, and it is the oldest form of it that survives.
 
 ---
 

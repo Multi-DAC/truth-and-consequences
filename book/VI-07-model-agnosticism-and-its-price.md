@@ -381,6 +381,10 @@ adopted for the same reason: it makes the world easy to be in.
 
 **THE UNIVERSAL MAYBE — no dates, available in every era, at its most attractive in this one.**
 
+**ON RECORD:** [[OWED: the grade for the one holder this chapter describes, the writer it takes as
+its specimen, whose sentence it quotes and who is neither named nor cited]] The discipline it
+counterfeits is Wilson's, as this chapter gives it. The chapter gives no count of its holders.
+
 **SEES:** **plurality**, and it is real or nobody would buy it. Under this filter you see options
 where other people see one road. Positions that a committed person cannot even parse arrive intact
 and comparable. That is a genuine capacity and most people do not have it.

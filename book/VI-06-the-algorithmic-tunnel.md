@@ -335,6 +335,10 @@ for a structure, because the structure was never the switch.
 
 ### Card: THE ALGORITHMIC RENDER
 
+**ON RECORD:** Collected: the feeds, which are live, and experiments that switched users out of them
+and into them at random. What being inside one does to a person's attitudes is not settled: the two
+studies that switched it on disagree.
+
 **Era:** roughly 2009 to now, still running — **the only render in this book that can be tested
 from inside**, because it is live and people can be randomized into and out of it. Every prior
 chapter reached its era through convergence across independent routes, because 1200 CE cannot be

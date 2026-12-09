@@ -134,14 +134,14 @@ interesting than the defect.** The census card's COMPLEMENTS line exists to name
 that sees what this one cannot* — that is the law in `IV.1` and it is what licenses the card's
 central move. Partway through Book VI the field kept its name and quietly began reporting something
 else: what the position itself renders superbly. True, useful, and the wrong content for that slot.
-**18 of the 43 cards that carry the field ran under the wrong meaning**,[^2] from `VI.4` to the end
-of the volume, and `VIII.2` diagnosed it against its own card, in the chapter whose subject is exactly
-that error. **All eighteen are repaired here.** What stays open is what the episode exposed and a
-rewrite does not close: the law was on the page from `IV.1`, it was violated for eighteen consecutive
-cards, and **nothing in the project noticed until an outside reader compared the field's stated job
-against its delivered content.** A rule the author holds and nothing checks is not a guard. That
-condition is not specific to this field, and the volume does not claim to have found the other places
-it obtains.
+**18 of the 43 cards that carried the field when this was written ran under the wrong meaning**,[^2]
+from `VI.4` to the end of the volume, and `VIII.2` diagnosed it against its own card, in the chapter
+whose subject is exactly that error. **All eighteen are repaired here.** What stays open is what the
+episode exposed and a rewrite does not close: the law was on the page from `IV.1`, it was violated
+for eighteen consecutive cards, and **nothing in the project noticed until an outside reader
+compared the field's stated job against its delivered content.** A rule the author holds and nothing
+checks is not a guard. That condition is not specific to this field, and the volume does not claim
+to have found the other places it obtains.
 
 **And the fix installed a cost the first version did not have.** `IV.1` now concedes that the law
 delivers *existence* and the card needs *reachability*, which means the atlas admits it produces a
@@ -226,12 +226,15 @@ denominator from the sentence above it — *44* against *43* — and the mismatc
 slip: each number had a working count behind it.** One counted cards, the other counted the fields
 inside them, and the first was short. It treated a card as ending a fixed number of lines after it
 began, and when a card ran longer it looked further on and absorbed whatever it found there —
-guarded by a test for the label that opens the *later* form of the card, so on every card in the
+guarded by a test for the label that opened the *later* form of the card, so on every card in the
 earlier form the guard could not fire. `IV.5` prints three cards; that count reported two, the
-second of them missing two lines it plainly has. **A measure that reads a second card as the tail
-of the first** — inside the very episode whose subject is a field that kept its name and changed
-what it held. Both counts were repaired the day this was written and now agree at 43, chapter by
-chapter, which is why the figure appears twice on this page and is the same figure twice.
+second of them missing two lines it plainly has. **A measure that reads a second card as the tail of
+the first** — inside the very episode whose subject is a field that kept its name and changed what
+it held. Both counts were repaired the day this was written and now agree at 43, chapter by chapter,
+which is why the figure appears twice on this page and is the same figure twice. That count is of
+the volume as it then stood. Counted again by title line, the volume now holds 55 cards that carry
+the field, the same 18 from `VI.4` on and 37 before it, and with `IV.10`'s two that is 55 fields in
+57 cards.
 
 [^3]: ⚠ This section is deliberately not a summary, and the reason is `VIII.7`'s: a summary at the end
 of a book about a live ground performs exactly the closure the chapter above argues is impossible. The

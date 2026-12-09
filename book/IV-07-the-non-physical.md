@@ -80,9 +80,9 @@ It is not free here. **This is the first chapter where the standing bias of the 
 something the reader wants to be true**, and in one section with something the reader may need to be
 true. A bias that pays is a different instrument from a bias that does not, even when it is the same
 bias, pointed the same way, with the same justification behind it. The justification does not change
-and the reliability does. The principle stays — it was argued for on the record and this chapter is
-not the place to quietly withdraw it because it has become convenient — but from here on it is a
-declared interest and not just a declared method.
+and the reliability does. The principle stays — it was argued for openly and this chapter is not the
+place to quietly withdraw it because it has become convenient — but from here on it is a declared
+interest and not just a declared method.
 
 ---
 

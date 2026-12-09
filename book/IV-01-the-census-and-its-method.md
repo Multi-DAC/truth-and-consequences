@@ -39,20 +39,43 @@ A policy has a mechanism, and the sixth line is where the policy is written down
 Take the lines one at a time, because each of them is doing something the others cannot.
 
 **ON RECORD** comes first, and it is the one line that is not about the position. It says what the
-record holds on whether the position is there at all. [[OWED: ancestor for ON RECORD]] It uses four
-ordinary grades. *Collected*: the thing itself is held, or anyone who doubts it can go to it and
-look. *Witnessed*: someone who saw it gave an account, and the line says, as far as the record
-allows, how many saw it, how soon it was set down, whether the witnesses were recorded apart, and
-through how many voices it reaches us. *Reported*: accounts of it are on record, and the card does
-not rest on any one witness's own account. *Searched for and not found*: someone looked, with the
-methods that find such a thing, and found nothing. Where an instrument has recorded it, or failed
-to, the line says so, and a card whose record stands at different grades in different parts carries
-more than one grade and says which part stands where. The rest of the card is held at the grade this
-line gives. Under a line that says *reported*, the five lines after it describe the position as
-reported. They do not describe it faintly, and they do not need to, because the doubt has a line of
-its own. The thermostat's line, at the head of its card above, is one word: *Collected.* Without the
-line the census would have no way to write down that there may be nobody here, and IV.11 gives the
-argument.
+record holds on whether the position is there at all. Its ancestor is Herodotus, who marked as he
+went what in his history rested on his own sight, judgment and inquiry, and what on what he had
+heard, and who wrote down the rule this line keeps: his business was "to set down that which is told
+me", but not to believe all of it, and he asked that this "hold good for the whole of my
+history".[^4] It uses four ordinary grades. *Collected*: the thing itself is held, or anyone who
+doubts it can go to it and look. *Witnessed*: someone who saw it gave an account, and the line says,
+as far as the record allows, how many saw it, how soon it was set down, whether the witnesses were
+recorded apart, and through how many voices it reaches us. *Reported*: accounts of it are on record,
+and the card does not rest on any one witness's own account. *Searched for and not found*: someone
+looked, with the methods that find such a thing, and found nothing. Where an instrument has recorded
+it, or failed to, the line says so, and a card whose record stands at different grades in different
+parts carries more than one grade and says which part stands where. The rest of the card is held at
+the grade this line gives. Under a line that says *reported*, the five lines after it describe the
+position as reported. They do not describe it faintly, and they do not need to, because the doubt
+has a line of its own. The thermostat's line, at the head of its card above, is one word:
+*Collected.* Without the line the census would have no way to write down that there may be nobody
+here, and IV.11 gives the argument.
+
+He got the main thing right. He put the grade on the page, beside a report or at the head of a run
+of them, where a reader can weigh it, and a report he doubted he still set down whole, with the
+doubt beside it, which is what this line does for a card. He went to look where looking was
+possible: he heard of a temple of Heracles at Tyre and sailed there to see it. And he counted
+voices: even Aristeas, he says, did not claim to have gone beyond the Issedones, and spoke of what
+lay northward by hearsay, from what the Issedones had told him. What he did not have is most of this
+line. His marks are mostly his own access, what he saw and what he heard, where this line says what
+the record holds. He counts judgment as a source beside sight and inquiry, and the line has no grade
+for judgment. Of the four clauses a witnessed grade carries, he has the first and the last here and
+there. And his not-found is a witness not found, not a search for the thing with the methods that
+would find it.[^5] All four clauses, and a grade for absence, are older than this book in the law.
+It establishes no matter at the mouth of one witness, only "at the mouth of two witnesses, or at the
+mouth of three"; it puts witnesses out of the room so that they cannot hear each other; it lets a
+witness who can no longer recall a matter well read in a record they made while it was fresh; it
+lets in a report inside a report only if each part passes on its own; and it lets in, past the rule
+against hearsay, testimony that a diligent search found no record, where a public office regularly
+kept records of that kind, to prove that the matter did not occur.[^6] But the law grades in order
+to admit or exclude, and the census, as this chapter goes on to say, has no gate at its door. The
+line takes the law's clauses and leaves its gate.
 
 **SEES** is not perception and it is not opinion. It is the list of differences a position can
 register at all. The thermostat sees one. A photodiode sees one. You see a great many, and you have
@@ -94,7 +117,7 @@ that the difference is visible on the first page of the atlas: it is the weak fo
 after it is the strong one — with a single exception, which is this same card again. At `IV.6` the
 thermostat returns with its designer subtracted, and its complement line there reads *Unchanged*,
 because what covers a gap does not depend on who named the gap. The weak form is carried at both
-sites deliberately, and they are the only two. **Of the forty-six cards that carry this field
+sites deliberately, and they are the only two. **Of the fifty-five cards that carry this field
 across the whole volume, two decline to name a complement you could reach, and both of them are the
 thermostat.** The rest answer with somebody or something you could go to, or say on their own face
 why they cannot — which is the next thing that has to be admitted.
@@ -337,3 +360,33 @@ conclusion on the report itself, then the grade becomes "read in the original"]]
 
 [^3]: [[OWED: a controls reference for the on/off thermostat's differential: it switches on at one
 setting and off at another a little above it, so its switch carries which way it last went]]
+
+[^4]: Herodotus, *Histories*, translated by A. D. Godley, Loeb Classical Library, vol. 3 (London:
+William Heinemann; Cambridge, Mass.: Harvard University Press, 1938; first printed 1922), 7.152.3.
+Godley's "none at all" is stronger than the Greek, *ou pantapasi*, "not altogether"
+(Liddell–Scott–Jones, s.v. παντάπασι, which takes this passage as "altogether, wholly"). The marks
+of sight, judgment and inquiry, and the turn to "that which I have heard": 2.99.1, and again at
+2.147.1, in vol. 1 (Cambridge, Mass.: Harvard University Press; London: William Heinemann, 1975;
+first printed 1920, revised 1926). Read in translation (Godley), with the Greek of the same edition
+at 2.99 and 7.152.
+
+[^5]: Herodotus, *Histories*, translated by A. D. Godley, Loeb Classical Library: Tyre, 2.44.1, in
+vol. 1 (as in note 4); Aristeas and the Issedones, 4.16.1, and the sea beyond Europe, 3.115.2, "nor
+for all my diligence have I been able to learn from one who has seen it that there is a sea beyond
+Europe", in vol. 2 (London: William Heinemann; New York: G. P. Putnam's Sons, 1928; first printed
+1921); Dicaeus's tale, 8.65.6, "and Demaratus and others (he said) could prove it true", in vol. 4
+(London: William Heinemann; New York: G. P. Putnam's Sons, 1930; first printed 1925). Read in
+translation (Godley).
+
+[^6]: Deuteronomy 19:15, and 17:6. The witnesses put apart: the History of Susanna 51-52, in the
+Apocrypha, where Daniel says of the two elders, "Put these two aside one far from another, and I
+will examine them". The United States *Federal Rules of Evidence*: rule 615(a), witnesses excluded
+"so that they cannot hear other witnesses' testimony"; 803(5), a record "made or adopted by the
+witness when the matter was fresh in the witness's memory", where the witness now cannot recall it
+well enough to testify fully; 805, hearsay within hearsay, not excluded "if each part of the
+combined statements conforms with an exception to the rule"; 803(10), "a diligent search failed to
+disclose a public record or statement", not excluded by the rule against hearsay when offered to
+prove that "a matter did not occur or exist, if a public office regularly kept a record or statement
+for a matter of that kind"; 802, "Hearsay is not admissible unless" a rule provides otherwise. The
+Federal Rules: read in the original. Deuteronomy and Susanna: read in translation (King James
+Version).

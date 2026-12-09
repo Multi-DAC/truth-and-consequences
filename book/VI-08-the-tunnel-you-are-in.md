@@ -303,6 +303,10 @@ Mannheim's stratum with your name in it.
 
 **THE INSTRUMENTED PRESENT — the render this sentence is being read in.**
 
+**ON RECORD:** Collected: its instruments and their numbers, which anyone can check. That the reader
+is inside it is this card's claim. By this chapter's account no one can see their own tunnel, and
+evidence left in it can be read by someone standing elsewhere.
+
 **SEES:** **scale, checked**, and it is real or nobody would be in it. True statements about
 millions of people, verifiable in seconds, available to anyone. No prior stack in this book could be
 right about that much, and the ones that tried were making it up.

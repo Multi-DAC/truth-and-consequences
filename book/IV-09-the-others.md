@@ -12,12 +12,12 @@ same terms. They are the visitors seen with craft, by pilots and by people on th
 that one reading finds behind both the visitors and the fairies, in each century's costume; the
 large animals seen often and never collected; the neighbours of scripture and of the Celtic
 countryside; and the lights. Each card is filled from its witnesses' reports, as the god card is
-filled from its traditions'. Each opens with its ON RECORD line, as every card in the census has
-since the thermostat's, and the rest of the card is held at the grade that line gives. Most of these
-records are testimony, so "witnessed" carries four clauses here, as far as the record allows: how
-many saw it, how soon it was set down, whether the witnesses were recorded apart, and through how
-many voices it reaches us. Some of these records are thin and some are not, and each first line says
-how much its record holds.
+filled from its traditions'. Each opens with its ON RECORD line, as every card the census issued
+before them has since the thermostat's, and the rest of the card is held at the grade that line
+gives. Most of these records are testimony, so "witnessed" carries four clauses here, as far as the
+record allows: how many saw it, how soon it was set down, whether the witnesses were recorded apart,
+and through how many voices it reaches us. Some of these records are thin and some are not, and each
+first line says how much its record holds.
 
 ---
 

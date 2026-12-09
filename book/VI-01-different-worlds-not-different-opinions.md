@@ -72,22 +72,26 @@ are we to judge.* That is relativism, it is the cheapest possible destination fo
 this book does not go there. The distance between where we are and where that reader has gone can be
 made exact, and the instrument that makes it exact is the census card from Book IV.
 
-A card has six lines here. Five of them are the census card unchanged — what a position sees, what
-it structurally cannot see, what stands beside it and sees the missing thing, where its competence
-stops, and what a navigator should do about it. **The sixth belongs to this book and not to the
-census, and it is the one that earns the chapter: what the render *does* that makes the missing
-thing missing.** A being's null space is a limit. A render's is manufactured, and the manufacturing
-has a name. Every card in Book VI carries all six. Relativism cannot write line two. If every render is simply *another valid world*, then
-nothing is invisible from inside it — there is only what that world contains, and no vantage from
-which the absence could be named. **A null space is a claim that a position is wrong about something
-specific, and it is the difference between saying two people inhabit different worlds and saying
-their worlds are equally good.**
+A card has six lines here, under a line that says what the record holds. Five of them are the census
+card unchanged — what a position sees, what it structurally cannot see, what stands beside it and
+sees the missing thing, where its competence stops, and what a navigator should do about it. **The
+sixth belongs to this book and not to the census, and it is the one that earns the chapter: what the
+render *does* that makes the missing thing missing.** A being's null space is a limit. A render's is
+manufactured, and the manufacturing has a name. Every card in Book VI carries all six. Relativism
+cannot write line two. If every render is simply *another valid world*, then nothing is invisible
+from inside it — there is only what that world contains, and no vantage from which the absence could
+be named. **A null space is a claim that a position is wrong about something specific, and it is the
+difference between saying two people inhabit different worlds and saying their worlds are equally
+good.**
 
 So the card gets printed, and it gets printed for the reader's own structure rather than for a safely
 distant one, because a card written about somebody else is an accusation and a card written about
 yourself is an instrument.
 
 > **THE MENTAL-RATIONAL STRUCTURE**
+> **ON RECORD:** Collected: experiment, law, and the apparatus that made this sentence
+> transmissible, for which its way of seeing is the condition of possibility. That it is ours is
+> this chapter's claim, on its account of Gebser's sequence.
 > **SEES:** Quantity, mechanism, and repetition. Anything that can be held still, measured, taken
 > apart, and made to happen again. It sees a world of objects standing at a distance from an
 > observer who is not part of what he observes — which is the condition of possibility for
@@ -116,9 +120,10 @@ yourself is an instrument.
 > inside it and carries its narrowing. That is not a disclaimer. It is the first practical fact of
 > the chapter, and it is what makes the next seven chapters necessary rather than decorative.
 
-Read line two again. That is a structure being told, in public, what it is blind to. Relativism
-cannot produce that sentence, and neither can triumphalism. It is the specific thing this framework
-buys, and it costs the comfort of thinking that our era is the one that finally got its eyes open.
+Read the null space again. That is a structure being told, in public, what it is blind to.
+Relativism cannot produce that sentence, and neither can triumphalism. It is the specific thing this
+framework buys, and it costs the comfort of thinking that our era is the one that finally got its
+eyes open.
 
 ---
 
@@ -163,13 +168,12 @@ acting on a likeness to act on the thing is not making a mistake about a rationa
 He is operating a differently-grained aperture in which the boundary that would make it a mistake
 has not been installed.
 
-And the discipline on that decode is exact, so it goes on the record here where the book first uses
-it: **it explains the magical worldview through the framework — same construction, different grain
-— without endorsing sympathetic causation as a fact about the shared physical world.** Held as
-phenomenology, it is solid. It is what V.1 means by *magic works on the render*. Pushed one inch past that, into *therefore
-magic works on the shared physical world*, it is the credulity trap this entire book was built to
-avoid. The line is drawn here, in the open, and Book
-VI.3 and V.7 are both held to it.
+And the discipline on that decode is exact, so it is stated here, where the book first uses it: **it
+explains the magical worldview through the framework — same construction, different grain — without
+endorsing sympathetic causation as a fact about the shared physical world.** Held as phenomenology,
+it is solid. It is what V.1 means by *magic works on the render*. Pushed one inch past that, into
+*therefore magic works on the shared physical world*, it is the credulity trap this entire book was
+built to avoid. The line is drawn here, in the open, and Book VI.3 and V.7 are both held to it.
 
 ---
 

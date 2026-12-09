@@ -201,6 +201,7 @@ almost every reader of this chapter occupies without noticing: the render in whi
 by default, a symptom.
 
 > **THE CLINICAL RENDER OF THE VOICE**
+> **ON RECORD:** Collected: its clinics, its classifications and its treatments, in use now.
 > **SEES:** Distress, and its causes and its treatments. It sees that voice-hearing co-occurs with
 > suffering, disorganisation and danger; that some of it responds to medication; that the people
 > living it are frequently in serious trouble and were, for most of history, treated appallingly.

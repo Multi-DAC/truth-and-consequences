@@ -143,10 +143,10 @@ Take *pneuma*. Or *spiritus*, or Hebrew *ruach*: each of them means breath, and 
 The modern reading of this is automatic — one literal meaning, *breath*, plus a set of metaphorical
 extensions built out from it by poets and priests. Barfield went looking for the evidence of that
 process and reported that **it is not there.** There is no stratum in which the word means only
-breath. There is no moment of extension. What the record shows, as far back as it reaches, is a
-single undivided meaning that **later split**, and the splitting runs in one direction throughout:
-from unity toward multiplicity, from a meaning that would now require several words toward the
-several words.
+breath. There is no moment of extension. What the words show, as far back as they can be followed,
+is a single undivided meaning that **later split**, and the splitting runs in one direction
+throughout: from unity toward multiplicity, from a meaning that would now require several words
+toward the several words.
 
 Which inverts the standard account of metaphor entirely. A metaphor is not a poet noticing a
 likeness between two separate things and yoking them. **A metaphor is a fossil** — the visible
@@ -283,6 +283,8 @@ The card gets printed for our own structure, as it was in VI.2 and for the same 
 about somebody else's render is an accusation, and a card about your own is an instrument.
 
 > **THE DISENCHANTED RENDER**
+> **ON RECORD:** Collected: its name, *die Entzauberung der Welt*, given by Weber in 1917, when by
+> this chapter's account the condition was already complete.
 > **SEES:** Mechanism, at a depth and a resolution no other render has approached. Causal
 > structure, quantity, prediction, control, and — crucially — its own errors, which it corrects
 > faster than any apparatus in history. It sees that correspondence doctrine gets the tides right

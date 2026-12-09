@@ -9,10 +9,10 @@ So this book was built to forbid things. Every claim in it says what grade of gr
 Most chapters carry a defeat condition. The instruments print their own limits, including the ones
 that make the book look worse.
 
-**Its status is: released, and re-released as it changes.** Not a first edition awaiting a corrected
-second. A live document with dated states, because the alternative — freeze it and let the errors
-harden into authority — is the exact failure the whole apparatus exists to prevent. `C.2` says why
-that is forced rather than chosen.
+**Its status is: released, and re-released as it changes.** This is its second edition, and it is
+not a final one. Each edition is a dated state of a live document, because the alternative — freeze
+it and let the errors harden into authority — is the exact failure the whole apparatus exists to
+prevent. `C.2` says why that is forced rather than chosen.
 
 ---
 

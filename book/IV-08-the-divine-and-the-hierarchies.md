@@ -307,10 +307,11 @@ agreement: the evidence for the entity is your suffering, resistance to the diag
 entity's work, and there is no observation that comes out the other way. A bias toward attribution,
 applied here, is not a mild epistemic preference. It is the input to the worst thing on the list.
 
-The census does not withdraw the principle, because it was argued for on the record and withdrawing
-it the first time it becomes expensive would mean it was never a principle. It does two other things
-instead. It states, here, that this is the entry where the declared interest actually bites. And it does what the principle's weighing asks: it raises what it demands of this card specifically,
-on the grounds that the cost of a false positive is not symmetric with the cost of a false negative
+The census does not withdraw the principle, because it was argued for openly and withdrawing it the
+first time it becomes expensive would mean it was never a principle. It does two other things
+instead. It states, here, that this is the entry where the declared interest actually bites. And it
+does what the principle's weighing asks: it raises what it demands of this card specifically, on the
+grounds that the cost of a false positive is not symmetric with the cost of a false negative
 anywhere else in this atlas.
 
 > **AN ADVERSARY**
@@ -359,9 +360,9 @@ otherwise, and the tradition is explicit that this is what distinguishes them fr
 and European *fae*: beautiful, dangerous, generous, lethal, in no fixed order. Japanese *yōkai*,
 which range from the numinous to the comic and resist sorting so thoroughly that the resistance is
 their most-noted feature. West African and Native American tricksters.[^9] The cross-cultural
-convergence is the strongest in this entire tier — every tradition on record reports morally
-ambiguous non-humans, and reports them as ordinary rather than exceptional [[OWED: a source for "every
-tradition on record"; the four populations named are given by doctrine, not read]].
+convergence is the strongest in this entire tier — every documented tradition reports morally
+ambiguous non-humans, and reports them as ordinary rather than exceptional [[OWED: a source for
+"every documented tradition"; the four populations named are given by doctrine, not read]].
 
 **And as evidence of what these entities will do, that convergence is the least useful thing in the chapter, for a reason that is worth being
 precise about.**

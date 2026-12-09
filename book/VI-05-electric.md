@@ -146,9 +146,9 @@ the present from the assumption that a shared render is the normal condition and
 deviation has it precisely backwards: the fragmentation is the historical norm and the scarcity
 was the anomaly, and it lasted about as long as one working life.
 
-This matters for Book VII, so it goes on the record here. Almost every account of what has happened
-to public discourse in the last twenty years is written as a story of *loss* — we had one world and
-it broke. The history above says: the number of available renders collapsed for an unusually short time,
+This matters for Book VII, so it is stated here. Almost every account of what has happened to public
+discourse in the last twenty years is written as a story of *loss* — we had one world and it broke.
+The history above says: the number of available renders collapsed for an unusually short time,
 inside a much longer history of plurality, and it closed. Those are different diagnoses and they
 recommend different things.
 
@@ -281,6 +281,11 @@ That is VI.6.
 ---
 
 ### CENSUS CARD — THE BROADCAST RENDER
+
+**ON RECORD:** Reported: its ratings, through the histories cited here, which give one hour's.
+[[OWED: a source for its schedules]] The most-cited demonstration of its power over what people
+believe, the *War of the Worlds* panic of 1938, was searched for, in the hospitals and on the roads,
+and not found, by the accounts this chapter cites, and this card does not rest on it.
 
 **Whose:** the industrialized world, roughly 1920 to 1990, at its narrowest c. 1950–1980. Recent
 enough that most living adults were formed inside it; over recently enough to be looked at from

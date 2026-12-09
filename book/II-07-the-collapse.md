@@ -129,7 +129,7 @@ reaching into physics from outside it and forcing a result. This account makes t
 needs it to be utterly ordinary, one grade among all the others, doing nothing that a photon does
 not also do.
 
-And his version failed, on the record, by his own hand. In a 1982 lecture he said his earlier view
+And his version failed, in public, by his own hand. In a 1982 lecture he said his earlier view
 should be criticised as solipsism. In 1984 he wrote that he had been argued out of it by Dieter
 Zeh's 1970 work on decoherence — the demonstration that a system's several live outcomes, once they
 leak into its surroundings, stop having any effect on one another, continuously, everywhere, with

@@ -125,12 +125,12 @@ itself from the answers that were earned. A human null space is not shaped like 
 shaped like a **finished picture** — and that is worse than a hole in exactly one respect, which
 is the only respect that matters for an atlas: a hole can be noticed.
 
-This is a third thing about null spaces and the first two are already on the record. Book II
+This is a third thing about null spaces and the first two have already been said. Book II
 established that a blindness is the shape of a position rather than damage to it, and that some
-blindnesses are installed on a schedule and could have been installed otherwise. Neither of those
-is this. This is what the blindness *is like from inside at this grade*, and the answer is: it is
-not like anything. It is like a room with nothing missing from it, in which you are also being
-handed reasons.
+blindnesses are installed on a schedule and could have been installed otherwise. Neither of those is
+this. This is what the blindness *is like from inside at this grade*, and the answer is: it is not
+like anything. It is like a room with nothing missing from it, in which you are also being handed
+reasons.
 
 And the last turn, which is the one that closes the door: **this is the first entry in the census
 that knows.** You are, at this moment, holding a description of the mechanism. It has changed
