@@ -110,7 +110,7 @@ theatre. The collective being's perspective supersedes the individual ones and g
 no member can reach alone. This is not a poetic way of saying that groups are motivating. It is the
 mechanism by which a congregation, a march, a drum circle and an operating room all report the same
 structural experience under wildly different accounts of it. And the risk is symmetrical and gets
-mentioned less: group focusing is exactly as real as group expansion, and the mob, the cult and the
+mentioned less: group closing is exactly as real as group expansion, and the mob, the cult and the
 panic are the same machine running the other way.
 
 **Class VII — Macroscopic quantum.** Theoretical. Movement that would exploit quantum coherence at the
@@ -159,7 +159,7 @@ is zero-sum *for you*. What you attend to costs what you do not. There is no con
 life in which you attend to everything that deserves it, and every hour of practice is therefore
 purchased from something, and a practice chapter that does not say so is selling.
 
-**Focusing creates topology.** When attention narrows — through fear, obsession, devotion, necessity
+**It creates topology.** When attention narrows — through fear, obsession, devotion, necessity
 — it cuts channels: deep, narrow canyons in the landscape. Those channels are how expertise happens,
 how devotion happens, how the survivor perceives danger with a precision nobody else has. They are
 real capability. And they constrain lateral movement in exact proportion to the depth they grant.
@@ -201,7 +201,7 @@ what the data looks like from the only seat you have.
 
 Three consequences, all of them practical.
 
-**The first: the manifestation reading fails on its own terms, before it fails on ours.** Focused
+**The first: the manifestation reading fails on its own terms, before it fails on ours.** Tight
 attention — wanting hard, gripping, checking whether it has arrived yet — is the operation that cuts
 a narrow channel. That is the third of the four, and it is the mechanism of expertise; applied to an
 outcome it is the mechanism by which the outcome recedes, because what you have built is a deep
@@ -292,7 +292,7 @@ permits focal modulation of a structure six to eight centimetres deep with only 
 the cortex above it. The consequence for navigation is that the frequency band, the target, the depth and the
 duration are separately specifiable. Suppress alpha at the posterior cingulate and the enforcement
 mechanism of the filter relaxes — neural entropy up, self-referential processing down, more
-accessible. Enhance it and the filter tightens: more focus, firmer sense of self, less
+accessible. Enhance it and the filter tightens: narrower attention, firmer sense of self, less
 accessible. Theta reaches memory and spaciousness; gamma reaches binding. **No other class can move
 one of those and hold the rest still.** Class IV opens everything; Class I changes only the aim. This
 one is the first dial in a room that previously contained a single switch. Three footings sit in

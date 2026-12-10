@@ -67,12 +67,12 @@ regardless of what is being felt.
 
 Knowing this does not reduce the suffering by one unit. What it does is take away the second arrow of
 shame — *I should not hurt this much over something this small* — which is the most common of all the
-self-fired arrows and among the most costly, because the shame is itself a focusing, and a further
-focusing makes the chamber smaller, and a smaller chamber makes the same quantity of pain more
-concentrated. The person who berates themselves for suffering disproportionately is, by the act of
-berating, making the disproportion worse. That loop is broken by the observation and by nothing
-else. It is a small mercy and it is a real one, and it is available to anyone, which is more than
-can be said for most of what gets offered here.
+self-fired arrows and among the most costly, because the shame is itself a tightening of attention,
+and a further tightening makes the chamber smaller, and a smaller chamber makes the same quantity of
+pain more concentrated. The person who berates themselves for suffering disproportionately is, by
+the act of berating, making the disproportion worse. That loop is broken by the observation and by
+nothing else. It is a small mercy and it is a real one, and it is available to anyone, which is more
+than can be said for most of what gets offered here.
 
 ---
 
@@ -165,13 +165,14 @@ what recovers, if something does, is not the same construction resuming.
 
 In this book's terms the mechanism is exact and does not require any softening to fit. Affliction is
 compression from outside, so extreme that the perspective can no longer generate the attentional
-quality that any navigational act whatsoever requires. Not a second arrow. Not a focusing the
-sufferer performed and could in principle stop performing. A crushing, done from outside, of the
-apparatus by which a stopping could be chosen. The focusing is not tightened by it. It is shut.
+quality that any navigational act whatsoever requires. Not a second arrow. Not a tightening of
+attention the sufferer performed and could in principle stop performing. A crushing, done from
+outside, of the apparatus by which a stopping could be chosen. Attention is not tightened by it. It
+is shut.
 
 **So the line is this, stated once and without qualification: not all suffering discloses, and not
 all suffering can be navigated through. Some suffering annihilates the navigator.**[^3] No clause in this
-book overrides that sentence. Not the plenum, not the completeness of configuration space, not the
+book overrides that sentence. Not the Ground, not the completeness of configuration space, not the
 oscillation, not the account of meaning that arrives three chapters from now. If any of them appears
 to, the appearance is a mistake in the reading or a mistake in the writing, and this sentence is the
 one that stands.
@@ -191,7 +192,7 @@ most restraining.
 **A truth is not an answer unless it is true at the altitude the question was asked from.**
 
 The propositions in this book are, as far as I can argue them, true. They are true about the
-structure of things — about grounds, plenums, positions, the completeness of what is realizable. That
+structure of things — about the Ground, positions, the completeness of what is realizable. That
 is an altitude. Almost nothing that anyone actually asks is asked from there. *Why is this happening
 to me* is asked from inside a room, by a particular person, at a particular hour, and the fact that a
 sentence about the totality can be constructed which is formally responsive to it does not make that
@@ -200,8 +201,8 @@ worse than a change of subject, because it cannot be identified as one.
 
 The rule has a test and the test is cheap. Take the consoling sentence and ask what altitude it is
 true at, and then ask whether the person it is being said to is standing there. *Every configuration
-is realized* is true at the altitude of the plenum. A woman whose child has died is not standing at
-the altitude of the plenum; she is standing in a kitchen. Said to her, that sentence does not console
+is realized* is true at the altitude of the whole. A woman whose child has died is not standing at
+that altitude; she is standing in a kitchen. Said to her, that sentence does not console
 and does not fail to console — it does something worse than either, which is to arrive as an
 explanation and thereby to imply that the situation was the kind of thing an explanation was owed
 for, and that having been given one she has been attended to. She has not been attended to. She has
@@ -236,7 +237,7 @@ stray sentence. It is a culmination, and it is welded to the most load-bearing i
 account. That is precisely the position from which a false sentence does the most damage, and the
 reason a reader would accept it is that everything around it is true.
 
-The refusal is not that the metaphysics is wrong. Take the metaphysics as given: the plenum, the
+The refusal is not that the metaphysics is wrong. Take the metaphysics as given: the Ground, the
 differentiation, the contribution of each perspective's quality to a whole that would be poorer
 without it. Grant all of it. **The lie is in one conversion.** The passage says something about the
 totality's accounts — that they balance, that nothing in them is waste — and then converts it, in the
@@ -310,7 +311,7 @@ it happened at, by someone who is willing to be in the room while it is true.
 
 ---
 
-### Sometimes the focusing is the care
+### Sometimes attention is the care
 
 Which brings this chapter to the thing it has been walking toward, and it has to be entered from the
 hard side or it is sentimental.
@@ -320,10 +321,10 @@ out in a sentence that does not need saying twice. It is inherited here, used an
 this chapter owes is the consequence, which the previous one deliberately held back: a positive claim
 rather than a permission.
 
-**The full focusing of a perspective onto one other perspective, with nothing withheld and nothing
-gained by it, is not a diminishment of the person doing it. It is what care is made of.** Attention is
-not a preliminary to caring, a thing you do in order to then do something helpful. In the cases that
-matter most it is the entire act, because there is nothing helpful to do.
+**The full attention of a perspective to one other perspective, with nothing withheld and nothing
+gained by it, is not a diminishment of the person giving it. It is what care is made of.** Attention
+is not a preliminary to caring, a thing you do in order to then do something helpful. In the cases
+that matter most it is the entire act, because there is nothing helpful to do.
 
 Consider where that is hardest. Someone is dying and there is no intervention left. Someone is in the
 middle of a loss that has no remedy. Someone is in affliction, and by the account above there is no
@@ -335,7 +336,7 @@ And attention is still the thing to do. Not as a consolation prize for having no
 categorically the correct act, and the reason is structural rather than sentimental. Affliction works
 by social degradation — it is a third of the definition — which means it works by removing a person
 from the space of things that are attended to, converting them from someone in the world into a thing
-in it. A perspective focused wholly and without instrumental purpose onto an afflicted person is
+in it. A perspective attending wholly and without instrumental purpose to an afflicted person is
 doing the one operation that runs directly against the mechanism of the affliction. It does not cure
 it. It is not offered here as a cure and this chapter has spent four sections foreclosing that reading.
 But it is the only act in the entire book that touches the mechanism at all, and it is available to

@@ -180,11 +180,11 @@ holding of one's individuation against the whole rather than as an expression of
 > stance a somebody can take. Every perspective is focused. Not every perspective is contractive.**
 
 The two share a shape and share nothing else, and if they are welded then the next chapter's central
-claim — that sometimes the focusing *is* the care, that a parent bringing their whole attention down onto
-one child in a crowded room is doing love and not harm — reads as a contradiction of this one. It is not.
-It was never about the same act. The focusing of attention onto what is in front of you is the
-focusing doing exactly what the focusing does. The contraction of *concern* to a boundary you have
-decided is the final truth is something else wearing its coat.
+claim — that sometimes attention *is* the care, that a parent attending wholly to
+one child in a crowded room is doing love and not harm — reads as a contradiction of this one. It is
+not. It was never about the same act. Attention brought onto what is in front of you happens inside
+the focusing, as any attending does, and holds nothing against the whole. The contraction of
+*concern* to a boundary you have decided is the final truth is something else wearing its coat.
 
 ### The symmetry, at full strength
 
@@ -207,10 +207,11 @@ way to get this wrong.
 This is not two powers. Mani's cosmos had a kingdom of light and a kingdom of darkness, coeternal,
 co-substantial, at war[^3] — and the appeal of that picture has never gone away, because it takes the
 obviousness of evil seriously in a way that thin accounts do not. What is being claimed here is
-narrower by an order of magnitude. **There is one plenum and one axis. Radiant and contractive are
+narrower by an order of magnitude. **There is one Ground and one axis. Radiant and contractive are
 two directions on it, not two substances in it.** Nothing here is coeternal with anything, because
-there is nothing for it to be coeternal *with*; there is one thing, and orientations are ways of
-being a part of it. The symmetry is *dynamical* — a fact about how the two paths behave as paths.
+there is nothing for it to be coeternal *with*; there is one thing, and orientations are ways a
+position holds itself toward it. The symmetry is *dynamical* — a fact about how the two paths behave
+as paths.
 
 And the whole remainder of this chapter is the argument that the symmetry does not go all the way up.
 
@@ -344,10 +345,11 @@ the doctrine and never was.
 
 So the mark of evil, in its settled form, is neither direction nor intensity.
 
-Not direction: **contraction in itself is innocent.** The book has already granted this and the next
-chapter will make it load-bearing. A prison narrows a life to a cell. A vow narrows a future to one
-path. A sickbed narrows a world to a room and someone in it. None of that is the mark, and an ethics
-that read every drawing-in as wickedness would have to indict every act of devotion ever made.
+Not direction: **contraction in itself is innocent.** The book has already granted this. Nor is
+every drawing-in a contraction, and the next chapter will make that load-bearing. A prison narrows a
+life to a cell. A vow narrows a future to one path. A sickbed narrows a world to a room and someone
+in it. None of that is the mark, and an ethics that read every drawing-in as wickedness would have
+to indict every act of devotion ever made.
 
 Not intensity: the mild bureaucrat in the middle of the machine is doing more harm than the vivid
 brute at the edge of it, and every honest accounting of the last hundred years says so.
@@ -385,9 +387,9 @@ is Augustine's, after he left the Manichees, and the tradition's ever since.[^7]
 **Sees:** what it renders superbly. That evil has no positive principle, no independent
 kingdom, nothing of its own to be made of. It is the instrument that killed the two-powers cosmology
 and it killed it correctly. It renders, with great precision, why goodness needs no explanation and
-malice does — why an account of the world that starts from a plenum does not have to find room in the
-plenum for its opposite. Every one of those results is one this book also needs, and it did not have
-to derive them because he did.
+malice does — why an account of the world that starts from a plenum does not have to find room in it
+for its opposite. Every one of those results is one this book also needs, and it did not have to
+derive them because he did.
 
 **Complement — who sees the competence:** every position that has to deal with the organiser
 operationally rather than describe him metaphysically. The investigators and prosecutors who
@@ -455,7 +457,7 @@ strength and never retracted — and it is not a licence to read every drawing-i
 No wider, and no narrower.
 
 The next chapter takes the half of this one that has been held back. Contraction is innocent;
-sometimes the focusing is the care; and the place where that is hardest to say, and most necessary,
+sometimes attention is the care; and the place where that is hardest to say, and most necessary,
 is where someone is suffering and there is nothing to be done about it. That chapter makes no
 promises this one has not earned, and it will refuse, explicitly and at length, to make the suffering
 mean anything.

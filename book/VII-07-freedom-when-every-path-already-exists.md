@@ -349,7 +349,7 @@ them are permanent and one of them is worse than it first appears.
 
 There is no point in the account at which something that was not, comes to be, because of you. This
 is not a limitation on human beings; it is what a totality is, and the Ground is under the same
-constraint. Whatever you make today already existed as a configuration. You did not bring it into
+constraint. Whatever you make today is in the Ground as a configuration. You did not bring it into
 being. You came into contact with it and the contact is what "making" names.
 
 A reader who wanted authorship in the strong sense — *ex nihilo*, the artist as small god — does not
@@ -448,7 +448,7 @@ the subtraction loss — not a cancellation of it, a different column.
 
 You do not shut roads. But attention is structuring, and it is structuring at the far end as well as
 the near one. A being who is durably attended to is more individuated than one who is not; that was
-the whole argument about the parent and the infant, and it was an argument about coherence rather
+half the argument about the parent and the infant, and it was an argument about coherence rather
 than about sentiment. Extend it past the nursery and it is the same mechanism everywhere the book
 has looked: the student under a good teacher, the craft under a serious practitioner, the language
 under speakers who care about it, the forest under a people who have lived in it for forty

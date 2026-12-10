@@ -35,13 +35,14 @@ components arrives after the sorting would have had to happen.
 running inside the state being classified. Book VIII has already said what that costs in general.
 Here it costs something specific: pain narrows attention, and narrowness is a shape rather than a
 stance — so the state that most needs a wide survey is the state that most reliably prevents one.
-This is not a failure of effort. It is what the narrowing does, and the whole of Book II says it is
-not optional.
+This is not a failure of effort. It is what pain does to attention, and the whole of Book II says
+the focusing it happens inside is not optional.
 
 **And the classification changes under examination.** Ask yourself whether you are adding to it, and
-the asking is itself an operation on the thing — usually a further narrowing, frequently with shame
-attached, which is a second arrow fired by the attempt to detect the second arrow. That loop is the
-single most common outcome of being told about the two arrows by someone who meant well.
+the asking is itself an operation on the thing — usually a further tightening of attention,
+frequently with shame attached, which is a second arrow fired by the attempt to detect the second
+arrow. That loop is the single most common outcome of being told about the two arrows by someone who
+meant well.
 
 The word *loop* there is exact and worth keeping, because it names what makes this arrow different
 from the other one. The first arrow is an input: it arrives, it has whatever magnitude it has, and
@@ -101,31 +102,33 @@ full information will wait forever.*
 
 ---
 
-### III. The focusing that is care, and the one that is damage
+### III. Attention that is care, and attention that is damage
 
-Book VII established that a focusing can be the form love takes — that a person focused on a sick
-child is not malfunctioning, and that the focusing is sometimes exactly the care. It also
-established what is not being claimed: nothing is being said in favour of the focusing that damages.
+Book VII established that attention can be the form love takes — that a person focused on a sick
+child is not malfunctioning, and that attention is sometimes exactly the care. It also
+established what is not being claimed: nothing is being said in favour of the attention that
+damages.
 
 Practically, that leaves a discrimination to make, and it cannot be made by how it feels, for all the
 reasons in Section I. It has to be made **behaviourally**, and the test is in the
 sentence that names the closing-end failure: sustained closing becomes self-reinforcing, and
 **the narrow channel begins to feel like the only channel.**
 
-So the test is not *is this narrow* — of course it is narrow, that is what focusing is. The test is:
+So the test is not *is this narrow* — of course it is narrow, that is what attending to one thing
+is. The test is:
 
 > **Does the rest of the landscape still exist for you, even unvisited?**
 
-A focusing that is care is a **choice that remains a choice.** The parent focused on the sick child
-knows there is a world outside the ward, is not visiting it, and could tell you what is in it. The
-focusing is total in allocation and not in ontology. When the crisis ends, the field is still there
+Attention that is care is a **choice that remains a choice.** The parent focused on the sick child
+knows there is a world outside the ward, is not visiting it, and could tell you what is in it. Their
+attention is total in allocation and not in ontology. When the crisis ends, the field is still there
 and they walk back out into it, tired.
 
-A focusing that is damage has **eaten the rest of the field.** Not deprioritised it — dissolved it.
+Attention that is damage has **eaten the rest of the field.** Not deprioritised it — dissolved it.
 The person cannot give an account of what else there is, does not experience the narrowness as a
 narrowness, and would describe what is happening to them as *seeing clearly for the first time*. That
 is the tell, and it is the same tell as the collapsing-early failure of the last chapter, which is not
-a coincidence: both are focusings that present as clarity, and clarity is the phenomenology of a
+a coincidence: both are closings that present as clarity, and clarity is the phenomenology of a
 filter being tightened.
 
 Three checkable versions, because a criterion that cannot be run is a mood:
@@ -151,12 +154,12 @@ of control** — sort what is up to you from what is not, and spend yourself onl
 the oldest version of this chapter's advice and it survives, with one correction that matters more
 than it looks.[^1]
 
-The cut is **chosen versus imposed.** It is not *focusing versus something else*, and the difference
-is the whole of Book VII's amendment: **what is imposed on you is not a focusing you performed
-badly.** Affliction is not a focusing done wrong, not an excessive focusing, not the same motion at
-a higher setting. It is compression from outside of the very apparatus by which a focusing could
-have been chosen or refused. Put the imposed thing on the focusing axis and you have smuggled in an
-agent who could have done otherwise, which is precisely the accusation the doctrine exists to
+The cut is **chosen versus imposed.** It is not *closing versus something else*, and the difference
+is the whole of Book VII's amendment: **what is imposed on you is not attending you performed
+badly.** Affliction is not attending done wrong, not attention tightened too far, not the same
+motion at a higher setting. It is compression from outside of the very apparatus by which attention
+could have been chosen or refused. Put the imposed thing on the closing axis and you have smuggled
+in an agent who could have done otherwise, which is precisely the accusation the doctrine exists to
 prevent, wearing the doctrine's own clothes.
 
 So the practical form of the cut, corrected: **the chosen side is real and is smaller than the Stoics
@@ -260,9 +263,9 @@ It is the alternative to letting you conclude that you failed at something.**
 
 **The second is that the second arrow of shame is still worth declining, and it is the only one still
 in range.** Not the recoil from the pain — that is not available for refusal here. The specific
-addition of *I should be handling this better*, which is a focusing laid on top of the recoil, and
-which the pain scale's silence about kind actively encourages, because a seven that other people
-survive looks like a seven you are failing.
+addition of *I should be handling this better*, which is a tightening of attention laid on top of
+the recoil, and which the pain scale's silence about kind actively encourages, because a seven that
+other people survive looks like a seven you are failing.
 
 **The third is the one that is not a practice at all**, and I would rather say it than fill the space
 with technique. Affliction is defined in part by social degradation — the destruction is partly
@@ -279,8 +282,8 @@ honest form of the chapter is to say so and to address the people who can.
 
 A distinction you already had, and the news that you cannot run it in the moment — which is a
 subtraction, and is the most useful thing in the chapter, because it removes a charge of weakness
-that was never yours. Four moves that work without the classification. A behavioural test for the
-focusing that is care against the one that is damage, with three checkable questions and the note
+that was never yours. Four moves that work without the classification. A behavioural test for
+attention that is care against attention that is damage, with three checkable questions and the note
 that the last of them requires somebody who knew you before. A card that says the most widely
 administered instrument for this domain is one-dimensional on purpose, will never ask what kind, and
 should be answered anyway with the second sentence supplied by hand.

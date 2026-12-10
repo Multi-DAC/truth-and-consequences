@@ -287,12 +287,13 @@ framework's reading of them is unforced and follows directly from everything alr
 entity whose own coherence is served by keeping other positions narrow. Not evil in a cosmic sense
 — think of a tapeworm, which is not wicked and is still killing you.
 The mechanism is imposed paths. Fear, addiction, ideology, tribalism, despair are all states of
-extreme focusing, and they are all states in which attention flows in reliable channels rather than
-exploring. The constraint is elegant and is the sort of thing that makes a framework feel like it is
-working: total focusing is useless to a parasite, because a position that has stopped navigating
-generates nothing to take. The host has to be afraid and functioning, addicted and consuming. Which
-is, in every tradition without exception [[OWED: a source for "in every tradition without
-exception"]], what possession is reported to look like — agitation, never stillness.
+extremely tight attention, and they are all states in which it flows in reliable channels rather
+than exploring. The constraint is elegant and is the sort of thing that makes a framework feel like
+it is working: attention tightened all the way is useless to a parasite, because a position that has
+stopped navigating generates nothing to take. The host has to be afraid and functioning, addicted
+and consuming. Which is, in every tradition without exception [[OWED: a source for "in every
+tradition without exception"]], what possession is reported to look like — agitation, never
+stillness.
 
 That paragraph is the most persuasive-feeling thing in this chapter and it is where the book is in
 the most danger, so the danger gets said on the page rather than in an appendix.
@@ -315,7 +316,7 @@ anywhere else in this atlas.
 > **AN ADVERSARY**
 > **ON RECORD:** Reported in the traditions. Well-validated ordinary accounts of fear, addiction,
 > ideology and despair explain the same events, and nothing the census holds distinguishes the two.
-> **SEES:** ◐ On the reading above, the focusing itself — where attention has begun to run in
+> **SEES:** ◐ On the reading above, the tightening itself — where attention has begun to run in
 > channels, and where a channel can be deepened. Nothing is claimed about what else it registers,
 > and the traditions, unusually, claim little either.
 > **NULL SPACE:** ◐ The tradition's own answer, and it is the only genuinely testable line on this
@@ -333,8 +334,8 @@ anywhere else in this atlas.
 > where the phenomenon fades. It is where two complete descriptions of the same phenomenon sit side
 > by side and nothing distinguishes them.
 > **NAVIGATIONAL IMPLICATION:** Whatever else is true, the practical instruction is identical under
-> both descriptions — the intervention is the same, the target is that focusing, and nothing you do
-> about it depends on which account is right. **When two frames give the same instruction, the
+> both descriptions — the intervention is the same, the target is that tightening, and nothing you
+> do about it depends on which account is right. **When two frames give the same instruction, the
 > census does not need to choose between them, and it also gets no credit for holding both.** That
 > is the rule this book set for itself one chapter ago, and this is the first place it has cost
 > something: holding both here buys nothing at all, and it is being held anyway only because the

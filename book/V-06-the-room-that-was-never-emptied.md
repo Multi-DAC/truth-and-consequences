@@ -186,19 +186,20 @@ regrettable necessity. The availability of everything, at full strength, all at 
 nothing held back, is precisely the condition under which there is nobody in particular for anything
 to be available *to*. Something has to not be immediately given before there is a someone at all.
 
-That is the second of this book's claims that the Kabbalists were holding: **sometimes the focusing
-is the care.** Not care as compensation for the focusing — care as the same act, described from the
-side of what it made possible; on the other side, as above, nothing is served. Book VII is where
-that gets argued properly, and it gets argued there because it is difficult and because it is one
-careless sentence away from becoming something ugly. Here it is only being noticed, in a tradition
-that stated it in the sixteenth century and never seems to have found it strange.
+That is the second of this book's claims that the Kabbalists were holding: **care happens inside the
+focusing.** Not as compensation for the focusing: the focusing, described from the
+side of what it made possible, is the room any care is given in; on the other side, as above,
+nothing is served. Book VII is where that gets argued properly, and it gets argued there because it
+is difficult and because it is one careless sentence away from becoming something ugly. Here it is
+only being noticed, in a tradition that stated it in the sixteenth century and never seems to have
+found it strange.
 
 You already know the shape of it from the small end. Every act of attention you have ever paid to
 one person was a not-attending to everything else, and it was not a loss with an apology attached —
 the not-attending was the attending. There is no version where you give someone the whole of it
 without the focusing that makes there be a *someone* and a *you*. The Kabbalists put that at the
-top of the cosmos. This book puts it at the top and at the bottom and says it is one act at
-different depths, which is I.3's claim and not theirs.
+top of the cosmos. This book puts it at the top and at the bottom: the focusing is one act at
+different depths, which is I.3's claim and not theirs, and all attending happens inside it.
 
 ---
 

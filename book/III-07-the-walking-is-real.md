@@ -235,8 +235,8 @@ We are not the prisoners of this. A prisoner requires an elsewhere they are kept
 keeping them from it, and both halves are already off the table — the second of them one chapter
 ago — and neither is going to be argued a second time here.
 
-What we are is the part of the whole that is going somewhere. The Ground is what all of it is made
-of and it has never once been on its way anywhere, because being on the way requires not having
+What we are is the whole, from a position that is going somewhere. The Ground is what all of it is
+made of and it has never once been on its way anywhere, because being on the way requires not having
 arrived, and it has no position from which to be short of one. Everything that has ever crossed a
 room did it from an inside.
 

@@ -6,12 +6,12 @@ afterward against which the difference could be noticed. That keeps nobody here.
 Your death is not something that happens to you; it is something that happens to everyone else, and
 they are the ones who have to be in the room afterward. The Ground is undiminished, and the Ground
 is not you continuing: it cannot be addressed, and nothing in it is having your
-experience. What comes after is not one thing waiting to be named. Many states are realizable; a
-plenum with a single sequel in it would not be a plenum, and naming yours is the one move its
-structure forbids. The not-knowing is about which, not about whether — and what is realizable is
-realizable the way the Ground is the case: plural, actual, and not addressed to you. What you feel
-when someone is gone is not a mistake about metaphysics. A place where a world was happening is not
-happening, and the people who were standing in it are still standing.
+experience. What comes after is not one thing waiting to be named. Many states are realizable; the
+Ground with a single sequel in it would not be everything that could be the case, and naming yours
+is the one move its structure forbids. The not-knowing is about which, not about whether — and what
+is realizable is realizable the way the Ground is the case: plural, actual, and not addressed to
+you. What you feel when someone is gone is not a mistake about metaphysics. A place where a world
+was happening is not happening, and the people who were standing in it are still standing.
 
 ---
 
@@ -111,21 +111,21 @@ and the tone is the entire transaction.
 The other one is the reason it is not merely useless. **It is a bequest.** The grammar of *cannot be
 destroyed* has a subject that persists, and the sentence is handed to a mourner as a thing they now
 possess about the person they lost. It supplies a recipient. And every failure this chapter can
-commit is that failure — the smuggling of a *you* into a claim about a plenum that has no place to
-put one.
+commit is that failure — the smuggling of a *you* into a claim about the Ground, which has no place
+to put one.
 
 What replaces it is not a warmer version of the same move. It is a different claim.
 
 Configurations are not conserved. Conservation is a statement about a quantity holding steady across
 a duration, and the Ground is not something durations happen to; before-and-after is a feature of the
 inside, which was argued in Book III rather than asserted here.[^5] Every configuration
-that this life consisted of is in the plenum — not stored there, not recorded there, not surviving
+that this life consisted of is in the Ground — not stored there, not recorded there, not surviving
 there. It is there the way any configuration is there, which is to say completely and without
 anything having been done to put it there.
 
-**And that is not survival.** The step from *your configuration is in the plenum* to *you continue*
+**And that is not survival.** The step from *your configuration is in the Ground* to *you continue*
 needs a bridge, and there is no bridge, because continuing is something done from a position and the
-plenum is not a position. It is not a place that contains you; it is not a duration you are extended
+Ground is not a position. It is not a place that contains you; it is not a duration you are extended
 through; it does not have a rim you are standing on the far side of. A reader who accepts every
 sentence in this book and then hears *so I am still in there somewhere* has performed an operation the
 book supplies no license for. The word doing the illegitimate work is usually *still*, and *still* is
@@ -148,13 +148,13 @@ completeness — has no further instances of itself. Not a small number of furth
 was never a substance that could be relocated; it was a place from which, and places from which are
 not the kind of thing that moves.
 
-**What continues is everything else, and none of it is the person.** The plenum is undiminished, and
-it was never augmented by the life either — that is the plenitude, and the past tense in it is a trap
-this book has to keep disarming, because configurations do not precede anything, including each other.
-The people who knew them continue, with the shape of the meeting
-still in them. The consequences continue, indifferent to whether anybody is at the origin of them.
-The world continues doing what a world does, which is *not* a bleak observation and *not* a
-comforting one; it is the same sentence either way and it is a mistake to hear a tone in it.
+**What continues is everything else, and none of it is the person.** The Ground is undiminished, and
+it was never augmented by the life either — that is the plenitude, and the past tense in it is a
+trap this book has to keep disarming, because configurations do not precede anything, including each
+other. The people who knew them continue, with the shape of the meeting still in them. The
+consequences continue, indifferent to whether anybody is at the origin of them. The world continues
+doing what a world does, which is *not* a bleak observation and *not* a comforting one; it is the
+same sentence either way and it is a mistake to hear a tone in it.
 
 So the distinction is drawn, and it is the opposite of the useful one. The reader wanted the split to
 run between a part that ends and a part that is them. It runs between the position and everything
@@ -192,11 +192,11 @@ trajectory nothing is traversing.
 What follows a life is not known, and the not-knowing is exact rather than modest: **it is about
 which, not about whether.**
 
-That is a consequence of the metaphysics and not a hole in it. A plenum containing one sequel is not
-a plenum; specifying a state and asserting that it is what comes next would contradict the same
-completeness the rest of this work has been arguing for, and would do it in the one chapter where the
-contradiction would be most welcome. So the agnosticism is load-bearing. It is the shape of the claim
-and not a gap in the claim's coverage.
+That is a consequence of the metaphysics and not a hole in it. If only one sequel were in the
+Ground, it would not be everything that could be the case; specifying a state and asserting that it
+is what comes next would contradict the same completeness the rest of this work has been arguing
+for, and would do it in the one chapter where the contradiction would be most welcome. So the
+agnosticism is load-bearing. It is the shape of the claim and not a gap in the claim's coverage.
 
 It is also not a promise, and the difference is grammatical. Realizable states are realizable
 regardless of who is asking, the way the Ground is indifferent to being addressed. Nothing in the

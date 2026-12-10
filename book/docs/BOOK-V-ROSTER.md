@@ -66,7 +66,7 @@ Every NAMED and FORMULA entry below is checked against the chapter's own prose b
 - **INTERNAL**: the atlas (quoted verbatim) · V.1 · the book's declared lean
 - ⚑ The chapter names four men and cites none of their books. That is the cleanest NAMED/UNNAMED split in Book V and the reason the two bands must not share a column.
 
-### V.5 — the east: one ground, many localisations
+### V.5 — the east: one ground, many perspectives
 - **NAMED**: Chāndogya Upaniṣad · Śaṅkara · Advaita · Nāgārjuna · Madhyamaka · Anattalakkhaṇa Sutta · Dao De Jing · Zhuangzi · Huayan · Avataṃsaka Sūtra · Fazang · Francis Cook · Vedas · Buddhism
 - **FORMULA**: tat tvam asi · anattā · mithyā · bādha · śūnyatā · svabhāva · wu wei · zuowang
 - **UNNAMED**: the translation of the salt-and-water block quote (no translator) · the rendering of the *tat tvam asi* refrain (a second, older register — possibly a second translation) · dating scholarship for the *Chāndogya* · the Advaitin stock joke · the rope-and-snake stock case · the Indian philosophical record of the Advaita–Buddhist dispute · the discourse recording the Vacchagotta silence (never named) · **the Nāgārjuna work quoted in the block at 145–146 — attributed by adjacency only** · the translation of that block · the *zuowang* translation ("the Great Thoroughfare" is a translator's choice presented as the text) · the mirror-room anecdote ("reportedly") · Cook's 1977 exposition (title never given) · the standard English practice for *wu wei*

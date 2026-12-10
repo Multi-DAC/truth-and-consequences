@@ -4,16 +4,18 @@
 
 It is a quarter to eight on an ordinary evening, and the floor is holding.
 
-Nothing in this book so far says it has to. III.3 put every arrangement that is not impossible in the plenum, with
-no door and nobody on it, and then paid for that in one sentence: completeness is "exactly as uninformative about
-the next hour as it was before you heard of it." That sentence left two questions. What choosing is went to III.7.
-This chapter takes the other. **Why does the next hour keep the last hour's rules?**
+Nothing in this book so far says it has to. III.3 put every arrangement that is not impossible in
+the Ground, with no door and nobody on it, and then paid for that in one sentence: completeness is
+"exactly as uninformative about the next hour as it was before you heard of it." That sentence left
+two questions. What choosing is went to III.7. This chapter takes the other. **Why does the next
+hour keep the last hour's rules?**
 
 Put it at its least dignified. At 7:46 the floor turns to marmalade. Not a crack and not a quake: the floor goes on
 being where it was and stops being a floor. That continuation is not impossible. It breaks no rule of logic; it
-breaks only the rules the floor has kept so far. So it is in the plenum. So is the one where it happens at 7:47, and
-at 7:46 and three seconds, and the one where it is custard, and the one where it is your floor and not your
-neighbour's. The lawful continuation is one. The lawless ones do not run out.
+breaks only the rules the floor has kept so far. So it is in the Ground. So is the one where it
+happens at 7:47, and at 7:46 and three seconds, and the one where it is custard, and the one where
+it is your floor and not your neighbour's. The lawful continuation is one. The lawless ones do not
+run out.
 
 Count them, and the floor looks doomed. If you are as likely to be in any continuation as in any other, and the
 lawless ones outnumber the lawful without limit, you should expect marmalade, and you should have expected it every
@@ -52,10 +54,11 @@ Lewis argued that the tally is not a tally. Compared as cardinalities, "it seems
 equal," and "we cannot take a limiting relative frequency among the worlds, for lack of any salient linear order."
 Three pages on, he granted that indifference, an even spread of belief over the worlds, "might not even have any clear
 meaning in the infinite case," though he hoped to keep "some vestige" of it.[^4] The objection as first stated counts
-what cannot be counted. That does not dissolve it. It says what the objection needs: a way of saying how much of the
-plenum the lawless continuations take up. Lewis named the gap: "perhaps there is some third way, not cardinality and
-not relative frequency, to make sense of the question how abundant are the deceptive worlds." He tried two ways of
-filling it, Forrest's and abundance measured by variety, and adopted neither in general.[^5]
+what cannot be counted. That does not dissolve it. It says what the objection needs: a way of saying
+how much of the Ground the lawless continuations take up. Lewis named the gap: "perhaps there is
+some third way, not cardinality and not relative frequency, to make sense of the question how
+abundant are the deceptive worlds." He tried two ways of filling it, Forrest's and abundance
+measured by variety, and adopted neither in general.[^5]
 
 This chapter offers a way to fill it. First, the answers that do not.
 
@@ -68,15 +71,15 @@ the other worlds were "more of actuality," he grants, the deception in them woul
 "would be a good inductive reason to distrust induction."[^6]
 
 This book cannot shelter there. III.3 says *possible, therefore actual*. For this book the people in the marmalade
-are not a mere possibility of error; they are there. The plenum does not merely revive the old problem. It sharpens
-it, and whatever answers it has to answer the sharper version.
+are not a mere possibility of error; they are there. Here the old problem is not merely revived. It
+is sharpened, and whatever answers it has to answer the sharper version.
 
 His other move is aimed at Forrest: it is "just as reasonable for a modal realist as for anyone else to believe a
 priori that the actual world is clean." *Clean* is Lewis's word for a world without epiphenomenal rubbish, and the
 move carries to the marmalade evening. He knows what it costs: it amounts, "in effect," to endorsing "extreme
 inequalities in our distribution of initial credence."[^7] He never says which inequalities. A weighting left
-unnamed is not an answer. It is the answer's place, held open. A book that puts every arrangement in the plenum owes
-the weighting in writing.
+unnamed is not an answer. It is the answer's place, held open. A book that puts every arrangement in
+the Ground owes the weighting in writing.
 
 **The identity answer:** *the person standing in the marmalade at 7:46 is not you.* It can be defined that way. But
 it settles by definition what was a question about what to expect, and a definition is not an expectation. Its
@@ -92,7 +95,7 @@ fails on the example it was brought for has failed.
 **Weight, not admission.**
 
 *Only the impossible is excluded.* That sentence from III.3 stands, and nothing in this chapter withdraws it. Every
-continuation is in the plenum. What the plenum does not do is hold them all at the same weight.
+continuation is in the Ground. Being in it does not give them all the same weight.
 
 Give each continuation a **description weight.** Take every description that produces it: every complete set of
 instructions that, followed out, yields that continuation. Each description counts, and counts for less the longer it
@@ -111,8 +114,12 @@ what it costs to say *7:45* and *marmalade*. The 7:47 version pays for a differe
 a different substance. Every lawless continuation pays for its exception, and the exceptions are where the length
 goes. The lawless continuations outnumber the lawful one without end. For anyone whose history is long enough, in a language held fixed from the start, they do not outweigh it.
 
-Markus Müller proved the precise form in 2020, in a setting built on a weighting of this kind, laid over one history of experience rather than over the plenum: "computable regularities that were holding in the past tend to
-persist in the future." As the unbroken run of a computable regularity lengthens, the chance of its failing at the next step, given that run, goes to zero, and those chances, summed over the whole future, come to a finite total, bounded by what the regularity costs to say.[^9] A short law can fail only a little in all.
+Markus Müller proved the precise form in 2020, in a setting built on a weighting of this kind, laid
+over one history of experience rather than over the Ground: "computable regularities that were
+holding in the past tend to persist in the future." As the unbroken run of a computable regularity
+lengthens, the chance of its failing at the next step, given that run, goes to zero, and those
+chances, summed over the whole future, come to a finite total, bounded by what the regularity costs
+to say.[^9] A short law can fail only a little in all.
 
 He is careful about what that buys, and so are we. He raised grue against his own theorem and granted that, alone,
 it "doesn't really say very much: facts can change, and the answers to yes-no-questions can flip over time." His
@@ -124,7 +131,7 @@ The weighting adds a rough rule of its own: any one exception is about as improb
 cuts both ways. A break at a time that is cheap to say, a round number in that language, is the least improbable of the breaks.
 
 *Elite*'s lesson, inverted. Braben and Bell got a shared world by putting one procedure in and refusing every other
-output. The plenum refuses nothing and contains every continuation, and the ones with short
+output. In the Ground nothing is refused and every continuation is there, and the ones with short
 descriptions carry the weight. Lave is Lave because the number and the procedure come to nothing
 else. The floor is the floor because everything else costs more to say. **The walls the reader
 wanted are there. They are slopes, not gates.** *Only the impossible is excluded* stays true to the
@@ -138,11 +145,13 @@ In the game: no rule stops the next frame from being noise. Almost all the weigh
 
 The walls need a name for what they bound. Defined in the form Book II uses:
 
-**A basin is a region of the plenum, covering many continuations, where descriptions built on one short rule, far shorter than any of the continuations, carry most of their description weight.**
-- It is a region of the plenum, not of space. A basin is not somewhere. It is a run of continuations that one rule covers.
+**A basin is a region of the Ground, covering many continuations, where descriptions built on one
+short rule, far shorter than any of the continuations, carry most of their description weight.**
+- It is a region of the Ground, not of space. A basin is not somewhere. It is a run of continuations
+  that one rule covers.
 - It is told by its edges. Its rule makes some continuations expensive, and those are its shape in negative.
   A basin is drawn by what it makes costly, the way a valley is drawn by the hills around it.
-- It is not sealed off. Basins do not tile the plenum, and another basin does not reach this one
+- It is not sealed off. Basins do not tile the Ground, and another basin does not reach this one
   only at an edge. A state is not copied, so a state that continuations of two basins both pass
   through is one state, in both, and it relates the same way in each.
 - Its law, in this chapter's sense and not IV.1's complement law, is that rule, seen from inside. Its edge is
@@ -152,14 +161,16 @@ The walls need a name for what they bound. Defined in the form Book II uses:
 Its ancestor is Müller's persistent regularity, which is a basin met from inside, by someone with a history. What he
 built it on, this book refuses, and the refusal is among the costs below. The word is from the landscape, not from
 dynamics, and not VII.9's attractor: nothing here is drawn anywhere, and description weight is simply concentrated.
-**Forbids:** an edge that is a gate. A basin's edges are where description weight falls off, and what lies past them
-is in the plenum still.
+**Forbids:** an edge that is a gate. A basin's edges are where description weight falls off, and
+what lies past them is in the Ground still.
 
 Is a basin a being? In the census's terms, that asks whether it is one more position over and above the positions inside it. IV.5 gives the census's one test for that: "a whole is one more position when it holds something about itself at a level of its own, and it cannot do that unless something comes back."[^11]
 
-On its law alone, the basin fails. Nothing that happens inside it changes its rule, and the weight over the
-plenum does not move. There is an apparent loop: the law holds for an hour, every history inside grows, and the next lawful hour weighs more. But that is weight conditioned on a history, held by the perspectives inside, and
-conditioning is not a cause. The loop comes round in them, not in the basin.
+On its law alone, the basin fails. Nothing that happens inside it changes its rule, and the weight
+over the Ground does not move. There is an apparent loop: the law holds for an hour, every history
+inside grows, and the next lawful hour weighs more. But that is weight conditioned on a history,
+held by the perspectives inside, and conditioning is not a cause. The loop comes round in them, not
+in the basin.
 
 The next move is to meet it as this universe, and that does not work either. The universe is not the basin. The
 basin is a run of continuations; this universe is one physical whole inside each of them, and
@@ -190,16 +201,23 @@ the same for every *U*," and one is "obliged to keep it fixed." Asked whether an
 answers that "it can be shown that the answer to this question must be 'no' as a matter of principle."[^13] So the
 claims this chapter makes are the long-run ones. Anything sharper is borrowed against a language nobody chose.
 
-**Cost two: the weighting is chosen, not derived.** Nothing in the plenum forces description weight over some other
-weighting. It is adopted because it is defined in the infinite case, keeps every continuation, and accounts for the floor at 7:46. Other weightings can be proposed, and this chapter does not show that they fail. It is one of the book's
-unargued claims, to be counted beside coherence in II.6 (the glossary's largest) and VII.3's wagered premise.
+**Cost two: the weighting is chosen, not derived.** Nothing in the Ground forces description weight
+over some other weighting. It is adopted because it is defined in the infinite case, keeps every
+continuation, and accounts for the floor at 7:46. Other weightings can be proposed, and this chapter
+does not show that they fail. It is one of the book's unargued claims, to be counted beside
+coherence in II.6 (the glossary's largest) and VII.3's wagered premise.
 
 **Cost three: a refused import, and the step it leaves owed.** Müller built his weighting on an ontology in which
 "observers are their observer states," and a world is whatever a chain of observer states (his term) makes probable.
-That collides with VII.1, which refuses the step from *your configuration is in the plenum* to *you continue*, and
-with VII.9, which refuses the self as a pattern that could survive what instantiates it. This book does not take it. His
-conclusions about Boltzmann brains and subjective immortality rest on Observations, not theorems, and of the second he
-says himself that it is "likely an artefact of the deficiency" in his postulates.[^14] The book takes the mathematics and reads the strings as histories. It owes the step his postulate supplied: from the weight of a history's continuations to what the one whose history it is should expect. It uses that step only for a life that goes on: given a next moment, what that moment tends to hold, never that there will be one. At the end of a life, VII.1 stands.
+That collides with VII.1, which refuses the step from *your configuration is in the Ground* to *you
+continue*, and with VII.9, which refuses the self as a pattern that could survive what instantiates
+it. This book does not take it. His conclusions about Boltzmann brains and subjective immortality
+rest on Observations, not theorems, and of the second he says himself that it is "likely an artefact
+of the deficiency" in his postulates.[^14] The book takes the mathematics and reads the strings as
+histories. It owes the step his postulate supplied: from the weight of a history's continuations to
+what the one whose history it is should expect. It uses that step only for a life that goes on:
+given a next moment, what that moment tends to hold, never that there will be one. At the end of a
+life, VII.1 stands.
 
 **Cost four: the riddle moves; it is not solved.** Goodman asked what makes a hypothesis projectible. Description
 weight answers: the short ones. Short in which language? Grue is short in a language that has *grue* as a primitive.
@@ -217,11 +235,12 @@ this world.
 **Openness stays local.**
 
 II.7 said that nothing is open independently of everybody, and "that matters are open
-*for* perspectives, and that they close."[^17] Description weight does not change that. It is over the plenum, and
-the marmalade evening is in the plenum and weighted, lightly. It is not settled for you. Your next hour is open for
-you and will close, and what the weighting says, by the step owed in cost three, is how the closing tends to go for someone with your history, not which way this one went. The identity answer's partial truth comes back here. The
-person in the marmalade is not someone you are likely to be, and that is a consequence of description weight, not a
-definition.
+*for* perspectives, and that they close."[^17] Description weight does not change that. It is over
+the Ground, and the marmalade evening is in the Ground and weighted, lightly. It is not settled for
+you. Your next hour is open for you and will close, and what the weighting says, by the step owed in
+cost three, is how the closing tends to go for someone with your history, not which way this one
+went. The identity answer's partial truth comes back here. The person in the marmalade is not
+someone you are likely to be, and that is a consequence of description weight, not a definition.
 
 ---
 

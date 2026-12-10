@@ -235,11 +235,12 @@ could have been no world. Nothing in the divine nature required this one, or any
 is the hinge on which a great deal of the tradition turns, and removing it does not leave the system
 standing with a small hole in it.
 
-The Focusing is not an act. It is the Ground being the case somewhere in particular. It is not a
-move, nothing is played, and there is no moment before it at which it had not yet happened and no
-alternative under which it does not. **There is no could-have-been-otherwise anywhere in it, because
-a could-have-been-otherwise requires a position and an unrealised option, and both of
-those are things this account has already ruled out of the Ground on other grounds entirely.**
+The Focusing is not an act of that kind. Nobody does it. It is the Ground being the case somewhere
+in particular. It is not a move, nothing is played, and there is no moment before it at which it had
+not yet happened and no alternative under which it does not. **There is no could-have-been-otherwise
+anywhere in it, because a could-have-been-otherwise requires a position and an unrealised option,
+and both of those are things this account has already ruled out of the Ground on other grounds
+entirely.**
 
 So put the two lists side by side at the one place they touch:
 

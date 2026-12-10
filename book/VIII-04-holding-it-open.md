@@ -138,7 +138,7 @@ dial is not decisiveness. It is tolerance for a loss you have to watch yourself 
 
 ### IV. Both ends are real, and neither one is the good end
 
-This has to be blunt, and both halves at once: **expansion is not always good; focusing is not
+This has to be blunt, and both halves at once: **expansion is not always good; closing is not
 always bad.** They are two navigational modes with structural consequences, not a virtue and a vice.
 
 Opening broadens what you can see and it has a limit that this book established in Book II: taken far

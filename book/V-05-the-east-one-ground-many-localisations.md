@@ -1,6 +1,6 @@
 # BOOK V — THE OLD ROADS
 
-## V.5 — THE EAST: ONE GROUND, MANY LOCALISATIONS
+## V.5 — THE EAST: ONE GROUND, MANY PERSPECTIVES
 
 You have met this material already, and you met it in the worst available condition.
 
@@ -236,7 +236,7 @@ afterwards, to things that were already complete. **Indra's net keeps both, and 
 same stroke** — the jewels are many, and what is in each of them is all the others. There is no
 jewel that is a fragment of the whole and no whole that is somewhere other than in the jewels.
 
-That is the title of this chapter, in a picture: one ground, many localisations, and the localising
+That is the title of this chapter, in a picture: one ground, many perspectives, and the focusing
 is not a subtraction.
 
 **And here is what the net does not have, stated because it is the reason the image is borrowed

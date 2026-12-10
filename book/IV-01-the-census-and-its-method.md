@@ -104,7 +104,7 @@ for the reader to find in Book VIII.** *Every null space is covered by some othe
 existence claim, and its warrant is the one III.3 paid for: if everything that could be the
 case is the case, then some arrangement resolves what this one cannot. **That is enough to defeat
 ranking, which is the job the line was installed to do. It is not enough to fill the fifth line.**
-NAVIGATIONAL IMPLICATION asks where to *go*. A complement that exists somewhere in the plenum and
+NAVIGATIONAL IMPLICATION asks where to *go*. A complement that exists in the Ground and
 cannot be consulted from here is no use whatever to somebody standing here. Existence is
 metaphysical; the card is practical; the distance between them is a real step, and this book takes
 it too quickly everywhere it is not marked.

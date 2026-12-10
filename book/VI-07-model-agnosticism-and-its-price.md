@@ -217,13 +217,13 @@ identity-in-reaction.**[^12] You can write flawless E-Prime and hold every ident
 had. The verb was never where the error lived.
 
 And this can be demonstrated on the page, at no cost, using this book's own sentences. Take the
-sentence this book uses for God — *God is the name of what the plenum is* — and put it in E-Prime:
-*God names what the plenum is.* Nothing has softened. The identity is exactly as strong and exactly as
-contestable, and the sentence is now marginally worse English. Run it the other way, on a sentence
-that deserves catching: *he is a liar* becomes *he lies habitually*, which is the same
-identification with a frequency claim bolted on and a defence pre-emptively removed. Where the ban
-does work, look at what did the work. *I am depressed* improves not because *am* left but because
-its replacement smuggled in a date and a perspective. **Korzybski already had a name for
+sentence this book uses for God — *the plain name for the whole of it is God* — and put it in
+E-Prime: *Plain speech names the whole of it God.* Nothing has softened. The identity is exactly as
+strong and exactly as contestable, and the sentence is now marginally worse English. Run it the
+other way, on a sentence that deserves catching: *he is a liar* becomes *he lies habitually*, which
+is the same identification with a frequency claim bolted on and a defence pre-emptively removed.
+Where the ban does work, look at what did the work. *I am depressed* improves not because *am* left
+but because its replacement smuggled in a date and a perspective. **Korzybski already had a name for
 that operation — dating and indexing — and it requires banning nothing.**
 
 The honest verdict, stated as a footing rather than a verdict: E-Prime buys a small, real,

@@ -117,7 +117,7 @@ yourself is an instrument.
 > everywhere else.
 > **NAVIGATIONAL IMPLICATION:** You are inside this one. It is not a lens you are looking through;
 > it is the shape of the looking. Every argument in this book, including this card, was assembled
-> inside it and carries its narrowing. That is not a disclaimer. It is the first practical fact of
+> inside it and carries its shape. That is not a disclaimer. It is the first practical fact of
 > the chapter, and it is what makes the next seven chapters necessary rather than decorative.
 
 Read the null space again. That is a structure being told, in public, what it is blind to.
@@ -139,17 +139,18 @@ work's own.
 Walk it quickly, because the shape is the argument.
 
 The **archaic** structure sits at nearly zero perspectivity — barely a perspective, hardly
-differentiated from what it is immersed in. The **magical** is the first real narrowing: spaceless,
-timeless, egoless, and governed by the logic every later age would file under superstition — *like
-affects like, the part touches the whole*. The **mythical** adds a dimension and turns polar and
-imaginal; the world is spoken in image and story, time goes round rather than forward, and the soul
-is discovered as an interior. The **mental-rational** is the perspectival one: the ego fixed at a
-definite point in space and time, set over against a world it observes from a distance. It is the
-structure that learned to draw in vanishing-point perspective and to do science, and it is the water
-we swim in — so completely that its inhabitants take it for sight as such rather than for one
-configuration of sight. Gebser's fifth, the **integral** or aperspectival, is not a nostalgic return
-to magic; it is the whole spectrum held at once and transparently — *diaphanously*, his word — so
-that the earlier structures become resources one can draw on rather than prisons one is kept in.
+differentiated from what it is immersed in. The **magical** is the first real gain in perspectivity:
+spaceless, timeless, egoless, and governed by the logic every later age would file under
+superstition — *like affects like, the part touches the whole*. The **mythical** adds a dimension
+and turns polar and imaginal; the world is spoken in image and story, time goes round rather than
+forward, and the soul is discovered as an interior. The **mental-rational** is the perspectival one:
+the ego fixed at a definite point in space and time, set over against a world it observes from a
+distance. It is the structure that learned to draw in vanishing-point perspective and to do science,
+and it is the water we swim in — so completely that its inhabitants take it for sight as such rather
+than for one configuration of sight. Gebser's fifth, the **integral** or aperspectival, is not a
+nostalgic return to magic; it is the whole spectrum held at once and transparently — *diaphanously*,
+his word — so that the earlier structures become resources one can draw on rather than prisons one
+is kept in.
 
 That last one is the census discipline of Book IV restated as a stage of history: the mind that can
 keep many perspectives in view. It is also the most suspicious item on the list, for a

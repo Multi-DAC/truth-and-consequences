@@ -275,7 +275,7 @@ the individuals one at a time cannot reach it. A community can survive intact as
 and be destroyed as a community.[^5]
 
 The two arrows apply at this scale too, with a complication that changes their character completely.
-An individual's second arrow is fired by one nervous system reacting to its own contraction. **A
+An individual's second arrow is fired by one nervous system reacting to its own recoil. **A
 collective's second arrow is fired by many agents, frequently on purpose, frequently for gain.** The
 grievance converted into a scapegoat, the loss converted into mobilisation, the mythologised past
 that a wounded people is invited to return to instead of grieving — these are second arrows, and they

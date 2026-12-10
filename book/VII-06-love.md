@@ -74,9 +74,9 @@ love passes it while feeling like nothing much at all.
 
 The diagnostic that makes it operable is the orientation of the field. A being can be
 expansion-oriented — the configuration space feels larger after an encounter, more directions look
-available, movement is easier — or contraction-oriented, with the same terms reversed, or, most
+available, movement is easier — or constriction-oriented, with the same terms reversed, or, most
 commonly and most confusingly, variable: the same person expanding you in one context and
-contracting you in another. Most human relationships are of the third kind. The somatic reading is
+constricting you in another. Most human relationships are of the third kind. The somatic reading is
 the fast instrument and the longitudinal reading is the accurate one, and where they disagree the
 slow one wins: if the felt quality of an interaction does not discriminate crystallisation from
 dissolution, the felt reading cannot be the one that decides.
@@ -171,11 +171,11 @@ hardest to apply and most needed, and it needs no new premise to get here.[^4]
 recognition across a grade-difference is now a *thing the account can say happens*, rather than an
 embarrassment it has to explain away.** Two beings can see each other as perspectives without
 seeing each other equally well. The telos Book VIII states is exploration and mutual recognition,
-and "mutual" in that phrase has been carrying the same unexamined symmetry the definition of love
-was carrying. It should not. A perspective recognising a perspective is not a transaction requiring
-matched terms. It is the more focused one making room for the less focused one to become more of
-what it is, and the less focused one — by being there, by being a genuine other and not a mirror —
-doing the same thing to the more focused one, by a different mechanism and in a smaller amount.
+and "mutual" in that phrase is a matter of sign and not of symmetry within the pair. A perspective
+recognising a perspective is not a transaction requiring matched terms. It is the more focused one
+making room for the less focused one to become more of what it is, and the less focused one — by
+being there, by being a genuine other and not a mirror — doing the same thing to the more focused
+one, by a different mechanism and in a smaller amount.
 
 ### The census entry
 
@@ -212,7 +212,7 @@ the reason it cannot hear the difference.
 
 **Null space:** what it structurally cannot render. Any relation across a grade-difference, which
 includes the parent and the infant, the carer and the dying, the human and the non-human, and every
-case in Book IV's census where the two parties do not focus at the same grade. The instrument
+case in Book IV's census where the two parties do not stand at the same grade. The instrument
 requires two comparable fields in order to have something to compare, and where there is only one it
 does not return an error. **It returns *not love*, in the same tone it returns a true negative for
 predation.**
@@ -289,7 +289,7 @@ anyway, and are right to.
 The second has a real candidate and it should be named rather than hidden: **the long care of a
 person who is dying, or who has dementia, and will not recover.** The one being cared for is, by
 any structural reading, dissolving — that is what the condition is. And the carer, over years, is
-often visibly not crystallising either: attention narrowed to a room, capacities lapsing,
+often visibly not crystallising either: attention confined to a room, capacities lapsing,
 individuation eroding under the weight of a schedule. If mutual crystallisation is the definition,
 this is not love, and that conclusion is false.
 
@@ -301,7 +301,7 @@ diminishing quantity and is not gone. What is being attended to is a perspective
 there is not one.
 
 The second is that the previous chapter already established that in the place where nothing can be
-done, the focusing *is* the care — that attention with no instrumental purpose is not the
+done, attention *is* the care — that, with no instrumental purpose, it is not the
 preparation for love but the thing itself. That claim was made about suffering and it lands here
 without modification.
 

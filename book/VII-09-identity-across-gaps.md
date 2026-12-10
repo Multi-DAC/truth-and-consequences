@@ -69,7 +69,7 @@ and the thing resumes anyway.
 Take the ordinary ones first, because the exotic ones are not needed and the ordinary ones are
 harder.
 
-You sleep. For some hours there is no continuous stream of experience, no rehearsal of who you are,
+You sleep. For some hours there is no continuous experience, no rehearsal of who you are,
 no maintenance operation being performed by anything with a point of view. Dreamless sleep is not a
 thin experience; it is, by the report of everyone who has one, not an experience. Then it stops and
 you are there, and you did not have to reconstruct yourself, and you did not check.
@@ -243,7 +243,7 @@ entire reason this book carries a census.
 The second beat, and it has an answer the reader will not expect from a book with this metaphysics
 in it.
 
-A self is a focusing of the ground. It is made of the whole, locally, at a position. Every mystical
+A self is a focusing of the Ground. It is made of the whole, locally, at a position. Every mystical
 tradition that has ever noticed this has drawn an obligation out of it: you owe your source. Return,
 repayment, gratitude, service, the raising of the sparks, the ascent. The intuition is old, nearly
 universal, and reappears in secular clothes wherever people speak of owing something to the universe

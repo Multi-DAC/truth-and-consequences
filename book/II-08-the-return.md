@@ -97,7 +97,7 @@ reader raised in a church has met it in a hymn rather than a heresy, and a reade
 Jung or in the Nag Hammadi library has met it in the heresy.[^4] It is a contested word with two
 owners.
 
-**Book I used it as the name of the plenum, and took it knowingly from neither.**
+**Book I used it as its name for the Ground, and took it knowingly from neither.**
 
 Say plainly what that is and what it is not. It is not a secret allegiance; nothing in Book I asserts
 their picture, and its central chapter refuses their picture line by line. But an unnamed borrowing

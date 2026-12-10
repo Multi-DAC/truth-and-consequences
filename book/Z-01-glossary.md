@@ -38,9 +38,18 @@ prehensions are "concrete facts of relatedness" (*Process and Reality*, p. 22); 
 his realm of pure potentials ([[OWED: the page of Category of Existence (v), and p. 44, checked
 against the 1978 printing]]), which the Ground forbids.
 
+**possible / impossible** — *defined II.1.* Impossible is inconceivable by any relation, and
+conception is a property of relations, not of anybody. Mathematics is a basin's language, drawn from
+its relations, so what it rules out is not thereby impossible. Whether anything is inconceivable by
+every relation is hard to know from a position. Saying a thing is not conceiving it: a position with
+no null space can be said, and nothing conceivable seems to stand behind it, so what this book
+forbids stays forbidden. **Forbids:** *could* capped by the stock of what is; any one basin's
+mathematics as the test of what is possible; a sentence that can be said taken for a thing that can
+be conceived.
+
 **the Focusing** — *defined II.2.* The Ground being the case somewhere in particular: not a part of
-it, all of it, from a position. **Forbids:** that anything is subtracted to make one. A lens
-destroys no light.
+it, all of it, from a position. **Forbids:** that anybody does it; that anything is subtracted to
+make one. A lens destroys no light. Attending happens inside it and is not it (VII.4).
 
 **the Render** — *defined II.2.* What is generated at the point of contact between a Perspective and
 the Ground. **Forbids:** the simulation reading. *A simulation is a copy of something real elsewhere;
@@ -86,7 +95,7 @@ escape, repair, arrival, and merger — all four. The opponent here has a name, 
 is one clause: *they think something is wrong*, and a deficiency needs a somewhere outside the whole.
 
 **God** — *used throughout, unhedged; the one exception to one name per thing, argued II.1: the name
-the reader already owns, re-pointed.* The name of what the plenum is. **Forbids:** a plan, a
+the reader already owns, re-pointed.* The plain name for the Ground. **Forbids:** a plan, a
 preference, an addressee.
 
 ### BOOK I ONLY — retired at the I/II boundary
@@ -111,20 +120,22 @@ controller. There is nobody outside.
 **seed** — co-constitution's mechanic: the seed is not solely yours and the world is not solely
 given.
 
-**description weight** — *defined III.8.* A weighting of the plenum's continuations. Every description that
-produces a continuation counts toward its weight, and counts for less the longer it is. Ancestor: Solomonoff
-(1964). **Forbids:** a count of worlds, or a proportion taken along some order of them. It is chosen, not
-derived: the descriptions need a language, and nothing makes one language salient. It is one of the book's
-unargued claims, beside coherence (II.6) and VII.3's wagered premise.
+**description weight** — *defined III.8.* A weighting of the continuations in the Ground. Every
+description that produces a continuation counts toward its weight, and counts for less the longer it
+is. Ancestor: Solomonoff (1964). **Forbids:** a count of worlds, or a proportion taken along some
+order of them. It is chosen, not derived: the descriptions need a language, and nothing makes one
+language salient. It is one of the book's unargued claims, beside coherence (II.6) and VII.3's
+wagered premise.
 
-**basin** — *defined III.8.* A region of the plenum, covering many continuations, where descriptions built on
-one short rule, far shorter than any of the continuations, carry most of their description weight. A region of
-the plenum, not of space, and told by its edges: what its rule makes costly to say. It is not sealed
-off: a state is not copied, so basins can share states, and a shared state relates the same way in
-each. Its law, in III.8's sense and not IV.1's complement law, is that rule seen from inside.
-Ancestor: Müller's persistent regularity. The word is from the landscape, not VII.9's attractor, and
-a basin is not one more position in the census. **Forbids:** an edge that is a gate. A basin's edges
-are where description weight falls off, and what lies past them is in the plenum still.
+**basin** — *defined III.8.* A region of the Ground, covering many continuations, where descriptions
+built on one short rule, far shorter than any of the continuations, carry most of their description
+weight. A region of the Ground, not of space, and told by its edges: what its rule makes costly to
+say. It is not sealed off: a state is not copied, so basins can share states, and a shared state
+relates the same way in each. Its law, in III.8's sense and not IV.1's complement law, is that rule
+seen from inside. Ancestor: Müller's persistent regularity. The word is from the landscape, not
+VII.9's attractor, and a basin is not one more position in the census. **Forbids:** an edge that is
+a gate. A basin's edges are where description weight falls off, and what lies past them is in the
+Ground still.
 
 **the bounded space** — Huizinga's *magic circle*, refused as a term and credited at III.9. Ours has
 no edge, no *beforehand*, and nobody to mark it off.

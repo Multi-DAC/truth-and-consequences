@@ -2407,7 +2407,7 @@ chair."* That is the COSMOLOGICAL atheist, not the movement, so it is not a spen
 V.4 may not re-run it.** Book III owns the removal of the chair; V.4 owns the epistemics and the
 style.
 
-### V.5 — THE EAST: ONE GROUND, MANY LOCALISATIONS ✅ DRAFTED — 6,387 words
+### V.5 — THE EAST: ONE GROUND, MANY PERSPECTIVES ✅ DRAFTED — 6,387 words
 
 ⚠⚠ **RETITLED BEFORE DRAFTING, DAY 189 — IT READ *"ONE SUBSTANCE, MANY LOCALISATIONS"* AND THAT IS
 C26 INVERTED, IN A CHAPTER TITLE.** C26 is **THERE IS NO STUFF**; the title made *substance* the

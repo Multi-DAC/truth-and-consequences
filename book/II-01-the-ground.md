@@ -66,10 +66,17 @@ everything, becomes the closure of an inventory under shuffling.
 So the honest report is a concession, and it is about a word rather than about a fact.
 
 Two things are being called possible. One is downstream of an inventory: possible means reachable
-from what is already here. The one this clause uses is downstream of nothing: possible means not
-ruled out by the shape of the thing — the way no corner is ruled out of a circle, not the way no
-unicorn is ruled out of a stable. In the second sense the clause says the large thing it means to
-say. In the first it says a smaller thing, and says it in a circle.
+from what is already here. The one this clause uses is downstream of no inventory: impossible means
+inconceivable, not by anybody but by any relation, since conception is a property of relations.
+Mathematics is a language, a map drawn from the relations of one basin, in III.8's word, and another
+basin's may contradict ours; so what ours rules out is not thereby impossible. Whether anything is
+inconceivable by every relation is hard to know from a position, and *inconceivable* may itself be
+relative. Saying a thing is not conceiving it, though: *and then awareness appeared* can be written,
+and so can *a position that sees everything*, but nothing conceivable seems to stand behind either,
+so what this book forbids stays forbidden. The sentence III.3 takes from Borges, *only the
+impossible is excluded*, therefore excludes only what no relation conceives. In the second sense the
+clause says the large thing it means to say. In the first it says a smaller thing, and says it in a
+circle.
 
 **The second sense is the one taken, and it is declared here rather than four books downstream,
 because it is the widest word in the definition and it is doing work no argument put into it.** What

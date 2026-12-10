@@ -183,8 +183,9 @@ This book is built on positions. A perspective is a *place* the world is met fro
 particularity — what it can see, what it cannot, what it is blind to in a determinate and mappable
 way — is not a limitation on being a perspective, it is what being one consists of. A position that
 has absorbed everything is not a very large perspective. It is not a perspective. It has no outside,
-and therefore nothing it fails to see, and therefore no null space, and a thing with no null space is
-the one entity the account says cannot exist anywhere in the plenum.
+and therefore nothing it fails to see, and therefore no null space, and a position with no null
+space is what the account says cannot exist anywhere in the Ground: it can be said, but not
+conceived.
 
 Which is to say: *I am the totality; nothing is not mine* is false for every perspective without
 exception — and it is false in exactly the same way, by exactly the same theorem, when it is said

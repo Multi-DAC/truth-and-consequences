@@ -162,7 +162,7 @@ does not become the adversary's posture by lasting a while, either. The polarity
 duration.
 
 The test is not *am I turning inward*. Book VII ruled on that question in as many words —
-**contraction in itself is innocent**, and *"an ethics that read every drawing-in as wickedness would
+*"an ethics that read every drawing-in as wickedness would
 have to indict every act of devotion ever made."* That ruling was written for the surgeon and the vow
 and the sickbed. It covers the evening where nothing gets made.
 

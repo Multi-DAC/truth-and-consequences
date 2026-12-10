@@ -115,9 +115,9 @@ something more, and the something more is not free.
 The distinction the entire ethics turns on is small enough to state in a line and load-bearing enough
 that almost every application is an application of it.
 
-**Contraction is innocent.** The book established that the focusing can be care — the narrowing of
-attention to one thing is what a surgeon does, what a mother does at 3am, what anyone does who has
-ever taken something seriously.[^4] Direction is not the mark. Intensity is not the mark.
+**Contraction is innocent.** Direction is not the mark. Intensity is not the mark either: attention
+held wholly on one thing is what a surgeon does, what a mother does at 3am, what anyone does who has
+ever taken something seriously, and it can be care.[^4]
 
 The mark is whether the thing runs **through** another navigator's navigation or **over** it.
 Through means the shaping engages the other's own steering — it works by giving it something to
@@ -139,7 +139,7 @@ is the case that looks like a refutation, below.
 Watch it cut a hard case, because a floor that cannot cut is only a sentiment.
 
 Set two prisons side by side, the same institutional form turned to opposite orientations. A prison
-is contraction by definition — it narrows a life to a cell. So the floor does not ask whether the
+is confinement by definition — it narrows a life to a cell. So the floor does not ask whether the
 prison narrows; of course it narrows. It asks whether it narrows *through* its inmates' navigation or
 *over* it.
 
@@ -156,7 +156,7 @@ is counted over different intervals and with different definitions of reoffence 
 to the next; the cross-national comparison is weaker than it is usually made to look, and the
 structural point does not depend on the size of the gap.
 
-Same form. Same narrowing. Opposite orientation. And the floor tells them apart without a single
+Same form. Same confinement. Opposite orientation. And the floor tells them apart without a single
 premise about which crimes deserve what, because it never needed one. It asked the structural
 question — through, or over — and the question was enough.
 
@@ -578,8 +578,8 @@ adds *there is no line to draw*.
 [^3]: Whatever reacts is aware; not *correlates with*, not *gives rise to*, **is**. The thermostat case
 is Book IV's, on the card that opens it and again in the chapter on the computational.
 
-[^4]: The focusing can be care. Direction is innocent; the mark is coercion, *over* rather than
-*through*, not the contraction. VII.4 is where the asymmetry gets its exact width.
+[^4]: VII.5 argues that attention can be care. Direction is innocent; the mark is coercion, *over*
+rather than *through*, not the contraction. VII.4 is where the asymmetry gets its exact width.
 
 [^5]: Halden Fengsel (opened 2010) and Bastøy Fengsel, Norway. [[OWED: a source for the two prisons'
 recidivism figures, with the interval and the definition of reoffence they use]]

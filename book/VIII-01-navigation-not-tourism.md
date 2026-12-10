@@ -94,21 +94,23 @@ Here is what it is.
 
 And one clause of that needs care, because the wrong version is the intuitive one.
 
-**The recognition is mutual across the field, not required within the pair.** What the telos asks is
+**The recognition is mutual, and it is not symmetric within the pair.** What the telos asks is
 that the regard be *correct about its object* — that when you attend to something you are attending
 to a perspective and treating it as one — not that the object return the regard in kind. The
-intuitive formulation says *perspectives recognising each other as perspectives*, and *each other* is
-a reciprocal construction that the paradigm case destroys: a parent recognises an infant as a
-perspective and the infant, for a long while, recognises nobody as anything. On the reciprocal
-reading that relation does not instance the telos, which is absurd. And the damage is wider than one
-hard case, because the no-NPC rule guarantees it: grade-differences are everywhere, so a telos
-demanding recognition-in-kind would exclude the human and the dog, the human and the forest, a reader
-and a dead author, and every attention paid across a gap.
+intuitive formulation says *perspectives recognising each other as perspectives*, and *each other*,
+read as an exchange in kind, is a construction the paradigm case destroys: a parent recognises an
+infant as a perspective, and the infant does not, for some months, reliably tell the parent from the
+ceiling. On that reading the relation does not instance the telos, which is absurd. And the damage
+is wider than one hard case, because the no-NPC rule guarantees it: grade-differences are
+everywhere, so a telos demanding recognition-in-kind would exclude the human and the dog, the human
+and the forest, and every attention paid across one.
 
-Mutuality survives as a property of the **field** rather than of the pair. Every party recognised is
-itself recognising something. The network is mutual where no two of its members are. What the plural
-*each other* also guarded against, solipsism with good manners, is carried here by the no-NPC rule,
-and if that rule ever narrows, this clause goes with it.
+What has to be mutual is the sign and not the symmetry (VII.6). The parent makes room for the infant
+to become more of what it is, and the infant, by being there as a genuine other and not a mirror,
+makes room for the parent, by a different mechanism and in a smaller amount. Every party recognised
+does the same for the one who recognises it, at its own grade and in its own way. What the plural
+*each other* also guards against, solipsism with good manners, rests on the no-NPC rule, and if that
+rule ever admits an exception, this clause goes with it.
 
 **The refusal of the summit has more than one route.** An account can reach it from the perpetuity
 of a drive: the impulse toward differentiation is as eternal as the impulse toward unity, so the
