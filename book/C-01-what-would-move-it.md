@@ -13,9 +13,11 @@ The book has asked every position it examined what would defeat it, and owes the
 itself. Not rhetorical answers: things that, if they turned up, would require this account to change
 rather than to explain itself more slowly.
 
-**The complement law.** *Every position has a null space; every null space is covered by some other
-position; no position covers its own* (IV.1). A position whose blind spot demonstrably no other
-position could see into would break the atlas, because the move from *there is a hole here*
+**The complement law.** *Every position has a null space; every distinction a position cannot
+register is registered at some other position; no position covers its own* (IV.1). The whole, which
+no position renders, is outside it, and IV.1 says so. A distinction that one position cannot
+register and that demonstrably no other position could register would break the atlas, because the
+move from *there is a hole here*
 to *there is something in it* runs through that law. Its warrant is the first claim, so this is met
 only if the first claim fails (IV.1). The law delivers existence and the card needs reach, and the
 difference makes a ranking. IV.1 prefers the visible ranking to a formal guarantee.

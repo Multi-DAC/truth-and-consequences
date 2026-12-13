@@ -324,9 +324,9 @@ protocol does not cover. Every tradition in Book V. And the one nearly every rea
 the same room: **a parent, who holds a quantity of information about a particular child that no
 instrument has ever come near and would not know how to write down.**
 
-**This card carries a third failure the census must keep distinct from the other two, because it is
-the one this render actually commits.** A complement can fail by not existing, or by existing out of
-reach — `VI.6` is the volume's clearest case of the second. **Here the complement is reachable, free
+**This card carries a second failure the census must keep distinct from the first, because it is
+the one this render actually commits.** A complement can exist and be out of reach — `VI.6` is the
+volume's clearest case. **Here the complement is reachable, free
 and standing next to you, and is discounted on arrival**, because it comes without a number and the
 render already counts an unnumbered report for less than a numbered one. Accessibility was never the
 binding constraint. **Admissibility is.** That is worse than distance, since distance is at least

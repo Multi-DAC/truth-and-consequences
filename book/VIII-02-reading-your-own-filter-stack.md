@@ -356,8 +356,9 @@ the wrong operation from the first day.
 card — the instrument you have been reading since Book IV — reports a null space and then names what
 fills it, card after card, on the strength of a residual. That is the Vulcan step performed as a
 matter of format. The answer is older than this chapter and sits in the line most readers skim.
-`IV.1`: *"Every position has a null space; every null space is covered by some other position; no
-position covers its own."* **That is the Neptune test written as a law**, and it is precise about
+`IV.1`: *"Every position has a null space; every distinction a position cannot register is
+registered at some other position; no position covers its own."* **That is the Neptune test
+written as a law**, and it is precise about
 where the licence comes from: not from the hole, which cannot certify anything about itself, but from
 a **named outside position that can see into it.** Which is the job COMPLEMENTS was built for. A card
 that names one has earned the step from residual to object. A card that names none is looking for

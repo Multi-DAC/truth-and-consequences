@@ -102,8 +102,9 @@ So the card, with the same five lines everything else in this census gets.
 > poorly: it arrives as setting, as gift, or as something entrusted to a steward, and almost never as
 > a population of insides with business of their own.
 > **COMPLEMENTS:** Anything that begins impersonal and stays there. The way that cannot be named.
-> Advaita.[^3] And its own apophatic wing — the strangest entry on this list, because it is not a
-> neighbour, it is upstairs.
+> Advaita.[^3] And its own apophatic wing — the strangest entry on this list, because it lives under
+> the same roof: a position in its own right, housed in the institution, that reaches a ground
+> that is not somebody, which the rest of the house has no column for.
 > **BOUNDARY:** The place where it stops describing what a person owes and starts reporting what the
 > ground wants. Up to there it is reading a structure: obligation, wrong, repair, the dead kept named.
 > Past there it is quoting somebody's preferences, and there is nobody whose preferences those could

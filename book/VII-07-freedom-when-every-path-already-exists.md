@@ -298,8 +298,8 @@ notably *not* the therapist doing crisis work, who is at a node. And the most or
 find the question *which moment* faintly beside the point. All reachable, several of them free.
 **What no complement supplies is the metaphysical case** — the configuration in which no alternative
 is ever shut has no witness at all, because a witness is a position and the claim is about the
-whole. That half of the null space stays uncovered, and the card says so rather than letting the
-first half stand in for both.
+whole. No other position fills that gap: no position renders the whole (II.3), and the card says
+so rather than letting the witnesses to the interval stand in for it.
 
 **Null space:** what it structurally cannot render. A configuration in which no alternative is ever
 shut. It has no reading for that case — not a low reading, *no* reading — because its entire output

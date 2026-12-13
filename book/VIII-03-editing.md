@@ -311,7 +311,7 @@ reachability here is real and unevenly distributed, and pretending otherwise wou
 version: the traditions with the best-developed maps are largely not the ones with access to the
 instrumentation, and the laboratories with the instrumentation mostly do not employ anybody trained
 to read the destination.** So the complement exists, is consultable, and is *split across two
-institutions that rarely speak* — the fifth failure mode `IV.1` registers, and the only one on that
+institutions that rarely speak* — the fourth failure mode `IV.1` registers, and the only one on that
 list that an ordinary human act repairs. It costs one introduction. Nothing structural prevents it.
 
 **Null space:** what it structurally cannot render — **anything about where you have arrived.** It
@@ -337,8 +337,8 @@ needs answered: it is reliable for *what is present* and loses its warrant at *w
 confidence. So Class VIII's precision is real and its verification runs through the one instrument
 structurally unable to perform it. **This is the sixth distinct failure mode in six
 consecutive chapters, and it is the first one that is not a defect of perception at all.** It is
-not a sixth way a *complement* can fail; that is `IV.1`'s separate register, the one whose fifth
-entry this card supplied above and whose sixth is still open. Two registers share the
+not a new way a *complement* can fail; that is `IV.1`'s separate register, the one whose fourth
+entry this card supplied above and whose fifth is still open. Two registers share the
 phrase and count different things: that one counts what a card cannot reach, this one counts what an
 instrument cannot see. The five before it — VII.7's **saturation**, VII.8's **wrong number of
 values**, VII.9's **presupposed mechanism**, VIII.1's **wrong objective function**, and VIII.2's

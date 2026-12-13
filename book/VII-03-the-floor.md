@@ -504,7 +504,7 @@ of indices in general, and the only place that becomes visible is where his acco
 somebody who is running the same account and returns the opposite answer. That witness is not
 scarce. Every person he has ever spoken to is one, and this is as cheap a complement as any in the
 atlas to reach and the only one whose consultation the position itself has a motive to decline. **So
-the failure here is not distance and not admissibility — it is the fourth mode IV.1 registers,
+the failure here is not distance and not admissibility — it is the third mode IV.1 registers,
 reachable and declined.** He can reach it whenever he likes. The card cannot make him ask, and the
 chapter's whole argument is that the asking is the event, not the conclusion.
 

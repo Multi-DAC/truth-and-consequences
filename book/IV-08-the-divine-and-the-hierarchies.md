@@ -324,7 +324,7 @@ anywhere else in this atlas.
 > whose attention is not running in a groove, and that is a claim with an observable consequence
 > rather than a reassurance.
 > **COMPLEMENTS:** **The census declines this line.** The complement structure of this atlas
-> exists because every position's blindness is covered by another position, and writing a
+> exists because what one position cannot register another position registers, and writing a
 > complements line for a parasitic entry would say that its blindness is *usefully* covered, which
 > is a sentence the atlas is not willing to have produced by its own template. The refusal is
 > recorded rather than quietly skipped.

@@ -92,7 +92,8 @@ and are not the same failure, and a census that cannot tell them apart is a cens
 every silence the same silence.
 
 **COMPLEMENTS** is the line that stops the atlas from being a ranking. Every position has a null
-space; every null space is covered by some other position; no position covers its own. The bee sees
+space; every distinction a position cannot register is registered at some other position; no
+position covers its own. The bee sees
 a polarisation pattern in the sky that no human eye resolves and no human ever will. Put that next
 to the human null space and the arrangement is not *higher and lower*. It is two perspectives, each
 of which is the other's remedy in one direction and its ignorance in another. There is no seat in
@@ -100,8 +101,11 @@ this census from which the whole census can be taken. **That includes ours, and 
 this chapter exists.**
 
 **The middle clause of that law is weaker than it sounds, and it is marked here rather than left
-for the reader to find in Book VIII.** *Every null space is covered by some other position* is an
-existence claim, and its warrant is the one III.3 paid for: if everything that could be the
+for the reader to find in Book VIII.** *Every distinction a position cannot register is registered at
+some other position* is an existence claim about distinctions. The whole, everything at once from
+no vantage, is not one of them. No position has it (`II.3`), so every position lacks it alike and
+none can fill it for another: it is not a gap that one position has and another fills. The claim's
+warrant is the one III.3 paid for: if everything that could be the
 case is the case, then some arrangement resolves what this one cannot. **That is enough to defeat
 ranking, which is the job the line was installed to do. It is not enough to fill the fifth line.**
 NAVIGATIONAL IMPLICATION asks where to *go*. A complement that exists in the Ground and
@@ -133,8 +137,8 @@ outright exactly once, at `IV.8`, and the refusal is the correct move rather tha
 atlas.
 
 So a complement can fail in more ways than the law contemplates, and the atlas records the ones its
-own cards ran into rather than tidying them into the tightest list. It can fail to **exist**, which
-the law says it never does. It can exist and be **out of reach** — `VI.6`, where the best-placed
+own cards ran into rather than tidying them into the tightest list. It can exist and be **out of
+reach** — `VI.6`, where the best-placed
 witness is a company's internal instrumentation and no reader will ever see it. It can be reachable,
 free, standing in the room, and **inadmissible**, discounted on arrival for arriving in the wrong
 currency: `VI.8`'s case, and `VIII.1`'s, and the worst of them, because distance at least presents as
@@ -146,7 +150,7 @@ repairs.
 
 **That list is not claimed to be complete, and the incompleteness is the point.** It was not
 derived; it is gathered from the cases the cards ran into, one card at a time — the same way the
-atlas got everything else it knows. A sixth mode is likelier than not. What the law
+atlas got everything else it knows. A fifth mode is likelier than not. What the law
 guarantees is existence, and every step past existence has had to be paid for on the individual card
 by naming somebody and saying honestly how hard they are to get to.
 
