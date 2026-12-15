@@ -263,11 +263,11 @@ The furniture is the load-bearing part of a *life*. V.1 listed it and left the l
 explaining it: whether the ground wills, whether it knows you, how many intermediaries stand between,
 whether the world is an emanation or a making or an appearance, whether the dead persist and in what.
 Here is the explanation. **Every item on that list is something a tradition needs in order to do
-anything at all**, and not one of them is derivable from the four propositions. You cannot bury a
-child with a proposition about completeness. You cannot instruct a novice, or keep a calendar, or
-say what is owed to a neighbour, from a proposition about namelessness. The furniture is what gets
-added when a report has to become a way of going on, and it is added by people who are not lying and
-who mostly do not notice they are adding.
+anything at all**, and not one of them is derivable from the four propositions in the form a
+tradition needs it. You cannot bury a child with a proposition about completeness. You cannot
+instruct a novice, or keep a calendar, or say what is owed to a neighbour, from a proposition about
+namelessness. The furniture is what gets added when a report has to become a way of going on, and it
+is added by people who are not lying and who mostly do not notice they are adding.
 
 And so the traditions disagree about it, sharply, and cannot all be right. That disagreement is not
 the weakness in the case. **It is the strongest single indication that they were looking at
@@ -281,10 +281,12 @@ the reports it leans on hardest.**
 > **ON RECORD:** Collected: four reports, in four languages, across some two thousand years.
 > **SEES:** The ground, reported in four propositions — complete, not a being, with no inside to
 > address and no name that reaches it. Four languages, two thousand years, two branches.
-> **NULL SPACE:** ∅ Everything a life needs in order to be led: whether the ground wills, whether it
-> knows you, what is owed to the neighbour on Tuesday. The report is thin by construction and nobody
-> could live inside it. ◐ The procedure's own contribution, resolved badly — it arrives inside the
-> finding, and the reporter is the last party positioned to subtract it.
+> **NULL SPACE:** ∅ What it was like to be the reporter at the place. The report carries what was said
+> afterwards, in the cold, not the experience; only the experience would deliver it, and no tool
+> carries an experience across (II.3). ◐ What is owed to the neighbour on Tuesday. The report is thin
+> by construction and nobody could live inside it; a report that comes back from the technique to the
+> neighbour carries some of it in. ◐ The procedure's own contribution, resolved badly — it arrives
+> inside the finding, and the reporter is the last party positioned to subtract it.
 > **COMPLEMENTS:** Any tradition running a different technique at the same place, which these four
 > supply to one another. It is why their quarrel about the furniture is the strongest thing in the
 > case rather than the weakest.

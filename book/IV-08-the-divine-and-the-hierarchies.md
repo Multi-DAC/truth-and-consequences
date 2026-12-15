@@ -90,7 +90,7 @@ description of a position, and what is over there is not a position. It is not t
 perspective. It is not the deepest inside. It is what insides are made of, and it does not have a
 null space for the same reason it does not have a location: those are properties of things that are
 somewhere, and it is not one of the things. What a method on this side can report of it is never a
-predicate: what it is not, that it lacks nothing, and that this side is made of it.
+predicate: what it is not, that it lacks nothing, what it is made of, and that this side is made of it.
 
 ---
 
