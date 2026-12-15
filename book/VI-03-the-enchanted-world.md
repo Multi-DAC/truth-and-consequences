@@ -293,11 +293,13 @@ about somebody else's render is an accusation, and a card about your own is an i
 > for the wrong reason and gets a thousand other things wrong for the same reason, and it can
 > demonstrate the difference. This is enormous real sight and nothing below asks for any of it
 > back.
-> **NULL SPACE:** ∅ *Significance as a property of the world.* The render has no column in which
-> meaning is **found** rather than assigned. This is not a shortage of evidence: any datum
+> **NULL SPACE:** ◐ *Significance as a property of the world.* As built, the render has no column
+> in which meaning is **found** rather than assigned. This is not a shortage of evidence: any datum
 > presenting as significance-out-there is automatically re-filed as a fact about the observer, and
-> the re-filing happens **prior to evaluation**, which is why no possible observation could ever
-> populate the column. There is no experiment whose result would be *the meaning was in the thing*.
+> the re-filing happens **prior to evaluation**, which is why, while the re-filing runs, no
+> observation populates the column and no experiment returns *the meaning was in the thing*. A
+> render that stopped re-filing first could carry some of it in, badly, as Gibson's did (III.4): an
+> affordance is meaning found in the environment, relative to a body.
 > ◐ *The felt authority of significance*, resolved poorly: rendered as a measure of the intensity
 > of a subject's emotional response, when in every report of it the weight is experienced as
 > belonging to the object and that is the single feature most in need of explaining.

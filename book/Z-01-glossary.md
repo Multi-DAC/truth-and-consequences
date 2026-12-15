@@ -195,7 +195,7 @@ bindingness comes from, not who is admitted to a moral circle. **Forbids** readi
 sorts beings into the circle and the furniture.
 
 **null space** — what a perspective does not render: **∅** where nothing will ever carry the
-difference to it, **◐** where as built it does not register the difference, or registers it badly,
+difference to it, **◐** where as built it registers the difference badly, or does not register it
 but a tool, a method or a change to the position could carry it in (IV.1). Every perspective has a
 nonempty one, so every navigator's certainty outruns its access, always.
 

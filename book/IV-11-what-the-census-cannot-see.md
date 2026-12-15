@@ -51,6 +51,9 @@ when you push the existing vocabulary hard enough to break it — and not otherw
 
 **The correction is small and it matters: the blindness leaves no trace in the prose, and it leaves
 one in the apparatus.** Which is an argument for apparatus, and the strongest one made so far.
+Under IV.1's own definitions the audit also moves it: the apparatus is a method, and a word coined
+where it broke could carry the difference in, so this blindness is ◐. What we could never coin a
+word for is what II.3 puts below the ∅, out of reach even of a guess, and no card marks it.
 
 **Two: we cannot see the entries with no interface to us at all.** Unchanged, and unauditable, by
 construction. A being that touches nothing we touch does not appear as an absence; it does not

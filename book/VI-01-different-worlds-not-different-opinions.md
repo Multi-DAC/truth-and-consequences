@@ -96,10 +96,12 @@ yourself is an instrument.
 > apart, and made to happen again. It sees a world of objects standing at a distance from an
 > observer who is not part of what he observes — which is the condition of possibility for
 > experiment, for law, for the whole apparatus that made this sentence transmissible.
-> **NULL SPACE:** ∅ *Participation.* Not the belief that one participates — the belief is available
+> **NULL SPACE:** ◐ *Participation.* Not the belief that one participates — the belief is available
 > and is called mysticism and is filed as a mood. What is missing is the register in which
-> participation is simply how the world arrives. The structure has no column for it, and none can be
-> added while it is this structure: it counts as real what holds still, and participation does not.
+> participation is simply how the world arrives. As built the structure has no column for it: it
+> counts as real what holds still, and participation does not. Resumed knowingly, with the
+> structure's interior kept, it could be Barfield's final participation (VI.3): carried in badly,
+> known rather than simply arriving, by this structure modified.
 > ◐ *Quality as such*, resolved poorly: it arrives as a secondary property, a decoration laid over
 > the real quantitative facts by a nervous system, which is the structure describing its own null
 > space and mistaking the description for a discovery.

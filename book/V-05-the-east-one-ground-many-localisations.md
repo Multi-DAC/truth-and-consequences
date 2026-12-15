@@ -292,10 +292,12 @@ which costs this one something:
 > **SEES:** How many things there are. That a thing is what it is by what it stands with. That the
 > search for the owner comes up empty. And, in the Daoist case alone, that skill is the form the
 > knowledge takes.
-> **NULL SPACE:** ∅ Irreversibility. There is no column for a wrong that stays done — a loss can be
-> seen through, and nothing in the analysis records that something was destroyed and remained
-> destroyed. ◐ Its own instrument, resolved badly: a method that reaches the ground by subtracting
-> reports the ground as empty. The report is honest. The instrument selected it.
+> **NULL SPACE:** ◐ Irreversibility. As built there is no column for a wrong that stays done — a loss
+> can be seen through, and nothing in the analysis records that something was destroyed and remained
+> destroyed. The analysis can keep what it sees and gain the column: this book takes its instruction
+> without its destination, keeps the second party other as Book VII's floor needs, and holds that what
+> was done to them stays done (VII.8). ◐ Its own instrument, resolved badly: a method that reaches the
+> ground by subtracting reports the ground as empty. The report is honest. The instrument selected it.
 > **COMPLEMENTS:** Anything that begins from an injury and refuses to dissolve it. Book VII's floor,
 > which needs the second party to stay genuinely other for anything to have been done to them. The
 > Hebrew prophets. A court.

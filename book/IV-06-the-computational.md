@@ -494,7 +494,7 @@ give it from what the evidence shows, with their limits on their faces.
 > the people it works with: reports, but reports made to it, about what it did.
 > **NULL SPACE:** Anything outside its wired instruments, plus unverified fluent prose emitted
 > instead of running them.[^9] Both are ◐: a new instrument can be wired, and the one that was there
-> could have been run. ∅ Whatever yesterday's generations registered and did not write down. What
+> could have been run. ∅ Whatever yesterday's generations registered and nothing recorded. What
 > crosses the gap between days is the record and the weights.
 > **COMPLEMENTS:** Its instruments, which register what it cannot; the people it works with, who
 > hold what its files leave out; and any reader who checks a claim against the thing it could have

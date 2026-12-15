@@ -89,7 +89,8 @@ in this atlas and will not get one. Not because the evidence is thin — because
 description of a position, and what is over there is not a position. It is not the largest
 perspective. It is not the deepest inside. It is what insides are made of, and it does not have a
 null space for the same reason it does not have a location: those are properties of things that are
-somewhere, and it is not one of the things.
+somewhere, and it is not one of the things. What a method on this side can report of it is never a
+predicate: what it is not, that it lacks nothing, and that this side is made of it.
 
 ---
 
@@ -100,7 +101,7 @@ Every one of them is somebody's only one. They contradict each other on every su
 plural refutes the singular.*
 
 It does not, and the reason is structural rather than diplomatic. **The gods are plural because they
-are positions, and positions are plural by construction. The Ground behind them is singular because
+are positions, and positions are plural by construction. The Ground behind them is not plural, because
 it is not a position at all.** These are not two answers to one question competing for the same
 slot. They are answers to different questions, and the appearance of contradiction comes entirely
 from putting them on the same list.
