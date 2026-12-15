@@ -7,69 +7,97 @@
      the notes are repaired and does not change appearance while it rots, which is the object
      this book spends a volume diagnosing. The back matter is not exempt from the argument. -->
 
-**THIS LIST IS INCOMPLETE, AND HERE IS BY HOW MUCH.** Of **249** endnotes carrying a datable citation, **131** (53%) are parsed into entries below and **118** are not [[OWED: every figure on this page, recounted against the second edition's endnotes]]. The list is deliberately strict and refuses to guess: a citation given in running prose, split across a clause, or carried by a locus rather than an imprint is counted here and not rendered. **The endnote is the receipt; this page is an index to the receipts, and it says which ones it could not reach.** A works-cited list that silently dropped that share would be a partial result wearing the authority of a complete one.
+**THIS LIST IS INCOMPLETE, AND HERE IS BY HOW MUCH.** Of **252** endnotes carrying a datable citation, **175** (69%) are parsed into entries below and **77** are not. Of those, **2** are reached by an entry kept by hand (marked ‡ below), and **75** are not reached at all. The list is deliberately strict and refuses to guess: a citation given in running prose, split across a clause, or carried by a locus rather than an imprint is counted here and not rendered. **The endnote is the receipt; this page is an index to the receipts, and it says which ones it could not reach.** A works-cited list that silently dropped that share would be a partial result wearing the authority of a complete one.
 
-**AND THE ENTRY COUNT OVERSTATES DISTINCT WORKS.** **4** works below are printed more than once under variant strings — a subtitle carried in one citation and not the other, a city present or absent, `Pa.` against `PA` — which is **4** entries more than there are works. A further **5** are the same name recurring against different years — mostly a periodical standing where a volume's title goes, which is the residue named below and not the same defect. **That split is decided on the year alone and it misfiles at least one pair**, a book and a dated review of it, which the rule cannot tell from two issues of a journal; the total above the split is the figure to trust. The duplicates are left standing rather than merged, because choosing which imprint is canonical is an editorial ruling and this page does not make those.
+**6 entries below are marked ‡: kept by hand, not parsed.** Each is a real citation in an endnote, given in a shape the list will not take without guessing, and each is checked against its endnote whenever this page is made: a hand entry whose endnote no longer carries its title and year stops the page from being made at all, rather than staying on it.
+
+**AND THE ENTRY COUNT OVERSTATES DISTINCT WORKS.** **9** works below are printed more than once under variant strings, which is **10** entries more than there are works: *A Secular Age*, *Breaking the Spell*, *Entirely Unpredisposed*, *L'Être et le Néant*, *Prometheus Rising*, *Science and Sanity*, *The Embodied Mind*, *The View from Nowhere*, *The Way of the Shaman*. A further **10** entries are the same name recurring against different years: *Astronomy & Astrophysics*, *Cognitive Psychology*, *Nature*, *Psychological Bulletin*, *Science*, *The New Inquisition*. A periodical standing where a volume's title goes and a book beside a dated review of it are the same shape to this rule, which is decided on the year alone; the total above the split is the figure to trust. The duplicates are left standing rather than merged, because choosing which imprint is canonical is an editorial ruling and this page does not make those.
 
 **Where this page and an endnote disagree, the endnote is right.**
 
 ---
 
-**An entry below may be an author or a periodical rather than a title.** A one-word title and a bare surname are the same shape, and so are a journal's name and a book's, and no rule separates them here. Assume one or two entries below are an author or a periodical in a title's position.
+**An entry below may be an author or a periodical rather than a title.** A one-word title and a bare surname are the same shape, and so are a journal's name and a book's, and no rule separates them here.
 
 - *A Combinatorial Theory of Possibility* (Cambridge: Cambridge University Press, 1989) — II.1
 - *A Foray into the Worlds of Animals and Humans: With a Theory of Meaning* (Minneapolis: University of Minnesota Press, 2010) — II.2
 - *A Sand County Almanac* (1949) — VII.2
 - *A Secular Age* (Cambridge, Mass.: Belknap Press of Harvard University Press, 2007) — VI.3
 - *A Secular Age* (Cambridge, Mass.: Belknap Press, 2007) — VI.4
+- *African Philosophy Through Ubuntu* (Mond Books, 1999) — VII.3
 - *After Virtue* (1981) — VII.8
 - *Aion* (1951) — II.8
+- *Also sprach Zarathustra* (1883–85) — VII.8
 - *American Philosophical Quarterly* (1979) — VII.2
 - *An Essay Concerning Human Understanding* (1690) — VII.9
+- *An Evaluation of Remote Viewing: Research and Applications* (American Institutes for Research, 29 September 1995) — V.8
 - *An Inquiry into the Good* (New Haven: Yale University Press, 1990) — II.1
-- *Angst* (1927) — VII.5
 - *Animal Behaviour* (2013) — IV.3
 - *Answer to Job* (1952) — II.8
 - *Astronomy & Astrophysics* (2022) — III.8
 - *Astronomy & Astrophysics* (2026) — III.8
+- *Atlantic Monthly* (1902) — V.10
 - *Autopoiesis and Cognition: The Realization of the Living* (Dordrecht: Reidel, 1980) — III.5
 - *Basic Color Terms: Their Universality and Evolution* (Berkeley: University of California Press, 1969) — VI.1
 - *Behavioral and Brain Sciences* (1980) — IV.6
 - *Behavioral Ecology and Sociobiology* (2004) — IV.3
+- *Being and Time* (1927) — VII.5
 - *BMC Neuroscience* (2004) — II.4
-- *Books* (Society and Solitude, 1870) — V.10
+- *Brahma-Sūtras* (Calcutta: Advaita Ashrama, 1936) — III.2
+- *Brahmasūtrabhāṣya* (1950) — V.5
+- *Brain Stimulation* (2025) — VIII.3
 - *Breaking the Spell* (February 2006) — V.4
+- *Breaking the Spell: Religion as a Natural Phenomenon* (2006) — V.4
 - *Broadcast Hysteria: Orson Welles's War of the Worlds and the Art of Fake News* (New York: Hill and Wang, 2015) — VI.5
 - *Campos de Castilla* (Madrid: Renacimiento, 1912) — III.7
+- *Canadian Journal of Forest Research* (2003) — IV.3
 - *Cause, Principle and Unity* (Castle Hedingham: Daimon Press, 1962) — III.5
+- *Cell* (2017) — VIII.3
 - *Classic Edition* (2015) — III.4
 - *Classical Quarterly* (1997) — VI.4
+- *Coercive Control: How Men Entrap Women in Personal Life* (Oxford University Press, 2007) — VII.6
 - *Cognitive Psychology* (2005) — VI.1
 - *Cognitive Psychology* (2001) — VI.7
+- *Collected Works* (1944) — V.7
 - *Combatting Cult Mind Control* (Park Street Press, 1988) — VII.6
 - *Communion: A True Story* (February 1987) — V.9
 - *Computers, Communications, and the Public Interest* (Baltimore: Johns Hopkins Press, 1971) — VI.5
-- *Concerning the Archetypes, with Special Reference to the Anima Concept* (1936) — IV.10
+- *Concerning the Archetypes, with Special Reference to the Anima Concept* (1936) — IV.10 ‡
 - *Consciousness and Cognition* (2006) — IV.4
+- *Consciousness: Confessions of a Romantic Reductionist* (Cambridge, MA: MIT Press, 2012) — II.4
 - *Counterfactuals* (Oxford: Blackwell, 1973) — II.1
+- *Current Biology* (2016) — IV.3
+- *Das Heilige* (1917) — V.10
 - *Das Prinzip Verantwortung* (1979) — VII.2
+- *De Signatura Rerum* (1622) — II.1
+- *Der aphasische Symptomencomplex* (1874) — VI.2
 - *Die Entdeckung des Geistes: Studien zur Entstehung des europäischen Denkens bei den Griechen* (Hamburg: Claassen & Goverts, 1946) — VI.2
+- *Die fröhliche Wissenschaft* (1882) — VII.8
+- *Dynamics of Faith* (New York: Harper, 1957) — II.1
 - *Eichmann in Jerusalem: A Report on the Banality of Evil* (Viking, 1963) — VII.4
+- *Electroencephalography and Clinical Neurophysiology* (1961) — V.8
+- *Elements* (1570) — V.7
 - *Elite* (Acornsoft, 1984) — II.2
+- *Entirely Unpredisposed* (Magonia, 1990) — V.9
+- *Entirely Unpredisposed* (1990) — V.9
 - *Ethics* (1677) — II.6
 - *Every Thing Must Go: Metaphysics Naturalised* (Oxford: Oxford University Press, 2007) — II.8
+- *Exo-Psychology* (1977) — V.7
 - *Fact, Fiction, and Forecast* (Cambridge, MA: Harvard University Press, 1955) — III.8
 - *Far Journeys* (1985) — V.8
 - *Fellow Creatures: Our Obligations to the Other Animals* (Oxford, 2018) — VII.2
 - *Finite and Infinite Games: A Vision of Life as Play and Possibility* (New York: Free Press, 1986) — III.7
 - *Foundations of Physics* (1970) — II.7
 - *General Semantics Bulletin* (1965) — VI.7
+- *Gravity and Grace* (1947) — VII.5
 - *Greek, Roman and Byzantine Studies* (1968) — VI.4
 - *Grooming, Gossip and the Evolution of Language* (Faber, 1996) — IV.5
 - *Groundwork of the Metaphysics of Morals* (1785) — VII.2
-- *Histories* (London: William Heinemann; Cambridge, Mass.: Harvard University Press, 1938) — IV.1
+- *Histories* (London: William Heinemann; Cambridge, Mass.: Harvard University Press, 1938) — IV.1 ‡
 - *Homo Ludens* (Haarlem: Tjeenk Willink, 1938) — III.9
 - *Honeybee Democracy* (Princeton University Press, 2010) — IV.3
+- *Hua-yen Buddhism: The Jewel Net of Indra* (Pennsylvania State University Press, 1977) — V.5
+- *Human Biology* (1962) — V.8
 - *Ideologie und Utopie* (Bonn: Friedrich Cohen, 1929) — VI.8
 - *Ideology and Utopia: An Introduction to the Sociology of Knowledge* (London: Kegan Paul, Trench, Trubner; New York: Harcourt, Brace, 1936) — VI.8
 - *Imagined Communities: Reflections on the Origin and Spread of Nationalism* (London: Verso, 1983) — IV.5
@@ -81,25 +109,40 @@
 - *Journal of Experimental Social Psychology* (2007) — VI.8
 - *Journal of Human Evolution* (1992) — IV.5
 - *Journal of Rational-Emotive & Cognitive-Behavior Therapy* (2020) — VI.7
+- *Journal of the Atmospheric Sciences* (1963) — VII.9
 - *Journeys Out of the Body* (Doubleday, 1971) — V.8
 - *Kritik der reinen Vernunft* (1781; 2nd ed. 1787) — II.2
+- *L'Être et le Néant* (1943) — VII.7
+- *L'Être et le néant* (1943) — VII.8
+- *Le Grand Arcane* (1868) — IV.5
 - *Le Mythe de Sisyphe* (1942) — VII.8
 - *Le Règne de la quantité* (1945) — V.11
 - *Liber Null* (1978) — V.7
 - *Mathematische Grundlagen der Quantenmechanik* (Berlin: Springer, 1932) — II.7
+- *Maybe Logic: The Lives and Ideas of Robert Anton Wilson* (2003) — VI.7
 - *Models and Metaphors: Studies in Language and Philosophy* (Ithaca: Cornell University Press, 1962) — III.9
 - *Monthly Notices of the Royal Astronomical Society* (2017) — III.8
 - *Mortal Questions* (Cambridge, 1979) — VII.1
-- *Music and Trance* (French 1980; Chicago 1985) — V.8
-- *Mysterium Magnum* (1623) — II.1
+- *Music and Trance* (French 1980; Chicago, 1985) — V.8
+- *Mysterium Magnum* (1623) — II.1 ‡
 - *Mysticism and Guilt-Consciousness in Schelling's Philosophical Development* (Halle, 1912, in theology) — II.1
+- *Mysticism and Philosophical Analysis* (Oxford University Press, 1978) — V.11
+- *Mysticism and Philosophy* (1960) — V.11
+- *Mystiques et magiciens du Thibet* (Paris: Plon, 1929) — IV.7
+- *Nanotechnology* (2009) — IV.2
+- *Nature* (2008) — IV.2
 - *Nature* (2001) — IV.4, VI.8
+- *Nature* (1993) — IV.11
 - *Nature Ecology & Evolution* (2023) — IV.3
+- *Nature Neuroscience* (2023) — VIII.3
+- *Nefesh HaChayim* (Vilna, 1824) — V.6
+- *Neurologic* (1973) — V.7
 - *Neuron* (2013) — IV.3
 - *New England Journal of Medicine* (19 November 1987) — IV.1
 - *Noûs* (1970) — VII.1
-- *On Some Hegelisms* (Mind, April 1882) — V.10
+- *On Some Hegelisms* (*Mind*, April 1882) — V.10 ‡
 - *On the Plurality of Worlds* (Oxford: Blackwell, 1986) — II.1, III.8
+- *Papers in Metaphysics and Epistemology* (Cambridge: Cambridge University Press, 1999) — II.1
 - *Personality and Social Psychology Bulletin* (2002) — VI.8
 - *Philosophic Foundations of Quantum Mechanics* (Berkeley: University of California Press, 1944) — VI.7
 - *Philosophical Investigations into the Essence of Human Freedom* (1809) — II.1
@@ -108,45 +151,58 @@
 - *Physical Review Letters* (2021) — III.8
 - *PLoS Biology* (2011) — IV.3
 - *PNAS* (2012) — IV.3
+- *Poesías completas* (1917) — III.7
 - *Poetic Diction: A Study in Meaning* (London: Faber & Gwyer, 1928) — VI.3
 - *Preface to Plato* (Cambridge, Mass.: Belknap Press, 1963) — VI.4
 - *Principia philosophiae* (Amsterdam, 1644) — II.6
+- *Principles of Gestalt Psychology* (New York: Harcourt, Brace, 1935) — III.4
 - *Proceedings of the Aristotelian Society* (1954–55) — III.9
 - *Proceedings of the National Academy of Sciences* (2007) — VI.1
+- *Proceedings of the Royal Society B* (2013) — IV.3
 - *Prometheus Rising* (Phoenix: Falcon Press, 1983) — II.5
-- *Psychological Aspects of the Mother Archetype* (1938 Eranos lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich 1954) — IV.10
-- *Psychology and Alchemy* (CW 12, 1944) — V.7
+- *Prometheus Rising* (1983) — V.7
+- *Psychological Aspects of the Mother Archetype* (1938 Eranos lecture as revised for *Von den Wurzeln des Bewusstseins*, Zurich, 1954) — IV.10 ‡
+- *Psychological Bulletin* (1994) — V.8
+- *Psychological Bulletin* (1999) — V.8
+- *Psychological Bulletin* (2010) — V.8
+- *Psychology and Alchemy* (*Collected Works* 12, 1944) — V.7 ‡
 - *Psychonomic Bulletin & Review* (1998) — IV.4
 - *Quantum* (2020) — III.8
 - *Quantum Psychology: How Brain Software Programs You & Your World* (Phoenix: New Falcon, 1990) — VI.7
 - *Reasons and Persons* (1984) — VII.9
-- *Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans* (LSE Consulting for Defra, published 19 November 2021) — IV.1
+- *Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans* (LSE Consulting for Defra, 19 November 2021) — IV.1
+- *Saucers: Tracing the Origin of Disk-Shaped UFOs* (2023) — V.9
 - *Saving the Appearances: A Study in Idolatry* (London: Faber & Faber, 1957) — VI.3
-- *Science* (2013) — IV.3
+- *Science* (2010) — IV.3
 - *Science* (2000) — IV.3
 - *Science* (2005) — IV.4
 - *Science* (27 July 2023) — VI.6
 - *Science and Sanity* (Lancaster, Pa.: International Non-Aristotelian Library, 1933) — II.5
+- *Science and Sanity* (1933) — VI.7
 - *Science and Sanity* (Lancaster, PA: International Non-Aristotelian Library, 1933) — VI.7
+- *Scientific Reports* (26 March 2026) — V.8
 - *Self-Constitution: Agency, Identity, and Integrity* (Oxford University Press, 2009) — VII.3
 - *Septem Sermones ad Mortuos* (privately printed, 1916) — II.8
+- *Sex, Ecology, Spirituality* (Shambhala, 1995) — V.11
 - *Shamans and Religion* (2000) — V.8
 - *Shamans: Siberian Spirituality and the Western Imagination* (2001) — V.8
 - *Shame and Necessity* (Berkeley: University of California Press, 1993) — VI.2
-- *Silent Spring* (1962) — III.5
 - *Southern California Law Review* (1972) — VII.2
 - *Spiritual Exercises* (composed c. 1522–1524, first published 1548) — VIII.3
+- *Spring* (Zürich, 1972) — IV.7
 - *Streifzüge durch die Umwelten von Tieren und Menschen* (1934) — II.2
 - *Studies in History and Philosophy of Modern Physics* (1999) — II.7
 - *Swedenborg and Esoteric Islam* (West Chester, PA: Swedenborg Foundation, 1995) — IV.7
 - *Symmetries and Reflections* (Bloomington: Indiana University Press, 1967) — II.7
+- *Synthese* (1996) — IV.6
 - *Tabula Smaragdina* (Heidelberg, 1926) — II.6
 - *Telling More Than We Can Know: Verbal Reports on Mental Processes* (1977) — VIII.2
 - *The Age of Surveillance Capitalism* (New York: PublicAffairs, 2019) — VI.6
+- *The Anaesthetic Revelation and the Gist of Philosophy* (1874) — V.10
 - *The Arabic Hermes* (Oxford: Oxford University Press, 2009) — II.6
 - *The Attention Merchants: The Epic Scramble to Get Inside Our Heads* (New York: Alfred A. Knopf, 2016) — VI.5
+- *The Book of Pleasure (Self-Love): The Psychology of Ecstasy* (written 1909–1913; self-published, 1913) — V.7
 - *The Case for Animal Rights* (University of California Press, 1983) — VII.2
-- *The Celestial and Ecclesiastical Hierarchy of Dionysius the Areopagite* (London: Skeffington, 1894) — IV.8
 - *The Construction of the History of Religions in Schelling's Positive Philosophy* (Breslau, 1910, in philosophy) — II.1
 - *The Discarded Image: An Introduction to Medieval and Renaissance Literature* (Cambridge: Cambridge University Press, 1964) — VI.3
 - *The Discovery of the Mind* (Oxford: Blackwell, 1953) — VI.2
@@ -155,6 +211,7 @@
 - *The Embodied Mind: Cognitive Science and Human Experience* (Cambridge, Mass.: MIT Press, 1991) — III.4, III.5, III.6
 - *The End of Faith* (11 August 2004) — V.4
 - *The Ever-Present Origin* (Athens, Ohio: Ohio University Press, 1985) — VI.1
+- *The Fundamental Wisdom of the Middle Way* (Oxford, 1995) — V.5
 - *The God Delusion* (October 2006) — V.4
 - *The Imperative of Responsibility: In Search of an Ethics for the Technological Age* (1984) — VII.2
 - *The Interpretation of Cultures* (New York: Basic Books, 1973) — VI.8
@@ -163,33 +220,44 @@
 - *The Life of the Mind* (Harcourt, 1978) — VII.4
 - *The Master and His Emissary: The Divided Brain and the Making of the Western World* (New Haven: Yale University Press, 2009) — VI.4
 - *The Monist* (1982) — III.8
+- *The Nag Hammadi Library in English* (Leiden: Brill, 1977; rev. edn San Francisco: HarperCollins, 1990) — III.1
 - *The Nature of the Book: Print and Knowledge in the Making* (Chicago: University of Chicago Press, 1998) — VI.4
 - *The New Inquisition* (14 December 1993) — VI.7
 - *The New Inquisition: Irrational Rationalism and the Citadel of Science* (Phoenix: Falcon Press, 1986) — VI.7
 - *The Origin of Consciousness in the Breakdown of the Bicameral Mind* (Boston: Houghton Mifflin, 1976) — VI.2
-- *The Outer Limits* (10 February 1964) — V.9
+- *The Perennial Philosophy* (1945) — V.11
+- *The Philosophy of Physical Science* (Cambridge: Cambridge University Press, 1939) — II.3
 - *The Philosophy of Rhetoric* (London: Oxford University Press, 1936) — III.9
 - *The Politics of Myth* (1999) — IV.10
 - *The Possibility of Altruism* (Princeton University Press, 1970) — VII.3
-- *The Reasons of Love* (2004) — VII.6, VII.7
-- *The Rediscovery of the Mind* (MIT Press, 1992) — IV.6
+- *The Problem of Pure Consciousness: Mysticism and Philosophy* (Oxford University Press, 1990) — V.11
+- *The Reasons of Love* (2004) — VII.6
 - *The Religions of Man* (1958) — V.11
+- *The Saucer Error* (REALL News, 1993) — V.9
 - *The Scientist Speculates: An Anthology of Partly-Baked Ideas* (London: Heinemann, 1961) — II.7
 - *The Second-Person Standpoint: Morality, Respect, and Accountability* (Harvard University Press, 2006) — VII.3
+- *The Silmarillion* (1977) — II.1
+- *The Soul of Life* (Teaneck, NJ, 2012, rev. 1.5) — V.6
 - *The Sources of Normativity* (Cambridge University Press, 1996) — VII.3
 - *The Sovereignty of Good* (1970) — VII.5
+- *The Varieties of Religious Experience* (1902) — V.10
 - *The View from Nowhere* (New York: Oxford University Press, 1986) — II.3
 - *The View from Nowhere* (Oxford University Press, 1986) — VII.3
 - *The Way of the Shaman* (1980) — V.11
+- *The Way of the Shaman: A Guide to Power and Healing* (Harper & Row, 1980) — V.8
 - *The World's Religions* (1991) — V.11
 - *Theology of Culture* (1959) — V.2
 - *Thought Reform and the Psychology of Totalism* (Norton, 1961) — VII.6
 - *Thought-Forms: A Record of Clairvoyant Investigation* (London: Theosophical Publishing Society, 1901) — IV.7
 - *Ultimate Journey* (1994) — V.8
+- *Unweaving the Rainbow* (1998) — V.4
 - *Ursprung und Gegenwart* (Stuttgart, 1949–53) — VI.1
+- *Von der Gnadenwahl* (1623) — II.1
 - *Waiting for God* (1950) — VII.5
 - *With Mystics and Magicians in Tibet* (London: John Lane / The Bodley Head, 1931) — IV.7
 - *Zen no kenkyū* (1911) — II.1
 - *Zur Genealogie der Moral* (1887) — II.2
+
+*238 entries, 6 kept by hand (‡).*
 
 *Every entry above is an address at which this book can be found wrong. That is what a citation is for: not a credential the book carries, but an exit it hands the reader on the way out.*

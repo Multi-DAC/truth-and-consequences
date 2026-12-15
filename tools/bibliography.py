@@ -18,6 +18,11 @@ a partial result wearing the authority of a complete one.
 
 usage:  python tools/bibliography.py [--check]
         --check  exits 1 if the generated page differs from the one on disk
+        exits 2 if a line of book/docs/works-cited-supplement.md (the hand-kept
+        entries, marked ‡ and counted on the page) no longer matches its endnote
+        or duplicates what the extractor already yields.
+proof:  python tools/works_cited_nothing_lost.py   (every entry of the page at
+        737fb81 is on this page, or is named as dropped with its reason)
 """
 from __future__ import annotations
 
@@ -36,13 +41,28 @@ OUT = os.path.join(BOOK, "Z-02-works-cited.md")
 NOTE_BLOCK = re.compile(r"^\[\^[^\]]+\]:(.*?)(?=^\[\^|\Z)", re.S | re.M)
 YEAR = re.compile(r"\b(1[4-9]\d\d|20[0-2]\d)\b")
 
-# A citation, strictly: an italicised title, optionally preceded by an author
-# phrase, followed within a short window by a parenthetical carrying a year.
-# Anything that does not match this shape is NOT guessed at -- it is counted.
+# A citation, strictly: an italicised title followed within a short window by a
+# parenthetical carrying a year. Anything that does not match this shape is NOT
+# guessed at -- it is counted.
+# ⛔ 2026-12-15 (F7): THIS IS MATCHED AT EACH ITALIC RUN, NOT SCANNED WITH finditer.
+# The pattern used to open with an optional author phrase and run under `finditer`,
+# whose matches do not overlap. A false candidate -- the CLOSING asterisk of one
+# title paired with the OPENING asterisk of the next -- was rejected by the run test
+# below, but only after `finditer` had consumed the text, so the real title inside
+# the rejected span was never tried. Two citations were lost to it on the second
+# edition: Ruska's *Tabula Smaragdina* (Heidelberg, 1926) behind *Corpus Hermeticum*
+# (II.6), and Enoch in *Philosophical Review* 115 (2006) behind *shmagent* (VII.3).
+# The author phrase was captured and never printed, so it is gone; the pattern is
+# now tried once at every italic run, and a run is a title or it is not.
+# ⛔ AND THE GAP MAY NOT CROSS ANOTHER ITALIC RUN. `[^.(\n]` admitted `*`, so a
+# title could reach past the next title and take ITS year: the first edition's
+# "the analysis of *Angst* in *Being and Time* (1927)" printed a work called *Angst*,
+# "*Mystical Theology*; Nicholas of Cusa, *De docta ignorantia* (1440)" dated
+# Dionysius to 1440, and the run-anchored scan above would have added *Ungrund* and
+# *Ultimate concern*. A parenthesis after a second italic run belongs to that run.
 CITE = re.compile(
-    r"(?P<author>(?:[A-ZÉÖÜÅ][\w.'’\-]+(?:,? (?:and |& )?)?){1,4}(?:[A-ZÉÖÜÅ][\w.'’\-]+)?)?"
-    r"\s*\*(?P<title>[^*\n]{4,110}?)\*"
-    r"[^.(\n]{0,60}?"
+    r"\*(?P<title>[^*\n]{4,110}?)\*"
+    r"[^.(\n*]{0,60}?"
     r"\((?P<imprint>[^()]{0,110}?(?P<year>1[4-9]\d\d|20[0-2]\d)[^()]{0,20}?)\)"
 )
 
@@ -131,8 +151,12 @@ def plausible_title(t: str) -> bool:
     return caps / len(words) >= 0.45
 
 
-def harvest() -> tuple[dict, int, int]:
+def harvest() -> tuple[dict, int, int, dict]:
+    """(entries, blocks_with_year, blocks_yielding, unparsed) — `unparsed` maps each
+    chapter label to the flattened note blocks that carry a year and yielded nothing,
+    so a hand-kept entry can be credited to the gap it actually closes."""
     entries: dict[tuple[str, str], set[str]] = {}
+    unparsed: dict[str, list[str]] = collections.defaultdict(list)
     blocks_with_year = 0
     blocks_yielding = 0
     for path in sorted(glob.glob(os.path.join(BOOK, "[IVC]*.md"))):
@@ -166,21 +190,76 @@ def harvest() -> tuple[dict, int, int]:
             # match is only trusted if its span is an actual italic run.
             marks = [i for i, ch in enumerate(debold) if ch == "*"]
             runs = {(a + 1, b) for a, b in zip(marks[0::2], marks[1::2])}
-            for m in CITE.finditer(debold):
-                if (m.start("title"), m.end("title")) not in runs:
+            for start, end in sorted(runs):
+                m = CITE.match(debold, start - 1)
+                if not m or (m.start("title"), m.end("title")) != (start, end):
                     continue
                 title = tidy(m.group("title"))
                 if not plausible_title(title):
                     continue
-                author = tidy(m.group("author") or "")
-                if author and (len(author) > 60 or SENTENCEY.search(author)):
-                    author = ""
                 imprint = tidy(m.group("imprint"))
                 entries.setdefault((title, imprint), set()).add(label)
                 got = True
             if got:
                 blocks_yielding += 1
-    return entries, blocks_with_year, blocks_yielding
+            else:
+                unparsed[label].append(flat)
+    return entries, blocks_with_year, blocks_yielding, unparsed
+
+
+# ⛔ 2026-12-15 (F7): THE HAND-KEPT SUPPLEMENT, AND WHY IT IS NOT A HAND-EDIT.
+# Between 12-03 and 12-08 this page was edited by hand three times (the census
+# renumbering, III.8, and a Herodotus entry), because some citations are real and
+# the strict extractor will not take them: an essay title in quotation marks, a
+# translator and series standing between a title and its imprint, one year written
+# for two titles. A regeneration erased the hand entries, so the page could not be
+# regenerated, so it went stale. Those entries now live one per line in SUPPLEMENT,
+# each with its locus and its reason, and each is CHECKED at every run: some note
+# in the named chapter must still carry the title and every year of the imprint, or
+# the run stops. A line the extractor already yields also stops the run, so the
+# supplement shrinks as the extractor improves and cannot quietly duplicate it.
+SUPPLEMENT = os.path.join(BOOK, "docs", "works-cited-supplement.md")
+SUPP_LINE = re.compile(
+    r"^- \*(?P<title>[^*]+)\* \((?P<imprint>.+)\) — (?P<locus>[IVXC]+\.\d+) — why: (?P<why>\S.*)$")
+
+
+class SupplementError(Exception):
+    pass
+
+
+def supplement(entries: dict, unparsed: dict) -> tuple[dict, set, int]:
+    """(hand entries, their keys, gap blocks reached only by them). Raises on a stale line."""
+    hand: dict[tuple[str, str], set[str]] = {}
+    reached: set[tuple[str, int]] = set()
+    if not os.path.exists(SUPPLEMENT):
+        return hand, set(), 0
+    chapters = {".".join(os.path.basename(p).split("-")[0:2]).replace(".0", "."): p
+                for p in glob.glob(os.path.join(BOOK, "[IVC]*.md"))}
+    for n, line in enumerate(open(SUPPLEMENT, encoding="utf-8").read().splitlines(), 1):
+        if not line.startswith("- "):
+            continue
+        m = SUPP_LINE.match(line)
+        if not m:
+            raise SupplementError(f"supplement line {n} does not parse: {line[:80]}")
+        title, imprint, locus = m.group("title"), m.group("imprint"), m.group("locus")
+        if locus not in chapters:
+            raise SupplementError(f"supplement line {n}: no chapter {locus}")
+        years = YEAR.findall(imprint)
+        text = open(chapters[locus], encoding="utf-8").read()
+        blocks = [" ".join(b.split()) for b in NOTE_BLOCK.findall(text)]
+        if not any(title in b and all(y in b for y in years) for b in blocks):
+            raise SupplementError(
+                f"supplement line {n}: no note in {locus} carries *{title}* with {years} — "
+                "the endnote has changed; repair or remove the line")
+        if locus in entries.get((title, imprint), set()):
+            raise SupplementError(
+                f"supplement line {n}: the extractor already yields *{title}* at {locus}; "
+                "remove the line")
+        hand.setdefault((title, imprint), set()).add(locus)
+        for i, b in enumerate(unparsed.get(locus, [])):
+            if title in b and all(y in b for y in years):
+                reached.add((locus, i))
+    return hand, set(hand), len(reached)
 
 
 def collapse_key(title: str) -> str:
@@ -221,12 +300,34 @@ def collapses(entries):
     return one_work, serials
 
 
-def render(entries, blocks_with_year, blocks_yielding) -> str:
+def _titles(groups) -> str:
+    """The works a collapse group stands for, named from the output itself."""
+    names = sorted({min(t for t, _ in rows) for _, rows in groups}, key=str.lower)
+    return ", ".join(f"*{n}*" for n in names)
+
+
+def render(entries, blocks_with_year, blocks_yielding, hand=None, hand_reached=0) -> str:
+    # ⛔ 2026-12-15 (F7): EVERY FIGURE AND EVERY NAMED EXAMPLE BELOW IS COMPUTED FROM
+    # THE OUTPUT, OR IT IS NOT PRINTED. The page used to say "*Silent Spring* ... now
+    # in the list below" on a page without *Silent Spring* on it (the second edition
+    # cut the note on 12-03), "`Pa.` against `PA`", "*Angst*", "this page used to mark
+    # six" and "twenty-two works" — each true on the day it was typed and carried
+    # forward by every regeneration since. A history of the instrument belongs in this
+    # file's comments, where it is dated; the page says only what the page shows.
+    # The hand edits of 12-03 (`eca5467`: no ⚠/✅ glyphs, "The list" for "The
+    # extractor", the shorter residue paragraph) are ported here so that regenerating
+    # keeps them; the OWED that edit added is discharged by the recount itself.
+    hand = hand or {}
+    merged: dict[tuple[str, str], set[str]] = {k: set(v) for k, v in entries.items()}
+    for k, v in hand.items():
+        merged.setdefault(k, set()).update(v)
     gap = blocks_with_year - blocks_yielding
-    one_work, serials = collapses(entries)
+    unreached = gap - hand_reached
+    one_work, serials = collapses(merged)
     dup_extra = sum(len(rows) - 1 for _, rows in one_work)
     ser_extra = sum(len(rows) - 1 for _, rows in serials)
     pct = (100.0 * blocks_yielding / blocks_with_year) if blocks_with_year else 0.0
+    n_hand = len(hand)
     lines = [
         "# BACK MATTER",
         "",
@@ -235,11 +336,8 @@ def render(entries, blocks_with_year, blocks_yielding) -> str:
         # ⛔ DAY 205: THIS BLOCK WAS A PRINTED ITALIC LINE NAMING THIS FILE, AND SOMEBODY
         # FIXED THAT BY HAND ON THE PAGE. Clayton's D205 ruling took every file pointer out
         # of the shipped text; the repair was made in `Z-02-works-cited.md`, which is
-        # GENERATED, and the generator was not told. The hand-edit survived ten days only
-        # because nothing had re-run this tool since Day 195 — the first regeneration
-        # reverted it, and the sweep caught the filename back in the book. A ruling applied
-        # to the output of a generator and not to the generator is not a ruling, it is a
-        # delay. Ported here, where regeneration carries it instead of destroying it.
+        # GENERATED, and the generator was not told. Ported here, where regeneration
+        # carries it instead of destroying it.
         "<!-- MAINTAINER, NOT PRINTED: generated from the endnotes; do not hand-edit this page,",
         "     regenerate it. A bibliography typed once is a stamp; it rots at exactly the rate",
         "     the notes are repaired and does not change appearance while it rots, which is the "
@@ -247,31 +345,46 @@ def render(entries, blocks_with_year, blocks_yielding) -> str:
         "     this book spends a volume diagnosing. The back matter is not exempt from the "
         "argument. -->",
         "",
-        f"⚠ **THIS LIST IS INCOMPLETE, AND HERE IS BY HOW MUCH.** Of **{blocks_with_year}** endnotes "
+    ]
+    reach = (f" Of those, **{hand_reached}** {'is' if hand_reached == 1 else 'are'} reached by an "
+             f"entry kept by hand (marked ‡ below), and **{unreached}** "
+             f"{'is' if unreached == 1 else 'are'} not reached at all.") if hand_reached else ""
+    lines += [
+        f"**THIS LIST IS INCOMPLETE, AND HERE IS BY HOW MUCH.** Of **{blocks_with_year}** endnotes "
         f"carrying a datable citation, **{blocks_yielding}** ({pct:.0f}%) are parsed into entries "
-        f"below and **{gap}** are not. The extractor is deliberately strict and refuses to guess: a "
-        "citation given in running prose, split across a clause, or carried by a locus rather than "
-        "an imprint is counted here and not rendered. **The endnote is the receipt; this page is an "
-        "index to the receipts, and it says which ones it could not reach.** A works-cited list that "
-        "silently dropped that share would be a partial result wearing the authority of a complete "
-        "one.",
+        f"below and **{gap}** are not.{reach} The list is deliberately strict and refuses to "
+        "guess: a citation given in running prose, split across a clause, or carried by a locus "
+        "rather than an imprint is counted here and not rendered. **The endnote is the receipt; "
+        "this page is an index to the receipts, and it says which ones it could not reach.** A "
+        "works-cited list that silently dropped that share would be a partial result wearing the "
+        "authority of a complete one.",
         "",
-        f"⚠ **AND THE ENTRY COUNT OVERSTATES DISTINCT WORKS.** **{len(one_work)}** work"
-        f"{'' if len(one_work) == 1 else 's'} below "
-        f"{'is' if len(one_work) == 1 else 'are'} printed more than once under variant strings — a "
-        f"subtitle carried in one citation and not the other, a city present or absent, `Pa.` "
-        f"against `PA` — which is **{dup_extra}** entr"
-        f"{'y' if dup_extra == 1 else 'ies'} more than there are works. A further **{ser_extra}** "
-        f"{'is' if ser_extra == 1 else 'are'} the same name recurring against different years — "
-        "mostly a periodical standing where a volume's title goes, which is the residue named "
-        "below and not the same defect. ⛔ **That split is decided on the year alone and it "
-        "misfiles at least one pair**, a book and a dated review of it, which the rule cannot tell "
-        "from two issues of a journal; the total above the split is the figure to trust. "
-        "**This paragraph is generated, not typed**, for the reason the header gives: the "
-        "figure was correct on the day it was first written and would have gone quietly wrong at "
-        "the next repair. The duplicates are left standing rather than merged, because choosing "
-        "which imprint is canonical is an editorial ruling and this page does not make those.",
-        "",
+    ]
+    if n_hand:
+        lines += [
+            f"**{n_hand} entr{'y' if n_hand == 1 else 'ies'} below {'is' if n_hand == 1 else 'are'} "
+            "marked ‡: kept by hand, not parsed.** Each is a real citation in an endnote, given in "
+            "a shape the list will not take without guessing, and each is checked against its "
+            "endnote whenever this page is made: a hand entry whose endnote no longer carries its "
+            "title and year stops the page from being made at all, rather than staying on it.",
+            "",
+        ]
+    if one_work or serials:
+        para = (f"**AND THE ENTRY COUNT OVERSTATES DISTINCT WORKS.** **{len(one_work)}** work"
+                f"{'' if len(one_work) == 1 else 's'} below "
+                f"{'is' if len(one_work) == 1 else 'are'} printed more than once under variant "
+                f"strings, which is **{dup_extra}** entr{'y' if dup_extra == 1 else 'ies'} more "
+                f"than there are works" + (f": {_titles(one_work)}." if one_work else "."))
+        if serials:
+            para += (f" A further **{ser_extra}** entr{'y is' if ser_extra == 1 else 'ies are'} "
+                     f"the same name recurring against different years: {_titles(serials)}. A "
+                     "periodical standing where a volume's title goes and a book beside a dated "
+                     "review of it are the same shape to this rule, which is decided on the year "
+                     "alone; the total above the split is the figure to trust.")
+        para += (" The duplicates are left standing rather than merged, because choosing which "
+                 "imprint is canonical is an editorial ruling and this page does not make those.")
+        lines += [para, ""]
+    lines += [
         "**Where this page and an endnote disagree, the endnote is right.**",
         "",
         "---",
@@ -279,93 +392,71 @@ def render(entries, blocks_with_year, blocks_yielding) -> str:
     ]
     doubted = 0
     body = []
-    for (title, imprint), chaps in sorted(entries.items(), key=lambda kv: kv[0][0].lower()):
+    for (title, imprint), chaps in sorted(merged.items(), key=lambda kv: kv[0][0].lower()):
         where = ", ".join(sorted(chaps))
         flag = ""
-        if DOUBTFUL.search(title):
+        if (title, imprint) in hand:
+            flag = " ‡"
+        elif DOUBTFUL.search(title):
             doubted += 1
             flag = (" ⚠ *(machine-uncertain: this may be an author or a fragment of the note's "
                     "prose rather than a title — check the endnote)*")
         body.append(f"- *{title}* ({imprint}) — {where}{flag}")
-    # ⛔ THE ALARM BRANCH MUST NOT BE THE ONLY BRANCH. Written unconditionally,
-    # this paragraph printed a full defence of marking with a ZERO in front of
-    # it — a page announcing a limit it no longer has. What a clean run is
-    # entitled to say is that the MARKS are gone, which is not the same as
-    # saying the limits are.
-    if not doubted:
-        lines.append(
-            f"✅ **No entry below is marked machine-uncertain, and this page used to mark six.** "
-            "The marks were real — prose lifted out of a note and stood where a title goes — but "
-            "they were not what this page called them, which was a limit of the instrument. They "
-            "were an asterisk-parity fault: a `**bold**` run leaves one unpaired asterisk, it "
-            "pairs with the opening of the next real title, and the extractor keeps the sentence "
-            "in between and discards the book. A second fault let a candidate that failed the "
-            "year test resume mid-string and do the same thing between two legitimate titles. "
-            "Both are repaired. **Twenty-two works this page had been discarding are now in the "
-            "list below** — among them *Silent Spring*, *The End of Faith*, *Theology of Culture* "
-            "and *Journeys Out of the Body* — and eight prose fragments have gone out of it, of "
-            "which **two had never been marked at all**: the marking caught three-quarters of a "
-            "fault it had misdiagnosed. ⛔ **The residue that remains cannot be counted, which is why it "
-            "is written instead.** A one-word title and a bare surname are the same shape, and so "
-            "are a journal's name and a book's; flagging every single-word entry caught two real "
-            "cases against fifteen false alarms on titles like *Aion*, *Angst*, *Ethics* and "
-            "*Nature*, so no rule stands there and this sentence stands in its place. Assume one "
-            "or two entries below are an author or a periodical in a title's position. **A page "
-            "reporting zero marks is reporting that its marks are gone. It is not reporting that "
-            "its limits are.**"
-        )
-        lines.append("")
-        lines.extend(body)
-        lines.append("")
-        lines.append(
-            "*Every entry above is an address at which this book can be found wrong. That is what "
-            "a citation is for: not a credential the book carries, but an exit it hands the "
-            "reader on the way out.*"
-        )
-        return "\n".join(lines) + "\n"
-    lines.append(
-        f"⚠ **{doubted} of the {len(entries)} entries below are marked machine-uncertain.** The "
-        "extractor can see that they are structurally citation-shaped and cannot tell whether the "
-        "italicised span is a title, an author's surname, or a piece of the note's own prose. "
-        "**They are marked rather than dropped**, because dropping them would improve this page's "
-        "appearance and hide a real limit of the instrument. The marks are raised by shape, not by "
-        "recognition: a span that opens on a date, ends on a possessive, or carries a reviewing "
-        "connective is prose from the note rather than a title, whatever the words are. ⛔ **Two "
-        "residues survive that, and both are declared rather than fixed.** First, **a one-word "
-        "title and a bare surname are the same shape** — flagging every single-word entry caught "
-        "two real cases against fifteen false alarms on titles like *Aion*, *Angst*, *Ethics* and "
-        "*Nature*, so that rule was removed and this sentence stands in its place. Second, **a "
-        "journal's name and a book's are also the same shape**, and at least one periodical is "
-        "standing in the list below where a volume should be. Assume two or three entries are an "
-        "author or a journal in a title's position. **A declared residue is the honest form of a "
-        "limit; the failure this page is guarding against is a residue that used to be declared "
-        "and quietly changed.**"
-    )
-    lines.append("")
+    if doubted:
+        lines += [
+            f"**{doubted} of the {len(merged)} entries below {'is' if doubted == 1 else 'are'} "
+            "marked machine-uncertain.** The italicised span opens on a date, ends on a "
+            "possessive, or carries a reviewing connective, which is the shape of the note's own "
+            "prose rather than a title. They are marked rather than dropped, because dropping them "
+            "would improve this page's appearance and hide a limit of the instrument.",
+            "",
+        ]
+    lines += [
+        "**An entry below may be an author or a periodical rather than a title.** A one-word "
+        "title and a bare surname are the same shape, and so are a journal's name and a book's, "
+        "and no rule separates them here.",
+        "",
+    ]
     lines.extend(body)
     lines.append("")
-    lines.append(f"*{len(entries)} entries, {doubted} machine-uncertain.*")
+    lines.append(f"*{len(merged)} entries" + (f", {n_hand} kept by hand (‡)" if n_hand else "")
+                 + (f", {doubted} machine-uncertain" if doubted else "") + ".*")
+    lines.append("")
+    lines.append(
+        "*Every entry above is an address at which this book can be found wrong. That is what "
+        "a citation is for: not a credential the book carries, but an exit it hands the "
+        "reader on the way out.*"
+    )
     return "\n".join(lines) + "\n"
 
 
 def main() -> int:
-    entries, bwy, by_ = harvest()
-    page = render(entries, bwy, by_)
+    entries, bwy, by_, unparsed = harvest()
+    try:
+        hand, _, reached = supplement(entries, unparsed)
+    except SupplementError as e:
+        print(f"WORKS CITED NOT MADE — {e}")
+        return 2
+    page = render(entries, bwy, by_, hand, reached)
+    n = len(set(entries) | set(hand))
     check = "--check" in sys.argv
     if check:
         cur = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
         if cur != page:
             print("WORKS CITED IS STALE — re-run: python tools/bibliography.py")
             return 1
-        print(f"works cited: current ({len(entries)} entries, {bwy - by_} notes unparsed)")
+        print(f"works cited: current ({n} entries, {len(hand)} by hand, "
+              f"{bwy - by_ - reached} notes unreached)")
         return 0
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write(page)
     print(f"wrote {OUT}")
-    print(f"  entries          : {len(entries)}")
+    print(f"  entries          : {n}  ({len(entries)} parsed, {len(hand)} by hand)")
     print(f"  notes with a year: {bwy}")
     print(f"  notes yielding   : {by_}")
-    print(f"  RECALL GAP       : {bwy - by_}  <- printed into the page, not hidden here")
+    print(f"  reached by hand  : {reached}")
+    print(f"  RECALL GAP       : {bwy - by_}  ({bwy - by_ - reached} unreached) "
+          "<- printed into the page, not hidden here")
     return 0
 
 
