@@ -350,9 +350,9 @@ unbearable, and the unbearable thing is usually described as hypocrisy.
 
 It is not hypocrisy. Book IV's finding on the collectively emergent was that the entity's null space
 is not a gap in its knowledge but a gap in its equipment: *grief, and everything shaped like grief —
-the worth of a thing that cannot be bought back, the cost of an ending, the difference between a
-person and a role* — is not something the company is suppressing. There is no path by which a report
-on it can enter and be held. The organisational chart is the null space written out. Delete the team
+the worth of a thing that cannot be bought back, the cost of an ending, the difference between a place
+and a site* — is not something the company is suppressing. It enters only where someone's job prices
+it, and it is not held there. The organisational chart is the null space written out. Delete the team
 that was supposed to care and you have not lowered a priority; you have removed an organ.[^8]
 
 The philosophical ancestor here is Peter French, who argued in 1979 that a corporation is a
@@ -366,8 +366,8 @@ locating precisely, because it is not a disagreement about facts.
 French treats the CID structure as the corporation's deciding organ. We treat it as the shape of what
 the corporation cannot decide. Both readings fit the same flowchart. The difference is that French is
 asking whether the entity can be held responsible — and for that, a structure that reliably converts
-inputs to intentional-looking outputs is sufficient — while we are asking what the entity can
-*register*, and for that, the same structure is a specification of everything that will never arrive.
+inputs to intentional-looking outputs is sufficient — while we are asking what the entity can *register*,
+and for that, the same structure is a specification of everything that does not arrive, as built.
 A CID structure is a filter with a stated pass-band. French read the pass-band. Book IV read the stop-band.
 
 And then the aggravator, which is the part that has no analogue in any of the four ordinary verbs.

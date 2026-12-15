@@ -512,14 +512,15 @@ reading dissolves it before it can be asked, and a dissolved question is not an 
 > place is a watershed, and a watershed can be gone to and stood in.
 > **SEES:** Differences in its own state, at its own rate — water, season, load, disturbance,
 > recovery. What it registers is slow and it is real, and none of it is registered *about* you.
-> **NULL SPACE:** ∅ You, as a particular. It is affected by what you do and cannot distinguish you
-> from the weather. ◐ Anything faster than its own dynamics; a human afternoon is below its
+> **NULL SPACE:** ◐ You, as a particular. As built, it is affected by what you do and does not
+> distinguish you from the weather; an instrument keyed to you and set into its flow would carry the
+> difference in. ◐ Anything faster than its own dynamics; a human afternoon is below its
 > resolution, unless something set into it turns the fast event into a slow change of its state.
 > ◐ Its own extent — a watershed's edges do not run where the county line, the property line or the
 > name of the river put them.
 > **COMPLEMENTS:** Anything fast, local and singular. A person is precisely the complement here, and
-> the traditional relation — a person standing at the edge of a system that cannot see them,
-> reporting on it — is a correct instrument pairing that the tradition arrived at without the
+> the traditional relation — a person standing at the edge of a system that does not see them, as
+> built, reporting on it — is a correct instrument pairing that the tradition arrived at without the
 > account.
 > **BOUNDARY:** Where the coupling ends and the name continues. *The spirit of the river* keeps
 > meaning something when the river has been dammed, diverted and rebuilt, and the phrase does not
@@ -537,10 +538,10 @@ argument that the capacity is impossible in anything but the watershed it reads 
 question is left open rather than answered in the convenient direction.
 
 **What would make this card wrong:** any demonstration of place-specific response to a particular
-person that is not accounted for by the person's own filters and by ordinary ecology. That is a high
-bar and it is the right one, since it is the bar the question of address is asking about. Absent
-that, the entry stands as printed: a real entity, correctly welcomed, and welcomed as something
-other than what it was reported to be.
+person that is not accounted for by the person's own filters, by ordinary ecology, or by an
+instrument set into it. That is a high bar and it is the right one, since it is the bar the question
+of address is asking about. Absent that, the entry stands as printed: a real entity, correctly
+welcomed, and welcomed as something other than what it was reported to be.
 
 ---
 

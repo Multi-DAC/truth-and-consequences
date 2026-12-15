@@ -95,16 +95,14 @@ So the card, with the same five lines everything else in this census gets.
 > **SEES:** The particular person as the unit of everything that matters. That a wrong is done by
 > somebody, to somebody, and can be set down. That what is ultimate can say *you* and mean the one
 > you. That a community is not a sentiment but a rota.
-> **NULL SPACE:** ∅ A ground that is not somebody. The scheme has no column for what is ultimate and
-> impersonal, and it is not that it fills the column badly — the column does not exist. Where the
-> impersonal is reached, and its own best minds reached it, the machinery has no way to keep the
-> address running without a face at the far end, so the face is kept. ◐ The non-human world, resolved
-> poorly: it arrives as setting, as gift, or as something entrusted to a steward, and almost never as
-> a population of insides with business of their own.
+> **NULL SPACE:** ◐ A ground that is not somebody, resolved badly: its own best minds reach it, and
+> the machinery, which cannot keep the address running without a face at the far end, keeps the
+> face. ◐ The non-human world, resolved poorly: it arrives as setting, as gift, or as something
+> entrusted to a steward, and almost never as a population of insides with business of their own.
 > **COMPLEMENTS:** Anything that begins impersonal and stays there. The way that cannot be named.
 > Advaita.[^3] And its own apophatic wing — the strangest entry on this list, because it lives under
 > the same roof: a position in its own right, housed in the institution, that reaches a ground
-> that is not somebody, which the rest of the house has no column for.
+> that is not somebody, which the rest of the house renders with a face.
 > **BOUNDARY:** The place where it stops describing what a person owes and starts reporting what the
 > ground wants. Up to there it is reading a structure: obligation, wrong, repair, the dead kept named.
 > Past there it is quoting somebody's preferences, and there is nobody whose preferences those could

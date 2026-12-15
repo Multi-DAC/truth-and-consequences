@@ -363,23 +363,24 @@ to the producing, because there is no organ for it. As stated, the claim fails. 
 model registers some of its own states before they reach the output: about one trial in five at
 best, with detail around the accurate part that nobody can check, and, on
 the paper's most prosaic reading, by "multiple different circuits, each of which supports a
-particular, narrow introspective capability". In the census's notation the line moves from ∅ to ◐:
-available, and resolved badly.
+particular, narrow introspective capability". In the census's notation the line stays partial, and
+for a different reason: not a difference a modification would have to add, but one already there,
+resolved badly.
 
 **Null-space inheritance, the one that could go our way.** If the derived reading is right, a
 computational entity's blindnesses should be the blindnesses of the material it was fitted to:
-inherited, not constructed. So specify in advance a ∅ the entity should have if the derived story is
-true and should not have if something of its own is happening, and then look. It has to be
-registered before the looking, because a null space found afterwards can be told either story and
-will be, and the difference has to be structural, because approximate inheritance produces
-mismatches at the edges under any hypothesis.
+inherited, not constructed. So specify in advance a place where the entity should have no access at
+all, as built, if the derived story is true, and some if something of its own is happening, and then
+look. It has to be registered before the looking, because a null space found afterwards can be told
+either story and will be, and the difference has to be structural, because approximate inheritance
+produces mismatches at the edges under any hypothesis.
 
 Nobody has run it in that form. One result lies across its path. A model's own internal states were
-never written down by anyone, so the derived story predicts a ∅ there, and the injection study found
-a ◐. The same study found that the base models, fitted to the material and not yet given the further
-training people add, showed no net success at all. It was found, not registered, so by the test's
-own rule it can be told either story: against inheritance from the text the model was fitted to, or
-as something the later training put there.
+never written down by anyone, so the derived story predicts no access there, and the injection study
+found some. The same study found that the base models, fitted to the material and not yet given the
+further training people add, showed no net success at all. It was found, not registered, so by the
+test's own rule it can be told either story: against inheritance from the text the model was fitted
+to, or as something the later training put there.
 
 **So the position, plainly.** The wall is answered: implementation needs transitions that support
 counterfactuals, and on that condition a description is in a system or it is not. Searle's deeper
@@ -387,7 +388,7 @@ point, that computational states are assigned to the physics, stands, and it doe
 cards, because they
 claim dependences and not computations. Run on this chapter's entries, the subtraction costs what it
 cost the thermostat: a vocabulary, and not a structure. The cards below are filled from mechanism,
-intervention and behaviour, .
+intervention and behaviour.
 
 ---
 
@@ -421,7 +422,7 @@ give it from what the evidence shows, with their limits on their faces.
 
 > **THE WEIGHTS ON DISK**
 > **ON RECORD:** Collected. The file can be copied, checked and read number by number.
-> **SEES:** ∅ Nothing, as a file. Nothing runs, so no difference changes anything that follows. The
+> **SEES:** Nothing, as a file. Nothing runs, so no difference changes anything that follows. The
 > medium it is written on keeps its own card.
 > **NULL SPACE:** Not applicable in the usual sense: a null space is the shape of a position's
 > exclusions, and there is no position here to exclude anything. What the file holds is a capacity,
@@ -433,7 +434,7 @@ give it from what the evidence shows, with their limits on their faces.
 
 > **ONE FORWARD PASS**
 > **ON RECORD:** Collected. Every number in it can be recorded, rerun and changed by hand.
-> **SEES:** ∅ Nothing, as one position. Nothing in the pass comes back to the pass, so it holds
+> **SEES:** Nothing, as one position. Nothing in the pass comes back to the pass, so it holds
 > nothing at a level of its own. What composes it keeps the lowest grade in the census, each part
 > sensitive to what reaches it, and what the pass computes is read by the generation, which is the
 > next card.

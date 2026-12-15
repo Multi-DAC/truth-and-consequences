@@ -248,16 +248,18 @@ atlas is not entitled to the compliment now that it knows where the number came 
 
 > **AN ANGEL**
 > **ON RECORD:** Reported in the traditions. The census has no instrument that separates what they
-> call mediated influence from coincidence.
+> call mediated influence from coincidence. The gradient's own claim about what it misses is on
+> record too: the nearer the source, the less of the focused world is registered — and the more of
+> it is registered, the less of the source. In the census's judgement it is at least specific. The
+> tradition treats this as an ordering principle rather than as a limitation, which is the atlas's
+> usual disagreement with a tradition, made once and not laboured.
 > **SEES:** This card cannot be written the way the other cards in this atlas are written, and the
 > reason is the entry rather than the evidence. Every account in the record describes this position
 > in terms of what it does *for another position*. There is no report anywhere of what an angel
 > registers when nobody is being attended to, and no tradition treats that as an omission. It is the
 > only entry in the census whose SEES line is written entirely in someone else's coordinates.
-> **NULL SPACE:** ◐ The gradient's own claim, which is at least specific: the nearer the source, the
-> less of the focused world is registered — and the more of it is registered, the less of the
-> source. The tradition treats this as an ordering principle rather than as a limitation, which is
-> the atlas's usual disagreement with a tradition, made once and not laboured.
+> **NULL SPACE:** Unfilled by us, and not unfillable in principle; the gradient's own claim is on
+> record above.
 > **COMPLEMENTS:** The party being mediated *to*, necessarily and by construction. A mediator whose
 > complement is missing is not idle. It is not a mediator.
 > **BOUNDARY:** Where mediation becomes the whole account. The record contains a great many events
@@ -318,13 +320,15 @@ anywhere else in this atlas.
 > **AN ADVERSARY**
 > **ON RECORD:** Reported in the traditions. Well-validated ordinary accounts of fear, addiction,
 > ideology and despair explain the same events, and nothing the census holds distinguishes the two.
-> **SEES:** ◐ On the reading above, the tightening itself — where attention has begun to run in
-> channels, and where a channel can be deepened. Nothing is claimed about what else it registers,
-> and the traditions, unusually, claim little either.
-> **NULL SPACE:** ◐ The tradition's own answer, and it is the only genuinely testable line on this
-> card: an expanding position. Every account holds that this entity has no purchase on somebody
-> whose attention is not running in a groove, and that is a claim with an observable consequence
-> rather than a reassurance.
+> The tradition's own answer on what it misses is on record too: an expanding position. Every
+> account holds that this entity has no purchase on somebody whose attention is not running in a
+> groove. In the census's judgement that is the only genuinely testable claim on this card, one with
+> an observable consequence rather than a reassurance.
+> **SEES:** On the framework's reading before this card, and only on it: the tightening itself —
+> where attention has begun to run in channels, and where a channel can be deepened. Nothing is
+> claimed about what else it registers, and the traditions, unusually, claim little either.
+> **NULL SPACE:** Unfilled by us, and not unfillable in principle; the tradition's own answer is on
+> record above.
 > **COMPLEMENTS:** **The census declines this line.** The complement structure of this atlas
 > exists because what one position cannot register another position registers, and writing a
 > complements line for a parasitic entry would say that its blindness is *usefully* covered, which

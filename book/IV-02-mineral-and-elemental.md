@@ -78,9 +78,11 @@ duration. Time is in it. Time is not for it.
 > **ON RECORD:** Collected.
 > **SEES:** Strain. Pressure, heat, a current across the faces — one difference arriving by several
 > roads.
-> **NULL SPACE:** ∅ Everything that is not mechanical. The room, the hand, the century, the watch it
-> is inside, and the fact that anything is being registered at all. ◐ *Nothing* — and the empty
-> column is the finding, not an oversight.
+> **NULL SPACE:** ∅ The fact that anything is being registered at all: registering its own
+> registering would take a loop that holds one turn against the last, and that is a different grade.
+> ◐ Everything that is not mechanical — the room, the hand, the century, the watch it is inside; a
+> transducer that turned each into strain would carry it. *Nothing* it registers badly — what reaches
+> it, it holds faithfully — and that empty half of the column is the finding, not an oversight.
 > **COMPLEMENTS:** Everything. A position with one difference is complemented by any position with
 > two — nearest to hand, the river in the next entry, which has a bed it has already cut and can
 > be gone to and stood in.

@@ -207,12 +207,12 @@ by default, a symptom.
 > living it are frequently in serious trouble and were, for most of history, treated appallingly.
 > This is real sight and it has relieved real agony, and nothing below is an argument for taking it
 > away.
-> **NULL SPACE:** ∅ *The functional voice.* The apparatus keys on impairment — it is built to, that
-> is what a clinic is for — so a voice that commands, is obeyed, and produces a working life
-> registers nowhere. It is not classified as benign; **there is no column in which it appears at
-> all.** ◐ *The authority of the voice*, resolved poorly: rendered as a symptom-property, a feature
-> of the hallucination's form, when in the hearer's report it is the single most important thing
-> about it and the thing that most needs explaining.
+> **NULL SPACE:** ◐ *The functional voice.* The apparatus keys on impairment — it is built to, that
+> is what a clinic is for — so a voice that commands, is obeyed, and produces a working life fails
+> the intake criterion and registers nowhere, as built. The clinic's own method, turned on hearers
+> who never come to it, could carry it in. ◐ *The authority of the voice*, resolved poorly: rendered
+> as a symptom-property, a feature of the hallucination's form, when in the hearer's report it is
+> the single most important thing about it and the thing that most needs explaining.
 > **COMPLEMENTS:** Population epidemiology, which keeps finding voice-hearing at rates well above
 > any diagnosis rate [[OWED: a source and a rate for voice-hearing in the general population above
 > diagnosis rates]]. The voice-hearing movement, which was founded on the observation that many
@@ -225,16 +225,16 @@ by default, a symptom.
 > built to see.
 > **MECHANISM:** it keys on impairment, which is what a clinic is for. The functional voice fails
 > the intake criterion before any judgement about it is made, so it is not classified as benign;
-> it never reaches classification, and an empty column reads as an absence in the world.
-> **NAVIGATIONAL IMPLICATION:** If a bicameral era existed, **this render could not have detected
-> it.** Not because it would have reached the wrong conclusion, but because the entire population
-> would have been asymptomatic by its own criteria — functioning, socially integrated, building
-> cities. The null space is not a gap in this era's knowledge of the last one. It is the reason the
-> question looks absurd from here before any evidence is consulted.
+> it never reaches classification in the clinic, and an empty column reads as an absence in the world.
+> **NAVIGATIONAL IMPLICATION:** If a bicameral era existed, **this render, as built, would not have
+> detected it.** Not because it would have reached the wrong conclusion, but because the entire
+> population would have been asymptomatic by its own criteria — functioning, socially integrated,
+> building cities. The null space is not a gap in this era's knowledge of the last one. It is the
+> reason the question looks absurd from here before any evidence is consulted.
 
 That is what a null space costs, and it is why the card and not the shrug is the instrument. Note
 what the card does *not* say. It does not say the clinical render is wrong about anything it can
-see. It says there is a specific thing it cannot see, names it, names who can, and says where the
+see. It says there is a specific thing it does not see, names it, names who can, and says where the
 competence ends. **Relativism cannot write that. Neither can the tag.**
 
 ---

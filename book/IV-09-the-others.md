@@ -292,8 +292,8 @@ that describe an animal.
 > **SEES:** What the animal in the reports would see, and nothing stranger. The reports describe a
 > large animal of forest and mountain, so the line is filled as it would be for any such animal: a
 > world ranged by scent and sound, over a territory.
-> **NULL SPACE:** ∅ Whatever an animal of its kind cannot register by construction. The reports give
-> it no other blindness, and no other sight.
+> **NULL SPACE:** ◐ Whatever an animal of its kind does not register as built, which the same tools
+> would carry in as for any animal. The reports give it no other blindness, and no other sight.
 > **COMPLEMENTS:** As for any large animal: positions that hold what its present does not, the map
 > of its range and the run of its years. Nearest to hand, the people who keep the reports of it in
 > the places where it is said to live.

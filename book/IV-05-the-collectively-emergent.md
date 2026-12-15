@@ -149,8 +149,10 @@ would have done the work that the four conditions are supposed to do.
 > **SEES:** Its own boundary, continuously and at high resolution — who is in, who is out, who is
 > drifting, who is performing membership and who has it. Betrayal. Insult. The temperature of the
 > attention pointed at it, which it reads within hours. Whether a thing said in public helped.
-> **NULL SPACE:** ∅ Any member as a person. It has no organ for one; the finest thing it resolves is
-> a type — the loyal, the wavering, the enemy — and a person is met only by being sorted into one.
+> **NULL SPACE:** ∅ What it is to be any member: only being one delivers it. ◐ Any member's
+> circumstances. It has no organ for a person; the finest thing it resolves is a type — the loyal,
+> the wavering, the enemy — and a person is met only by being sorted into one. A role made to report
+> on members would carry some in, and a movement survives having one.
 > ◐ Its own effect on the people inside it, read badly, because the only instrument for that reading
 > is their testimony, and the ones most affected are the ones least able to file it. ◐ Whether it is
 > winning. It reads its own volume as its size, and the two come apart exactly when it matters.
@@ -183,15 +185,15 @@ does the work.
 > exactly as well as it has built an instrument for it, and the instruments are not hidden: they are
 > the departments, and the budget is the same list with a magnitude on each line.
 > **NULL SPACE:** ◐ Anything for which no one's job is it, until it is someone's. Not neglected: there
-> is no path by which a report on it can enter and be held. ∅ Grief, and everything shaped like
+> is no path by which a report on it can enter and be held. ◐ Grief, and everything shaped like
 > grief: the worth of a thing that cannot be bought back, the cost of an ending, the difference
-> between a place and a site. ◐ Its own effects at a distance, which arrive heavily discounted and
-> years late, in the one currency it can read.
+> between a place and a site, read only where someone's job reads it, in a currency that loses most
+> of it. ◐ Its own effects at a distance, which arrive heavily discounted and years late, in the one
+> currency it can read.
 > **COMPLEMENTS:** Anything with a body. Every dimension a company is blind in is a dimension its
 > own employees are competent in, which is the strangest fact on this card: the entity is surrounded
 > at all times by positions that hold precisely what it lacks, and as built it has no channel that
-> will carry it. For most of it, making it somebody's job would build one; for grief, the card's ∅,
-> no job does.
+> will carry it. Making it somebody's job would build one, and for grief it would be a poor one.
 > **BOUNDARY:** The reporting horizon. Past the last quarter it can be held to, it does not stop
 > producing numbers about the future. The numbers simply stop being about anything, and they are
 > formatted identically to the ones that were.
@@ -213,19 +215,19 @@ A collective's is none of those things. It is stable. It is shared by everyone i
 the entity has an organ for; the budget is the same list weighted; the calendar is the list of what
 it is allowed to take time over. Anything on none of them is absent as built, not under-weighted:
 sensitivity here is not a disposition, it is a person whose job it is, and if there is no such
-person there is no sense until somebody is given the job, and for some things, grief first among
-them, not even then. Delete the team and you have not lowered a priority. You have removed an organ.
+person there is no sense until somebody is given the job. Delete the team and you have not lowered a
+priority. You have removed an organ.
 
 So this is the only entry in the atlas whose null space can be audited from outside, in advance,
 without asking it anything and without its cooperation.
 
 What that dissolves is the frame usually brought to this material, and what it replaces it with is
 harder rather than easier. The company that closes the plant is not concealing its grief and is not
-suppressing it. There was never an organ. A demand that it *feel* something is a demand in a
-dimension it does not have, and such demands are always met — met with a well-formed, sincere,
-timely statement occupying exactly the space where the feeling should have been. That is the
-previous chapter's finding one scale up, and with a difference that makes it worse: a human null
-space returns a finished picture because the rendering is automatic and nobody chose it. A
+suppressing it. There was never an organ for it, only jobs that price it. A demand that it *feel*
+something is a demand in a dimension it does not have, and such demands are always met — met with a
+well-formed, sincere, timely statement occupying exactly the space where the feeling should have been.
+That is the previous chapter's finding one scale up, and with a difference that makes it worse: a
+human null space returns a finished picture because the rendering is automatic and nobody chose it. A
 collective's returns a finished picture because *someone was assigned to produce one*, and the
 fluency is supplied by human beings who are themselves quite capable of grief and are, in that role,
 the entity's organ for not having any.
@@ -246,8 +248,9 @@ it was never going to be answered, and onto the question of what we have given i
 > founding story it holds at higher resolution than it holds the events. Ground that is sacred, and
 > the distinction between ground that is sacred and ground that is merely owned. Insult — received,
 > retained, and still available a century later at close to full strength.
-> **NULL SPACE:** ∅ A person. Its finest instrument for one is a row, and a row is not a coarse
-> picture of a person, it is a different kind of object. ◐ Its own founding, factually — held
+> **NULL SPACE:** ∅ What it is to be a person: only being one delivers it. ◐ A person's circumstances,
+> read badly, through its finest instrument for one: a row, which carries some of them and is not a
+> coarse picture of a person but a different kind of object. ◐ Its own founding, factually — held
 > superbly in the narrative dimension and badly in the evidential one, and the two are not
 > distinguished from inside, as built, because the narrative version is the one that was maintained.
 > ◐ Any event shorter than its own reaction time, which is months; the fast thing is registered

@@ -56,9 +56,10 @@ So, one card, before any of the roads is walked:
 > **SEES:** Degrees of unity. That a thing is more fully itself the less divided it is, and that
 > everything whatever can be arranged by how far it stands from what is not divided at all.
 > **NULL SPACE:** ∅ Anything whose worth is in its particularity — this person, this hour, this
-> loss. The scheme has no column for *irreplaceable*, and it is not that it fills the column badly;
-> the column does not exist. ◐ Matter, resolved poorly: it arrives as the thin end of a decline
-> rather than as a thing that is the case.
+> loss. The scheme has no column for *irreplaceable*, and none could be added: worth found in
+> particularity would give up its one claim, that a thing is more fully itself the less divided it is.
+> ◐ Matter, resolved poorly: it arrives as the thin end of a decline rather than as a thing that is
+> the case.
 > **COMPLEMENTS:** Anything that begins at the particular and refuses to rank it. The Hebrew
 > prophets, for whom a specific widow is the subject. The novel. Book IV's census, which has no
 > ranking in it at all.

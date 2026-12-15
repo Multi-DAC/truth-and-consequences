@@ -101,13 +101,14 @@ time right here, at the first entry in the census where somebody has actually do
 > **SEES:** Its own excitations, counted, and the interval between them. Light — direction, spectrum,
 > day length, and the reddened shadow that means something living is overhead. Gravity. Touch,
 > accumulated. Injury. The changed air near a torn neighbour.
-> **NULL SPACE:** ∅ What it closed on. A fly, a slug, a raindrop and an interested finger are the
-> same object to the trap, because the count runs over spikes and every spike is like every other.
-> ◐ Its own interval — about thirty seconds, held by draining, so the arithmetic is always freshest
-> at the end and can never be checked against its own beginning.
-> **COMPLEMENTS:** Anything that can hold the count and the prey in one place. The trap cannot mark
-> its answer against the animal. Nearest to hand, whoever ran the fieldwork described above, who
-> touched the hair twice and knows whether there was a fly.
+> **NULL SPACE:** ◐ What it closed on, read badly, by counting the touches that go on after it
+> shuts: a fly and an interested finger that keeps on touching are the same object to the trap,
+> because the count runs over spikes and every spike is like every other. ◐ Its own interval — about
+> thirty seconds, held by draining, so the arithmetic is always freshest at the end and, as built,
+> is never checked against its own beginning.
+> **COMPLEMENTS:** Anything that can hold the count and the prey in one place. As built, the trap
+> does not mark its answer against the animal. Nearest to hand, whoever ran the fieldwork described
+> above, who touched the hair twice and knows whether there was a fly.
 > **BOUNDARY:** Speed. Move a hair much faster or much slower than a middling rate and the second
 > excitation never comes. The trap has not failed. It has worked exactly as built, and stayed open,
 > and there was a fly.
@@ -178,9 +179,10 @@ atlas of what a null space is like from inside. Nothing is absent. Everything re
 > **SEES:** Gradients, at every tip at once — sugar, nitrogen, phosphorus, water, the chemistry of a
 > root it has met, the chemistry of a rival it is meeting. And, in some of its neighbours, where its
 > own body has already been.
-> **NULL SPACE:** ∅ Its own extent. There is no place in a network where the network arrives; a body
-> with no centre has nowhere to be a whole in, and the largest organism on the planet has never once
-> been anywhere in its entirety. ◐ Anything that has to be settled in less than a day.
+> **NULL SPACE:** ◐ Its own extent. A body with no centre has nowhere to be a whole in, and the
+> largest organism on the planet has never once been anywhere in its entirety; a gradient laid across
+> it, which every tip registers, could still carry its extent to each tip without making any one a
+> centre. ◐ Anything that has to be settled in less than a day.
 > **COMPLEMENTS:** Anything with a seat — any position that is somewhere, such that it could be
 > somewhere else and know the difference. Nearest to hand, whoever is standing on it: one place,
 > and a second place they could walk to and tell apart.
@@ -277,9 +279,12 @@ out. It never tears at the gaps.
 > whole dome, from a patch of blue, invisible to every human eye that has ever opened. Flower shape,
 > and electric fields.[^11] Odour at a resolution we have no vocabulary for.
 > Another bee's dance, read in the dark, by touch.
-> **NULL SPACE:** ∅ Red. And the decision its own colony is in the middle of making. ∅ Its own grain
-> — the length of its moment is not a difference available to it, and neither is the length of
-> yours; no position is issued a second clock to check its first against.
+> **NULL SPACE:** ◐ Red, which a converter into a colour it sees would carry in. And the decision
+> its own colony is in the middle of making, which reaches it in pieces: a dance, the press of other
+> bodies in a dark hole, and the piping once it is made. ◐ Its own grain — the length of its moment
+> is not a difference available to it, and neither is the length of yours. No position is issued a
+> second clock to check its first against, but one can be built outside it, and its reading handed
+> back slowly enough to register.
 > **COMPLEMENTS:** Us, in one direction and not the flattering one. We get red and the calendar. It
 > gets the sky.
 > **BOUNDARY:** Distance. A forager's report of how far it flew is built from how much visual
@@ -303,26 +308,28 @@ It is made at the sites: when enough scouts are standing in one cavity at one ti
 dozen — that threshold is what tips the swarm into leaving.[^13]
 
 So there is a decision, it is real, it is often excellent, and **it is nowhere in any bee.** No
-individual in that colony has ever registered the choice the colony made. Each one registered a
-cavity, a dance, and the press of other bodies in a dark hole. The comparison of sites happened. It
-happened in no bee: it is the count of scouts at each site, which the colony holds at a level of its
-own.
+individual in that colony has ever registered the choice the colony made *as a choice*. Each one
+registered a cavity, a dance, and the press of other bodies in a dark hole. The comparison of sites
+happened. It happened in no bee: it is the count of scouts at each site, which the colony holds at a
+level of its own.
 
 This entry's null space includes **the being it is a part of** — and
-that is a different kind of blindness from any so far. The trap cannot reach the fly because of what
-a trap is made of. The bee cannot reach the colony's decision because of the *size* it is, and it
-would have the same trouble if it were far cleverer. Which is worth setting down carefully and
-leaving alone, because the next book but one is where it stops being about insects, and the position
-that cannot see the thing it is inside will be the reader's.
+that is a different kind of blindness from any so far. The trap reads what it closed on badly
+because of what a trap is made of: it counts spikes, and every spike is like every other. The bee
+reads the colony's decision badly because of the *size* it is — in pieces, a dance, the press of
+bodies in one dark hole, the piping — and it would have the same trouble if it were far cleverer.
+Which is worth setting down carefully and leaving alone, because the next book but one is where it
+stops being about insects, and the position that does not see the thing it is inside will be the
+reader's.
 
 > **THE COLONY**
 > **ON RECORD:** Collected. Its choosing is the best-observed decision in this chapter, and it is
 > made when enough scouts stand at one site.
 > **SEES:** Sites, compared. Cavity volume, entrance area, height, exposure, the comb already there —
 > ranked against each other, which is an operation no bee in it performs.
-> **NULL SPACE:** ∅ Itself choosing. There is no place in the swarm where the choice is written; the
-> choice *is* the fact that enough scouts stood in one hole at one time. ◐ Any site nobody happened
-> to fly over, which it will never know it did not consider.
+> **NULL SPACE:** ◐ Itself choosing, read badly: written only at the site and passed back as piping;
+> the choice *is* the fact that enough scouts stood in one hole at one time. ◐ Any site nobody happened
+> to fly over, which, as built, it does not know it did not consider.
 > **COMPLEMENTS:** Its own bees, who have the local detail it does not — and who are, at this size,
 > its instruments rather than its members.
 > **BOUNDARY:** Speed and novelty together. Given hours it decides well. Given a choice it has no

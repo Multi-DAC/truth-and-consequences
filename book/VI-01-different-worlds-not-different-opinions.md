@@ -98,11 +98,11 @@ yourself is an instrument.
 > experiment, for law, for the whole apparatus that made this sentence transmissible.
 > **NULL SPACE:** ∅ *Participation.* Not the belief that one participates — the belief is available
 > and is called mysticism and is filed as a mood. What is missing is the register in which
-> participation is simply how the world arrives. The structure has no column for it, and it is not
-> that the column is filled badly; there is no column. ◐ *Quality as such*, resolved poorly: it
-> arrives as a secondary property, a decoration laid over the real quantitative facts by a nervous
-> system, which is the structure describing its own null space and mistaking the description for a
-> discovery.
+> participation is simply how the world arrives. The structure has no column for it, and none can be
+> added while it is this structure: it counts as real what holds still, and participation does not.
+> ◐ *Quality as such*, resolved poorly: it arrives as a secondary property, a decoration laid over
+> the real quantitative facts by a nervous system, which is the structure describing its own null
+> space and mistaking the description for a discovery.
 > **COMPLEMENTS:** Any position that begins inside the relation instead of outside it. The mythical
 > structure, whose native grammar is image and story and for which a thing's meaning is not
 > separable from its appearing. The contemplative traditions of Book V, whose whole method is the
