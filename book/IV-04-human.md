@@ -149,11 +149,12 @@ from the structure of the findings, and it should be read as one.
 > number, an obligation, a century it did not live in. Also, and this is the distinctive line:
 > **things that are not present.** It renders absent scenes at the same resolution as present ones
 > and receives both through the same channel.
-> **NULL SPACE:** ∅ Its own manufacture. Not merely the fact that rendering happens — that can be
-> learned — but which part of any given scene was rendered. No result carries its provenance. ∅ The
-> collectives it is inside, which it meets only as their representatives. ◐ Everything faster than a
-> flicker and slower than a season. ◐ Its own reasons, reported fluently and without correlation to
-> the process that produced the act.
+> **NULL SPACE:** ◐ Its own manufacture. Not merely the fact that rendering happens — that can be
+> learned — but which part of any given scene was rendered. No result carries its provenance as
+> built, but a reading put beside a position built differently shows some of it, where the two do
+> not match. ◐ The collectives it is inside, which it meets only as their representatives.
+> ◐ Everything faster than a flicker and slower than a season. ◐ Its own reasons, reported fluently
+> and without correlation to the process that produced the act.
 > **COMPLEMENTS:** Instruments, which are frameworks and have cards of their own. Other humans, whose
 > stacks were laid down elsewhere and who are therefore blind in different places. Every non-human
 > entry in this atlas — not as curiosities but as *the working set*, for the reason given below.

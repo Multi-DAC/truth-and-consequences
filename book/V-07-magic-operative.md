@@ -265,11 +265,12 @@ its own terms.
 > Null*.
 > **SEES:** That a filter stack is laid down rather than given, and can be rebuilt on purpose by
 > repetition over time — which is the one part of the arrangement the operator has hands on.
-> **NULL SPACE:** ∅ The other party's contribution to the meeting. This literature has procedures for
-> preparing the operator and none for reading what is on the other side when it declines, which is
-> why its warnings are about the operation rather than about disappointment. ◐ Result, resolved
-> badly: an outcome that arrives is scored as compliance, and the same outcome would have been scored
-> as compliance with nothing there at all.
+> **NULL SPACE:** ◐ The other party's contribution to the meeting. This literature has procedures
+> for preparing the operator and none for reading what is on the other side when it declines, which
+> is why its warnings are about the operation rather than about disappointment. Run under a blind or
+> a control, an operation would read the declines, badly. ◐ Result, resolved badly: an outcome that
+> arrives is scored as compliance, and the same outcome would have been scored as compliance with
+> nothing there at all.
 > **COMPLEMENTS:** Anything that can vary the operator and watch the world fail to follow — a
 > control, a blind, an instrument with no condition to prepare. Nearest to hand, the radar sets two
 > chapters on, which cannot be got into the right frame of mind.

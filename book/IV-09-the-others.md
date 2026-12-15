@@ -107,18 +107,18 @@ the beings. The footing changes at each step of a single story.
 > Both cases reach us through an investigator's report: Webb's for NICAP, and the APRO bulletin's,
 > drawn from its field investigator's. What the instrument case attests is objects and their
 > performance. Who or what is in them, if anyone, is reported in the contact literature and attested
-> by no instrument.
+> by no instrument. On the census's reading, what the visitor misses is unfilled by us, not
+> unfillable in principle. The reports show what it registered while someone watched. What it missed
+> would show only as a report of it failing to notice something, and the instrument case holds none.
 > **SEES:** What the reports show it registering. In the instrument case: the aircraft that came
 > down toward it, which it turned to face; the jet closing on it, at which it left; and, if its
 > reappearance at their holding point was not chance, where they were going. In the contact reports
 > it registers the person. By Vallée's summary of those reports, the witness is taken into "a
 > hollow, spherical or hemispherical space" and "subjected to a medical examination" (Vallée 1990,
 > p.112).
-> **NULL SPACE:** ◐ Unfilled by us, and not unfillable in principle. The reports show what it
-> registered while someone watched. What it missed would show only as a report of it failing to
-> notice something, and the instrument case holds none. ∅ Whatever is over the far side of the cut
-> IV.8 draws between the gods and the Ground, which is not this entity's blindness but the fact that
-> it, too, is on this side.
+> **NULL SPACE:** What it misses, as far as the reports can show it, on the record line above.
+> ∅ Whatever is over the far side of the cut IV.8 draws between the gods and the Ground, which is
+> not this entity's blindness but the fact that it, too, is on this side.
 > **COMPLEMENTS:** As on the god card, the narrow positions, and in the same direction. A
 > performance no aircraft matches supplies nothing of what a position has by being where it is: the
 > crews knew the sea they were over and what they were there to do, and a witness on the ground
@@ -213,16 +213,17 @@ reading, and it was in print nearly three and a half centuries before Vallée's 
 > qualitie"; nothing from them apart from it is read here. The independence that would bear on it,
 > the shapes recurring where no route could have carried them, was searched for in what is read
 > here and not found. No instrument has recorded anything here beyond the lights and the objects the
-> other cards carry. The card is issued on the reports, as the neighbour's is.
+> other cards carry. The card is issued on the reports, as the neighbour's is. The reports also give
+> its reach a shape: it stays one step ahead of the witness. The record has it "consistently one
+> step ahead of human technology", and never further. Whether stopping there is a limit or a choice
+> the reports cannot say, and the census can record the shape without knowing which.
 > **SEES:** Us, from inside our own expectations. The one constant in the record, on this reading,
 > is that the shape is always the witness's own. A being that meets each culture in that culture's
 > shapes sees at least what the culture expects. By the reports it addresses us, in our terms and on
 > its own schedule.
-> **NULL SPACE:** ◐ Whatever lies more than one step ahead of the witness. The record has it
-> "consistently one step ahead of human technology", and never further. Whether that is a limit or a
-> choice the reports cannot say, and the census can record the shape without knowing which. ∅
-> Whatever is over the far side of the cut IV.8 draws, which is not this being's blindness but the
-> fact that it, too, is on this side. Another dimension, if there is one, is still on this side.
+> **NULL SPACE:** Whatever lies past its reach, as the record line above gives it. ∅ Whatever is
+> over the far side of the cut IV.8 draws, which is not this being's blindness but the fact that it,
+> too, is on this side. Another dimension, if there is one, is still on this side.
 > **COMPLEMENTS:** Us, in the direction it covers least. If it meets each culture in that culture's
 > own shapes, then what a culture is apart from its expectations is ours to know, and nothing in the
 > record shows it knowing.
@@ -357,7 +358,15 @@ can be tested. This card rests on the same, and can fail the same way.
 > them one at a time, "permitting all witnesses to give their own testimony in their own way and in
 > its native setting", and then judged them, and who counts second-hand and third-hand evidence
 > among what he took down (p.18). The agreement this card rests on is between the two traditions,
-> not between witnesses recorded apart within one.
+> not between witnesses recorded apart within one. Of what these people do not register, the
+> traditions report one closing precisely, and on the census's reading it is partial: a guard closed
+> it, not their construction. The jinn listened at the heavens and are now barred: "we used to sit
+> therein in positions for hearing, but whoever listens now will find a burning flame lying in wait
+> for him" (72:9). Their hearing is intact and the range is guarded, and the closing is recorded by
+> the ones it was closed to. On whether they register God at all, the two traditions disagree, and
+> the card prints both. In the Qur'an the jinn hear the recitation and some believe (72:1–2, 13–14).
+> Kirk's people have "no discernible Religion, Love, or Devotion towards God, the blessed Maker of
+> all" (§7, p.15). A census that ran the two together would be inventing a third tradition.
 > **SEES:** Its own commonwealth first. Both traditions give these people a society. In the Qur'an
 > the jinn hear, speak, argue and choose: "a group of the jinn listened" (72:1), "we have believed
 > in it" (72:2), "among us are the righteous, and among us are [others] not so; we were [of] divided
@@ -369,16 +378,9 @@ can be tested. This card rests on the same, and can fail the same way.
 > traditions they speak to us. The surah reports, as revealed to the Prophet, what a group of the
 > jinn said (72:1–15), and one of the gentry at Ben Bulbin spoke to the seer "in a sweet and silvery
 > voice" (p.45).
-> **NULL SPACE:** ◐ One closing is precise, and it is partial because it was once open. The jinn
-> listened at the heavens and are now barred: "we used to sit therein in positions for hearing, but
-> whoever listens now will find a burning flame lying in wait for him" (72:9). Their hearing is
-> intact and the range is guarded; a guard closed it, not their construction, and it is recorded by
-> the ones it was closed to. On the largest question the two traditions disagree, and the card
-> prints both. In the Qur'an the jinn hear the recitation and some believe (72:1–2, 13–14). Kirk's
-> people have "no discernible Religion, Love, or Devotion towards God, the blessed Maker of all"
-> (§7, p.15). A census that ran the two together would be inventing a third tradition. ∅ Whatever is
-> over the far side of the cut IV.8 draws, as on the god card: a nature "betuixt Man and Angel" is
-> still on this side.
+> **NULL SPACE:** What the traditions report them not registering, on the record line above.
+> ∅ Whatever is over the far side of the cut IV.8 draws, as on the god card: a nature "betuixt Man
+> and Angel" is still on this side.
 > **COMPLEMENTS:** We do, in the direction the surah records. The heavens are closed to their
 > listening: "we have sought [to reach] the heaven but found it filled with powerful guards and
 > burning flames" (72:8). What the surah has them hear, they hear from one of us: a group of them
@@ -493,9 +495,9 @@ are real" (written testimony, p.1).
 > light." The observer watching through binoculars "could not see where I was pointing with the
 > laser" (Strand 1985, §3.7). The same report asks whether a light might "react" to radar waves, and
 > leaves it a question (§3.4).
-> **NULL SPACE:** ∅ Whatever outlasts it. A ball lightning filmed by two cameras with diffraction
-> gratings on the Qinghai plateau in 2012 lasted 1.64 seconds (Keul 2021, p.53). Nothing in the
-> record shows a light carrying anything across its own going out.
+> **NULL SPACE:** ∅ Whatever comes after it goes out. A ball lightning filmed by two cameras with
+> diffraction gratings on the Qinghai plateau in 2012 lasted 1.64 seconds (Keul 2021, p.53). Nothing
+> in the record shows a light carrying anything across its own going out.
 > **COMPLEMENTS:** Anything that holds a record across its going out. Nearest to hand, the field
 > team that watched the valley in the winter of 1984, and two people who saw one in their living
 > room and described the same thing.

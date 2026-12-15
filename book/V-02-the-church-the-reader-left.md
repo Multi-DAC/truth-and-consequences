@@ -153,8 +153,8 @@ by somebody who prayed.
 Take the fork slowly, because it has exactly two branches and both of them cost something.
 
 **If what you were addressing was somebody**, then it was a being — at a grade, in a position, with a
-null space, with things it structurally cannot see. This census can hold that. It holds a great many
-of them, and it does not hold them as fictions or as projections or as *ways of talking about*
+null space, with things it does not see. This census can hold that. It holds a great many of them,
+and it does not hold them as fictions or as projections or as *ways of talking about*
 anything; the atlas already ruled that a god with predicates is checkable precisely because it has
 predicates, and meetable precisely because meeting requires an addressee with a position. So on this
 branch the prayer went somewhere. What does not survive is the sentence the church actually said,

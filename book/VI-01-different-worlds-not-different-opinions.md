@@ -73,7 +73,7 @@ this book does not go there. The distance between where we are and where that re
 made exact, and the instrument that makes it exact is the census card from Book IV.
 
 A card has six lines here, under a line that says what the record holds. Five of them are the census
-card unchanged — what a position sees, what it structurally cannot see, what stands beside it and
+card unchanged — what a position sees, what it does not see, what stands beside it and
 sees the missing thing, where its competence stops, and what a navigator should do about it. **The
 sixth belongs to this book and not to the census, and it is the one that earns the chapter: what the
 render *does* that makes the missing thing missing.** A being's null space is a limit. A render's is

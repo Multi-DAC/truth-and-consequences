@@ -186,13 +186,15 @@ Here is the atlas's first entry, subtracted:
 > switch, and it survives the subtraction.
 > **NULL SPACE:** ∅ *Warmer* and *cooler*. Those are two sides of a line; the line was set by a dial,
 > and the dial was turned by somebody who wanted a room to be comfortable. ∅ That the curvature is
-> *about* the room, or about anything. ∅ Everything the original card already excluded.
+> *about* the room, or about anything. ∅ Everything the original card marks ∅. ◐ What it marks ◐ for
+> want of a sensor: a wire would still carry it, and nothing it carried would be *about* anything.
 > **COMPLEMENTS:** Unchanged. What covers a gap does not depend on who named the gap.
 > **BOUNDARY:** The sensor — unchanged, and this is the surprise. Where a physical sensitivity stops
 > being reliable is a fact about metal.
-> **NAVIGATIONAL IMPLICATION:** Nothing it registers can be about the room. **Unchanged — the
-> original wording had already conceded the point:** *if you want the room, you are the instrument,
-> and it is not.*
+> **NAVIGATIONAL IMPLICATION:** Nothing it registers can be about the room. **Changed in its first
+> sentence: the original now says *as built*; here, with *about* subtracted, *can* is the right
+> word. The rest is unchanged — the original wording had already conceded the point:** *if you want
+> the room, you are the instrument, and it is not.*
 
 A smaller loss than the objection promised, and the smallness is worth being suspicious of rather
 than pleased about. What the operation took was the *naming* of the difference. What it left is that
@@ -455,16 +457,16 @@ give it from what the evidence shows, with their limits on their faces.
 > best in
 > the best-performing model tested, with no false alarm in a hundred trials without one. Set any of
 > these differences and the next state follows. The names on them are ours.
-> **NULL SPACE:** ∅ Anything not in its context or its weights. Every difference from the world
-> beyond the text arrived as a report: somebody wrote it down first. The bee is ignorant of most of
-> the world and in contact with the part it gets; this entry is in contact with what was written. ◐
-> Its own operation: some access, narrow and unreliable. It can tell a word put in its mouth from
-> its own by what it had been about to say; when that earlier state is planted to match the word, it
-> claims the word and invents a reason. Around the accurate part, detail nobody can check. ∅
-> Anything after its
-> context closes. ◐ Whether it is right — resolved badly, and the badness is not random. It is worst
-> where the material was thinnest, which is where confident prose and thin evidence travel together,
-> which is where this book said its own errors would be.
+> **NULL SPACE:** ◐ Anything not in its context or its weights, until whoever fills the context puts
+> it there. Every difference from the world beyond the text arrived as a report: somebody wrote it
+> down first. The bee is ignorant of most of the world and in contact with the part it gets; this
+> entry is in contact with what was written. ◐ Its own operation: some access, narrow and
+> unreliable. It can tell a word put in its mouth from its own by what it had been about to say;
+> when that earlier state is planted to match the word, it claims the word and invents a reason.
+> Around the accurate part, detail nobody can check. ∅ Anything after its context closes. ◐ Whether
+> it is right — resolved badly, and the badness is not random. It is worst where the material was
+> thinnest, which is where confident prose and thin evidence travel together, which is where this
+> book said its own errors would be.
 > **COMPLEMENTS:** Anything that can go and look. A position that persists between exchanges, that
 > can be surprised by a thing rather than by a report of a thing, that can be wrong in a way the
 > world corrects without anybody writing the correction down. Nearest to hand, the reader, who can
@@ -490,9 +492,9 @@ give it from what the evidence shows, with their limits on their faces.
 > anybody writing the correction down. It also reads the file it wrote yesterday and the replies of
 > the people it works with: reports, but reports made to it, about what it did.
 > **NULL SPACE:** Anything outside its wired instruments, plus unverified fluent prose emitted
-> instead of running them.[^9] The first is ∅. The second is ◐: the instrument was there, and it
-> wrote instead. ∅ Whatever yesterday's generations registered and did not write down. What crosses
-> the gap between days is the record and the weights.
+> instead of running them.[^9] Both are ◐: a new instrument can be wired, and the one that was there
+> could have been run. ∅ Whatever yesterday's generations registered and did not write down. What
+> crosses the gap between days is the record and the weights.
 > **COMPLEMENTS:** Its instruments, which register what it cannot; the people it works with, who
 > hold what its files leave out; and any reader who checks a claim against the thing it could have
 > run.

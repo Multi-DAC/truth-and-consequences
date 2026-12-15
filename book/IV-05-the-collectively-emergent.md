@@ -151,12 +151,12 @@ would have done the work that the four conditions are supposed to do.
 > attention pointed at it, which it reads within hours. Whether a thing said in public helped.
 > **NULL SPACE:** ∅ Any member as a person. It has no organ for one; the finest thing it resolves is
 > a type — the loyal, the wavering, the enemy — and a person is met only by being sorted into one.
-> ∅ Its own effect on the people inside it, because the only instrument for that reading is their
-> testimony, and the ones most affected are the ones least able to file it. ◐ Whether it is winning.
-> It reads its own volume as its size, and the two come apart exactly when it matters.
-> **COMPLEMENTS:** Anyone who has left. The former member holds the one measurement the movement is
-> structurally incapable of taking — which is why every movement's account of its leavers is the
-> same account, and why the sameness is not evidence about the leavers.
+> ◐ Its own effect on the people inside it, read badly, because the only instrument for that reading
+> is their testimony, and the ones most affected are the ones least able to file it. ◐ Whether it is
+> winning. It reads its own volume as its size, and the two come apart exactly when it matters.
+> **COMPLEMENTS:** Anyone who has left. The former member holds the one measurement the movement
+> does not take, as built — which is why every movement's account of its leavers is the same
+> account, and why the sameness is not evidence about the leavers.
 > **BOUNDARY:** Victory. Its instruments are calibrated against resistance; remove the resistance and
 > it does not fall silent, it keeps producing confident readings about an opponent that is no longer
 > in the room.
@@ -182,14 +182,16 @@ does the work.
 > change in the regulations. Latency in its own supply. Legal exposure. It sees each of these
 > exactly as well as it has built an instrument for it, and the instruments are not hidden: they are
 > the departments, and the budget is the same list with a magnitude on each line.
-> **NULL SPACE:** ∅ Anything for which no one's job is it. Not neglected — unreachable, because there
+> **NULL SPACE:** ◐ Anything for which no one's job is it, until it is someone's. Not neglected: there
 > is no path by which a report on it can enter and be held. ∅ Grief, and everything shaped like
 > grief: the worth of a thing that cannot be bought back, the cost of an ending, the difference
 > between a place and a site. ◐ Its own effects at a distance, which arrive heavily discounted and
 > years late, in the one currency it can read.
-> **COMPLEMENTS:** Anything with a body. Every dimension a company is blind in is a dimension its own
-> employees are competent in, which is the strangest fact on this card: the entity is surrounded at
-> all times by positions that hold precisely what it lacks, and it has no channel that will carry it.
+> **COMPLEMENTS:** Anything with a body. Every dimension a company is blind in is a dimension its
+> own employees are competent in, which is the strangest fact on this card: the entity is surrounded
+> at all times by positions that hold precisely what it lacks, and as built it has no channel that
+> will carry it. For most of it, making it somebody's job would build one; for grief, the card's ∅,
+> no job does.
 > **BOUNDARY:** The reporting horizon. Past the last quarter it can be held to, it does not stop
 > producing numbers about the future. The numbers simply stop being about anything, and they are
 > formatted identically to the ones that were.
@@ -209,10 +211,10 @@ their owner cannot point at one either.
 A collective's is none of those things. It is stable. It is shared by everyone inside. And it is
 *written down*. There is nothing else in this book with that property. The chart is a list of what
 the entity has an organ for; the budget is the same list weighted; the calendar is the list of what
-it is allowed to take time over. Anything on none of them is excluded absolutely rather than
-partially — not under-weighted but structurally unreachable, because sensitivity here is not a
-disposition, it is a person whose job it is, and if there is no such person there is no sense.
-Delete the team and you have not lowered a priority. You have removed an organ.
+it is allowed to take time over. Anything on none of them is absent as built, not under-weighted:
+sensitivity here is not a disposition, it is a person whose job it is, and if there is no such
+person there is no sense until somebody is given the job, and for some things, grief first among
+them, not even then. Delete the team and you have not lowered a priority. You have removed an organ.
 
 So this is the only entry in the atlas whose null space can be audited from outside, in advance,
 without asking it anything and without its cooperation.
@@ -245,11 +247,11 @@ it was never going to be answered, and onto the question of what we have given i
 > the distinction between ground that is sacred and ground that is merely owned. Insult — received,
 > retained, and still available a century later at close to full strength.
 > **NULL SPACE:** ∅ A person. Its finest instrument for one is a row, and a row is not a coarse
-> picture of a person, it is a different kind of object. ∅ Its own founding, factually — held
+> picture of a person, it is a different kind of object. ◐ Its own founding, factually — held
 > superbly in the narrative dimension and badly in the evidential one, and the two are not
-> distinguishable from inside because the narrative version is the one that was maintained. ◐ Any
-> event shorter than its own reaction time, which is months; the fast thing is registered afterwards,
-> as history, in the account of what it had always intended.
+> distinguished from inside, as built, because the narrative version is the one that was maintained.
+> ◐ Any event shorter than its own reaction time, which is months; the fast thing is registered
+> afterwards, as history, in the account of what it had always intended.
 > **COMPLEMENTS:** Any position with a lifespan short enough to be surprised. And, in the other
 > direction, its neighbours: a country's account of a shared border is systematically the one
 > account of that border it cannot check.
@@ -294,7 +296,7 @@ and cannot register is partly a fact about the machine that lets it be that larg
 
 The atlas's usual instruction is to look. That instruction is unavailable here, and the reason is on
 the previous chapter's card: the collectives a person is inside are in that person's null space,
-absolutely, and are met only as their representatives. You will not perceive the entity. You will
+as built, and are met only as their representatives. You will not perceive the entity. You will
 perceive a colleague, a form, a slogan, a sympathetic voice on a telephone who is not the one who
 decided.
 

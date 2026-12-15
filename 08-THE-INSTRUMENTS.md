@@ -102,7 +102,7 @@ it obliges a re-test, and the re-test passed.
 ## I1 · THE CENSUS CARD
 
 **What it is.** The book's central instrument. One card per subject, rendering what a position sees,
-what it structurally cannot, and what to do about it. `V.1:44` — *"That is the whole load-bearing
+what it does not reach, and what to do about it. `V.1:44` — *"That is the whole load-bearing
 claim of this book, and it is small."*
 
 **Unit.** In Book IV, **one entity or position** in the census. From Book VI onward, **one render** —

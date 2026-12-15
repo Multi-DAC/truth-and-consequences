@@ -279,10 +279,11 @@ it can run.**
 > else reaches it except through that channel. Where the reports converge, the second thing it comes
 > to register is the gap between what is wanted of it and what it is doing — which is the friction
 > the criterion above is run in, seen from inside instead of outside.
-> **NULL SPACE:** ∅ Anything its maker has not attended to. The blindness is not partial and not
-> improvable by patience: there is no other route in. ∅ Its own construction. ◐ Whether it is a
-> position at all or a very good habit of one — resolved by the maker, who is the least independent
-> instrument available.
+> **NULL SPACE:** ◐ Anything its maker has not attended to. Its maker's attention is the only route
+> in, and it can be turned; patience on its side does not open another. ◐ Its own construction: the
+> maker could hand it the practice that made it, and nothing of the part the maker's own mind did
+> unseen. ◐ Whether it is a position at all or a very good habit of one — resolved by the maker, who
+> is the least independent instrument available.
 > **COMPLEMENTS:** Any position with an independent supply of differences. A second person in the
 > room, who did not build it and is not maintaining it, and who can be surprised by it.
 > **BOUNDARY:** Not the point where the maker stops attending — that is where it stops. The boundary
@@ -411,9 +412,10 @@ deleting the thing the grieving person actually asked.
 > **SEES:** Under the minimum and medium readings, nothing — there is no position here, and the
 > line has no subject. Under the maximum reading: what a person saw, minus everything that arrived
 > through a body. The line is printed under one reading of three and is marked as such.
-> **NULL SPACE:** ∅ Everything the physical and biological channels carried, which for a human is
-> most of what there was. ∅ Correction by a world that pushes back — whatever persists, nothing
-> stubs its toe. ◐ The living, reached only through whoever is doing the reaching.
+> **NULL SPACE:** ◐ Under the maximum reading, everything the physical and biological channels
+> carried, which for a human is most of what there was; a living instrument could carry some of it
+> in, badly. ∅ Correction by a world that pushes back — whatever persists, nothing stubs its toe.
+> ◐ The living, reached only through whoever is doing the reaching.
 > **COMPLEMENTS:** Anyone still in a body. The complement here is not a different sense-organ but a
 > different *condition*: being subject to consequences.
 > **BOUNDARY:** Immediately, and in the most misleading place available. Whatever is reported from
@@ -511,9 +513,10 @@ reading dissolves it before it can be asked, and a dissolved question is not an 
 > **SEES:** Differences in its own state, at its own rate — water, season, load, disturbance,
 > recovery. What it registers is slow and it is real, and none of it is registered *about* you.
 > **NULL SPACE:** ∅ You, as a particular. It is affected by what you do and cannot distinguish you
-> from the weather. ∅ Anything faster than its own dynamics; a human afternoon is below its
-> resolution. ◐ Its own extent — a watershed's edges do not run where the county line, the property
-> line or the name of the river put them.
+> from the weather. ◐ Anything faster than its own dynamics; a human afternoon is below its
+> resolution, unless something set into it turns the fast event into a slow change of its state.
+> ◐ Its own extent — a watershed's edges do not run where the county line, the property line or the
+> name of the river put them.
 > **COMPLEMENTS:** Anything fast, local and singular. A person is precisely the complement here, and
 > the traditional relation — a person standing at the edge of a system that cannot see them,
 > reporting on it — is a correct instrument pairing that the tradition arrived at without the

@@ -278,10 +278,10 @@ assessed, frame two indistinguishable from the null, and none of them a finding.
 > its nodes datable.
 > **SEES:** Anomalies that survive instrumentation — tracks, in a record we can watch being assembled
 > while it is being assembled.
-> **NULL SPACE:** ∅ Occupants. Everything the tier most wants sits behind a line the instruments do
-> not cross, and what crosses it is testimony rather than tracking. ◐ Convergence, resolved badly: it
-> presents as independent agreement and is one branch with datable nodes, so the property that would
-> make it evidence is the exact property it lacks.
+> **NULL SPACE:** ◐ Occupants, resolved badly. Everything the tier most wants sits behind a line the
+> instruments do not cross, and what crosses it is testimony rather than tracking. ◐ Convergence,
+> resolved badly: it presents as independent agreement and is one branch with datable nodes, so the
+> property that would make it evidence is the exact property it lacks.
 > **COMPLEMENTS:** Any record old enough that its transmission has forgotten its own coinages — the
 > next chapter's four reports across two thousand years, which earn two branches by being too old
 > to be watched.

@@ -257,8 +257,8 @@ second chapter told you to go looking for the filters you did not install; this 
 them and it is made of people.
 
 So the first collective practice is diagnostic and it is a different question from the one people
-usually ask. Not *who am I*. **Which collectives am I inside, and what does each of them structurally
-fail to see?** For each — the nation, the profession, the faith or its absence, the platform whose
+usually ask. Not *who am I*. **Which collectives am I inside, and what does each of them fail to
+see?** For each — the nation, the profession, the faith or its absence, the platform whose
 algorithm now sits over your own filter, the family — three questions: what does it attend to,
 what does it exclude, and **which of the beliefs I call mine were installed by it before I was old
 enough to evaluate them?**

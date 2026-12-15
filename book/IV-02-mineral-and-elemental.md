@@ -116,9 +116,10 @@ of has appeared, at the grade where it is thinnest, doing the least it could pos
 > **A RIVER**
 > **ON RECORD:** Collected: one can be gone to and stood in.
 > **SEES:** Slope. Obstruction. Volume. The bed it has already cut.
-> **NULL SPACE:** ∅ The catchment as a shape, the season as a thing that recurs, the sea it is going
-> to, the town it is about to take. ◐ Its own load — carried, dropped, taken up again, and never
-> tallied.
+> **NULL SPACE:** ◐ The catchment as a shape, the season as a thing that recurs, the sea it is going
+> to, the town it is about to take; a gate worked by someone who knows them would carry something of
+> each in, as the obstruction or the volume it already registers. ◐ Its own load — carried, dropped,
+> taken up again, and never tallied.
 > **COMPLEMENTS:** Anything that can hold a season beside another season — nearest to hand, anyone
 > who has watched one bank through ten Junes and can say that this year is late.
 > **BOUNDARY:** In flood. It is doing exactly what it does at every other volume, with the same

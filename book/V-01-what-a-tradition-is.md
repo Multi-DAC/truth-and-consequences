@@ -70,9 +70,8 @@ So, one card, before any of the roads is walked:
 
 Five lines, the same five, and the tradition answers all of them. It has a null space, marked in
 both kinds. It has complements, which means it is not a summit and not a rival — it is one
-perspective among several, each covering some part of what the others structurally cannot reach.
-It has a boundary, and the boundary is where its readings keep coming and stop being about
-anything.
+perspective among several, each covering some part of what the others do not reach. It has a
+boundary, and the boundary is where its readings keep coming and stop being about anything.
 
 **Nothing about that card is a downgrade.** It is the identical treatment given to the standard
 model, to a company, to a bee, and to this book. A framework that could not be carded would not

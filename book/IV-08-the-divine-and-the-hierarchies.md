@@ -59,7 +59,7 @@ The traditions call these *maximally expanded perspectives*. Take that phrase se
 paragraph and watch what it does to the apparatus this book has been using for seven chapters.
 
 Every card in this census has a NULL SPACE line. That line is not a courtesy. It is what makes the
-card a card. A position is constituted by what it cannot register — the mineral's null space is
+card a card. A position is constituted by what it does not register — the mineral's null space is
 almost everything, the bee's is colour past its own band and time at anything but its own rate, the
 company's is written down in its budget. Remove the line and you have not described a better
 position. You have described no position at all, because there is no longer anything that makes
@@ -132,18 +132,20 @@ The gods keep their null spaces in this census. That is not a demotion. It is th
 under which there is anybody there.
 
 > **A GOD**
-> **ON RECORD:** Reported in scripture and in living testimony. Attested by no instrument.
+> **ON RECORD:** Reported in scripture and in living testimony. Attested by no instrument. On the
+> census's reading, what it does not attend to is unfilled by us and *not* unfillable in principle —
+> which is the difference between this null space and the one the previous chapter declined, the
+> fictional character's. The traditions report the shape: the god who does not intervene here, does
+> not answer that, is silent on this. The census cannot adjudicate between the reports and does not
+> have to in order to record that they all have one.
 > **SEES:** At a range and a grain no human position reaches, and — this is the line that keeps the
 > card honest — not everything. What any specific tradition reports its god as attending to is
 > specific: a domain, a people, a covenant, a season, a craft, a river. The specificity is
 > universal. There is no tradition in the record whose god is reported as equally interested in
 > everything, and the ones that assert it in doctrine narrate it otherwise on every page.
-> **NULL SPACE:** ◐ Unfilled by us and *not* unfillable in principle — which is the difference
-> between this line and what the previous chapter declined. The traditions report the
-> shape: the god who does not intervene here, does not answer that, is silent on this. The census
-> cannot adjudicate between the reports and does not have to in order to record that they all have
-> one. ∅ Whatever is over the far side of the cut above, which is not this entity's blindness but
-> the fact that it, too, is on this side.
+> **NULL SPACE:** What it does not attend to, as the traditions report it on the record line above.
+> ∅ Whatever is over the far side of the cut above, which is not this entity's blindness but the
+> fact that it, too, is on this side.
 > **COMPLEMENTS:** Every position in this atlas, and the relation runs in the direction that
 > surprises people. A being with immense range is complemented by beings with none: the mineral's
 > hundred-thousand-year extension, the bee's afternoon, the person's one death. Nothing about

@@ -194,8 +194,10 @@ code. **Forbids:** moral facts written into the Ground, and consensus as what bi
 bindingness comes from, not who is admitted to a moral circle. **Forbids** reading it as a test that
 sorts beings into the circle and the furniture.
 
-**null space** — what a perspective structurally cannot render. Every perspective has a nonempty
-one, so every navigator's certainty outruns its access, always.
+**null space** — what a perspective does not render: **∅** where nothing will ever carry the
+difference to it, **◐** where as built it does not register the difference, or registers it badly,
+but a tool, a method or a change to the position could carry it in (IV.1). Every perspective has a
+nonempty one, so every navigator's certainty outruns its access, always.
 
 **through / over** — *defined VII.3.* The line on the act. A shaping runs **through** another's
 navigation when it engages their steering; **over** when it bypasses the steering, and its success

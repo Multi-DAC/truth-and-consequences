@@ -9,12 +9,13 @@ Here is an entry. Read it before anything is said about what it is.
 > **SEES:** One difference. Warmer than, cooler than, and the line between, which sits a little
 > higher or lower according to which way it last switched: one bit, and the only part of its past it
 > keeps.[^3]
-> **NULL SPACE:** ∅ Everything that is not that difference — the room, the weather, the
-> people, the hour, when it last switched. ◐ Rate of change, badly.
+> **NULL SPACE:** ∅ Every reading before its last switch: it took them and kept none. ◐ Everything
+> that is not that difference — the room, the weather, the people, the hour, when it last switched; a
+> wire to the right sensor would carry each. Rate of change, badly.
 > **COMPLEMENTS:** Anything with a second dimension.
 > **BOUNDARY:** The sensor. Past it there is no reading, and no reading is not the same as
 > *cold* — but the thermostat has no way to hold that distinction.
-> **NAVIGATIONAL IMPLICATION:** Nothing it registers can be about the room. If you want the
+> **NAVIGATIONAL IMPLICATION:** Nothing it registers, as built, is about the room. If you want the
 > room, you are the instrument, and it is not.
 
 Five lines about the position, and one above them about the record. That is the whole apparatus of the census, and it does not get more complicated for
@@ -22,11 +23,11 @@ anything else in it — not for the bee, not for the company, not for the reader
 the gods.
 
 The five lines are not a summary of an entry. They *are* the entry. A being at any grade is
-exhaustively described, for our purposes, by what it is sensitive to, what it structurally cannot
-reach, what covers that gap, where it stops being reliable, and what all of that means for anyone
-standing where it stands. Nothing about consciousness has been asserted in those five lines and
-nothing needs to be. The card takes reactivity as awareness — which was argued in Book II and cost
-what it cost — and then simply asks, in five directions, *what kind*.
+exhaustively described, for our purposes, by what it is sensitive to, what it does not reach, as
+built or at all, what covers that gap, where it stops being reliable, and what all of that means for
+anyone standing where it stands. Nothing about consciousness has been asserted in those five lines
+and nothing needs to be. The card takes reactivity as awareness — which was argued in Book II and
+cost what it cost — and then simply asks, in five directions, *what kind*.
 
 Five for a being. **Book VI turns this same card on a *render* instead of a being, and there it
 carries a sixth line — `MECHANISM` — and the sixth is not an ornament.** A being's null space is a
@@ -84,10 +85,13 @@ never counted them, and the count is not the interesting number.
 
 **NULL SPACE** is the line that carries the book. It is not what a being happens not to know. It is
 what its architecture excludes — and the atlas has always marked two kinds, because collapsing them
-loses the only distinction that matters here. **∅** is absolute: no amount of attention, patience,
-or better instruments gets there, because the exclusion is in the construction. **◐** is partial:
-the difference is available in principle and resolved badly. A thermostat's blindness to the weather
-is ∅. Its grip on how fast the room is cooling is ◐. Those two failures look identical from outside
+loses the only distinction that matters here. **∅** is absolute: no attention, no patience, no tool,
+no method and no change to the position will ever carry the difference to it. **◐** is partial: as
+built, the position does not register the difference, or registers it badly, but a tool, a method
+or a change to the position could carry it in. A thermostat's blindness to the weather is ◐:
+nothing in it carries the weather, and a wire to an outdoor sensor would. What an agent's earlier
+days registered and did not write down is ∅: it is gone, and no instrument built later can bring
+it back. Those two failures look identical from outside
 and are not the same failure, and a census that cannot tell them apart is a census that will call
 every silence the same silence.
 

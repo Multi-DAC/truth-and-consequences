@@ -62,10 +62,20 @@ VII is the reply and this is not it. The note here is only that we are not agree
 Now the structure the word actually has.
 
 **Every perspective has a shape, and because it has a shape there are distinctions it cannot
-register.** Not distinctions it has failed to notice. Not distinctions that better instruments or
-more patience or a clearer head would deliver. Distinctions that are unavailable given what that
-perspective is, and that no amount of refinement from inside will ever reach. The only thing that
-reaches them is a differently shaped perspective — one that is blind somewhere else.
+register.** Not distinctions it has failed to notice. Not distinctions that a sharper version of the
+same sense would deliver: a stronger lens, more patience, a clearer head. Distinctions that are
+unavailable given what that perspective is, and that no amount of refinement from inside will ever
+reach. The only thing that reaches them is a differently shaped perspective — one that is blind
+somewhere else.
+
+What the other perspective can do with them splits the region in two. Sometimes it can hand across
+what it reaches. An infrared camera registers a difference the human eye has no way to register and
+turns it into a picture the eye can read, so the infrared was out of reach only partly; Book IV marks
+that ◐. Sometimes it cannot. What it is like to be some other perspective reaches nobody but the one
+who is it. Only the experience would deliver it, and no tool carries an experience across. That is
+the null space proper, and Book IV marks it ∅. We think there is a floor below that as well:
+distinctions so far out of a perspective's reach that it cannot even guess at them. No card in Book
+IV marks that floor, and none could, because writing a card is already a guess.
 
 Stated flatly, and it holds without exception: **every perspective has a region of what is the case
 that is structurally unavailable to it, and that region is never empty.** No grade buys an exemption.
@@ -76,6 +86,9 @@ with no shape is not a perspective. It is the Ground, which has no vantage and n
 That is the whole of it, and it is a theorem rather than an observation — not because it holds widely,
 which is what a good observation does too, but because it follows from what a perspective *is* and
 uses nothing else. Shape entails omission. A place that omitted nothing would not be a place.
+Instruments can drain the partial part of that region and never the rest: what it is to be any
+other perspective stays in it, for every perspective, because only being that perspective
+delivers it.
 
 ---
 
