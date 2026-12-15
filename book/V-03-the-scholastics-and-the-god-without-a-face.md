@@ -162,12 +162,14 @@ Any sentence with the Ground as its subject is under a scope restriction, and th
 a courtesy. It is there because predicates belong to positions and the Ground does not have one, so
 a sentence that gives it a predicate has already made it into a thing, several words before the
 error becomes visible. **The scholastics fenced this with a doctrine and this book fences it with a
-constraint on verbs, and the fences are in the same place — with the same gate in them.** Neither
+constraint on verbs, and the fences are in the same place — with a gate in each.** Neither
 fence is absolute and it would be convenient here to say both were. Maimonides lets through what God
 does; this account's rule, stated exactly, restricts predicates that require a position to occupy —
-wanting, lacking, falling, intending — and lets through what the Ground is the ground *of*. Two
-gated fences, gated on close to the same principle, is a better finding than two absolute ones and
-is the one the texts support.
+wanting, lacking, falling, intending — and lets through what the Ground is the ground *of*, and what
+it is made of, which II.1 says is not a predicate at all. That second opening has no counterpart in
+Maimonides, whose gate admits what God does and no affirmative word about what God is. Two gated
+fences, gated on close to the same principle, is a better finding than two absolute ones and is the
+one the texts support.
 
 **Three: it is not an addressee.** This is the cut the atlas made and it is cashed here rather than
 argued again. Meeting requires an addressee with a position. What has no position has no inside;

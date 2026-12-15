@@ -68,14 +68,17 @@ unavailable given what that perspective is, and that no amount of refinement fro
 reach. The only thing that reaches them is a differently shaped perspective — one that is blind
 somewhere else.
 
-What the other perspective can do with them splits the region in two. Sometimes it can hand across
-what it reaches. An infrared camera registers a difference the human eye has no way to register and
-turns it into a picture the eye can read, so the infrared was out of reach only partly; Book IV marks
-that ◐. Sometimes it cannot. What it is like to be some other perspective reaches nobody but the one
-who is it. Only the experience would deliver it, and no tool carries an experience across. That is
-the null space proper, and Book IV marks it ∅. We think there is a floor below that as well:
-distinctions so far out of a perspective's reach that it cannot even guess at them. No card in Book
-IV marks that floor, and none could, because writing a card is already a guess.
+What the other perspective can do with them splits the region in two, and one flower holds both
+halves. Many flowers that look plain yellow to us carry a second pattern in ultraviolet, often a
+dark target at the centre, which a bee registers and the human eye, whose lens absorbs ultraviolet,
+does not. Sometimes what the bee reaches can be handed across. A camera behind a filter that passes
+only ultraviolet registers the target and turns it into a picture the eye can read, so the pattern
+was out of reach only partly; Book IV marks that ◐. Sometimes it cannot. What the target is like for
+the bee reaches nobody but the bee, as what it is like to be any other perspective reaches nobody
+but the one who is it. Only the experience would deliver it, and no tool carries an experience
+across. That is the null space proper, and Book IV marks it ∅. We think there is a floor below that
+as well: distinctions so far out of a perspective's reach that it cannot even guess at them. No card
+in Book IV marks that floor, and none could, because writing a card is already a guess.
 
 Stated flatly, and it holds without exception: **every perspective has a region of what is the case
 that is structurally unavailable to it, and that region is never empty.** No grade buys an exemption.
@@ -186,6 +189,30 @@ of it. The gain is real and it is a **trade**, not an approach to a limit. Keep 
 and you do not converge on a view. You converge on no view, and there is nothing it is like to be
 nowhere.
 
+Nearly fifty years before Nagel's book, a physicist had said as much about physics.
+
+**Arthur Eddington**, 1939, *The Philosophy of Physical Science*. An ichthyologist casts a net,
+surveys the catch, and concludes: "No sea-creature is less than two inches long." The catch stands
+for physical science and the net for "the sensory and intellectual equipment which we use in
+obtaining it." The rule is a fact about the mesh, and a tactful onlooker tells the ichthyologist
+that he "could have arrived more easily at the same generalisation by examining the net and the
+method of using it".[^6] That is this chapter's point, made with a net: the edge of what arrives is
+exact, and it belongs to the one it arrives at. Examine the catch and you learn the sea in part;
+examine where the catch stops and you learn the mesh exactly.
+
+The cut is the answer the ichthyologist gave an earlier onlooker, who had said there are plenty of
+sea-creatures under two inches and the net is not adapted to catch them: "what my net can't catch
+isn't fish." Eddington does not quite take that side. He grants that the rule is "perfectly true of
+the class of creatures he is talking about", the catchable, and his tactful onlooker tells the
+ichthyologist he is "right in refusing our friend's hypothesis of uncatchable fish, which cannot be
+verified by any tests you and I would consider valid." So the small creatures are neither affirmed
+nor denied: they are left to the metaphysicians and kept out of physics. This book keeps them in
+what is the case. Some of them a differently shaped net catches, as the camera catches the bee's
+target. What it is to be any other perspective no net catches, and that this part is never empty is
+not an observation; it is the theorem above, which uses nothing except what a perspective is. What
+this forbids is the ichthyologist's definition, a domain drawn at the edge of the net. The edge
+shows exactly what the net is and nothing about where the sea stops.
+
 ---
 
 Which leaves the last thing, and it is the one that changes how the rest of the book reads.
@@ -232,3 +259,10 @@ doctrina del punto de vista". Given by doctrine, not quoted.
 
 [^5]: Thomas Nagel, *The View from Nowhere* (New York: Oxford University Press, 1986), and "What Is It
 Like to Be a Bat?", *Philosophical Review* 83, no. 4 (1974), 435–450. Given by doctrine, not quoted.
+
+[^6]: Arthur Eddington, *The Philosophy of Physical Science*, the Tarner Lectures of 1938
+(Cambridge: Cambridge University Press, 1939), ch. II, "Selective Subjectivism". Read first-hand in
+the reprint with corrections of 1949 (the Digital Library of India scan at archive.org,
+in.ernet.dli.2015.425432); the pages are that printing's. The catch, the net and "what my net can't
+catch isn't fish", p. 16; "perfectly true of the class of creatures he is talking about", p. 17; the
+tactful onlooker, p. 18. Quoted.
